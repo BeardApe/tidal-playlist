@@ -64,6 +64,9 @@ new rave
 anti folk
 acid jazz
 doom
+outlaw country
+classic country
+country
 
 
 [artiesten]
@@ -128,3 +131,4 @@ for nina | swallow | 438821733
 hot butter | popcorn (instrumental) | 13859745
 hope sandoval and the warm inventions | for the rest of your life | 214192217
 the brown hornet | pogo | 235712276
+johnny cash | i walk the line | 26484963
