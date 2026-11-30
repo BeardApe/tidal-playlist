@@ -14334,20 +14334,6 @@
     }
   },
   "playlist_log": {
-    "111772241": {
-      "date": "2026-11-03",
-      "artist": "Silver Jews",
-      "title": "Dallas",
-      "source": "LastFM~Bill Callahan",
-      "genres": [
-        "alt country",
-        "anti-folk"
-      ],
-      "isrc": "US58L0510106",
-      "intensiteit": 0.572,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "261156915": {
       "date": "2026-11-03",
       "artist": "The Apples In Stereo",
@@ -14784,21 +14770,6 @@
       "rust": 3,
       "rust_bron": "schatting"
     },
-    "519996368": {
-      "date": "2026-11-03",
-      "artist": "Kacey Musgraves",
-      "title": "Loneliest Girl",
-      "source": "TheCurrent",
-      "genres": [
-        "country",
-        "female vocalists",
-        "singer songwriter",
-        "pop"
-      ],
-      "isrc": "USUG12510474",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
     "402420740": {
       "date": "2026-11-03",
       "artist": "And They Spoke In Anthems",
@@ -14813,21 +14784,6 @@
       "isrc": "BEV902400003",
       "intensiteit": 0.364,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "297929894": {
-      "date": "2026-11-03",
-      "artist": "Jeff Tweedy",
-      "title": "I Am Trying to Break Your Heart",
-      "source": "LastFM~Bill Callahan",
-      "genres": [
-        "alt country",
-        "americana",
-        "singer-songwriter"
-      ],
-      "isrc": "USEP41708008",
-      "intensiteit": 0.273,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "567996105": {
@@ -14935,21 +14891,6 @@
       "rust": 3,
       "rust_bron": "schatting"
     },
-    "297929464": {
-      "date": "2026-11-03",
-      "artist": "Jeff Tweedy",
-      "title": "I Know What It's Like",
-      "source": "LastFM~Bill Callahan",
-      "genres": [
-        "alt country",
-        "americana",
-        "singer-songwriter"
-      ],
-      "isrc": "QMKRW1800007",
-      "intensiteit": 0.774,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "376016533": {
       "date": "2026-11-03",
       "artist": "Sonny Knight and The Lakers",
@@ -15027,21 +14968,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "297928468": {
-      "date": "2026-11-03",
-      "artist": "Jeff Tweedy",
-      "title": "Guess Again",
-      "source": "LastFM~Bill Callahan",
-      "genres": [
-        "alt country",
-        "americana",
-        "singer-songwriter"
-      ],
-      "isrc": "QMKRW2000010",
-      "intensiteit": 0.761,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "338617049": {
       "date": "2026-11-03",
       "artist": "Gustavo Santaolalla",
@@ -15109,21 +15035,6 @@
       "isrc": "GBARL2500440",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "26484963": {
-      "date": "2026-11-03",
-      "artist": "Johnny Cash",
-      "title": "I Walk The Line",
-      "source": "TheCurrent",
-      "genres": [
-        "classic country",
-        "outlaw country",
-        "country"
-      ],
-      "isrc": "USSM19902102",
-      "intensiteit": 0.3,
-      "rust": 2,
-      "rust_bron": "reccobeats"
     },
     "4290906": {
       "date": "2026-11-03",
@@ -15200,22 +15111,6 @@
       "isrc": "AUZN31400207",
       "intensiteit": 0.572,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "1309608": {
-      "date": "2026-11-03",
-      "artist": "Rosanne Cash",
-      "title": "Runaway Train",
-      "source": "RadioParadise-Mellow",
-      "genres": [
-        "classic country",
-        "americana",
-        "alt country",
-        "folk"
-      ],
-      "isrc": "USSM18700124",
-      "intensiteit": 0.372,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "44126429": {
@@ -15472,36 +15367,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "111769340": {
-      "date": "2026-11-03",
-      "artist": "Silver Jews",
-      "title": "Smith & Jones Forever",
-      "source": "LastFM~Bill Callahan",
-      "genres": [
-        "alt country",
-        "anti-folk"
-      ],
-      "isrc": "US58L0514902",
-      "intensiteit": 0.506,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "25056954": {
-      "date": "2026-11-03",
-      "artist": "Songs:ohia",
-      "title": "Farewell Transmission",
-      "source": "Vuurland",
-      "genres": [
-        "singer songwriter",
-        "folk",
-        "alt country",
-        "indie"
-      ],
-      "isrc": "US38W1330001",
-      "intensiteit": 0.698,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "551427479": {
       "date": "2026-11-03",
       "artist": "Heather Nova",
@@ -15704,38 +15569,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "109823331": {
-      "date": "2026-11-03",
-      "artist": "Alison Krauss & Gillian Welch",
-      "title": "I'll Fly Away",
-      "source": "RadioParadise-Mellow",
-      "genres": [
-        "bluegrass",
-        "country",
-        "folk",
-        "female vocalists"
-      ],
-      "isrc": "USMR10000052",
-      "intensiteit": 0.3,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "387925403": {
-      "date": "2026-11-03",
-      "artist": "John Prine",
-      "title": "Milwaukee Here I Come",
-      "source": "TheCurrent",
-      "genres": [
-        "americana",
-        "folk",
-        "singer-songwriter",
-        "alt country"
-      ],
-      "isrc": "USA2A0301905",
-      "intensiteit": 0.55,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "267406218": {
       "date": "2026-11-03",
       "artist": "Belle and Sebastian",
@@ -15763,22 +15596,6 @@
       "isrc": "GBAFL2600210",
       "rust": 3,
       "rust_bron": "schatting"
-    },
-    "94445479": {
-      "date": "2026-11-03",
-      "artist": "Hank Williams",
-      "title": "Hey, Good Lookin'",
-      "source": "TheCurrent",
-      "genres": [
-        "classic country",
-        "honky tonk",
-        "traditional country",
-        "outlaw country"
-      ],
-      "isrc": "USPR39400682",
-      "intensiteit": 0.47,
-      "rust": 3,
-      "rust_bron": "reccobeats"
     },
     "67824275": {
       "date": "2026-11-03",
@@ -15998,21 +15815,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "145315050": {
-      "date": "2026-11-03",
-      "artist": "Greg Brown",
-      "title": "Two Little Feet",
-      "source": "RadioParadise-Mellow",
-      "genres": [
-        "americana",
-        "folk",
-        "alt country"
-      ],
-      "isrc": "USRHR9608803",
-      "intensiteit": 0.447,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "564976748": {
       "date": "2026-11-03",
       "artist": "Nabihah Iqbal",
@@ -16125,20 +15927,6 @@
       "intensiteit": 0.682,
       "rust": 4,
       "rust_bron": "reccobeats"
-    },
-    "121048442": {
-      "date": "2026-11-03",
-      "artist": "Neko Case",
-      "title": "Last Lion Of Albion",
-      "source": "TheCurrent",
-      "genres": [
-        "alt country",
-        "southern gothic",
-        "americana"
-      ],
-      "isrc": "USEP41812015",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "21877144": {
       "date": "2026-11-03",
@@ -16492,20 +16280,6 @@
       ],
       "isrc": "US3R42246502",
       "intensiteit": 0.87,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "71231559": {
-      "date": "2026-11-03",
-      "artist": "Hurray For The Riff Raff",
-      "title": "Hungry Ghost",
-      "source": "DoubleJ",
-      "genres": [
-        "americana",
-        "alt country"
-      ],
-      "isrc": "USATO1600702",
-      "intensiteit": 0.835,
       "rust": 5,
       "rust_bron": "reccobeats"
     },
@@ -17121,19 +16895,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "459851599": {
-      "date": "2026-11-07",
-      "artist": "Waxahatchee",
-      "title": "Lilacs",
-      "source": "onbekend",
-      "genres": [
-        "alt country"
-      ],
-      "isrc": "USMRG2070404",
-      "intensiteit": 0.649,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "559948574": {
       "date": "2026-11-07",
       "artist": "Soccer Mommy",
@@ -17657,20 +17418,6 @@
         "indie"
       ],
       "isrc": "GBCSG2600031",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
-    "569489971": {
-      "date": "2026-11-10",
-      "artist": "Lambchop",
-      "title": "Weakened (mj Lenderman Version)",
-      "source": "Duyster",
-      "genres": [
-        "alt country",
-        "baroque pop",
-        "americana"
-      ],
-      "isrc": "USMRG2689721",
       "rust": 3,
       "rust_bron": "schatting"
     },
@@ -18452,20 +18199,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "558321524": {
-      "date": "2026-11-17",
-      "artist": "Sierra Ferrell",
-      "title": "Pair of Dice",
-      "source": "TheCurrent",
-      "genres": [
-        "americana",
-        "bluegrass",
-        "alt country"
-      ],
-      "isrc": "USRO22607153",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "256088920": {
       "date": "2026-11-17",
       "artist": "Of Montreal",
@@ -19112,18 +18845,6 @@
       "intensiteit": 0.541,
       "rust": 3,
       "rust_bron": "reccobeats"
-    },
-    "527344346": {
-      "date": "2026-11-17",
-      "artist": "Brandy Clark",
-      "title": "American Roots",
-      "source": "TheCurrent",
-      "genres": [
-        "traditional country"
-      ],
-      "isrc": "USWB12601710",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "101125043": {
       "date": "2026-11-17",
