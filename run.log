@@ -1,22 +1,310 @@
 [Blokkades] 51 genres, 27 artiesten en 30 nummers geblokkeerd
 
 ==================================================
-  Playlist update — 2026-12-02 00:26
+  Playlist update — 2026-12-02 01:42
 ==================================================
 
 [Tidal] Ingelogd ✓
 
 [Tidal] Geen tracks ouder dan 30 dagen
 [Spotify] Token verkregen ✓
-  [Purge] Harry Belafonte — The Banana Boat Song (Day-O)
-[Purge] 1 ongewenste tracks verwijderd
+[Purge] Geen ongewenste tracks gevonden
+[Spotify] Radio1-Top30: 20 gekozen uit 31
+[Spotify] Radio1-Wonderland: 20 gekozen uit 50
+[Spotify] NPR-AllSongsConsidered: 20 gekozen uit 152
+[Spotify] GuyGarvey-FinestHour: 20 gekozen uit 56
+[Spotify] LateJunction-Official: 12 gekozen uit 12
+[Spotify] LaurenLaverne-JustAdded: 20 gekozen uit 48
+[Spotify] WFUV-NYSlice2026: 20 gekozen uit 196
+[Spotify] KCRW-MorningBecomesEclectic: 20 gekozen uit 100
+[Spotify] WXPN-BestNewMusic: 20 gekozen uit 30
+[Spotify] GillesPeterson-Saturdays: 20 gekozen uit 29
+[Last.fm] Fout bij London Grammar: Pro Required - The owner of this API key must have an active Pro subscription to call this method
+[Last.fm] Fout bij Everything But The Girl: Pro Required - The owner of this API key must have an active Pro subscription to call this method
+[Last.fm] Fout bij S. Carey: Pro Required - The owner of this API key must have an active Pro subscription to call this method
+[Last.fm] Fout bij Moses Sumney: Pro Required - The owner of this API key must have an active Pro subscription to call this method
+[Last.fm] 0 ontdekkingen
+[Duyster] uitzending 23-11-2026: 25 nummers
+[Duyster] uitzending 30-11-2026: 23 nummers
+[Vuurland] uitzending 22-11-2026: 26 nummers
+[Vuurland] uitzending 29-11-2026: 26 nummers
+[RadioParadise-Mellow] 7 keer gespeeld, 7 nieuw voor jou, 7 gekozen
+[SomaFM-Lush] 18 keer gespeeld, 17 nieuw voor jou, 17 gekozen
+[DoubleJ] 300 keer gespeeld, 204 nieuw voor jou, 25 gekozen
+[TheCurrent] 653 keer gespeeld, 347 nieuw voor jou, 25 gekozen
+[Radio] 151 nog niet bekende nummers van Duyster en Vuurland
+[Genre] 84 Spotify-tracks geblokkeerd op genre
+  [Genre] geblokkeerd (Duyster): Aphex Twin (idm, ambient)
+  [Genre] geblokkeerd (Duyster): Robocobra Quartet (post-punk)
+  [Genre] geblokkeerd (Duyster): True Widow (shoegaze, slowcore, cold wave)
+  [Genre] geblokkeerd (Duyster): Max Richter (neoclassical, contemporary classical, minimalism)
+  [Genre] geblokkeerd (Duyster): Arab Strap (slowcore, spoken word)
+  [Genre] geblokkeerd (Duyster): Johanna Warren (ambient folk)
+  [Genre] geblokkeerd (Duyster): Sebadoh (lo-fi indie, indie rock, alternative rock)
+  [Genre] geblokkeerd (Duyster): Rodan (post-rock, noise rock, math rock)
+  [Genre] geblokkeerd (Duyster): Magnolia & Johnson Electric Co. (alt country)
+  [Genre] geblokkeerd (Vuurland): Laura Gibson (ambient folk, indie folk)
+  [Genre] geblokkeerd (Vuurland): Fontaines D.c. (post-punk)
+  [Genre] geblokkeerd (Vuurland): A Winged Victory For The Sullen (ambient, neoclassical, drone)
+  [Genre] geblokkeerd (RadioParadise-Mellow): Don Williams (classic country, country, traditional country)
+  [Genre] geblokkeerd (SomaFM-Lush): Machinedrum (footwork, idm, glitch)
+  [Genre] geblokkeerd (DoubleJ): Naughty By Nature (old school hip hop, east coast hip hop)
+  [Genre] geblokkeerd (DoubleJ): The Chemical Brothers (big beat, alternative dance, electronic)
+  [Genre] geblokkeerd (TheCurrent): Margo Price (americana, outlaw country, alt country)
+  [Genre] geblokkeerd (TheCurrent): Nine Inch Nails (industrial rock, industrial, industrial metal)
+  [Genre] geblokkeerd (TheCurrent): The Smiths (new wave, jangle pop)
+  [Genre] geblokkeerd (TheCurrent): My Morning Jacket (jam band, alt country)
+  [Genre] geblokkeerd (TheCurrent): Orville Peck (alt country)
+
+Totaal kandidaten na filtering: 238
 Huidig in playlist: 361
 
-[Rust] 0 nummers gemeten via ReccoBeats, 103 geschat uit bron en genres
-[Rust] Verdeling: niveau 1: 18, niveau 2: 47, niveau 3: 123, niveau 4: 111, niveau 5: 62
-[Rust] Nachtradio Avond: 1 eruit, 0 erbij, nu 188 nummers
-[Rust] Nachtradio Nacht: 1 eruit, 0 erbij, nu 65 nummers
-[State] Opgeslagen: 4258 geziene tracks, 361 in playlist_log
+  ✓ [SomaFM-Lush] Fous De La Mer — Ultramar (Acoustic Version)
+  – [Radio1-Top30] Michael Kiwanuka — Summer Clothes (al toegevoegd op 2026-10-09)
+  – [Radio1-Wonderland] Gorillaz — The Manifesto (feat. Trueno and Proof) (al toegevoegd op 2026-03-12)
+  ✓ [DoubleJ] Missy Higgins — Peachy
+  ✓ [Duyster] Karate — Small fires
+  ✓ [TheCurrent] New Constellations — Hot Blooded
+  ✓ [Duyster] Mount Eerie — The Place I Live
+  ✓ [Vuurland] Palace — Heaven Up There
+  ✓ [TheCurrent] Sienna Spiro — Great Expectation
+  ✓ [TheCurrent] Sharon Van Etten — Mistakes
+  ✓ [Duyster] Horse Vision — Proud Of Me
+  ✓ [DoubleJ] Drapht — Cold World
+  ✓ [SomaFM-Lush] Papercutz — Lost Boys [The Astroboy Remix]
+  ✗ [SomaFM-Lush] Carmen Rizzo — Ecouter (Feat. Jem) (Jason Bentley Remix) (niet gevonden op Tidal)
+  – [GuyGarvey-FinestHour] Little Dragon — Crystalfilm (al toegevoegd op 2026-03-23)
+  ✓ [DoubleJ] Cloud Control — Gold Canary
+  ✓ [SomaFM-Lush] London Grammar — Who Am I
+  ✓ [TheCurrent] Guided By Voices — Motor Away
+  ✓ [Duyster] Illuminine — Summer Solstice Night
+  – [Radio1-Top30] Christine and the Queens — Rendez-vous avec toi (al toegevoegd op 2026-11-24)
+  ✓ [DoubleJ] Amadou & Mariam — Bofou Safou
+  ✓ [DoubleJ] Sotomayor — Si te vas
+  ✓ [TheCurrent] Blondie — Spectral Eyes
+  – [LaurenLaverne-JustAdded] Angelo De Augustine — Carcassonne (al toegevoegd op 2026-03-30)
+  ✓ [Duyster] Félicette — Sleepers In The Quiet Earth
+  – [GuyGarvey-FinestHour] Lenny Kravitz — Freedom Train - 2009 Digital Remaster (al toegevoegd op 2026-03-16)
+  ✓ [SomaFM-Lush] Ivy — One More Last Kiss
+  ✓ [Duyster] The Smile — Free in the Knowledge
+  ✓ [Duyster] Atlas Sound — Octoberland
+  ✓ [TheCurrent] Radiohead — No Surprises
+  ✓ [DoubleJ] Father John Misty — Hollywood Forever Cemetery Sings
+  ✓ [Duyster] Johann Johannsson — Flight From The City
+  ✓ [Vuurland] Grandbrothers — Ezra Was Right
+  ✓ [Vuurland] Fleet Foxes — Cradling Mother Cradling Woman
+  – [LaurenLaverne-JustAdded] Gabriel Garzón-Montano — Golden Wings (al toegevoegd op 2026-03-16)
+  ✓ [Duyster] Ólafur Arnalds & Nils Frahm — Time Flies
+  ✓ [Duyster] Milan W — Days In My Arms
+  – [GuyGarvey-FinestHour] Sumie — Spells you (al toegevoegd op 2026-03-12)
+  ✗ [DoubleJ] Eskimo Joe — Liar [triple j Live Recording, Metropolis Fremantle, 2006] (niet gevonden op Tidal)
+  ✓ [Vuurland] Angus & Julia Stone — Cape Forestier
+  ✓ [Duyster] Yo La Tengo — Our Way To Fall
+  – [WFUV-NYSlice2026] Diamond Spur Rodeo — Somebody's Mother (al toegevoegd op 2026-05-18)
+  ✓ [TheCurrent] Royel Otis — Fried Rice
+  – [Radio1-Top30] Sam Smith — My Guy (with Jacob Lusk) (al toegevoegd op 2026-11-24)
+  ✓ [KCRW-MorningBecomesEclectic] Astrønne — L6VE
+  – [Radio1-Wonderland] Blu Samu — Breakfast (al toegevoegd op 2026-04-06)
+  – [LaurenLaverne-JustAdded] Washed Out — Face Up (al toegevoegd op 2026-04-06)
+  ✓ [RadioParadise-Mellow] Geoffrey Gurrumul Yunupingu — Amazing Grace
+  – [Radio1-Wonderland] Tsar B — Amor (al toegevoegd op 2026-03-12)
+  ✓ [TheCurrent] Rhiannon Giddens — Hope Is the Thing with Feathers
+  ✗ [Duyster] The American Analog Set — The Postman (styrofoam's Just Like The Nineties Never Happened Mix) (niet gevonden op Tidal)
+  ✓ [Vuurland] J.bernardt — Children
+  – [GillesPeterson-Saturdays] The Free Music — Free Music II (al toegevoegd op 2026-09-18)
+  ✓ [Duyster] Hayden — Come For Us
+  ✓ [DoubleJ] Florence + The Machine — Shake It Out
+  – [GillesPeterson-Saturdays] Camille Bertault — Acrécran (al toegevoegd op 2026-09-18)
+  – [GuyGarvey-FinestHour] Laura Veirs — Fire Snakes (al toegevoegd op 2026-04-13)
+  ✓ [Vuurland] Whitney — Damage
+  – [WXPN-BestNewMusic] St. Paul & The Broken Bones — Proxy (al toegevoegd op 2026-09-27)
+  ✓ [TheCurrent] Motorhead — Ace of Spades
+  ✓ [TheCurrent] Sunflower Bean — Baby Don't Cry
+  ✓ [Vuurland] Jose Gonzalez — Crosses
+  ✓ [Vuurland] Matthew And The Atlas — I Will Remain
+  – [LaurenLaverne-JustAdded] Cigarettes After Sex — Crush (al toegevoegd op 2026-03-12)
+  – [Radio1-Top30] Angèle — Une seule vie (al toegevoegd op 2026-09-21)
+  ✓ [Vuurland] Minru — Forest
+  ✓ [Vuurland] Maro — I Owe It To You
+  – [GuyGarvey-FinestHour] Beach House — Zebra (al toegevoegd op 2026-03-16)
+  ✓ [Vuurland] James Blake — Mulholland
+  ✓ [GillesPeterson-Saturdays] Speakers Corner Quartet — fix
+  ✓ [Vuurland] Explosions In The Sky — Your Hand In Mine
+  – [WXPN-BestNewMusic] Beck — In The Night (al toegevoegd op 2026-08-24)
+  ✓ [DoubleJ] Georgia Mooney — Australian Crawl
+  ✓ [Radio1-Top30] Meltheads — Oorlog In Mij
+  – [GillesPeterson-Saturdays] Kieran Hebden — Darkness, Darkness (al toegevoegd op 2026-09-20)
+  – [Radio1-Wonderland] Geese — Cobra (al toegevoegd op 2026-03-12)
+  ✓ [SomaFM-Lush] Zero 7 — You're My Flame
+  ✓ [RadioParadise-Mellow] Robert Plant — Song To The Siren
+  ✓ [TheCurrent] Silversun Pickups — Busy Bees
+  – [GuyGarvey-FinestHour] Neil Young — Till the Morning Comes (al toegevoegd op 2026-03-12)
+  ✓ [TheCurrent] The Joy Formidable — This Ladder Is Ours
+  – [LateJunction-Official] Bill Withers — Grandma's Hands (al toegevoegd op 2026-03-12)
+  ✓ [DoubleJ] Miss Kaninna — LOOK AT ME NOW [Ft. Kobie Dee]
+  ✓ [KCRW-MorningBecomesEclectic] Ed Maverick — tendría que hablar de luz
+  ✓ [Vuurland] Sam Amidon — Blue mountains
+  ✓ [Radio1-Top30] Selah Sue — How Does It Feel ?
+  ✓ [DoubleJ] Lana Del Rey — Video Games
+  – [KCRW-MorningBecomesEclectic] Six Sex — Ultra Terrorific Fantasy (al toegevoegd op 2026-10-06)
+  – [Radio1-Top30] Warhaus — Simple Pleasures (al toegevoegd op 2026-09-29)
+  – [LaurenLaverne-JustAdded] HALEY — My Wave (al toegevoegd op 2026-03-16)
+  ✓ [DoubleJ] The Black Keys — Have Love Will Travel
+  – [WXPN-BestNewMusic] Phoebe Bridgers — Lost Boys (al toegevoegd op 2026-07-06)
+  – [LateJunction-Official] Mari Kvien Brunvoll — Sweet Mysterious (al toegevoegd op 2026-03-12)
+  – [Radio1-Wonderland] Westside Cowboy — Can't See (al toegevoegd op 2026-03-12)
+  ✓ [DoubleJ] Luke Million — Arnold
+  – [LaurenLaverne-JustAdded] Amber Arcades — Simple Song (al toegevoegd op 2026-03-16)
+  ✓ [RadioParadise-Mellow] Eagles — Seven Bridges Road
+  – [KCRW-MorningBecomesEclectic] TRÍADA — Clara (al toegevoegd op 2026-09-27)
+  – [Radio1-Wonderland] hemlocke springs — head, shoulders, knees and ankles (al toegevoegd op 2026-03-16)
+  ✓ [TheCurrent] Jake Bugg — Two Fingers
+  – [GillesPeterson-Saturdays] Cleo Sol — Her Light (al toegevoegd op 2026-09-18)
+  – [Radio1-Top30] Gabriel Rios — Condiciones del bembé (al toegevoegd op 2026-11-10)
+  ✓ [DoubleJ] Single Gun Theory — From A Million Miles
+  – [Radio1-Wonderland] Susobrino — Tres (al toegevoegd op 2026-03-23)
+  ✓ [TheCurrent] Luna — Slash Your Tires
+  ✓ [Vuurland] Cate Le Bon — About Time
+  – [Radio1-Wonderland] ROSALÍA — Berghain (al toegevoegd op 2026-03-16)
+  ✓ [Vuurland] Nick Cave & Warren Ellis — Shattered Ground
+  – [LaurenLaverne-JustAdded] Girlhood — Milk and Honey (al toegevoegd op 2026-03-12)
+  ✓ [Vuurland] Radiohead — Reckoner
+  – [Radio1-Wonderland] Oliver Sim — Telephone Games (al toegevoegd op 2026-03-23)
+  – [NPR-AllSongsConsidered] Andrew Bird — Need Someone - From The MAX Original Series The Pitt (al toegevoegd op 2026-06-22)
+  ✓ [Radio1-Top30] Gotu Jim — Cherokee
+  ✓ [Vuurland] Ry X Ft. Hermanos Gutiérrez — You
+  ✓ [DoubleJ] Bahamas — The Bridge
+  ✓ [Duyster] Phoebe Bridgers — Anything
+  – [NPR-AllSongsConsidered] Phoebe Bridgers — On Video (al toegevoegd op 2026-10-13)
+  – [LaurenLaverne-JustAdded] Kamasi Washington — Street Fighter Mas (al toegevoegd op 2026-03-12)
+  – [NPR-AllSongsConsidered] Draag — Finding Fear (Bonus Track) (al toegevoegd op 2026-03-12)
+  – [LateJunction-Official] André Campra — Messe de Requiem: V. Sanctus (al toegevoegd op 2026-03-12)
+  ✓ [Vuurland] The Whitest Boy Alive — Fireworks
+  ✓ [TheCurrent] Black Pumas — Gemini Sun
+  ✓ [Vuurland] This Is The Kit — Started Again
+  – [KCRW-MorningBecomesEclectic] Mayer Hawthorne — Just Ain't Gonna Work Out (al toegevoegd op 2026-10-18)
+  ✓ [RadioParadise-Mellow] Great Lake Swimmers — Think That You Might Be Wrong
+  ✓ [Duyster] Dan Mangan — Goodbye, America
+  ✓ [Duyster] Radie Peat — Still I Love Him
+  – [WXPN-BestNewMusic] The Decemberists — The Better Part of Bravery (al toegevoegd op 2026-10-30)
+  – [GillesPeterson-Saturdays] Saya Gray — IF THERE’S NO SEAT IN THE SKY (WILL YOU FORGIVE ME???) (al toegevoegd op 2026-09-18)
+  ✓ [Vuurland] Faye Webster — After The First Kiss
+  ✓ [Vuurland] Kurt Vile — Wild Imagination
+  – [GillesPeterson-Saturdays] Julio Bashmore — Bubblin (al toegevoegd op 2026-09-20)
+  – [GuyGarvey-FinestHour] John Martyn — The Man In The Station (al toegevoegd op 2026-03-12)
+  ✓ [Duyster] Fleet Foxes — Can I Believe You
+  ✓ [DoubleJ] Eliza Hull — Balcony
+  – [WXPN-BestNewMusic] Phoebe Bridgers — Bobby (al toegevoegd op 2026-09-18)
+  ✓ [Vuurland] THE NATIONAL Ft. KATE STABLES — I am easy to find
+  – [Radio1-Top30] Leon Bridges — Fly Baby (al toegevoegd op 2026-10-13)
+  – [Radio1-Wonderland] Sampa the Great — Can't Hold Us [Feat. Mwanjé] (al toegevoegd op 2026-03-23)
+  ✓ [DoubleJ] Dan Sultan — Forgiveness
+  – [WXPN-BestNewMusic] beabadoobee — Sun Has Set (al toegevoegd op 2026-07-06)
+  ✓ [Vuurland] The Lumineers — A.m. radio (acoustic)
+  ✓ [Vuurland] Lana Del Rey — Venice Bitch
+  ✓ [TheCurrent] Empire of the Sun — Walking on a Dream
+  ✓ [Vuurland] Hers — What Once Was
+  ✓ [DoubleJ] Press Club — I Am Everything
+  ✓ [TheCurrent] Sharon Van Etten and the Attachment Theory — Idiot Box
+  ✓ [RadioParadise-Mellow] Facesoul — Grow - A Colors Encore
+  – [LateJunction-Official] Mo Kolours — Sumerian Mother (al toegevoegd op 2026-03-12)
+  – [Radio1-Top30] The War On Drugs — Who's That (al toegevoegd op 2026-09-20)
+  – [GillesPeterson-Saturdays] Don Cunningham — Tabu (al toegevoegd op 2026-09-18)
+  – [LaurenLaverne-JustAdded] Curtis Harding — It's Not Over (al toegevoegd op 2026-03-12)
+  – [LaurenLaverne-JustAdded] Childish Gambino — This Is America (al toegevoegd op 2026-03-16)
+  – [GuyGarvey-FinestHour] Bruce Cockburn — Night Train (al toegevoegd op 2026-03-12)
+  – [WFUV-NYSlice2026] Miss Grit — Tourist Mind (al toegevoegd op 2026-06-01)
+  ✓ [KCRW-MorningBecomesEclectic] Amaro Freitas — What Kind of World Do We Want?
+  ✓ [Duyster] Grandaddy — Jed The Humanoid (piano Version)
+  ✓ [Duyster] Eterna — Kyrie
+  ✓ [SomaFM-Lush] Dj Harry — All My Life
+  ✓ [DoubleJ] William Crighton — Beautiful Country
+  – [GuyGarvey-FinestHour] PJ Harvey — C'mon Billy (al toegevoegd op 2026-03-23)
+  – [Radio1-Top30] Kids With Buns — bell jar (al toegevoegd op 2026-11-17)
+  – [NPR-AllSongsConsidered] Bon Iver — HEAVENLY FATHER - Mediolanum, Milan, IT. Nov 05 2022 (al toegevoegd op 2026-04-06)
+  – [LateJunction-Official] Lhasa De Sela — La Frontera (al toegevoegd op 2026-03-12)
+  ✓ [Duyster] Tunng — Snails
+  ✓ [Duyster] Björk & The Hamrahlíd Choir — Unravel
+  ✓ [TheCurrent] Lily Allen — LDN
+  ✓ [SomaFM-Lush] Anoushka Shankar — The Sun Won't Set Featuring Norah Jones
+  ✗ [Duyster] Willie J Healy — Ditch (niet gevonden op Tidal)
+  – [Radio1-Wonderland] Movulango — Under The Dirt (al toegevoegd op 2026-03-23)
+  ✓ [Vuurland] Kingfishr — 21
+  ✓ [Vuurland] A Blaze Of Feather — Dust in the Wind
+  – [LaurenLaverne-JustAdded] Nakhane — Clairvoyant (al toegevoegd op 2026-03-12)
+  ✓ [Duyster] Dermot Henry — Now, Forever
+  – [WXPN-BestNewMusic] Michael Kiwanuka — Just Another Moment (al toegevoegd op 2026-11-03)
+  ✓ [Vuurland] Olivia Dean — I've Seen It
+  – [KCRW-MorningBecomesEclectic] TRÍADA — Manos de Sal (al toegevoegd op 2026-09-27)
+  – [Radio1-Top30] Frans Kalf — Jij En Ik (al toegevoegd op 2026-10-13)
+  – [GillesPeterson-Saturdays] Pedro Rosa — Curió (al toegevoegd op 2026-09-18)
+  ✓ [Duyster] Kim Deal — Off You
+  ✓ [DoubleJ] Miles Nautu feat. BINA. — apple
+  – [Duyster] Phoebe Bridgers — Anything (al toegevoegd op 2026-12-02)
+  ✓ [Vuurland] King Hannah — This Hotel Room
+  ✓ [SomaFM-Lush] Nitin Sawhney — Cold & Intimate
+  – [NPR-AllSongsConsidered] Phoebe Bridgers — Lost Boys - Acoustic (al toegevoegd op 2026-07-27)
+  – [GillesPeterson-Saturdays] Camille Bertault — Bizarre (al toegevoegd op 2026-09-18)
+  ✓ [SomaFM-Lush] DeeperNET Feat. Zefora — Fluid In Blue
+  ✓ [RadioParadise-Mellow] Sting — All This Time
+  – [LateJunction-Official] Marisa Monte — Infinito Particular (al toegevoegd op 2026-03-12)
+  – [GuyGarvey-FinestHour] Milagres — The Letterbomb (al toegevoegd op 2026-03-12)
+  ✓ [Vuurland] Bleachers — Sideways
+  ✓ [KCRW-MorningBecomesEclectic] Astrønne — 1 2
+  ✓ [Vuurland] alt-J — Happier When You're Gone
+  ✓ [Duyster] Hudson Freeman — Turning Green
+  – [Duyster] Hudson Freeman — Turning Green (al toegevoegd op 2026-12-02)
+  – [GuyGarvey-FinestHour] Laura Veirs — Sun Is King (al toegevoegd op 2026-03-23)
+  – [Radio1-Wonderland] ALBAN — Trees Never Lie (al toegevoegd op 2026-03-23)
+  ✓ [Vuurland] Jose Gonzalez — Stay Alive
+  – [GuyGarvey-FinestHour] Space — Magic Fly (al toegevoegd op 2026-03-12)
+  ✓ [DoubleJ] Sampa The Great — Simon Says
+  ✓ [SomaFM-Lush] Kali Uchis — Igual Que Un Angel
+  ✓ [DoubleJ] Kylie Minogue — Cowboy Style
+  ✓ [SomaFM-Lush] Amanaska — Sleep
+  ✓ [Vuurland] Nick Mulvey — Transform Your Game (We Remain)
+  – [GuyGarvey-FinestHour] Ray Charles — I Don't Need No Doctor (al toegevoegd op 2026-03-12)
+  – [GillesPeterson-Saturdays] Camille Bertault — Voir la mer (al toegevoegd op 2026-09-18)
+  – [Radio1-Wonderland] Usi Es — Konami Code (al toegevoegd op 2026-03-12)
+  ✗ [SomaFM-Lush] Roger O'Donnell — This Grey Morning (niet gevonden op Tidal)
+  ✓ [DoubleJ] Nathaniel Rateliff & The Night Sweats — S.O.B
+  ✓ [SomaFM-Lush] Angela McCluskey — Here We Are
+  – [LaurenLaverne-JustAdded] audiobooks — Gothenburg (al toegevoegd op 2026-03-12)
+  – [LaurenLaverne-JustAdded] Goldfrapp — Ocean (al toegevoegd op 2026-03-12)
+  ✗ [SomaFM-Lush] Sara Isaksson & Rebecka Tornqv — Don't Take Me Alive (niet gevonden op Tidal)
+  – [Radio1-Top30] Olivia Rodrigo — expectations (feat. Chappell Roan) (al toegevoegd op 2026-11-03)
+  – [GuyGarvey-FinestHour] Chuck Berry — Down Bound Train - Single Version (al toegevoegd op 2026-03-12)
+  – [Radio1-Top30] Jordan Rakei — Paradise (al toegevoegd op 2026-11-03)
+  – [WXPN-BestNewMusic] Danielle Ponder — Sun and Moon (al toegevoegd op 2026-08-17)
+  ✓ [Duyster] Adrian Crowley — Underwater song
+  – [Radio1-Top30] Angèle — Love Triangle (al toegevoegd op 2026-11-17)
+  – [LaurenLaverne-JustAdded] Mogwai — We're Not Done (End Title) (al toegevoegd op 2026-03-12)
+  – [GillesPeterson-Saturdays] O Terno — Bielzinho / Bielzinho (al toegevoegd op 2026-09-20)
+  ✓ [TheCurrent] Japanese Breakfast — Be Sweet
+  ✓ [Vuurland] Aure — Mes Idées Noires
+  – [Radio1-Top30] Lenny Lenny — Soft Spot (al toegevoegd op 2026-10-18)
+  ✓ [SomaFM-Lush] Smoke City — Underwater Love
+  ✓ [Vuurland] Blanco White — So Certain (something Reminds Me)
+  – [Radio1-Wonderland] Ulrika Spacek — Square Root of None (al toegevoegd op 2026-03-23)
+  – [Radio1-Wonderland] Verses GT — Your Light (al toegevoegd op 2026-03-12)
+  – [GuyGarvey-FinestHour] Laura Veirs and Saltbreakers — To the Country (al toegevoegd op 2026-03-23)
+  – [GillesPeterson-Saturdays] Do Amor — Nossa Bossa (al toegevoegd op 2026-09-20)
+  – [NPR-AllSongsConsidered] untitled (halo) — easy rider (al toegevoegd op 2026-09-27)
+  – [LaurenLaverne-JustAdded] Father John Misty — Just Dumb Enough to Try (al toegevoegd op 2026-03-12)
+  ✓ [KCRW-MorningBecomesEclectic] Brainstory — Home Alone
+  ✓ [TheCurrent] Nilsson — Jump Into The Fire
+  – [LateJunction-Official] Gori Women's Choir — Archaica I (al toegevoegd op 2026-03-12)
+  – [Radio1-Top30] Wannes Cappelle — Vleugels (al toegevoegd op 2026-11-24)
+  ✗ [Duyster] Lambchop Ft. Eau Claire Vocal Sextet — Just West Of Nicollet (niet gevonden op Tidal)
+  ✗ [Duyster] Bruit ? — The Machine Is Burning - Live At Gésu Church (niet gevonden op Tidal)
 
-Alleen opkuis, klaar! 00:26:37
+[Tidal] 129 tracks toegevoegd ✓
+
+[Rust] 83 nummers gemeten via ReccoBeats, 149 geschat uit bron en genres
+[Rust] Verdeling: niveau 1: 24, niveau 2: 61, niveau 3: 162, niveau 4: 152, niveau 5: 91
+[Rust] Nachtradio Avond: 0 eruit, 59 erbij, nu 247 nummers
+[Rust] Nachtradio Nacht: 0 eruit, 20 erbij, nu 85 nummers
+[State] Opgeslagen: 4387 geziene tracks, 490 in playlist_log
+
+Klaar! 01:43:45
 
