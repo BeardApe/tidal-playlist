@@ -22,17 +22,13 @@ import random
 import unicodedata
 import requests
 import tidalapi
-import pylast
 from datetime import datetime, timedelta
 from pathlib import Path
 from rust import _recco, intensiteit
+from muziekinfo import artiest_tags
 
 # Het id uit de Tidal-playlist-URL. Niet geheim, dus gewoon hier.
 TIDAL_PLAYLIST_ID     = "efc92d5f-7912-453b-9576-8a63bde1dd29"
-LASTFM_API_KEY        = os.environ["LASTFM_API_KEY"]
-LASTFM_API_SECRET     = os.environ["LASTFM_API_SECRET"]
-LASTFM_USERNAME       = os.environ["LASTFM_USERNAME"]
-LASTFM_PASSWORD_HASH  = pylast.md5(os.environ["LASTFM_PASSWORD"])
 SPOTIFY_CLIENT_ID     = os.environ.get("SPOTIFY_CLIENT_ID", "")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "")
 
@@ -169,21 +165,6 @@ def is_skipped(title: str) -> bool:
     return any(t.startswith(x) for x in SKIP_TITLES)
 
 
-# Last.fm-tags die op tempo, uithalen of dissonantie wijzen. Meer van deze
-# tags dan zachte tags, en het nummer valt af. Vangt de uitschieter op een
-# verder zacht album.
-SLOW_TAGS = {
-    "ballad", "ballads", "slow", "mellow", "smooth", "soft", "quiet",
-    "torch song", "late night", "romantic", "melancholy", "relaxing",
-    "chill", "jazz ballad", "bossa nova",
-}
-FAST_TAGS = {
-    "uptempo", "up-tempo", "fast", "swing", "swinging", "bebop", "hard bop",
-    "big band", "orchestral", "intense", "dramatic", "energetic", "dance",
-    "free jazz", "avant-garde", "atonal", "experimental", "live", "funky",
-}
-
-
 def load_state() -> dict:
     if STATE_FILE.exists():
         try:
@@ -209,15 +190,8 @@ def load_tidal_session() -> tidalapi.Session:
     return session
 
 
-def get_lastfm_network() -> pylast.LastFMNetwork:
-    return pylast.LastFMNetwork(
-        api_key=LASTFM_API_KEY, api_secret=LASTFM_API_SECRET,
-        username=LASTFM_USERNAME, password_hash=LASTFM_PASSWORD_HASH,
-    )
-
-
 # ---------------------------------------------------------------------------
-# Genres, zoals bij Nachtradio: eerst Spotify, anders de Last.fm-tags
+# Genres, zoals bij Nachtradio: eerst Spotify, anders de MusicBrainz-tags
 # van de artiest. Per artiest één keer opgezocht.
 # ---------------------------------------------------------------------------
 
@@ -257,17 +231,8 @@ def spotify_genres(token: str, artist_name: str) -> list:
     return []
 
 
-def lastfm_artist_tags(network, artist_name: str) -> list:
-    try:
-        tags = network.get_artist(artist_name).get_top_tags(limit=6)
-        return [str(t.item.get_name()).lower().replace("-", " ") for t in tags]
-    except Exception:
-        return []
-
-
 class GenreLookup:
-    def __init__(self, network):
-        self.network = network
+    def __init__(self):
         self.token = get_spotify_token()
         self.cache = {}
 
@@ -276,7 +241,7 @@ class GenreLookup:
         if key not in self.cache:
             genres = spotify_genres(self.token, artist_name)
             if not genres:
-                genres = lastfm_artist_tags(self.network, artist_name)
+                genres = artiest_tags(artist_name)
             self.cache[key] = genres[:4]
         return self.cache[key]
 
@@ -296,21 +261,6 @@ def backfill_genres(state: dict, lookup: GenreLookup):
             entry["genres"] = lookup.get(artist)
             filled += 1
     print(f"[Genres] {filled} tracks aangevuld")
-
-
-def too_lively(network: pylast.LastFMNetwork, artist: str, title: str) -> bool:
-    try:
-        tags = network.get_track(artist, title).get_top_tags(limit=12)
-    except Exception:
-        return False
-    score = 0
-    for item in tags:
-        name = str(item.item.name).lower()
-        if name in SLOW_TAGS:
-            score += 1
-        if name in FAST_TAGS:
-            score -= 1
-    return score < 0
 
 
 def simplify(text: str) -> str:
@@ -447,7 +397,7 @@ def prune_seen(seen: dict) -> dict:
             if (v.get("date", "") if isinstance(v, dict) else (v or "")) >= cutoff}
 
 
-def next_ok(pool, network, seen, existing_ids, per_group):
+def next_ok(pool, seen, existing_ids, per_group):
     """Geeft de volgende bruikbare kandidaat uit de pool terug, of None."""
     while pool:
         c = pool.pop()
@@ -462,9 +412,6 @@ def next_ok(pool, network, seen, existing_ids, per_group):
         if duration and not (MIN_DURATION <= duration <= MAX_DURATION):
             continue
         if te_wakker(c.get("intensiteit")):
-            continue
-        if not c.get("hand_picked") and too_lively(network, c["artist"], c["title"]):
-            print(f"  ✗ {c['artist']} / {c['title']} (te levendig volgens tags)")
             continue
         return c
     return None
@@ -481,8 +428,7 @@ def main():
 
     session = load_tidal_session()
     print("[Tidal] Ingelogd ✓\n")
-    network = get_lastfm_network()
-    lookup  = GenreLookup(network)
+    lookup  = GenreLookup()
 
     # Eerst meten wat er nu in staat, dan kan de opkuis te wakkere nummers weghalen
     huidig = list(session.playlist(TIDAL_PLAYLIST_ID).tracks())
@@ -530,10 +476,10 @@ def main():
         is_vocal = turn % 2 == 0
         turn += 1
         pool = vocal if is_vocal else instr
-        c = next_ok(pool, network, seen, existing_ids, per_group)
+        c = next_ok(pool, seen, existing_ids, per_group)
         if not c:
             reserve = reserve_v if is_vocal else reserve_i
-            c = next_ok(reserve, network, no_seen, existing_ids, per_group)
+            c = next_ok(reserve, no_seen, existing_ids, per_group)
         if not c:
             misses += 1
             continue
