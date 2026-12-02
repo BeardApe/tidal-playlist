@@ -94,7 +94,7 @@ SOURCE_BLOCKED_GENRES = {s: _ROCK for s in STRICT_SOURCES | {"KEXP-NewThisWeek"}
 # Studio Brussel overdag: rock mag (Queens of the Stone Age, Foo Fighters), maar streng
 # op rap, dance en het hardere werk. Zonder genre-info komt een StuBru-nummer er niet in.
 _STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house", "edm",
-           "electro", "techno", "trance", "drum and bass", "dnb", "dubstep", "hardstyle",
+           "electro house", "electroclash", "techno", "trance", "drum and bass", "dnb", "dubstep", "hardstyle",
            "big beat", "eurodance", "reggaeton", "afro", "r&b", "urban", "jersey club",
            "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
