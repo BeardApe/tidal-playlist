@@ -980,7 +980,10 @@
     },
     "neighbourly|walking talking": "2026-03-23",
     "parlor greens|emeralds": "2026-03-23",
-    "junip|line of fire": "2026-03-23",
+    "junip|line of fire": {
+      "date": "2026-03-23",
+      "source": "Deezer~Volcano Choir"
+    },
     "ben howard|only love": {
       "date": "2026-03-23",
       "source": "LastFM~Daughter"
@@ -1026,7 +1029,10 @@
       "date": "2026-03-23",
       "source": "Radio1-Wonderland"
     },
-    "junip|don't let it pass": "2026-03-23",
+    "junip|don't let it pass": {
+      "date": "2026-03-23",
+      "source": "Deezer~Volcano Choir"
+    },
     "ben howard|the fear": {
       "date": "2026-03-23",
       "source": "LastFM~James Vincent McMorrow"
@@ -15107,6 +15113,186 @@
     "divine fits|like ice cream": {
       "date": "2026-12-02",
       "source": "TheCurrent"
+    },
+    "future islands|seasons (waiting on you) (badbadnotgood reinterpretation)": {
+      "date": "2026-12-02",
+      "source": "Deezer~Arcade Fire"
+    },
+    "indigo de souza|good heart": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "future islands|a dream of you and me": {
+      "date": "2026-12-02",
+      "source": "Deezer~Arcade Fire"
+    },
+    "kt tunstall|suddenly i see": {
+      "date": "2026-12-02",
+      "source": "DoubleJ"
+    },
+    "miya folick|la da da": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "muna|anything but me": {
+      "date": "2026-12-02",
+      "source": "TheCurrent"
+    },
+    "10,000 maniacs|like the weather": {
+      "date": "2026-12-02",
+      "source": "RadioParadise-Mellow"
+    },
+    "sade|mr wrong": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "lovers and poets|only bitterness remains": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "georgia|started out": {
+      "date": "2026-12-02",
+      "source": "DoubleJ"
+    },
+    "l'altra|when the ship sinnks make it sing": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "portishead|sour times": {
+      "date": "2026-12-02",
+      "source": "DoubleJ"
+    },
+    "soley|never cry moon": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "weval|roll together": {
+      "date": "2026-12-02",
+      "source": "Deezer~Bonobo"
+    },
+    "kimbra|90's music": {
+      "date": "2026-12-02",
+      "source": "DoubleJ"
+    },
+    "everything but the girl|caution to the wind": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "her|good night": {
+      "date": "2026-12-02",
+      "source": "Deezer~Rhye"
+    },
+    "the tallest man on earth|1904": {
+      "date": "2026-12-02",
+      "source": "TheCurrent"
+    },
+    "weval|someday": {
+      "date": "2026-12-02",
+      "source": "Deezer~Bonobo"
+    },
+    "miya folick|give it to me": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "husky|splinters in the fire (acoustic)": {
+      "date": "2026-12-02",
+      "source": "Deezer~Volcano Choir"
+    },
+    "husky|first prize for heartbreak": {
+      "date": "2026-12-02",
+      "source": "Deezer~Volcano Choir"
+    },
+    "husky|saint joan": {
+      "date": "2026-12-02",
+      "source": "Deezer~Volcano Choir"
+    },
+    "her|neighborhood": {
+      "date": "2026-12-02",
+      "source": "Deezer~Rhye"
+    },
+    "belle and sebastian|waiting for the moon to rise": {
+      "date": "2026-12-02",
+      "source": "Deezer~Arcade Fire"
+    },
+    "belle and sebastian|the fox in the snow": {
+      "date": "2026-12-02",
+      "source": "Deezer~Arcade Fire"
+    },
+    "her|quite like": {
+      "date": "2026-12-02",
+      "source": "Deezer~Rhye"
+    },
+    "alewine|can't get out": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "tenniscoats|toki no uta": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "polica|vegas": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "future islands|time on her side": {
+      "date": "2026-12-02",
+      "source": "Deezer~Arcade Fire"
+    },
+    "sierra alyse|going under": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "arlo parks|beams": {
+      "date": "2026-12-02",
+      "source": "TheCurrent"
+    },
+    "weval|the most": {
+      "date": "2026-12-02",
+      "source": "Deezer~Bonobo"
+    },
+    "indigo de souza|younger & dumber": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "saint dx|prime of your life": {
+      "date": "2026-12-02",
+      "source": "Deezer~Rhye"
+    },
+    "shannon curtis|let's stay in": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "grace jones|slave to the rhythm": {
+      "date": "2026-12-02",
+      "source": "DoubleJ"
+    },
+    "miya folick|freak out": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "indigo de souza|what are we gonna do now": {
+      "date": "2026-12-02",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "neil young|only love can break your heart": {
+      "date": "2026-12-02",
+      "source": "RadioParadise-Mellow"
+    },
+    "london grammar|oh woman oh man": {
+      "date": "2026-12-02",
+      "source": "SomaFM-Lush"
+    },
+    "saint dx|first fantasy": {
+      "date": "2026-12-02",
+      "source": "Deezer~Rhye"
+    },
+    "moby|why does my heart feel so bad": {
+      "date": "2026-12-02",
+      "source": "TheCurrent"
+    },
+    "belle and sebastian|dear catastrophe waitress": {
+      "date": "2026-12-02",
+      "source": "TheCurrent"
     }
   },
   "playlist_log": {
@@ -21444,17 +21630,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "338432188": {
-      "date": "2026-12-02",
-      "artist": "Kali Uchis",
-      "title": "Igual Que Un Angel",
-      "source": "SomaFM-Lush",
-      "genres": [],
-      "isrc": "USUM72315072",
-      "intensiteit": 0.726,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "493691092": {
       "date": "2026-12-02",
       "artist": "Kylie Minogue",
@@ -22161,6 +22336,583 @@
       "isrc": "FR6P12600010",
       "rust": 4,
       "rust_bron": "schatting"
+    },
+    "26810489": {
+      "date": "2026-12-02",
+      "artist": "Future Islands",
+      "title": "Seasons (Waiting on You) (BADBADNOTGOOD Reinterpretation)",
+      "source": "Deezer~Arcade Fire",
+      "genres": [],
+      "isrc": "GBAFL1300206",
+      "intensiteit": 0.811,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "169734587": {
+      "date": "2026-12-02",
+      "artist": "Indigo De Souza",
+      "title": "Good Heart",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [
+        "singer songwriter",
+        "indie rock"
+      ],
+      "isrc": "QZDA41846182",
+      "intensiteit": 0.497,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "26810498": {
+      "date": "2026-12-02",
+      "artist": "Future Islands",
+      "title": "A Dream of You and Me",
+      "source": "Deezer~Arcade Fire",
+      "genres": [],
+      "isrc": "GBAFL1300215",
+      "intensiteit": 0.884,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "122132": {
+      "date": "2026-12-02",
+      "artist": "KT Tunstall",
+      "title": "Suddenly I See",
+      "source": "DoubleJ",
+      "genres": [
+        "folk",
+        "scottish",
+        "british",
+        "uk"
+      ],
+      "isrc": "GBGLM0400069",
+      "intensiteit": 0.747,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "380378912": {
+      "date": "2026-12-02",
+      "artist": "Miya Folick",
+      "title": "La Da Da",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [],
+      "isrc": "CAN112401768",
+      "intensiteit": 0.838,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "218142355": {
+      "date": "2026-12-02",
+      "artist": "MUNA",
+      "title": "Anything But Me",
+      "source": "TheCurrent",
+      "genres": [
+        "pop",
+        "queer"
+      ],
+      "isrc": "USJ5G2100510",
+      "intensiteit": 0.829,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "1186826": {
+      "date": "2026-12-02",
+      "artist": "10,000 Maniacs",
+      "title": "Like the Weather",
+      "source": "RadioParadise-Mellow",
+      "genres": [
+        "jangle pop"
+      ],
+      "isrc": "USEE19901215",
+      "intensiteit": 0.774,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "149575180": {
+      "date": "2026-12-02",
+      "artist": "Sade",
+      "title": "Mr Wrong",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "GBBBM0002021",
+      "intensiteit": 0.504,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "42142684": {
+      "date": "2026-12-02",
+      "artist": "Lovers And Poets",
+      "title": "Only Bitterness Remains",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "USHM81015950",
+      "rust": 3,
+      "rust_bron": "schatting"
+    },
+    "126205713": {
+      "date": "2026-12-02",
+      "artist": "Georgia",
+      "title": "Started Out",
+      "source": "DoubleJ",
+      "genres": [
+        "synth pop"
+      ],
+      "isrc": "GBCEL1800525",
+      "intensiteit": 0.779,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "19033182": {
+      "date": "2026-12-02",
+      "artist": "L'Altra",
+      "title": "When the Ship Sinnks Make It Sing",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "slowcore",
+        "post-rock",
+        "neofolk"
+      ],
+      "isrc": "QMTXS1100098",
+      "intensiteit": 0.792,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "1765478": {
+      "date": "2026-12-02",
+      "artist": "Portishead",
+      "title": "Sour Times",
+      "source": "DoubleJ",
+      "genres": [
+        "trip hop",
+        "downtempo"
+      ],
+      "isrc": "GBAQT9400032",
+      "intensiteit": 0.704,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "72504575": {
+      "date": "2026-12-02",
+      "artist": "Soley",
+      "title": "Never Cry Moon",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "electronic",
+        "pop",
+        "singer songwriter",
+        "indie pop"
+      ],
+      "isrc": "DEX261715404",
+      "intensiteit": 0.302,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "99767028": {
+      "date": "2026-12-02",
+      "artist": "Weval",
+      "title": "Roll Together",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "electronic"
+      ],
+      "isrc": "DEU671900009",
+      "intensiteit": 0.363,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "32804945": {
+      "date": "2026-12-02",
+      "artist": "Kimbra",
+      "title": "90's Music",
+      "source": "DoubleJ",
+      "genres": [
+        "indie pop",
+        "art pop"
+      ],
+      "isrc": "USWB11401549",
+      "intensiteit": 0.71,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "289135679": {
+      "date": "2026-12-02",
+      "artist": "Everything But The Girl",
+      "title": "Caution to the Wind",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "electronic",
+        "dance",
+        "jazz pop",
+        "sophisti pop"
+      ],
+      "isrc": "GBFYT2200031",
+      "intensiteit": 0.548,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "86653529": {
+      "date": "2026-12-02",
+      "artist": "Her",
+      "title": "Good Night",
+      "source": "Deezer~Rhye",
+      "genres": [],
+      "isrc": "FR91J1700008",
+      "intensiteit": 0.303,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "27009893": {
+      "date": "2026-12-02",
+      "artist": "The Tallest Man On Earth",
+      "title": "1904",
+      "source": "TheCurrent",
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
+      "isrc": "USJ5G1093206",
+      "intensiteit": 0.536,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "99767031": {
+      "date": "2026-12-02",
+      "artist": "Weval",
+      "title": "Someday",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "electronic"
+      ],
+      "isrc": "DEU671900010",
+      "intensiteit": 0.553,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "80479482": {
+      "date": "2026-12-02",
+      "artist": "Miya Folick",
+      "title": "Give It To Me",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [],
+      "isrc": "USUM71710649",
+      "intensiteit": 0.6,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "79708684": {
+      "date": "2026-12-02",
+      "artist": "Husky",
+      "title": "Splinters In The Fire (Acoustic)",
+      "source": "Deezer~Volcano Choir",
+      "genres": [],
+      "isrc": "AULI01713040",
+      "intensiteit": 0.47,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "309098205": {
+      "date": "2026-12-02",
+      "artist": "Husky",
+      "title": "First Prize for Heartbreak",
+      "source": "Deezer~Volcano Choir",
+      "genres": [],
+      "isrc": "QZNJY2385006",
+      "intensiteit": 0.278,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "244650850": {
+      "date": "2026-12-02",
+      "artist": "Husky",
+      "title": "Saint Joan",
+      "source": "Deezer~Volcano Choir",
+      "genres": [],
+      "isrc": "AULI01497100",
+      "intensiteit": 0.801,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "86359017": {
+      "date": "2026-12-02",
+      "artist": "Her",
+      "title": "Neighborhood",
+      "source": "Deezer~Rhye",
+      "genres": [],
+      "isrc": "FR91J1700005",
+      "intensiteit": 0.555,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "153857558": {
+      "date": "2026-12-02",
+      "artist": "Belle and Sebastian",
+      "title": "Waiting For The Moon To Rise",
+      "source": "Deezer~Arcade Fire",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "GBCAX0002504",
+      "intensiteit": 0.574,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "2274955": {
+      "date": "2026-12-02",
+      "artist": "Belle and Sebastian",
+      "title": "The Fox in the Snow",
+      "source": "Deezer~Arcade Fire",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "GBCAX9600105",
+      "intensiteit": 0.347,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "86653526": {
+      "date": "2026-12-02",
+      "artist": "Her",
+      "title": "Quite Like",
+      "source": "Deezer~Rhye",
+      "genres": [],
+      "isrc": "FR9W11505353",
+      "intensiteit": 0.516,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "175193822": {
+      "date": "2026-12-02",
+      "artist": "Alewine",
+      "title": "Can't Get Out",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "trip hop"
+      ],
+      "isrc": "QZDA52122441",
+      "rust": 3,
+      "rust_bron": "schatting"
+    },
+    "328857873": {
+      "date": "2026-12-02",
+      "artist": "Tenniscoats",
+      "title": "Toki No Uta",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "japanese indie",
+        "shibuya-kei"
+      ],
+      "isrc": "DEZ752309004",
+      "intensiteit": 0.31,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "22508230": {
+      "date": "2026-12-02",
+      "artist": "Polica",
+      "title": "Vegas",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "alternative rock"
+      ],
+      "isrc": "USQE91300009",
+      "intensiteit": 0.553,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "72034212": {
+      "date": "2026-12-02",
+      "artist": "Future Islands",
+      "title": "Time On Her Side",
+      "source": "Deezer~Arcade Fire",
+      "genres": [],
+      "isrc": "GBAFL1600400",
+      "intensiteit": 0.871,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "153686382": {
+      "date": "2026-12-02",
+      "artist": "Sierra Alyse",
+      "title": "Going Under",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "QZMZ92039395",
+      "rust": 3,
+      "rust_bron": "schatting"
+    },
+    "511014671": {
+      "date": "2026-12-02",
+      "artist": "Arlo Parks",
+      "title": "Beams",
+      "source": "TheCurrent",
+      "genres": [
+        "r&b",
+        "alternative pop"
+      ],
+      "isrc": "GBKZV2500156",
+      "intensiteit": 0.695,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "147116102": {
+      "date": "2026-12-02",
+      "artist": "Weval",
+      "title": "The Most",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "electronic"
+      ],
+      "isrc": "NLHR21300119",
+      "intensiteit": 0.743,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "272724923": {
+      "date": "2026-12-02",
+      "artist": "Indigo De Souza",
+      "title": "Younger & Dumber",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [
+        "singer songwriter",
+        "indie rock"
+      ],
+      "isrc": "US2U62235411",
+      "intensiteit": 0.393,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "116805763": {
+      "date": "2026-12-02",
+      "artist": "Saint DX",
+      "title": "Prime of Your Life",
+      "source": "Deezer~Rhye",
+      "genres": [
+        "french indie pop"
+      ],
+      "isrc": "FR6P11901070",
+      "intensiteit": 0.711,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "21248309": {
+      "date": "2026-12-02",
+      "artist": "Shannon Curtis",
+      "title": "Let's Stay In",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "USJY21300008",
+      "intensiteit": 0.59,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "1228836": {
+      "date": "2026-12-02",
+      "artist": "Grace Jones",
+      "title": "Slave To The Rhythm",
+      "source": "DoubleJ",
+      "genres": [
+        "art pop"
+      ],
+      "isrc": "USIR28500012",
+      "intensiteit": 0.815,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "96966252": {
+      "date": "2026-12-02",
+      "artist": "Miya Folick",
+      "title": "Freak Out",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [],
+      "isrc": "USUM71809411",
+      "intensiteit": 0.97,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "169734594": {
+      "date": "2026-12-02",
+      "artist": "Indigo De Souza",
+      "title": "What Are We Gonna Do Now",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [
+        "singer songwriter",
+        "indie rock"
+      ],
+      "isrc": "QZDA41846185",
+      "intensiteit": 0.501,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "49654059": {
+      "date": "2026-12-02",
+      "artist": "Neil Young",
+      "title": "Only Love Can Break Your Heart",
+      "source": "RadioParadise-Mellow",
+      "genres": [
+        "classic rock",
+        "folk rock",
+        "singer-songwriter",
+        "roots rock"
+      ],
+      "isrc": "USRE10900210",
+      "intensiteit": 0.359,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "74606190": {
+      "date": "2026-12-02",
+      "artist": "London Grammar",
+      "title": "Oh Woman Oh Man",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "rock",
+        "indie rock",
+        "pop",
+        "alternative"
+      ],
+      "isrc": "GBCEN1700107",
+      "intensiteit": 0.519,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "121782106": {
+      "date": "2026-12-02",
+      "artist": "Saint DX",
+      "title": "First Fantasy",
+      "source": "Deezer~Rhye",
+      "genres": [
+        "french indie pop"
+      ],
+      "isrc": "FR6P11801060",
+      "intensiteit": 0.632,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "491190903": {
+      "date": "2026-12-02",
+      "artist": "Moby",
+      "title": "Why Does My Heart Feel So Bad",
+      "source": "TheCurrent",
+      "genres": [
+        "downtempo",
+        "trip hop"
+      ],
+      "isrc": "GBAJH9900037",
+      "intensiteit": 0.711,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "58912031": {
+      "date": "2026-12-02",
+      "artist": "Belle and Sebastian",
+      "title": "Dear Catastrophe Waitress",
+      "source": "TheCurrent",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "GBCVZ0300690",
+      "intensiteit": 0.707,
+      "rust": 4,
+      "rust_bron": "reccobeats"
     }
   },
   "programs_done": {
