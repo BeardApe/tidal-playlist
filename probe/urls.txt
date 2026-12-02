@@ -1,5 +1,2 @@
-sched_sun https://www.bbc.co.uk/schedules/p00fzl65/2026-11-29
-sched_sat https://www.bbc.co.uk/schedules/p00fzl65/2026-11-28
-sched_fri https://www.bbc.co.uk/schedules/p00fzl65/2026-11-27
-sched_thu https://www.bbc.co.uk/schedules/p00fzl65/2026-11-26
-rinse_tom https://www.rinse.fm/shows/tom-ravenscroft
+sched_sun https://www.bbc.co.uk/schedules/p00fzl65/2026/11/29
+sched_sat https://www.bbc.co.uk/schedules/p00fzl65/2026/11/28

@@ -1,5 +1,0 @@
-sched_sun 404 117759
-sched_sat 404 117759
-sched_fri 404 117759
-sched_thu 404 117759
-rinse_tom 200 883272
