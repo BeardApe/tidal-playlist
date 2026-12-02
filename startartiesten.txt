@@ -1,0 +1,103 @@
+# Startartiesten voor Nachtradio
+#
+# Elke run kiest 10 willekeurige artiesten uit [actief] en zoekt via Deezer
+# vergelijkbare artiesten en hun populairste nummers.
+# Alleen [actief] telt. [voorstel] zijn suggesties van Claude: keur ze goed of
+# schrap ze in het dashboard (tab Startartiesten), of verplaats ze hier zelf.
+# Startartiesten zijn immuun voor genreblokkades, niet voor artiestblokkades.
+
+[actief]
+Portishead
+Massive Attack
+Zero 7
+Moloko
+Air
+Lamb
+Morcheeba
+Kruder & Dorfmeister
+The Cinematic Orchestra
+Bonobo
+Thievery Corporation
+Parov Stelar
+Sade
+Rhye
+Khruangbin
+Cleo Sol
+Lianne La Havas
+Jordan Rakei
+Jose Gonzalez
+Iron & Wine
+Sufjan Stevens
+Bon Iver
+Fleet Foxes
+Novo Amor
+Aldous Harding
+Feist
+Laura Marling
+Phoebe Bridgers
+S. Carey
+James Vincent McMorrow
+Ben Howard
+Bill Callahan
+Cat Power
+M. Ward
+Local Natives
+Volcano Choir
+Camera Obscura
+Grizzly Bear
+Arcade Fire
+Friendly Fires
+Beach House
+Mazzy Star
+Cigarettes After Sex
+London Grammar
+Agnes Obel
+Dressed Like Boys
+Perfume Genius
+Moses Sumney
+Adrianne Lenker
+Lucy Dacus
+Arlo Parks
+Angel Olsen
+Rufus Wainwright
+Christine and the Queens
+Everything But The Girl
+Kings of Convenience
+Beth Orton
+Texas
+Hooverphonic
+Balthazar
+An Pierlé
+Warhaus
+Isbells
+Marble Sounds
+
+[voorstel]
+Damien Rice
+Norah Jones
+Jack Johnson
+David Gray
+The Cardigans
+Sneaker Pimps
+Goldfrapp
+Groove Armada
+Moby
+Keane
+Turin Brakes
+Belle and Sebastian
+The Postal Service
+Death Cab for Cutie
+Lou Rhodes
+Tori Amos
+Ben Harper
+Elbow
+Coldplay
+Bright Eyes
+Daan
+Zita Swoon
+Ozark Henry
+Sioen
+Admiral Freebee
+Absynthe Minded
+Selah Sue
+Novastar

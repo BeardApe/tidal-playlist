@@ -88,7 +88,8 @@ BLOCKED_SOURCES = {"FIP-Live", "Vuurland-zender", "KEXP-NewThisWeek"}
 # daar is alles met rock geblokkeerd, en nummers zonder genre-info komen er niet in.
 _ROCK = {"rock", "punk", "garage", "grunge", "metal", "hardcore", "emo"}
 STRICT_SOURCES = {"TheCurrent", "DoubleJ", "WFUV-NYSlice2026", "WXPN-BestNewMusic",
-                  "NPR-AllSongsConsidered", "KCRW-MorningBecomesEclectic", "onbekend"}
+                  "NPR-AllSongsConsidered", "KCRW-MorningBecomesEclectic", "KCRW-Eclectic24",
+                  "onbekend"}
 SOURCE_BLOCKED_GENRES = {s: _ROCK for s in STRICT_SOURCES | {"KEXP-NewThisWeek"}}
 # Studio Brussel overdag: rock mag (Queens of the Stone Age, Foo Fighters), maar streng
 # op rap, dance en het hardere werk. Zonder genre-info komt een StuBru-nummer er niet in.
@@ -97,7 +98,8 @@ _STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house"
            "big beat", "eurodance", "reggaeton", "afro", "r&b", "urban", "jersey club",
            "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
-GENRE_REQUIRED_SOURCES = STRICT_SOURCES | {"StuBru"}
+SOURCE_BLOCKED_GENRES["BBC6Music"] = _STUBRU   # zelfde strenge regels als StuBru
+GENRE_REQUIRED_SOURCES = STRICT_SOURCES | {"StuBru", "BBC6Music"}
 
 RECENCY_FILTER_PLAYLISTS = set()
 
@@ -107,6 +109,7 @@ RECENCY_FILTER_PLAYLISTS = set()
 RADIO_PROGRAMS = [
     ("Duyster",  "radio1",        0, 22, 24),   # Radio 1, maandag 22-24u
     ("Vuurland", "studiobrussel", 6, 20, 22),   # Studio Brussel, zondag 20-22u
+    ("Vox",      "radio1",        5,  9, 11),   # Radio 1, zaterdag 9-11u
 ]
 RELISTEN_URL = "https://www.relisten.be/playlists/{station}/{d:%d-%m-%Y}.html"
 PROGRAM_LOOKBACK_DAYS = 14
@@ -117,7 +120,7 @@ STATION_PICKS_PER_RUN = 25
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 MAX_NEW_PER_RUN = 60
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
-PRIORITY_SOURCES = {"Duyster", "Vuurland"}
+PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
 
 SPOTIFY_PLAYLISTS = [
@@ -133,39 +136,25 @@ SPOTIFY_PLAYLISTS = [
     ("3VTPnIL7NTNOFgpoOu23c7", "GillesPeterson-Saturdays"),
 ]
 
-SEED_ARTISTS = [
-    # Trip-hop & downtempo
-    "Portishead", "Massive Attack", "Zero 7", "Moloko", "Air",
-    "Lamb", "Morcheeba", "Kruder & Dorfmeister", "The Cinematic Orchestra", "Bonobo",
-    "Thievery Corporation", "Parov Stelar",
-    # Soulvol & jazzy
-    "Sade", "Rhye", "Khruangbin", "Cleo Sol",
-    "Lianne La Havas", "Jordan Rakei",
-    # Warme folk & singer-songwriters
-    "Jose Gonzalez", "Iron & Wine", "Sufjan Stevens", "Bon Iver",
-    "Fleet Foxes", "Novo Amor", "Aldous Harding", "Feist", "Laura Marling",
-    "Phoebe Bridgers", "S. Carey", "James Vincent McMorrow", "Ben Howard",
-    "Bill Callahan", "Cat Power", "M. Ward",
-    # Indie
-    "Local Natives", "Volcano Choir", "Camera Obscura", "Grizzly Bear",
-    "Arcade Fire", "Friendly Fires",
-    # Dream pop & warme indie
-    "Beach House", "Mazzy Star", "Cigarettes After Sex", "London Grammar", "Agnes Obel",
-    # Queer stemmen
-    "Dressed Like Boys", "Perfume Genius", "Moses Sumney", "Adrianne Lenker",
-    "Lucy Dacus", "Arlo Parks", "Angel Olsen", "Rufus Wainwright",
-    "Christine and the Queens",
-    # Nostalgie 90s/00s, rustig en licht melancholisch
-    "Everything But The Girl", "Kings of Convenience", "Beth Orton", "Texas",
-    "Damien Rice", "Norah Jones", "Jack Johnson", "David Gray", "The Cardigans",
-    "Sneaker Pimps", "Goldfrapp", "Groove Armada", "Moby", "Keane", "Turin Brakes",
-    "Belle and Sebastian", "The Postal Service", "Death Cab for Cutie", "Lou Rhodes",
-    "Tori Amos", "Ben Harper", "Elbow", "Coldplay", "Bright Eyes",
-    # Belgisch
-    "Hooverphonic", "Balthazar", "An Pierlé", "Warhaus", "Isbells", "Marble Sounds",
-    "Daan", "Zita Swoon", "Ozark Henry", "Sioen", "Admiral Freebee", "Absynthe Minded",
-    "Selah Sue", "Novastar",
-]
+SEED_FILE = Path("startartiesten.txt")
+
+
+def load_seed_artists() -> list[str]:
+    """Startartiesten uit startartiesten.txt, sectie [actief]. PJ keurt ze zelf goed."""
+    actief, sectie = [], None
+    for raw in SEED_FILE.read_text(encoding="utf-8").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        m = re.fullmatch(r"\[(.+)\]", line)
+        if m:
+            sectie = m.group(1).strip().lower()
+        elif sectie == "actief":
+            actief.append(line)
+    return actief
+
+
+SEED_ARTISTS = load_seed_artists()
 
 
 def load_state() -> dict:
@@ -496,6 +485,42 @@ def station_the_current() -> list[tuple[str, str]]:
     return out
 
 
+def station_somafm(kanaal: str):
+    def lees() -> list[tuple[str, str]]:
+        d = fetch_json(f"https://somafm.com/songs/{kanaal}.json")
+        return [(s["artist"], s["title"]) for s in (d or {}).get("songs", [])
+                if s.get("artist") and s.get("title")]
+    return lees
+
+
+def station_kcrw_eclectic24() -> list[tuple[str, str]]:
+    d = fetch_json("https://tracklist-api.kcrw.com/Music/all/1?page_size=100") or []
+    return [(s["artist"], s["title"]) for s in d
+            if isinstance(s, dict) and s.get("artist") and s.get("title")
+            and s["artist"].upper() != "[BREAK]"]
+
+
+def station_bbc6_playlist() -> list[tuple[str, str]]:
+    """De wekelijkse 6 Music-playlist (A-, B- en C-lijst): de nieuwe muziek die ze nu draaien."""
+    try:
+        r = requests.get("https://www.bbc.co.uk/6music/playlist", headers=BROWSER_UA, timeout=30)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  [Web] BBC 6 Music mislukt: {e}")
+        return []
+    out = []
+    # Elke kop (h2/h3) start een blok; alleen de blokken A LIST, B LIST en C LIST tellen
+    for kop, blok in re.findall(r"<h[23][^>]*>(.*?)</h[23]>(.*?)(?=<h[23][^>]*>|$)", r.text, re.S):
+        if kop.strip() not in ("A LIST", "B LIST", "C LIST"):
+            continue
+        for p in re.findall(r"<p>(.*?)</p>", blok, re.S):
+            tekst = BeautifulSoup(p, "html.parser").get_text(" ", strip=True).lstrip("↑↓ ")
+            if " - " in tekst:
+                a, t = tekst.split(" - ", 1)
+                out.append((a.strip(), t.strip()))
+    return out
+
+
 def station_stubru() -> list[tuple[str, str]]:
     """Studio Brussel van gisteren, via relisten.be. Alleen wat minstens twee keer
     speelde: dat is de rotatie, dus de nieuwe singles, geen eenmalige oudjes."""
@@ -519,6 +544,10 @@ def station_stubru() -> list[tuple[str, str]]:
 STATIONS = [
     ("RadioParadise-Mellow", station_radio_paradise),
     ("SomaFM-Lush",          station_somafm_lush),
+    ("SomaFM-GrooveSalad",   station_somafm("groovesalad")),
+    ("SomaFM-IndiePop",      station_somafm("indiepop")),
+    ("KCRW-Eclectic24",      station_kcrw_eclectic24),
+    ("BBC6Music",            station_bbc6_playlist),
     ("DoubleJ",              station_double_j),
     ("TheCurrent",           station_the_current),
     ("StuBru",               station_stubru),

@@ -249,6 +249,7 @@ footer {
   <button class="tab" role="tab" data-tab="sources">Bronnen</button>
   <button class="tab" role="tab" data-tab="genres">Genres</button>
   <button class="tab" role="tab" data-tab="blocks">Blokkades</button>
+  <button class="tab" role="tab" data-tab="seeds">Startartiesten</button>
 </nav>
 
 <div class="panel active" id="panel-current">
@@ -279,6 +280,24 @@ footer {
 <div class="panel" id="panel-genres">
   <p class="sub" style="margin-bottom:16px">Welke genres nu het meest in je playlist zitten. Stoort er een, klik op Blokkeer.</p>
   <div id="t-genres"></div>
+</div>
+
+<div class="panel" id="panel-seeds">
+  <p class="sub" style="margin-bottom:16px">Elke dag kiest de run 10 van je actieve startartiesten en zoekt er vergelijkbare artiesten bij. Alleen actieve artiesten tellen. Koppel eerst je GitHub in de tab Blokkades.</p>
+  <div class="block-card">
+    <h3>Voorstellen</h3>
+    <p>Suggesties die nog niet meetellen. ✓ keurt goed, × schrapt.</p>
+    <div class="chips" id="chips-voorstel"><span class="msg" style="padding:0">Laden...</span></div>
+  </div>
+  <div class="block-card">
+    <h3>Actief</h3>
+    <p>× haalt een artiest uit de lijst.</p>
+    <div class="chips" id="chips-actief"><span class="msg" style="padding:0">Laden...</span></div>
+    <div class="add-row" style="margin-top:12px">
+      <input type="text" id="seed-new" placeholder="Artiest toevoegen">
+      <button class="btn primary" type="button" id="seed-add">Toevoegen</button>
+    </div>
+  </div>
 </div>
 
 <div class="panel" id="panel-blocks">
@@ -646,6 +665,77 @@ async function changeBlock(section, value, action) {
   } catch (e) { toast(e.message, true); }
 }
 
+/* ---------- Startartiesten goedkeuren ---------- */
+const SEEDS_API = "https://api.github.com/repos/BeardApe/tidal-playlist/contents/startartiesten.txt";
+const RAW_SEEDS = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/startartiesten.txt";
+let seeds = { actief: [], voorstel: [] };
+
+function parseSeeds(text) {
+  const out = { actief: [], voorstel: [] }; let cur = null;
+  text.split('\n').forEach(raw => {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) return;
+    const m = line.match(/^\[(.+)\]$/);
+    if (m) { cur = m[1].trim().toLowerCase(); return; }
+    if (out[cur]) out[cur].push(line);
+  });
+  return out;
+}
+
+async function ghGetSeeds() {
+  const r = await fetch(SEEDS_API + '?t=' + Date.now(), { headers: { Authorization: 'Bearer ' + getToken(), Accept: 'application/vnd.github+json' } });
+  if (r.status === 401 || r.status === 403) throw new Error('Je token werkt niet (meer). Koppel opnieuw.');
+  if (!r.ok) throw new Error('GitHub antwoordde met ' + r.status);
+  const d = await r.json();
+  return { text: b64decode(d.content), sha: d.sha };
+}
+
+async function loadSeeds() {
+  try {
+    let text;
+    if (getToken()) text = (await ghGetSeeds()).text;
+    else text = await (await fetch(RAW_SEEDS + '?t=' + Date.now())).text();
+    seeds = parseSeeds(text);
+  } catch (e) { toast(e.message, true); }
+  renderSeeds();
+}
+
+function renderSeeds() {
+  const v = document.getElementById('chips-voorstel'), a = document.getElementById('chips-actief');
+  v.innerHTML = seeds.voorstel.length
+    ? seeds.voorstel.map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="approve" data-value="${esc(n)}" title="Goedkeuren" aria-label="${esc(n)} goedkeuren">✓</button><button type="button" data-seed="drop" data-value="${esc(n)}" title="Schrappen" aria-label="${esc(n)} schrappen">×</button></span>`).join('')
+    : '<span class="msg" style="padding:0">Geen voorstellen</span>';
+  a.innerHTML = [...seeds.actief].sort((x, y) => x.localeCompare(y)).map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="remove" data-value="${esc(n)}" title="Uit de lijst" aria-label="${esc(n)} uit de lijst">×</button></span>`).join('');
+}
+
+async function changeSeed(action, name) {
+  name = (name || '').trim();
+  if (!name) return;
+  if (!getToken()) { switchTab('blocks'); toast('Koppel eerst je GitHub in de tab Blokkades.', true); return; }
+  try {
+    const { text, sha } = await ghGetSeeds();
+    let t = text;
+    if (action === 'approve' || action === 'drop') t = editBlocks(t, 'voorstel', name, 'remove');
+    if (action === 'remove') t = editBlocks(t, 'actief', name, 'remove');
+    if (action === 'approve' || action === 'add') t = editBlocks(t, 'actief', name, 'add');
+    if (t === text) { toast(`Niets veranderd voor "${name}".`); return; }
+    const msg = { approve: 'Startartiest goedgekeurd', drop: 'Voorstel geschrapt', remove: 'Startartiest geschrapt', add: 'Startartiest toegevoegd' }[action];
+    const r = await fetch(SEEDS_API, {
+      method: 'PUT',
+      headers: { Authorization: 'Bearer ' + getToken(), Accept: 'application/vnd.github+json' },
+      body: JSON.stringify({ message: `${msg}: ${name}`, content: b64encode(t), sha })
+    });
+    if (!r.ok) throw new Error(r.status === 409 ? 'Het bestand veranderde net. Probeer opnieuw.' : 'Opslaan mislukt (' + r.status + ')');
+    seeds = parseSeeds(t); renderSeeds();
+    toast(`${msg}: ${name}. Telt mee vanaf de volgende run.`);
+  } catch (e) { toast(e.message, true); }
+}
+
+document.getElementById('seed-add').addEventListener('click', () => {
+  const inp = document.getElementById('seed-new');
+  changeSeed('add', inp.value).then(() => { inp.value = ''; });
+});
+
 function switchTab(name) {
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.tab === name));
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
@@ -673,6 +763,7 @@ document.addEventListener('click', e => {
   if (b.dataset.blockGenre) changeBlock('genres', b.dataset.blockGenre, 'add');
   else if (b.dataset.blockArtist) changeBlock('artiesten', b.dataset.blockArtist, 'add');
   else if (b.dataset.unblock) changeBlock(b.dataset.unblock, b.dataset.value, 'remove');
+  else if (b.dataset.seed) changeSeed(b.dataset.seed, b.dataset.value);
 });
 
 async function init() {
@@ -687,6 +778,7 @@ async function init() {
     renderSources();
     renderGenres();
     loadBlocks();
+    loadSeeds();
     document.getElementById('last-update').textContent =
       'data geladen op ' + new Date().toLocaleString('nl-BE', { timeZone: 'Europe/Brussels' });
   } catch (e) {
