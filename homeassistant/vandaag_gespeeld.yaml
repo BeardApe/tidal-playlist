@@ -1,0 +1,82 @@
+# Home Assistant: een nummer dat vandaag al speelde, wordt meteen overgeslagen.
+# Geldt voor Nachtradio, Avond en Nacht samen. Om 6u begint een nieuwe dag.
+#
+# Vooraf in Home Assistant (Instellingen > Apparaten en diensten):
+#   1. Local To-do: lijst "Vandaag gespeeld" toevoegen  -> todo.vandaag_gespeeld
+#   2. Helpers > Teller: "Vandaag overgeslagen"           -> counter.vandaag_overgeslagen
+# Speler: media_player.alle_speakers (pas aan als de syncgroep anders heet).
+#
+# Plak elke automation apart via Automations > Nieuw > YAML bewerken.
+
+- alias: "Muziek - Vandaag al gespeeld overslaan"
+  mode: queued
+  max: 5
+  trigger:
+    - platform: state
+      entity_id: media_player.alle_speakers
+      attribute: media_title
+  condition:
+    - condition: state
+      entity_id: media_player.alle_speakers
+      state: playing
+    - condition: template
+      value_template: "{{ state_attr('media_player.alle_speakers', 'media_title') not in [none, ''] }}"
+  action:
+    - variables:
+        sleutel: >-
+          {{ (state_attr('media_player.alle_speakers', 'media_artist') or '') | lower | trim }} |
+          {{ (state_attr('media_player.alle_speakers', 'media_title') or '') | lower
+             | regex_replace('\s*(\(|\[| - ).*$', '') | trim }}
+    - action: todo.get_items
+      target:
+        entity_id: todo.vandaag_gespeeld
+      response_variable: lijst
+    - if:
+        - condition: template
+          value_template: >-
+            {{ sleutel in (lijst['todo.vandaag_gespeeld']['items'] | map(attribute='summary') | list) }}
+      then:
+        # Veiligheid: na 15 keer na elkaar overslaan (alles al gehoord) gewoon laten spelen
+        - if:
+            - condition: numeric_state
+              entity_id: counter.vandaag_overgeslagen
+              below: 15
+          then:
+            - action: counter.increment
+              target:
+                entity_id: counter.vandaag_overgeslagen
+            - action: media_player.media_next_track
+              target:
+                entity_id: media_player.alle_speakers
+      else:
+        - action: counter.reset
+          target:
+            entity_id: counter.vandaag_overgeslagen
+        - action: todo.add_item
+          target:
+            entity_id: todo.vandaag_gespeeld
+          data:
+            item: "{{ sleutel }}"
+
+- alias: "Muziek - Vandaag gespeeld leegmaken om 6u"
+  mode: single
+  trigger:
+    - platform: time
+      at: "06:00:00"
+  action:
+    - action: todo.get_items
+      target:
+        entity_id: todo.vandaag_gespeeld
+      response_variable: lijst
+    - if:
+        - condition: template
+          value_template: "{{ lijst['todo.vandaag_gespeeld']['items'] | length > 0 }}"
+      then:
+        - action: todo.remove_item
+          target:
+            entity_id: todo.vandaag_gespeeld
+          data:
+            item: "{{ lijst['todo.vandaag_gespeeld']['items'] | map(attribute='summary') | list }}"
+    - action: counter.reset
+      target:
+        entity_id: counter.vandaag_overgeslagen

@@ -44,6 +44,8 @@ Nachtradio is achtergrondmuziek die thuis de hele dag speelt. Ochtendjazz is zac
 9. `rust.py`: elk nummer krijgt `rust` 1 (zacht) tot 5 (stevig) uit audio-features van ReccoBeats (gratis API, zonder sleutel, opgezocht op ISRC; formule in `intensiteit`, grenzen in `GRENZEN`). Niet gevonden = schatting uit bron en genres (`rust_bron: schatting`, wordt elke run opnieuw geprobeerd). Daarna worden de Tidal-playlists "Nachtradio Avond" (rust 1-3) en "Nachtradio Nacht" (rust 1-2) gelijkgezet met Nachtradio. Hun id's staan in `state["rust_playlists"]`. Ze hebben geen eigen boekhouding: rotatie en blokkades lopen via Nachtradio. Gebeurt ook in de opkuisrun.
 10. `state.json` en `run.log` worden door de workflow teruggecommit.
 
+Zachte nummers (rust 1-2, dus de Nacht-lijst) blijven 60 dagen (`MAX_AGE_ZACHT`, sinds 2 december 2026), de rest 30: Nacht had maar 150 nummers en speelde elke nacht rond. PJ wil de lijsten niet scheiden (overdag ook de zachte nummers horen). Tegen herhaling op één dag: `homeassistant/vandaag_gespeeld.yaml` (HA slaat een nummer over dat sinds 6u al speelde).
+
 Max. 60 nieuwe nummers per run (`MAX_NEW_PER_RUN`), Duyster en Vuurland gaan voor (`PRIORITY_SOURCES`). Rotatie gebeurt op leeftijd (30 dagen). Sinds 2 december 2026 draait de run elke dag in plaats van op dinsdag: PJ hoorde te veel herhaling. Met ongeveer 100 nieuwe per week hoorde hij elk nummer een twaalftal keer in zijn maand, en Nacht (95 nummers) speelde elke nacht helemaal rond. Doel: 1.500 tot 1.800 nummers, elk nummer 3 à 4 keer per maand. Langer bewaren helpt niet tegen herhaling, alleen meer nieuwe nummers per dag.
 
 ## Filters

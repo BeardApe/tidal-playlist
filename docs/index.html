@@ -343,7 +343,7 @@ footer {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <footer>
-  <div>rotatie: tracks verdwijnen na 30 dagen · dedupe: eenmaal gedraaid komt niet terug</div>
+  <div>rotatie: tracks verdwijnen na 30 dagen, de zachtste (Nacht) na 60 · dedupe: eenmaal gedraaid komt niet terug</div>
   <div id="last-update"></div>
 </footer>
 
@@ -352,6 +352,7 @@ footer {
 <script>
 const STATE_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state.json";
 const MAX_AGE = 30;
+const MAX_AGE_ZACHT = 60;   // rust 1-2 blijft langer (Nacht-lijst)
 
 let state = null;
 
@@ -387,6 +388,7 @@ function currentTracks() {
     .map(([id, e]) => ({
       id, artist: getArtist(e), title: getTitle(e),
       source: getSource(e), date: getDate(e), age: daysAgo(getDate(e)),
+      max: (e && typeof e.rust === 'number' && e.rust <= 2) ? MAX_AGE_ZACHT : MAX_AGE,
       genres: getGenres(e)
     }));
 }
@@ -426,7 +428,7 @@ function renderStats() {
   const fmt = nm.toLocaleDateString('nl-BE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Brussels' });
   const time = nm.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Brussels' });
   document.getElementById('next-run').innerHTML =
-    `volgende run: <strong>${fmt} om ${time}</strong> · tracks ouder dan ${MAX_AGE} dagen worden dan verwijderd`;
+    `volgende run: <strong>${fmt} om ${time}</strong> · tracks ouder dan ${MAX_AGE} dagen (zachte: ${MAX_AGE_ZACHT}) worden dan verwijderd`;
 }
 
 function renderCurrent() {
@@ -447,8 +449,8 @@ function renderCurrent() {
   el.innerHTML = `<table>
     <thead><tr><th>Artiest</th><th>Titel</th><th>Bron</th><th>Sinds</th><th>Rotatie</th></tr></thead>
     <tbody>` + tracks.map(t => {
-      const pct = Math.min(100, Math.round(t.age / MAX_AGE * 100));
-      const cls = t.age > 25 ? 'danger' : t.age > 15 ? 'warn' : '';
+      const pct = Math.min(100, Math.round(t.age / t.max * 100));
+      const cls = t.age > t.max - 5 ? 'danger' : t.age > t.max / 2 ? 'warn' : '';
       const badgeCls = (t.source.startsWith('LastFM') || t.source.startsWith('Deezer')) ? 'badge lastfm' : 'badge';
       const genreLine = t.genres.length
         ? `<div class="genres">${t.genres.map(g => `<button class="gtag" type="button" data-block-genre="${esc(g)}" title="Genre blokkeren">${esc(g)}</button>`).join(' · ')}</div>` : '';
@@ -458,7 +460,7 @@ function renderCurrent() {
         <td><span class="${badgeCls}">${esc(shortSrc(t.source))}</span></td>
         <td class="date">${t.date}</td>
         <td class="age-cell">
-          <div class="age-label">${t.age >= MAX_AGE ? 'eruit bij de volgende run' : `dag ${t.age} van ${MAX_AGE}`}</div>
+          <div class="age-label">${t.age >= t.max ? 'eruit bij de volgende run' : `dag ${t.age} van ${t.max}`}</div>
           <div class="age-track"><div class="age-fill ${cls}" style="width:${pct}%"></div></div>
         </td>
       </tr>`;

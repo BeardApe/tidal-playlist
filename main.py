@@ -25,6 +25,7 @@ SPOTIFY_CLIENT_ID     = os.environ["SPOTIFY_CLIENT_ID"]
 SPOTIFY_CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]
 
 MAX_AGE_DAYS   = 30
+MAX_AGE_ZACHT  = 60   # rust 1-2 (de Nacht-lijst) blijft langer, zodat Nacht groot genoeg wordt
 NEW_TRACK_DAYS = 14   # prioriteitsbronnen: alles wat de laatste 14 dagen is toegevoegd
 
 # Status wordt na elke run opgeslagen in state.json, de log in run.log
@@ -713,19 +714,23 @@ def remove_old_tracks(session: tidalapi.Session, playlist_id: str, playlist_log:
         tracks    = list(session.playlist(playlist_id).tracks_paginated())
         tidal_ids = [str(t.id) for t in tracks]
 
-        def get_date(tid):
-            e = playlist_log.get(tid)
-            if isinstance(e, dict): return e.get("date", "9999-12-31")
-            return e or "9999-12-31"
+        cutoff_zacht = (datetime.now() - timedelta(days=MAX_AGE_ZACHT)).strftime("%Y-%m-%d")
 
-        indices_to_remove = [i for i, tid in enumerate(tidal_ids) if get_date(tid) < cutoff]
+        def te_oud(tid):
+            e = playlist_log.get(tid)
+            if not isinstance(e, dict):
+                return (e or "9999-12-31") < cutoff
+            grens = cutoff_zacht if isinstance(e.get("rust"), int) and e["rust"] <= 2 else cutoff
+            return e.get("date", "9999-12-31") < grens
+
+        indices_to_remove = [i for i, tid in enumerate(tidal_ids) if te_oud(tid)]
 
         if indices_to_remove:
             for idx in sorted(indices_to_remove, reverse=True):
                 session.playlist(playlist_id).remove_by_index(idx)
             for idx in indices_to_remove:
                 playlist_log.pop(tidal_ids[idx], None)
-            print(f"[Tidal] {len(indices_to_remove)} tracks verwijderd (ouder dan {MAX_AGE_DAYS}d)")
+            print(f"[Tidal] {len(indices_to_remove)} tracks verwijderd (ouder dan {MAX_AGE_DAYS}d, zachte na {MAX_AGE_ZACHT}d)")
         else:
             print(f"[Tidal] Geen tracks ouder dan {MAX_AGE_DAYS} dagen")
     except Exception as e:
