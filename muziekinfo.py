@@ -130,5 +130,11 @@ def artiest_tags(name: str, limit: int = 6) -> list[str]:
             continue
         tags = [t for t in a.get("tags", []) or [] if int(t.get("count", 0)) > 0]
         tags.sort(key=lambda t: -int(t.get("count", 0)))
+        # Alleen de tags waar meerdere mensen het over eens zijn. Eén stem voor
+        # "reggae" bij Selah Sue mag haar niet uit de playlist houden.
+        if tags:
+            top = int(tags[0]["count"])
+            drempel = max(2, (top + 1) // 2) if top >= 2 else 1
+            tags = [t for t in tags if int(t["count"]) >= drempel]
         return [t["name"].lower().replace("-", " ") for t in tags[:limit]]
     return []
