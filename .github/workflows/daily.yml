@@ -2,7 +2,7 @@ name: Dagelijkse Tidal Playlist Update
 
 on:
   schedule:
-    - cron: "0 6 * * 2"   # elke dinsdag om 06:00 UTC (08:00 Belgische tijd), na Duyster op maandagavond
+    - cron: "0 6 * * *"   # elke dag om 06:00 UTC (07:00 Belgische tijd); max. 60 nieuwe nummers per run
   workflow_dispatch:
     inputs:
       alleen_opkuis:

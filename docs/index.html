@@ -228,7 +228,7 @@ footer {
 <div class="container">
 
 <header>
-  <div class="eyebrow"><span class="dot"></span>on air — wekelijkse rotatie</div>
+  <div class="eyebrow"><span class="dot"></span>on air — elke dag nieuwe nummers</div>
   <h1>Nachtradio</h1>
   <p class="sub">Automatisch samengesteld uit Duyster, Vuurland, BBC, NPR, internationale radio en ontdekkingen via vergelijkbare artiesten · <a href="https://github.com/BeardApe/tidal-playlist" rel="noopener">broncode</a></p>
   <button class="edit-btn" type="button" id="open-blocks">Blokkades beheren</button>
@@ -357,8 +357,7 @@ function nextRun() {
   const now = new Date();
   const next = new Date(now);
   next.setUTCHours(6, 0, 0, 0);
-  next.setUTCDate(now.getUTCDate() + ((2 - now.getUTCDay() + 7) % 7));
-  if (next <= now) next.setUTCDate(next.getUTCDate() + 7);
+  if (next <= now) next.setUTCDate(next.getUTCDate() + 1);   // elke dag om 06:00 UTC
   return next;
 }
 

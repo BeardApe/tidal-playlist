@@ -15,7 +15,7 @@ Lees dit eerst. Het vat samen wat in eerdere sessies is gebouwd, beslist en fout
 
 | Playlist | Tidal-ID | Script | Workflow | Ritme |
 |---|---|---|---|---|
-| Nachtradio (in Home Assistant de knop "Indie") | `3defe40a-5161-4933-8e58-8b38c6c024e5` (secret `TIDAL_PLAYLIST_ID`) | `main.py` | `daily.yml` | dinsdag 06:00 UTC |
+| Nachtradio (in Home Assistant de knop "Indie") | `3defe40a-5161-4933-8e58-8b38c6c024e5` (secret `TIDAL_PLAYLIST_ID`) | `main.py` | `daily.yml` | elke dag 06:00 UTC |
 | Ochtendjazz | `efc92d5f-7912-453b-9576-8a63bde1dd29` (in `jazz.py`) | `jazz.py` | `jazz.yml` | zondag 06:00 UTC |
 
 Nachtradio is achtergrondmuziek die thuis de hele dag speelt. Ochtendjazz is zachte, trage cocktailbarjazz om wakker te worden (afwisselend zang en instrumentaal, uit een vaste lijst zachte albums).
@@ -43,13 +43,13 @@ Nachtradio is achtergrondmuziek die thuis de hele dag speelt. Ochtendjazz is zac
 9. `rust.py`: elk nummer krijgt `rust` 1 (zacht) tot 5 (stevig) uit audio-features van ReccoBeats (gratis API, zonder sleutel, opgezocht op ISRC; formule in `intensiteit`, grenzen in `GRENZEN`). Niet gevonden = schatting uit bron en genres (`rust_bron: schatting`, wordt elke run opnieuw geprobeerd). Daarna worden de Tidal-playlists "Nachtradio Avond" (rust 1-3) en "Nachtradio Nacht" (rust 1-2) gelijkgezet met Nachtradio. Hun id's staan in `state["rust_playlists"]`. Ze hebben geen eigen boekhouding: rotatie en blokkades lopen via Nachtradio. Gebeurt ook in de opkuisrun.
 10. `state.json` en `run.log` worden door de workflow teruggecommit.
 
-Er is geen limiet per run. Rotatie gebeurt op leeftijd (30 dagen). In september en oktober 2026 stond de playlist op 1.000 tot 1.200 nummers door veel extra runs; met één run per week zakt ze naar 450 tot 550 (2 december 2026: 490).
+Max. 60 nieuwe nummers per run (`MAX_NEW_PER_RUN`), Duyster en Vuurland gaan voor (`PRIORITY_SOURCES`). Rotatie gebeurt op leeftijd (30 dagen). Sinds 2 december 2026 draait de run elke dag in plaats van op dinsdag: PJ hoorde te veel herhaling. Met ongeveer 100 nieuwe per week hoorde hij elk nummer een twaalftal keer in zijn maand, en Nacht (95 nummers) speelde elke nacht helemaal rond. Doel: 1.500 tot 1.800 nummers, elk nummer 3 à 4 keer per maand. Langer bewaren helpt niet tegen herhaling, alleen meer nieuwe nummers per dag.
 
 ## Filters
 
 - `blokkades.txt`: gewone genres, artiesten en losse nummers (`[nummers]`, vorm `artiest | titel | tidal-id`, gematcht op id of op artiest plus titel zonder versie-aanduiding). PJ past dit zelf aan via het dashboard. Een genre matcht als deelwoord ("rock" pakt ook "indie rock"). Artiesten matchen exact, in kleine letters.
 - In `main.py`:
-  - `STRICT_SOURCES` (The Current, Double J, WFUV, WXPN, NPR, KCRW en "onbekend"): alles met rock, punk, garage, grunge, metal, hardcore of emo is geblokkeerd, en nummers zonder genre-info komen er niet in. Die zenders brachten veel rock binnen.
+  - `STRICT_SOURCES` (The Current, Double J, WFUV, WXPN, NPR, KCRW en "onbekend"): alles met rock, punk, garage, grunge, metal, hardcore of emo is geblokkeerd, en nummers zonder genre-info komen er niet in. Die zenders brachten veel rock binnen. Geldt zowel bij het binnenhalen als bij de purge (tot 2 december 2026 enkel bij de purge, waardoor rock eerst binnenkwam en pas bij de volgende opkuis wegging).
   - `BLOCKED_SOURCES`: stopgezette bronnen waarvan alles gepurged wordt (FIP-Live, Vuurland-zender, KEXP-NewThisWeek).
 - Een bron schrappen = uit de lijst halen én in `BLOCKED_SOURCES` zetten, zodat de bestaande nummers ook weg gaan.
 
@@ -63,7 +63,7 @@ Er is geen limiet per run. Rotatie gebeurt op leeftijd (30 dagen). In september 
 
 ## Workflows
 
-- `daily.yml` (Nachtradio): dinsdag 06:00 UTC, handmatig, en bij elke push die `main.py`, `blokkades.txt` of `requirements.txt` wijzigt. Pushen is dus de manier om een run te starten; de "Run workflow"-API is niet toegankelijk met de tokens die we krijgen.
+- `daily.yml` (Nachtradio): elke dag 06:00 UTC, handmatig, en bij elke push die `main.py`, `blokkades.txt` of `requirements.txt` wijzigt. Pushen is dus de manier om een run te starten; de "Run workflow"-API is niet toegankelijk met de tokens die we krijgen.
 - `nooit_meer.yml`: knop "Nooit meer" in Home Assistant stuurt een `repository_dispatch` (type `nooit-meer`, payload `artiest`, `titel`, `id`, `artiest_blokkeren`, `genres`). `nooit_meer.py` zet het in `blokkades.txt` en pusht (geen concurrency, elke klik moet landen), daarna start de workflow `daily.yml` met `alleen_opkuis=1`: alleen backfill, rotatie en purge, geen nieuwe nummers. HA heeft daarvoor een fine-grained token (alleen deze repo, Contents read/write) in zijn `secrets.yaml`.
 - `jazz.yml` (Ochtendjazz): zondag, en bij push van `jazz.py` of de workflow. Status in `state_jazz.json`. Sinds 8-11-2026 meet `jazz.py` elk nummer via ReccoBeats (`meet`, formule uit `rust.py`); boven `MAX_INTENSITEIT` (0,35) gaat het eruit en komt het niet binnen. Niet gemeten blijft. `workflow_dispatch` met `alleen_meten=1` toont de meting zonder iets te wijzigen.
 - `spotify_naar_tidal.yml` en `youtube_naar_tidal.yml`: handmatige hulpjes om een Spotify-lijst of een YouTube-tracklist (DJ-sets, hele YouTube-playlists) naar een Tidal-playlist over te zetten. YouTube gebruikt secret `YOUTUBE_API_KEY`.
@@ -80,7 +80,7 @@ Verloopt de Tidal-sessie, dan draait PJ lokaal `python setup.py` en plakt de JSO
 - `docs/index.html` op GitHub Pages: https://beardape.github.io/tidal-playlist/ (`docs/jazz.html` voor Ochtendjazz).
 - Leest `state.json` via raw.githubusercontent.com. Tabs: huidige playlist (met rotatiebalk), uitgerouleerd, bronnen, genres, blokkades.
 - Blokkeren met één klik: het dashboard past `blokkades.txt` aan via de GitHub-API met een fine-grained token van PJ (alleen deze repo, Contents read/write), bewaard in localStorage. Die commit start meteen een run.
-- Volgende run wordt berekend als dinsdag 06:00 UTC.
+- Volgende run wordt berekend als de eerstvolgende 06:00 UTC.
 
 ## Thuis afspelen
 

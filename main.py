@@ -105,6 +105,11 @@ PROGRAM_LOOKBACK_DAYS = 14
 BRUSSELS = ZoneInfo("Europe/Brussels")
 # Internationale zenders die 24/7 draaien: per run een willekeurige greep uit wat recent speelde
 STATION_PICKS_PER_RUN = 25
+# Max. nieuwe nummers per run. De run draait elke dag: 60 per dag geeft een playlist
+# van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
+MAX_NEW_PER_RUN = 60
+# Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
+PRIORITY_SOURCES = {"Duyster", "Vuurland"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
 
 SPOTIFY_PLAYLISTS = [
@@ -504,8 +509,8 @@ def get_station_tracks(seen: dict) -> list[dict]:
     return result
 
 
-def get_lastfm_discoveries(n_artists: int = 4, tracks_per_artist: int = 3) -> list[dict]:
-    """Ontdekkingen: 4 willekeurige seed-artiesten, telkens 2 vergelijkbare artiesten
+def get_lastfm_discoveries(n_artists: int = 6, tracks_per_artist: int = 3) -> list[dict]:
+    """Ontdekkingen: 6 willekeurige seed-artiesten, telkens 2 vergelijkbare artiesten
     en 3 van hun topnummers. Via Deezer (gratis); Last.fm vraagt nu een Pro-abonnement."""
     tracks = []
     for seed_name in random.sample(SEED_ARTISTS, min(n_artists, len(SEED_ARTISTS))):
@@ -780,8 +785,11 @@ def main():
                 spotify_g = lookup_genres_by_name(token, name) if token else []
                 lastfm_genre_cache[name] = resolve_genres(spotify_g, name, tag_cache)
             c["genres"] = lastfm_genre_cache[name]
-            if genres_blocked(c["genres"]) and not is_seed(name):
-                print(f"  [Genre] geblokkeerd ({c['source']}): {name} ({', '.join(c['genres'][:3])})")
+            # Zelfde regels als de purge: anders komt rock van The Current en Double J
+            # eerst binnen en gaat het pas bij de volgende opkuis weer weg.
+            if (genres_blocked(c["genres"]) or genres_blocked_for_source(c["genres"], c["source"])) \
+                    and not is_seed(name):
+                print(f"  [Genre] geblokkeerd ({c['source']}): {name} ({', '.join(c['genres'][:3]) or 'geen genre-info'})")
             else:
                 kept.append(c)
         lastfm_candidates = kept
@@ -795,6 +803,7 @@ def main():
         print(f"[Artiest] {before - len(candidates)} tracks van geblokkeerde artiesten overgeslagen")
 
     random.shuffle(candidates)
+    candidates.sort(key=lambda c: c["source"] not in PRIORITY_SOURCES)
     print(f"\nTotaal kandidaten na filtering: {len(candidates)}")
 
     existing_tidal_ids = get_existing_tidal_ids(session, TIDAL_PLAYLIST_ID)
@@ -804,6 +813,9 @@ def main():
     added = []
 
     for candidate in candidates:
+        if len(added) >= MAX_NEW_PER_RUN:
+            print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
+            break
         artist = candidate["artist"]
         title  = candidate["title"]
         source = candidate["source"]
