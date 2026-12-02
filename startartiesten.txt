@@ -73,7 +73,6 @@ Isbells
 Marble Sounds
 
 [voorstel]
-Damien Rice
 Norah Jones
 Jack Johnson
 David Gray
