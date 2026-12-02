@@ -1,8 +1,9 @@
-rp_history https://api.radioparadise.com/api/get_history_v1?chan=1
-rp_nowplay https://api.radioparadise.com/api/now_playing?chan=1
-rp_block https://api.radioparadise.com/api/get_block?bitrate=0&info=true&chan=1
-soma_lush https://somafm.com/songs/lush.json
-soma_lush_hist https://somafm.com/lush/songhistory.html
-dj_search https://music.abcradio.net.au/api/v1/plays/search.json?station=doublej&limit=100&order=desc
-dj_recent https://music.abcradio.net.au/api/v1/plays/doublej/recent.json
-current_day https://www.thecurrent.org/playlist/the-current/2026-09-26
+mb_selahsue https://musicbrainz.org/ws/2/artist?query=artist%3A%22Selah%20Sue%22&limit=5&fmt=json
+mb_jamesblake https://musicbrainz.org/ws/2/artist?query=artist%3A%22James%20Blake%22&limit=5&fmt=json
+mb_palace https://musicbrainz.org/ws/2/artist?query=artist%3A%22Palace%22&limit=5&fmt=json
+mb_fatherjohnmisty https://musicbrainz.org/ws/2/artist?query=artist%3A%22Father%20John%20Misty%22&limit=5&fmt=json
+mb_sharonvanetten https://musicbrainz.org/ws/2/artist?query=artist%3A%22Sharon%20Van%20Etten%22&limit=5&fmt=json
+mb_japanesebreakfast https://musicbrainz.org/ws/2/artist?query=artist%3A%22Japanese%20Breakfast%22&limit=5&fmt=json
+mb_missyhiggins https://musicbrainz.org/ws/2/artist?query=artist%3A%22Missy%20Higgins%22&limit=5&fmt=json
+mb_lilyallen https://musicbrainz.org/ws/2/artist?query=artist%3A%22Lily%20Allen%22&limit=5&fmt=json
+dz_rel https://api.deezer.com/artist/1/related?limit=5
