@@ -117,6 +117,7 @@ PROGRAM_LOOKBACK_DAYS = 14
 # (naam, titel zoals in het schema, weekdag 0=maandag)
 BBC_SHOWS = [
     ("CerysMatthews", "Cerys Matthews", 6),   # zondagochtend
+    ("DreamTime",     "Dream Time",     6),   # zondagavond, Zakia: "melancholy dreams"
 ]
 BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
@@ -126,7 +127,7 @@ STATION_PICKS_PER_RUN = 25
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 MAX_NEW_PER_RUN = 60
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
-PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews"}
+PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews", "DreamTime"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
 
 SPOTIFY_PLAYLISTS = [
