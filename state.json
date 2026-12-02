@@ -20348,7 +20348,9 @@
       "artist": "Karate",
       "title": "Small fires",
       "source": "Duyster",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "USCW62190601",
       "intensiteit": 0.485,
       "rust": 3,
@@ -20993,7 +20995,11 @@
       "artist": "This Is The Kit",
       "title": "Started Again",
       "source": "Vuurland",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie folk"
+      ],
       "isrc": "GBCVZ2000093",
       "intensiteit": 0.456,
       "rust": 3,
@@ -21264,7 +21270,9 @@
       "artist": "Anoushka Shankar",
       "title": "The Sun Won't Set Featuring Norah Jones",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "indian classical"
+      ],
       "isrc": "DEN961400590",
       "intensiteit": 0.464,
       "rust": 3,
@@ -21557,16 +21565,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "575846617": {
-      "date": "2026-12-02",
-      "artist": "Jessie Ware",
-      "title": "Middle Of The Night",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "GBUM72602761",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "335920149": {
       "date": "2026-12-02",
       "artist": "Klangstein",
@@ -21621,32 +21619,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "106823578": {
-      "date": "2026-12-02",
-      "artist": "Travis",
-      "title": "Sing",
-      "source": "TheCurrent",
-      "genres": [
-        "britpop",
-        "indie rock",
-        "alternative rock",
-        "indie pop"
-      ],
-      "isrc": "GBBPF0100539",
-      "intensiteit": 0.947,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "580500811": {
-      "date": "2026-12-02",
-      "artist": "English Lit",
-      "title": "At Home",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "GB2DY2613962",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "100158422": {
       "date": "2026-12-02",
       "artist": "Chet Faker",
@@ -21661,22 +21633,6 @@
       "isrc": "AUDJ01200877",
       "intensiteit": 0.704,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "1906286": {
-      "date": "2026-12-02",
-      "artist": "Kings of Leon",
-      "title": "Sex On Fire",
-      "source": "TheCurrent",
-      "genres": [
-        "alternative rock",
-        "indie rock",
-        "southern rock",
-        "garage rock"
-      ],
-      "isrc": "USRC10800300",
-      "intensiteit": 0.908,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "19002990": {
@@ -21694,65 +21650,6 @@
       "intensiteit": 0.436,
       "rust": 2,
       "rust_bron": "reccobeats"
-    },
-    "512108879": {
-      "date": "2026-12-02",
-      "artist": "Palace",
-      "title": "Kid",
-      "source": "TheCurrent",
-      "genres": [],
-      "isrc": "GXFD32600001",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "574865072": {
-      "date": "2026-12-02",
-      "artist": "IFULKI",
-      "title": "Moment",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "GBENL2604965",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "351020786": {
-      "date": "2026-12-02",
-      "artist": "Brijean",
-      "title": "Workin’ On It",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "US2J72403809",
-      "intensiteit": 0.854,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "462646364": {
-      "date": "2026-12-02",
-      "artist": "Superchunk",
-      "title": "Is It Making You Feel Something",
-      "source": "TheCurrent",
-      "genres": [
-        "power pop",
-        "indie rock",
-        "alternative rock"
-      ],
-      "isrc": "USMRG2587001",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "77644571": {
-      "date": "2026-12-02",
-      "artist": "R.E.M.",
-      "title": "Supernatural Superserious",
-      "source": "TheCurrent",
-      "genres": [
-        "jangle pop",
-        "alternative rock",
-        "rock"
-      ],
-      "isrc": "USWB11400929",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "403175638": {
       "date": "2026-12-02",
@@ -21887,32 +21784,6 @@
       "isrc": "IEDNV1600006",
       "intensiteit": 0.349,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "439128183": {
-      "date": "2026-12-02",
-      "artist": "RONA.",
-      "title": "Show Me",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "QMBZ92503691",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "22663143": {
-      "date": "2026-12-02",
-      "artist": "Yeasayer",
-      "title": "Ambling Alp",
-      "source": "DoubleJ",
-      "genres": [
-        "indie rock",
-        "post rock",
-        "alternative rock",
-        "singer songwriter"
-      ],
-      "isrc": "US38W1021002",
-      "intensiteit": 0.858,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "4689007": {
@@ -22082,22 +21953,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "405208469": {
-      "date": "2026-12-02",
-      "artist": "Deep Sea Diver",
-      "title": "What Do I Know",
-      "source": "DoubleJ",
-      "genres": [
-        "pop rock",
-        "dream pop",
-        "indie",
-        "pop"
-      ],
-      "isrc": "USSUB2466502",
-      "intensiteit": 0.919,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "470829567": {
       "date": "2026-12-02",
       "artist": "Hayley Williams",
@@ -22121,31 +21976,6 @@
       ],
       "isrc": "GB6TW1300057",
       "intensiteit": 0.757,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "419333091": {
-      "date": "2026-12-02",
-      "artist": "Yam Haus",
-      "title": "Green Lights",
-      "source": "TheCurrent",
-      "genres": [],
-      "isrc": "USUG12501395",
-      "intensiteit": 0.855,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "3745922": {
-      "date": "2026-12-02",
-      "artist": "Arctic Monkeys",
-      "title": "CRYING LIGHTNING",
-      "source": "DoubleJ",
-      "genres": [
-        "indie",
-        "garage rock"
-      ],
-      "isrc": "GBCEL0900443",
-      "intensiteit": 0.88,
       "rust": 5,
       "rust_bron": "reccobeats"
     },
@@ -22186,38 +22016,14 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "528530793": {
-      "date": "2026-12-02",
-      "artist": "Eliza Hull",
-      "title": "Hotel Room",
-      "source": "DoubleJ",
-      "genres": [],
-      "isrc": "AUI442600581",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "491229762": {
-      "date": "2026-12-02",
-      "artist": "Babybird",
-      "title": "You're Gorgeous",
-      "source": "DoubleJ",
-      "genres": [
-        "british",
-        "uk",
-        "indie rock",
-        "indie"
-      ],
-      "isrc": "GBBND9700003",
-      "intensiteit": 0.732,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "241588778": {
       "date": "2026-12-02",
       "artist": "Mimi Goese and Ben Neill",
       "title": "You4ia",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "art pop"
+      ],
       "isrc": "GBKPL2010553",
       "rust": 3,
       "rust_bron": "schatting"
@@ -22238,19 +22044,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "565034214": {
-      "date": "2026-12-02",
-      "artist": "Factory Floor",
-      "title": "Continuation",
-      "source": "DoubleJ",
-      "genres": [
-        "post industrial",
-        "electronic rock"
-      ],
-      "isrc": "GBTZZ2600031",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "201923114": {
       "date": "2026-12-02",
       "artist": "Yumi Zouma",
@@ -22262,22 +22055,6 @@
       "isrc": "USA2B1702480",
       "intensiteit": 0.594,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "256084112": {
-      "date": "2026-12-02",
-      "artist": "Rainer Maria",
-      "title": "Catastrophe",
-      "source": "TheCurrent",
-      "genres": [
-        "midwest emo",
-        "emo",
-        "math rock",
-        "screamo"
-      ],
-      "isrc": "USECK0600001",
-      "intensiteit": 0.839,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "37097866": {
@@ -22373,21 +22150,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "49650761": {
-      "date": "2026-12-02",
-      "artist": "Neil Young",
-      "title": "Don't Cry No Tears",
-      "source": "TheCurrent",
-      "genres": [
-        "classic rock",
-        "folk rock",
-        "singer-songwriter",
-        "roots rock"
-      ],
-      "isrc": "USRE19901396",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "499530382": {
       "date": "2026-12-02",
       "artist": "Saint DX",
@@ -22397,16 +22159,6 @@
         "french indie pop"
       ],
       "isrc": "FR6P12600010",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "121044093": {
-      "date": "2026-12-02",
-      "artist": "Divine Fits",
-      "title": "Like Ice Cream",
-      "source": "TheCurrent",
-      "genres": [],
-      "isrc": "NLB391200010",
       "rust": 4,
       "rust_bron": "schatting"
     }
