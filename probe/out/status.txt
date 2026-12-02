@@ -1,3 +1,0 @@
-cerys_ep 200 226843
-cerys_seg 404 117759
-dream_ep 200 199346

@@ -113,6 +113,12 @@ RADIO_PROGRAMS = [
 ]
 RELISTEN_URL = "https://www.relisten.be/playlists/{station}/{d:%d-%m-%Y}.html"
 PROGRAM_LOOKBACK_DAYS = 14
+# BBC 6 Music-shows: de tracklist van elke uitzending, via het programmaschema van 6 Music.
+# (naam, titel zoals in het schema, weekdag 0=maandag)
+BBC_SHOWS = [
+    ("CerysMatthews", "Cerys Matthews", 6),   # zondagochtend
+]
+BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
 # Internationale zenders die 24/7 draaien: per run een willekeurige greep uit wat recent speelde
 STATION_PICKS_PER_RUN = 25
@@ -120,7 +126,7 @@ STATION_PICKS_PER_RUN = 25
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 MAX_NEW_PER_RUN = 60
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
-PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox"}
+PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
 
 SPOTIFY_PLAYLISTS = [
@@ -421,6 +427,47 @@ def get_program_tracks(state: dict) -> list[dict]:
                 n += 1
             print(f"[{name}] uitzending {d:%d-%m-%Y}: {n} nummers")
             if n:
+                done_dates.add(d.isoformat())
+        done[name] = sorted(done_dates)[-20:]
+    return result
+
+
+def bbc_aflevering_tracks(url: str) -> list[tuple[str, str]]:
+    page = fetch_html(url)
+    if page is None:
+        return []
+    out = []
+    for li in page.select("li.segments-list__item--music"):
+        artiesten = [a.get_text(strip=True) for a in li.select(".segment__track span.artist")]
+        titel = li.select_one(".segment__track p.no-margin span")
+        if artiesten and titel:
+            out.append((" & ".join(artiesten), titel.get_text(strip=True)))
+    return out
+
+
+def get_bbc_show_tracks(state: dict) -> list[dict]:
+    """Alle nummers uit nieuwe uitzendingen van de BBC-shows in BBC_SHOWS."""
+    done = state.setdefault("programs_done", {})
+    vandaag = datetime.now(BRUSSELS).date()
+    result = []
+    for name, titel, weekday in BBC_SHOWS:
+        done_dates = set(done.get(name, []))
+        for back in range(PROGRAM_LOOKBACK_DAYS, 0, -1):
+            d = vandaag - timedelta(days=back)
+            if d.weekday() != weekday or d.isoformat() in done_dates:
+                continue
+            schema = fetch_html(BBC6_SCHEDULE.format(d=d))
+            if schema is None:
+                continue
+            link = next((a["href"] for a in schema.select('a[href*="/programmes/"]')
+                         if a.get_text(" ", strip=True).startswith(titel)), None)
+            if not link:
+                print(f"[{name}] geen uitzending gevonden op {d:%d-%m-%Y}")
+                continue
+            tracks = bbc_aflevering_tracks(link)
+            print(f"[{name}] uitzending {d:%d-%m-%Y}: {len(tracks)} nummers")
+            result += [{"artist": a, "artist_id": "", "title": t, "source": name} for a, t in tracks]
+            if tracks:
                 done_dates.add(d.isoformat())
         done[name] = sorted(done_dates)[-20:]
     return result
@@ -814,7 +861,7 @@ def main():
     spotify_candidates = get_all_spotify_tracks(token) if token else []
     lastfm_candidates  = get_lastfm_discoveries()
     # Radiobronnen gaan door dezelfde genre- en artiestfilters (opzoeken op naam)
-    radio = get_program_tracks(state) + get_station_tracks(seen)
+    radio = get_program_tracks(state) + get_bbc_show_tracks(state) + get_station_tracks(seen)
     radio = [r for r in radio if normalize_key(r["artist"], r["title"]) not in seen]
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
