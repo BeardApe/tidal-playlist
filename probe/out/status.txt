@@ -1,2 +1,0 @@
-sched_sun 200 216771
-sched_sat 200 216548

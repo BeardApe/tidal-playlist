@@ -1,2 +1,3 @@
-sched_sun https://www.bbc.co.uk/schedules/p00fzl65/2026/11/29
-sched_sat https://www.bbc.co.uk/schedules/p00fzl65/2026/11/28
+cerys_ep https://www.bbc.co.uk/programmes/m0034p0n
+cerys_seg https://www.bbc.co.uk/programmes/m0034p0n/segments.inc
+dream_ep https://www.bbc.co.uk/programmes/m0034p0z
