@@ -99,7 +99,10 @@ _STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house"
            "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
 SOURCE_BLOCKED_GENRES["BBC6Music"] = _STUBRU   # zelfde strenge regels als StuBru
-GENRE_REQUIRED_SOURCES = STRICT_SOURCES | {"StuBru", "BBC6Music"}
+GENRE_REQUIRED_SOURCES = STRICT_SOURCES
+# Nieuwe muziek heeft vaak nog geen genre. Bij StuBru en BBC 6 Music mag zo'n nummer
+# binnen, maar meet ReccoBeats het als stevig (rust 5), dan gaat het er meteen weer uit.
+ONBEKEND_GENRE_MET_METING = {"StuBru", "BBC6Music"}
 
 RECENCY_FILTER_PLAYLISTS = set()
 
@@ -221,7 +224,12 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
             if wrong:
                 print(f"  [Purge] verkeerde versie: gezocht {entry['artist']}, kreeg {track.artist.name}")
             nooit = track_blocked(track.artist.name, track.name, tid)
-            if artist_name in BLOCKED_ARTISTS or genre_hit or src in BLOCKED_SOURCES or wrong or nooit:
+            # Zonder genre binnengekomen via StuBru of BBC 6 Music, en gemeten als stevig
+            stevig = (src in ONBEKEND_GENRE_MET_METING and not genres
+                      and entry.get("rust") == 5 and entry.get("rust_bron") == "reccobeats")
+            if stevig:
+                print(f"  [Purge] stevig gemeten, genre onbekend: {track.artist.name}")
+            if artist_name in BLOCKED_ARTISTS or genre_hit or src in BLOCKED_SOURCES or wrong or nooit or stevig:
                 to_remove.append((idx, tid, track.artist.name, track.name))
 
         if to_remove:
@@ -297,6 +305,12 @@ def lastfm_tags(artist_name: str) -> list[str]:
         return artiest_tags(artist_name)
     except Exception:
         return []
+
+
+def eerste_artiest(name: str) -> str:
+    """'Lost Frequencies, The Temper Trap' -> 'Lost Frequencies'; 'RAYE Ft. X' -> 'RAYE'."""
+    return re.split(r"\s*(?:,|;|\s(?:ft|feat|featuring)\.?\s|\s&\s|\sx\s|\swith\s)\s*",
+                    name, maxsplit=1, flags=re.I)[0].strip()
 
 
 def resolve_genres(spotify_genres: list[str], artist_name: str, cache: dict) -> list[str]:
@@ -895,7 +909,13 @@ def main():
             name = c["artist"]
             if name not in lastfm_genre_cache:
                 spotify_g = lookup_genres_by_name(token, name) if token else []
-                lastfm_genre_cache[name] = resolve_genres(spotify_g, name, tag_cache)
+                g = resolve_genres(spotify_g, name, tag_cache)
+                eerste = eerste_artiest(name)
+                if not g and eerste and eerste != name:
+                    # Duo's en gastartiesten: het genre van de eerste artiest
+                    spotify_g = lookup_genres_by_name(token, eerste) if token else []
+                    g = resolve_genres(spotify_g, eerste, tag_cache)
+                lastfm_genre_cache[name] = g
             c["genres"] = lastfm_genre_cache[name]
             # Zelfde regels als de purge: anders komt rock van The Current en Double J
             # eerst binnen en gaat het pas bij de volgende opkuis weer weg.
@@ -979,6 +999,11 @@ def main():
         print("\n[Tidal] Geen nieuwe tracks gevonden.")
 
     rust_bijwerken(session, state, playlist_log)
+    # Nieuwe StuBru- en BBC-nummers zonder genre die stevig gemeten werden, meteen weer weg
+    if any(e.get("source") in ONBEKEND_GENRE_MET_METING and not e.get("genres") and e.get("rust") == 5
+           for e in playlist_log.values() if isinstance(e, dict)):
+        playlist_log = purge_unwanted(session, TIDAL_PLAYLIST_ID, playlist_log, token)
+        sync_rust_playlists(session, state, playlist_log)
 
     state["seen"]         = seen
     state["playlist_log"] = playlist_log
