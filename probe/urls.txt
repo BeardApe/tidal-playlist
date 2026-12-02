@@ -1,8 +1,6 @@
-relisten_r1_sat https://www.relisten.be/playlists/radio1/28-11-2026.html
-vox_wiki https://nl.wikipedia.org/wiki/Vox_(radioprogramma)
-soma_groove https://somafm.com/songs/groovesalad.json
-soma_indiepop https://somafm.com/songs/indiepop.json
-kcrw_music https://tracklist-api.kcrw.com/Music/all/1?page_size=100
-kcrw_music2 https://tracklist-api.kcrw.com/Music
-bbc6_rms https://rms.api.bbc.co.uk/v2/services/bbc_6music/segments/latest?experience=domestic&offset=0&limit=100
-bbc6_obr https://onlineradiobox.com/uk/bbc6music/playlist/1
+bbc_a https://rms.api.bbc.co.uk/v2/services/bbc_6music/segments/latest
+bbc_b https://rms.api.bbc.co.uk/v2/services/bbc_6music/segments/latest?limit=50
+bbc_c https://rms.api.bbc.co.uk/v2/experience/inline/play/bbc_6music
+bbc_d https://www.bbc.co.uk/programmes/p02nrsln
+bbc_e https://www.bbc.co.uk/6music/playlist
+bbc_f https://polling.bbc.co.uk/radio/realtime/bbc_6music.json

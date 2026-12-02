@@ -1,8 +1,0 @@
-relisten_r1_sat 200 287720
-vox_wiki 200 57183
-soma_groove 200 2630
-soma_indiepop 200 2381
-kcrw_music 200 148354
-kcrw_music2 200 1621
-bbc6_rms 400 298
-bbc6_obr 200 79600
