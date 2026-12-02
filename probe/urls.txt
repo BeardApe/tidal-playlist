@@ -1,9 +1,8 @@
-mb_selahsue https://musicbrainz.org/ws/2/artist?query=artist%3A%22Selah%20Sue%22&limit=5&fmt=json
-mb_jamesblake https://musicbrainz.org/ws/2/artist?query=artist%3A%22James%20Blake%22&limit=5&fmt=json
-mb_palace https://musicbrainz.org/ws/2/artist?query=artist%3A%22Palace%22&limit=5&fmt=json
-mb_fatherjohnmisty https://musicbrainz.org/ws/2/artist?query=artist%3A%22Father%20John%20Misty%22&limit=5&fmt=json
-mb_sharonvanetten https://musicbrainz.org/ws/2/artist?query=artist%3A%22Sharon%20Van%20Etten%22&limit=5&fmt=json
-mb_japanesebreakfast https://musicbrainz.org/ws/2/artist?query=artist%3A%22Japanese%20Breakfast%22&limit=5&fmt=json
-mb_missyhiggins https://musicbrainz.org/ws/2/artist?query=artist%3A%22Missy%20Higgins%22&limit=5&fmt=json
-mb_lilyallen https://musicbrainz.org/ws/2/artist?query=artist%3A%22Lily%20Allen%22&limit=5&fmt=json
-dz_rel https://api.deezer.com/artist/1/related?limit=5
+relisten_r1_sat https://www.relisten.be/playlists/radio1/28-11-2026.html
+vox_wiki https://nl.wikipedia.org/wiki/Vox_(radioprogramma)
+soma_groove https://somafm.com/songs/groovesalad.json
+soma_indiepop https://somafm.com/songs/indiepop.json
+kcrw_music https://tracklist-api.kcrw.com/Music/all/1?page_size=100
+kcrw_music2 https://tracklist-api.kcrw.com/Music
+bbc6_rms https://rms.api.bbc.co.uk/v2/services/bbc_6music/segments/latest?experience=domestic&offset=0&limit=100
+bbc6_obr https://onlineradiobox.com/uk/bbc6music/playlist/1
