@@ -14,17 +14,13 @@ import requests
 from urllib.parse import urlparse, parse_qs
 from bs4 import BeautifulSoup
 import tidalapi
-import pylast
 from datetime import datetime, timedelta, timezone, date
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from rust import bepaal_rust, sync_rust_playlists, verdeling
+from muziekinfo import artiest_tags, vergelijkbare_artiesten, topnummers
 
 TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
-LASTFM_API_KEY        = os.environ["LASTFM_API_KEY"]
-LASTFM_API_SECRET     = os.environ["LASTFM_API_SECRET"]
-LASTFM_USERNAME       = os.environ["LASTFM_USERNAME"]
-LASTFM_PASSWORD_HASH  = pylast.md5(os.environ["LASTFM_PASSWORD"])
 SPOTIFY_CLIENT_ID     = os.environ["SPOTIFY_CLIENT_ID"]
 SPOTIFY_CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]
 
@@ -279,29 +275,17 @@ def lookup_genres_by_name(token: str, artist_name: str) -> list[str]:
     return []
 
 
-_lastfm_network = None
-
-def get_lastfm_network() -> pylast.LastFMNetwork:
-    global _lastfm_network
-    if _lastfm_network is None:
-        _lastfm_network = pylast.LastFMNetwork(
-            api_key=LASTFM_API_KEY, api_secret=LASTFM_API_SECRET,
-            username=LASTFM_USERNAME, password_hash=LASTFM_PASSWORD_HASH,
-        )
-    return _lastfm_network
-
-
 def lastfm_tags(artist_name: str) -> list[str]:
-    """Fallback als Spotify geen genres kent: Last.fm-tags van de artiest."""
+    """Fallback als Spotify geen genres kent: MusicBrainz-tags van de artiest.
+    (Heette vroeger Last.fm-tags; Last.fm vraagt sinds 1-12-2026 een Pro-abonnement.)"""
     try:
-        tags = get_lastfm_network().get_artist(artist_name).get_top_tags(limit=6)
-        return [str(t.item.get_name()).lower().replace("-", " ") for t in tags]
+        return artiest_tags(artist_name)
     except Exception:
         return []
 
 
 def resolve_genres(spotify_genres: list[str], artist_name: str, cache: dict) -> list[str]:
-    """Spotify-genres, of anders Last.fm-tags (gecached per artiest)."""
+    """Spotify-genres, of anders MusicBrainz-tags (gecached per artiest)."""
     if spotify_genres:
         return spotify_genres
     if artist_name not in cache:
@@ -521,25 +505,24 @@ def get_station_tracks(seen: dict) -> list[dict]:
 
 
 def get_lastfm_discoveries(n_artists: int = 4, tracks_per_artist: int = 3) -> list[dict]:
-    network = pylast.LastFMNetwork(
-        api_key=LASTFM_API_KEY, api_secret=LASTFM_API_SECRET,
-        username=LASTFM_USERNAME, password_hash=LASTFM_PASSWORD_HASH,
-    )
+    """Ontdekkingen: 4 willekeurige seed-artiesten, telkens 2 vergelijkbare artiesten
+    en 3 van hun topnummers. Via Deezer (gratis); Last.fm vraagt nu een Pro-abonnement."""
     tracks = []
     for seed_name in random.sample(SEED_ARTISTS, min(n_artists, len(SEED_ARTISTS))):
         try:
-            similar = network.get_artist(seed_name).get_similar(limit=8)
-            for similar_item in random.sample(similar, min(2, len(similar))):
-                sim_artist = similar_item.item
-                top_tracks = sim_artist.get_top_tracks(limit=10)
-                for tt in random.sample(top_tracks, min(tracks_per_artist, len(top_tracks))):
+            similar = vergelijkbare_artiesten(seed_name, 8)
+            if not similar:
+                print(f"[Deezer] Geen vergelijkbare artiesten voor {seed_name}")
+            for sim_name in random.sample(similar, min(2, len(similar))):
+                titels = topnummers(sim_name, 10)
+                for titel in random.sample(titels, min(tracks_per_artist, len(titels))):
                     tracks.append({
-                        "artist": str(sim_artist.name), "artist_id": "",
-                        "title": str(tt.item.title), "source": f"LastFM~{seed_name}",
+                        "artist": sim_name, "artist_id": "",
+                        "title": titel, "source": f"Deezer~{seed_name}",
                     })
         except Exception as e:
-            print(f"[Last.fm] Fout bij {seed_name}: {e}")
-    print(f"[Last.fm] {len(tracks)} ontdekkingen")
+            print(f"[Deezer] Fout bij {seed_name}: {e}")
+    print(f"[Deezer] {len(tracks)} ontdekkingen")
     return tracks
 
 
@@ -767,7 +750,7 @@ def main():
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
 
-    # Genres bepalen per kandidaat: Spotify eerst, Last.fm-tags als fallback
+    # Genres bepalen per kandidaat: Spotify eerst, MusicBrainz-tags als fallback
     genre_map = {}
     tag_cache = {}
     if token and spotify_candidates:

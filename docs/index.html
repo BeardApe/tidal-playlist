@@ -230,7 +230,7 @@ footer {
 <header>
   <div class="eyebrow"><span class="dot"></span>on air — wekelijkse rotatie</div>
   <h1>Nachtradio</h1>
-  <p class="sub">Automatisch samengesteld uit Duyster, Vuurland, BBC, NPR, internationale radio en Last.fm-ontdekkingen · <a href="https://github.com/BeardApe/tidal-playlist" rel="noopener">broncode</a></p>
+  <p class="sub">Automatisch samengesteld uit Duyster, Vuurland, BBC, NPR, internationale radio en ontdekkingen via vergelijkbare artiesten · <a href="https://github.com/BeardApe/tidal-playlist" rel="noopener">broncode</a></p>
   <button class="edit-btn" type="button" id="open-blocks">Blokkades beheren</button>
 </header>
 
@@ -350,7 +350,7 @@ function cutoffStr() {
 function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 function shortSrc(s) {
   if (!s) return '?';
-  return s.replace('LastFM~', '♪ ').replace('-latest','').replace('-Official','').replace('-JustAdded','');
+  return s.replace('LastFM~', '♪ ').replace('Deezer~', '♪ ').replace('-latest','').replace('-Official','').replace('-JustAdded','');
 }
 
 function nextRun() {
@@ -431,7 +431,7 @@ function renderCurrent() {
     <tbody>` + tracks.map(t => {
       const pct = Math.min(100, Math.round(t.age / MAX_AGE * 100));
       const cls = t.age > 25 ? 'danger' : t.age > 15 ? 'warn' : '';
-      const badgeCls = t.source.startsWith('LastFM') ? 'badge lastfm' : 'badge';
+      const badgeCls = (t.source.startsWith('LastFM') || t.source.startsWith('Deezer')) ? 'badge lastfm' : 'badge';
       const genreLine = t.genres.length
         ? `<div class="genres">${t.genres.map(g => `<button class="gtag" type="button" data-block-genre="${esc(g)}" title="Genre blokkeren">${esc(g)}</button>`).join(' · ')}</div>` : '';
       return `<tr>

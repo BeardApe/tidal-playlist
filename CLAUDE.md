@@ -35,15 +35,15 @@ Nachtradio is achtergrondmuziek die thuis de hele dag speelt. Ochtendjazz is zac
 5. `purge_unwanted`: alles uit de playlist halen dat nu geblokkeerd is (artiest, genre, genre per bron, stopgezette bron). Genres die nog niet bekend zijn, worden eenmalig opgezocht.
 6. Kandidaten verzamelen:
    - Spotify-playlists van curatoren (`SPOTIFY_PLAYLISTS`, client-credentials, max. 20 willekeurig per lijst).
-   - Last.fm: 4 willekeurige `SEED_ARTISTS`, telkens 2 vergelijkbare artiesten, 3 topnummers.
+   - Ontdekkingen via Deezer (`muziekinfo.py`, gratis, zonder sleutel): 4 willekeurige `SEED_ARTISTS`, telkens 2 vergelijkbare artiesten, 3 topnummers. Bron heet `Deezer~<seed>` (oudere nummers: `LastFM~<seed>`).
    - Radioprogramma's (`RADIO_PROGRAMS`): volledige tracklist van elke nieuwe uitzending van Duyster en Vuurland, via relisten.be (de officiële VRT-afspeellijst per dag). Verwerkte uitzendingen staan in `state["programs_done"]`, tot 14 dagen terug.
    - Internationale zenders (`STATIONS`): Radio Paradise Mellow Mix, SomaFM Lush, Double J (ABC-API), The Current (JSON in de pagina). Per run max. 25 nieuwe per zender.
-7. Genres bepalen: Spotify-genres, anders Last.fm-tags (Spotify laat veel genres leeg). Dan filteren op genre, genre per bron en artiest. Seed-artiesten zijn immuun voor genrefilters, niet voor de artiestenblokkade.
+7. Genres bepalen: Spotify-genres, anders MusicBrainz-tags (`muziekinfo.artiest_tags`, max. 1 verzoek per seconde; Spotify laat veel genres leeg). Dan filteren op genre, genre per bron en artiest. Seed-artiesten zijn immuun voor genrefilters, niet voor de artiestenblokkade.
 8. Elk nummer opzoeken op Tidal (alleen een versie van de juiste artiest, zie `artist_matches`; anders overslaan), dubbels overslaan (`seen` onthoudt alles ooit toegevoegd, ook na uitrouleren), toevoegen.
 9. `rust.py`: elk nummer krijgt `rust` 1 (zacht) tot 5 (stevig) uit audio-features van ReccoBeats (gratis API, zonder sleutel, opgezocht op ISRC; formule in `intensiteit`, grenzen in `GRENZEN`). Niet gevonden = schatting uit bron en genres (`rust_bron: schatting`, wordt elke run opnieuw geprobeerd). Daarna worden de Tidal-playlists "Nachtradio Avond" (rust 1-3) en "Nachtradio Nacht" (rust 1-2) gelijkgezet met Nachtradio. Hun id's staan in `state["rust_playlists"]`. Ze hebben geen eigen boekhouding: rotatie en blokkades lopen via Nachtradio. Gebeurt ook in de opkuisrun.
 10. `state.json` en `run.log` worden door de workflow teruggecommit.
 
-Er is geen limiet per run. Rotatie gebeurt op leeftijd (30 dagen). De playlist schommelt rond de 1.000 tot 1.200 nummers.
+Er is geen limiet per run. Rotatie gebeurt op leeftijd (30 dagen). In september en oktober 2026 stond de playlist op 1.000 tot 1.200 nummers door veel extra runs; met één run per week zakt ze naar 450 tot 550 (2 december 2026: 490).
 
 ## Filters
 
@@ -105,4 +105,5 @@ Avond en nacht: HA-sensor `sensor.nachtradio_nu` geeft de Tidal-link die nu geld
 - FIP en KEXP zijn geschrapt (te rommelig of te veel rock). Ook de 24/7-zender Vuurland is geschrapt; alleen het programma telt.
 - Moderat, Nils Frahm, Boards of Canada, Four Tet en Röyksopp zijn uit de seeds gehaald: hun Last.fm-verwanten waren minimal/IDM.
 - Oktober 2026: 257 rocknummers van The Current, Double J en onbekende herkomst gepurged; daarna `STRICT_SOURCES` ingevoerd.
+- 2 december 2026: Last.fm vraagt sinds 1 december een Pro-abonnement voor de API ("Pro Required"). Ontdekkingen en genre-tags lopen nu via Deezer en MusicBrainz (`muziekinfo.py`). De Last.fm-secrets worden niet meer gebruikt, behalve door het oude `cleanup.py`.
 - 30 oktober 2026: een kinderliedjesversie van Daan's "Schipper Mag Ik Overvaren?" kwam binnen omdat de Tidal-zoekfunctie terugviel op het eerste resultaat. Nu enkel de juiste artiest, en de purge haalt verkeerde versies weg. `herstel_namen.json` was een eenmalig herstel en mag weg.
