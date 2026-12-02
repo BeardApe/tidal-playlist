@@ -90,6 +90,14 @@ _ROCK = {"rock", "punk", "garage", "grunge", "metal", "hardcore", "emo"}
 STRICT_SOURCES = {"TheCurrent", "DoubleJ", "WFUV-NYSlice2026", "WXPN-BestNewMusic",
                   "NPR-AllSongsConsidered", "KCRW-MorningBecomesEclectic", "onbekend"}
 SOURCE_BLOCKED_GENRES = {s: _ROCK for s in STRICT_SOURCES | {"KEXP-NewThisWeek"}}
+# Studio Brussel overdag: rock mag (Queens of the Stone Age, Foo Fighters), maar streng
+# op rap, dance en het hardere werk. Zonder genre-info komt een StuBru-nummer er niet in.
+_STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house", "edm",
+           "electro", "techno", "trance", "drum and bass", "dnb", "dubstep", "hardstyle",
+           "big beat", "eurodance", "reggaeton", "afro", "r&b", "urban", "jersey club",
+           "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
+SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
+GENRE_REQUIRED_SOURCES = STRICT_SOURCES | {"StuBru"}
 
 RECENCY_FILTER_PLAYLISTS = set()
 
@@ -149,8 +157,14 @@ SEED_ARTISTS = [
     "Christine and the Queens",
     # Nostalgie 90s/00s, rustig en licht melancholisch
     "Everything But The Girl", "Kings of Convenience", "Beth Orton", "Texas",
+    "Damien Rice", "Norah Jones", "Jack Johnson", "David Gray", "The Cardigans",
+    "Sneaker Pimps", "Goldfrapp", "Groove Armada", "Moby", "Keane", "Turin Brakes",
+    "Belle and Sebastian", "The Postal Service", "Death Cab for Cutie", "Lou Rhodes",
+    "Tori Amos", "Ben Harper", "Elbow", "Coldplay", "Bright Eyes",
     # Belgisch
     "Hooverphonic", "Balthazar", "An Pierlé", "Warhaus", "Isbells", "Marble Sounds",
+    "Daan", "Zita Swoon", "Ozark Henry", "Sioen", "Admiral Freebee", "Absynthe Minded",
+    "Selah Sue", "Novastar",
 ]
 
 
@@ -310,7 +324,7 @@ def is_seed(artist_name: str) -> bool:
 
 
 def genres_blocked_for_source(genres: list[str], source: str) -> bool:
-    if source in STRICT_SOURCES and not genres:
+    if source in GENRE_REQUIRED_SOURCES and not genres:
         return True   # geen genre-info van een rockzender: liever niet
     blocked = SOURCE_BLOCKED_GENRES.get(source, set())
     return any(b in g for g in genres for b in blocked)
@@ -482,11 +496,32 @@ def station_the_current() -> list[tuple[str, str]]:
     return out
 
 
+def station_stubru() -> list[tuple[str, str]]:
+    """Studio Brussel van gisteren, via relisten.be. Alleen wat minstens twee keer
+    speelde: dat is de rotatie, dus de nieuwe singles, geen eenmalige oudjes."""
+    d = datetime.now(BRUSSELS).date() - timedelta(days=1)
+    page = fetch_html(RELISTEN_URL.format(station="studiobrussel", d=d))
+    if page is None:
+        return []
+    tel, naam = {}, {}
+    for li in page.select('li[itemprop="track"]'):
+        a_el = li.select_one('[itemprop="byArtist"]')
+        n_el = li.select_one('[itemprop="name"]')
+        if not (a_el and n_el):
+            continue
+        a, t = a_el.get_text(strip=True), n_el.get_text(strip=True)
+        k = normalize_key(a, t)
+        tel[k] = tel.get(k, 0) + 1
+        naam[k] = (a, t)
+    return [naam[k] for k, n in tel.items() if n >= 2]
+
+
 STATIONS = [
     ("RadioParadise-Mellow", station_radio_paradise),
     ("SomaFM-Lush",          station_somafm_lush),
     ("DoubleJ",              station_double_j),
     ("TheCurrent",           station_the_current),
+    ("StuBru",               station_stubru),
 ]
 
 
@@ -509,8 +544,8 @@ def get_station_tracks(seen: dict) -> list[dict]:
     return result
 
 
-def get_lastfm_discoveries(n_artists: int = 6, tracks_per_artist: int = 3) -> list[dict]:
-    """Ontdekkingen: 6 willekeurige seed-artiesten, telkens 2 vergelijkbare artiesten
+def get_lastfm_discoveries(n_artists: int = 10, tracks_per_artist: int = 3) -> list[dict]:
+    """Ontdekkingen: 10 willekeurige seed-artiesten, telkens 2 vergelijkbare artiesten
     en 3 van hun topnummers. Via Deezer (gratis); Last.fm vraagt nu een Pro-abonnement."""
     tracks = []
     for seed_name in random.sample(SEED_ARTISTS, min(n_artists, len(SEED_ARTISTS))):
