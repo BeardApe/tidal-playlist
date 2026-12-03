@@ -133,7 +133,7 @@ MAX_NEW_PER_RUN = 60
 # Bovenop de 60: tot 20 extra nummers die ReccoBeats als zacht meet (rust 1-2), zodat Nacht groeit.
 # Alleen gemeten nummers, geen schattingen. Wat niet zacht is, blijft kandidaat voor een volgende run.
 EXTRA_ZACHT      = 20
-EXTRA_ZOEKLIMIET = 120   # hoogstens zoveel Tidal-zoekopdrachten voor de extra's
+EXTRA_ZOEKLIMIET = 150   # hoogstens zoveel Tidal-zoekopdrachten voor de extra's
 ZACHTE_BRONNEN   = ("DreamTime", "RadioParadise-Mellow", "SomaFM-Lush", "Duyster", "Deezer", "LastFM", "Vuurland")
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
 PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews", "DreamTime"}
@@ -663,6 +663,40 @@ def get_lastfm_discoveries(n_artists: int = 10, tracks_per_artist: int = 3) -> l
     return tracks
 
 
+def get_zachte_ontdekkingen(playlist_log: dict, seen: dict, n_seeds: int = 8) -> list[dict]:
+    """Extra Deezer-ontdekkingen, alleen voor zachte_extras (niet voor de gewone 60).
+    Startartiesten (enkel uit [actief]) waarvan de ontdekkingen eerder zacht gemeten werden,
+    krijgen meer kans."""
+    if not SEED_ARTISTS:
+        return []
+    zacht = {}
+    for e in playlist_log.values():
+        if isinstance(e, dict) and e.get("rust_bron") == "reccobeats" and e.get("rust", 9) <= 2 \
+                and "~" in (e.get("source") or ""):
+            zacht[e["source"].split("~", 1)[1]] = zacht.get(e["source"].split("~", 1)[1], 0) + 1
+    gewicht = [1 + 3 * zacht.get(s, 0) for s in SEED_ARTISTS]
+    gekozen = []
+    while len(gekozen) < min(n_seeds, len(SEED_ARTISTS)):
+        s = random.choices(SEED_ARTISTS, weights=gewicht)[0]
+        if s not in gekozen:
+            gekozen.append(s)
+    tracks = []
+    for seed_name in gekozen:
+        try:
+            similar = vergelijkbare_artiesten(seed_name, 10)
+            for sim_name in random.sample(similar, min(3, len(similar))):
+                titels = topnummers(sim_name, 10)
+                for titel in random.sample(titels, min(3, len(titels))):
+                    if normalize_key(sim_name, titel) in seen:
+                        continue
+                    tracks.append({"artist": sim_name, "artist_id": "", "title": titel,
+                                   "source": f"Deezer~{seed_name}", "alleen_zacht": True})
+        except Exception as e:
+            print(f"[Zacht] Fout bij {seed_name}: {e}")
+    print(f"[Zacht] {len(tracks)} extra ontdekkingen via {', '.join(gekozen)}")
+    return tracks
+
+
 def _norm_artist(name: str) -> str:
     s = (name or "").lower()
     for a, b in (("ø", "o"), ("æ", "ae"), ("œ", "oe"), ("ß", "ss"), ("ð", "d"), ("þ", "th"), ("ł", "l")):
@@ -806,7 +840,7 @@ def zachte_extras(session, rest: list, seen: dict, playlist_log: dict, existing:
     rest = sorted(rest, key=lambda c: not c["source"].startswith(ZACHTE_BRONNEN))
     gevonden, zoeken = [], 0
     for c in rest:
-        if zoeken >= EXTRA_ZOEKLIMIET or len(gevonden) >= EXTRA_ZACHT * 3:
+        if zoeken >= EXTRA_ZOEKLIMIET or len(gevonden) >= EXTRA_ZACHT * 6:
             break
         key = normalize_key(c["artist"], c["title"])
         if key in seen:
@@ -935,6 +969,7 @@ def main():
     radio = [r for r in radio if normalize_key(r["artist"], r["title"]) not in seen]
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
+    lastfm_candidates += get_zachte_ontdekkingen(playlist_log, seen)
 
     # Genres bepalen per kandidaat: Spotify eerst, MusicBrainz-tags als fallback
     genre_map = {}
@@ -999,11 +1034,12 @@ def main():
     today = datetime.now().strftime("%Y-%m-%d")
     added = []
 
-    rest = []
+    rest = [c for c in candidates if c.get("alleen_zacht")]
+    candidates = [c for c in candidates if not c.get("alleen_zacht")]
     for n, candidate in enumerate(candidates):
         if len(added) >= MAX_NEW_PER_RUN:
             print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
-            rest = candidates[n:]
+            rest = candidates[n:] + rest
             break
         artist = candidate["artist"]
         title  = candidate["title"]
