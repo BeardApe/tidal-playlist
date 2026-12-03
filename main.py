@@ -17,7 +17,7 @@ import tidalapi
 from datetime import datetime, timedelta, timezone, date
 from zoneinfo import ZoneInfo
 from pathlib import Path
-from rust import bepaal_rust, sync_rust_playlists, verdeling
+from rust import bepaal_rust, sync_rust_playlists, verdeling, _recco, intensiteit, niveau
 from muziekinfo import artiest_tags, vergelijkbare_artiesten, topnummers
 
 TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
@@ -130,6 +130,11 @@ STATION_PICKS_PER_RUN = 25
 # Max. nieuwe nummers per run. De run draait elke dag: 60 per dag geeft een playlist
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 MAX_NEW_PER_RUN = 60
+# Bovenop de 60: tot 20 extra nummers die ReccoBeats als zacht meet (rust 1-2), zodat Nacht groeit.
+# Alleen gemeten nummers, geen schattingen. Wat niet zacht is, blijft kandidaat voor een volgende run.
+EXTRA_ZACHT      = 20
+EXTRA_ZOEKLIMIET = 120   # hoogstens zoveel Tidal-zoekopdrachten voor de extra's
+ZACHTE_BRONNEN   = ("DreamTime", "RadioParadise-Mellow", "SomaFM-Lush", "Duyster", "Deezer", "LastFM", "Vuurland")
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
 PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews", "DreamTime"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
@@ -793,6 +798,51 @@ def rust_bijwerken(session: tidalapi.Session, state: dict, playlist_log: dict):
     sync_rust_playlists(session, state, playlist_log)
 
 
+def zachte_extras(session, rest: list, seen: dict, playlist_log: dict, existing: set, today: str) -> list:
+    """Zoekt in de overgebleven kandidaten nummers die ReccoBeats als rust 1-2 meet en voegt er
+    hoogstens EXTRA_ZACHT toe. Niet-zachte nummers worden niet in seen gezet."""
+    if not rest or EXTRA_ZACHT <= 0:
+        return []
+    rest = sorted(rest, key=lambda c: not c["source"].startswith(ZACHTE_BRONNEN))
+    gevonden, zoeken = [], 0
+    for c in rest:
+        if zoeken >= EXTRA_ZOEKLIMIET or len(gevonden) >= EXTRA_ZACHT * 3:
+            break
+        key = normalize_key(c["artist"], c["title"])
+        if key in seen:
+            continue
+        zoeken += 1
+        t = c.get("tidal_track") or search_tidal_track(session, c["artist"], c["title"])
+        isrc = (getattr(t, "isrc", None) or "").upper() if t else ""
+        if not t or not isrc or str(t.id) in existing:
+            continue
+        gevonden.append((c, t, isrc, key))
+    if not gevonden:
+        print("[Zacht] Geen extra kandidaten om te meten")
+        return []
+    features = _recco([g[2] for g in gevonden])
+    extra = []
+    for c, t, isrc, key in gevonden:
+        if len(extra) >= EXTRA_ZACHT:
+            break
+        f = features.get(isrc)
+        if not f or f.get("energy") is None:
+            continue
+        i = intensiteit(f)
+        if niveau(i) > 2 or str(t.id) in existing:
+            continue
+        extra.append(t)
+        existing.add(str(t.id))
+        seen[key] = {"date": today, "source": c["source"]}
+        playlist_log[str(t.id)] = {"date": today, "artist": c["artist"], "title": c["title"],
+                                   "source": c["source"], "genres": c.get("genres", [])[:4],
+                                   "isrc": isrc, "intensiteit": i, "rust": niveau(i),
+                                   "rust_bron": "reccobeats"}
+        print(f"  ✓ [Zacht] [{c['source']}] {c['artist']} — {c['title']} (rust {niveau(i)})")
+    print(f"[Zacht] {zoeken} gezocht, {len(gevonden)} gemeten, {len(extra)} zachte nummers extra")
+    return extra
+
+
 def main():
     print(f"\n{'='*50}")
     print(f"  Playlist update — {datetime.now().strftime('%Y-%m-%d %H:%M')}")
@@ -949,9 +999,11 @@ def main():
     today = datetime.now().strftime("%Y-%m-%d")
     added = []
 
-    for candidate in candidates:
+    rest = []
+    for n, candidate in enumerate(candidates):
         if len(added) >= MAX_NEW_PER_RUN:
             print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
+            rest = candidates[n:]
             break
         artist = candidate["artist"]
         title  = candidate["title"]
@@ -996,6 +1048,8 @@ def main():
         playlist_log[tidal_id] = {"date": today, "artist": artist, "title": title,
                                   "source": source, "genres": genres}
         print(f"  ✓ [{source}] {artist} — {title}")
+
+    added += zachte_extras(session, rest, seen, playlist_log, existing_tidal_ids, today)
 
     if added:
         session.playlist(TIDAL_PLAYLIST_ID).add([t.id for t in added])
