@@ -100,6 +100,7 @@ lcd soundsystem
 hope sandoval and the warm inventions
 the brown hornet
 sampa the great
+madra salach
 
 
 [nummers]
@@ -136,3 +137,4 @@ johnny cash | i walk the line | 26484963
 dean martin | ain't that a kick in the head | 35217377
 harry belafonte | the banana boat song (day-o) | 31795
 sampa the great | simon says | 558110898
+madra salach | ribbon factory | 564202721
