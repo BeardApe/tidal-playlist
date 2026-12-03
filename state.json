@@ -20075,21 +20075,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "564202721": {
-      "date": "2026-11-10",
-      "artist": "Madra Salach",
-      "title": "Ribbon Factory",
-      "source": "WXPN-BestNewMusic",
-      "genres": [
-        "ireland",
-        "folk",
-        "irish",
-        "irish folk"
-      ],
-      "isrc": "GBUM72605538",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
     "549174463": {
       "date": "2026-11-10",
       "artist": "A Country Western",
@@ -27141,16 +27126,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "578708022": {
-      "date": "2026-12-02",
-      "artist": "Madra Salach",
-      "title": "Searrach",
-      "source": "BBC6Music",
-      "genres": [],
-      "isrc": "GBUM72606112",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "7397731": {
       "date": "2026-12-02",
       "artist": "Fruit Bats",
@@ -27474,7 +27449,11 @@
       "artist": "Lamb",
       "title": "Gabriel",
       "source": "Deezer~Hooverphonic",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "electronic",
+        "drum and bass"
+      ],
       "isrc": "GBF080100262",
       "intensiteit": 0.593,
       "rust": 3,
@@ -27485,7 +27464,11 @@
       "artist": "Lamb",
       "title": "B Line",
       "source": "Deezer~Hooverphonic",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "electronic",
+        "drum and bass"
+      ],
       "isrc": "GBF089900106",
       "intensiteit": 0.872,
       "rust": 5,
@@ -27927,7 +27910,9 @@
       "artist": "Artemis",
       "title": "Janus Eyes",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "chamber music"
+      ],
       "isrc": "CH1400110016",
       "intensiteit": 0.137,
       "rust": 1,
