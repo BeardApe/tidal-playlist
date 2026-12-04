@@ -1,7 +1,1 @@
-kink_playlists https://kink.nl/playlists
-kink_xl https://kink.nl/hitlists/kink-xl
-npo3fm_megatop https://www.npo3fm.nl/hitlijsten/3fm-mega-top-50
-npo3fm_gedraaid https://www.npo3fm.nl/gedraaid
-duyster_old https://duyster-online.be/playlist.php?pid=300
-radioeins_dag https://www.radioeins.de/musik/playlists.htm/from=03-12-2026_00-00/to=04-12-2026_00-00.html
-relisten_afr https://www.relisten.be/playlists/studiobrussel/03-12-2026.html
+npo3fm_dag https://www.npo3fm.nl/gedraaid?date=02-12-2026&time=0_24&page=3
