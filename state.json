@@ -26696,21 +26696,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "23691218": {
-      "date": "2026-12-02",
-      "artist": "Bart van Oort",
-      "title": "Mozart: Minuet and Trio in G Major, K. 1e/f",
-      "source": "DreamTime",
-      "genres": [
-        "classical piano",
-        "concerto",
-        "chamber music"
-      ],
-      "isrc": "NLY331004444",
-      "intensiteit": 0.096,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "441718141": {
       "date": "2026-12-02",
       "artist": "Graham Smyth",
@@ -28068,19 +28053,6 @@
       "isrc": "USTG30423705",
       "intensiteit": 0.699,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "54359872": {
-      "date": "2026-12-03",
-      "artist": "Artemis",
-      "title": "Janus Eyes",
-      "source": "SomaFM-Lush",
-      "genres": [
-        "chamber music"
-      ],
-      "isrc": "CH1400110016",
-      "intensiteit": 0.137,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "51577": {
