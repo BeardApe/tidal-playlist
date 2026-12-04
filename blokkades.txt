@@ -103,6 +103,7 @@ sampa the great
 madra salach
 lana del rey
 gordon lightfoot
+leonard cohen
 
 
 [nummers]
@@ -142,3 +143,4 @@ sampa the great | simon says | 558110898
 madra salach | ribbon factory | 564202721
 lana del rey | video games | 13152062
 gordon lightfoot | early morning rain | 4266202
+leonard cohen | everybody knows | 32572488
