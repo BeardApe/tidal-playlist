@@ -140,7 +140,7 @@ STATION_PICKS_PER_RUN = 10000   # geen aantal per bron meer (PJ, 4 december 2026
 # Sinds 4 december 2026 wil PJ geen dagelijkse limiet meer: de Nachtradio DJ voorkomt zelf herhaling.
 # 300 is alleen een veiligheidsgrens (Tidal-playlists kunnen niet onbeperkt groeien, en de run moet binnen
 # een redelijke tijd klaar zijn). Normaal haalt een run die grens niet.
-MAX_NEW_PER_RUN = 300
+MAX_NEW_PER_RUN = 300   # veiligheidsgrens, geen dagelijkse limiet
 # Bovenop de 60: tot 20 extra nummers die ReccoBeats als zacht meet (rust 1-2), zodat Nacht groeit.
 # Alleen gemeten nummers, geen schattingen. Wat niet zacht is, blijft kandidaat voor een volgende run.
 EXTRA_ZACHT      = 20
