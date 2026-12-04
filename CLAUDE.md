@@ -114,4 +114,5 @@ Avond en nacht: vroeger via de Tidal-lijsten Avond en Nacht, `sensor.nachtradio_
 - Moderat, Nils Frahm, Boards of Canada, Four Tet en Röyksopp zijn uit de seeds gehaald: hun Last.fm-verwanten waren minimal/IDM.
 - Oktober 2026: 257 rocknummers van The Current, Double J en onbekende herkomst gepurged; daarna `STRICT_SOURCES` ingevoerd.
 - 2 december 2026: Last.fm vraagt sinds 1 december een Pro-abonnement voor de API ("Pro Required"). Ontdekkingen en genre-tags lopen nu via Deezer en MusicBrainz (`muziekinfo.py`). De Last.fm-secrets worden niet meer gebruikt, behalve door het oude `cleanup.py`.
+- 4 december 2026: zoeken op Tidal vraagt nu ook een passende titel (`title_matches`). Oudere nummers waar de titel niet klopt (12 stuks, o.a. Kygo als "Cape Forestier") worden niet weggehaald maar krijgen in `playlist_log` de echte artiest en titel van Tidal.
 - 30 oktober 2026: een kinderliedjesversie van Daan's "Schipper Mag Ik Overvaren?" kwam binnen omdat de Tidal-zoekfunctie terugviel op het eerste resultaat. Nu enkel de juiste artiest, en de purge haalt verkeerde versies weg. `herstel_namen.json` was een eenmalig herstel en mag weg.

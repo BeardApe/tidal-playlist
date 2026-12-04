@@ -248,16 +248,16 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
             if artist_name in BLOCKED_ARTISTS or genre_hit or src in BLOCKED_SOURCES or wrong or nooit or stevig:
                 to_remove.append((idx, tid, track.artist.name, track.name))
 
-        # Titel klopt niet: alleen weghalen als het er weinig zijn. Veel tegelijk wijst eerder
-        # op een te strenge vergelijking dan op echte fouten; dan enkel melden.
+        # Titel klopt niet: de Tidal-zoekfunctie gaf vroeger een ander nummer van dezelfde artiest.
+        # Niet weghalen (meestal een goed nummer), wel de naam in de boekhouding rechtzetten,
+        # zodat het dashboard en de Nachtradio DJ de juiste titel tonen.
         al_weg = {x[1] for x in to_remove}
-        titel_fout = [x for x in titel_fout if x[1] not in al_weg]
         for idx, tid, a, t, gezocht in titel_fout:
-            print(f"  [Purge] titel klopt niet: gezocht '{gezocht}', kreeg {a} - {t}")
-        if 0 < len(titel_fout) <= 10:
-            to_remove += [(idx, tid, a, t) for idx, tid, a, t, _ in titel_fout]
-        elif titel_fout:
-            print(f"[Purge] {len(titel_fout)} titelverschillen: te veel om blind weg te halen, niets verwijderd")
+            if tid in al_weg or not isinstance(playlist_log.get(tid), dict):
+                continue
+            e = playlist_log[tid]
+            print(f"  [Purge] naam rechtgezet: '{e.get('artist')} - {gezocht}' is op Tidal {a} - {t}")
+            e["artist"], e["title"] = a, t
 
         if to_remove:
             for idx, tid, a, t in sorted(to_remove, reverse=True):
