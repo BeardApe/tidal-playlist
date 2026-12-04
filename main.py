@@ -25,8 +25,12 @@ TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
 SPOTIFY_CLIENT_ID     = os.environ["SPOTIFY_CLIENT_ID"]
 SPOTIFY_CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]
 
-MAX_AGE_DAYS   = 30
-MAX_AGE_ZACHT  = 60   # rust 1-2 (de Nacht-lijst) blijft langer, zodat Nacht groot genoeg wordt
+MAX_AGE_DAYS   = 30   # niet meer gebruikt voor de rotatie (zie MAX_PLAYLIST), wel nog op het dashboard
+MAX_AGE_ZACHT  = 60
+# Sinds 4 december 2026 wil PJ een zo vol mogelijke lijst: geen rotatie op leeftijd meer.
+# Pas boven MAX_PLAYLIST nummers gaan de oudste eruit (zachte nummers als laatste).
+# Tidal-playlists kunnen niet onbeperkt groot worden; 9.000 houdt marge.
+MAX_PLAYLIST   = 9000
 NEW_TRACK_DAYS = 14   # prioriteitsbronnen: alles wat de laatste 14 dagen is toegevoegd
 
 # Status wordt na elke run opgeslagen in state.json, de log in run.log
@@ -131,7 +135,7 @@ BBC_SHOWS = [
 BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
 # Internationale zenders die 24/7 draaien: per run een willekeurige greep uit wat recent speelde
-STATION_PICKS_PER_RUN = 25
+STATION_PICKS_PER_RUN = 50
 # Max. nieuwe nummers per run. De run draait elke dag: 60 per dag geeft een playlist
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 # Sinds 4 december 2026 wil PJ geen dagelijkse limiet meer: de Nachtradio DJ voorkomt zelf herhaling.
@@ -693,7 +697,7 @@ def station_duyster_archief() -> list[tuple[str, str]]:
         print(f"  [Web] Duyster-online mislukt: {e}")
         return []
     out = []
-    for pid in random.sample(range(1, laatste), 2):
+    for pid in random.sample(range(1, laatste), 4):
         try:
             r = requests.get(f"{basis}?pid={pid}", headers=BROWSER_UA, timeout=30)
             r.raise_for_status()
@@ -870,30 +874,28 @@ def get_existing_tidal_ids(session: tidalapi.Session, playlist_id: str) -> set:
 
 
 def remove_old_tracks(session: tidalapi.Session, playlist_id: str, playlist_log: dict) -> dict:
-    cutoff = (datetime.now() - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    """Pas als de lijst boven MAX_PLAYLIST komt, gaan de oudste nummers eruit (zachte als laatste)."""
     try:
         tracks    = list(session.playlist(playlist_id).tracks_paginated())
         tidal_ids = [str(t.id) for t in tracks]
+        teveel = len(tidal_ids) - MAX_PLAYLIST
+        if teveel <= 0:
+            print(f"[Tidal] {len(tidal_ids)} nummers, onder de grens van {MAX_PLAYLIST}: niets uitgerouleerd")
+            return playlist_log
 
-        cutoff_zacht = (datetime.now() - timedelta(days=MAX_AGE_ZACHT)).strftime("%Y-%m-%d")
-
-        def te_oud(tid):
-            e = playlist_log.get(tid)
+        def volgorde(i):
+            e = playlist_log.get(tidal_ids[i])
             if not isinstance(e, dict):
-                return (e or "9999-12-31") < cutoff
-            grens = cutoff_zacht if isinstance(e.get("rust"), int) and e["rust"] <= 2 else cutoff
-            return e.get("date", "9999-12-31") < grens
+                return (0, e or "0000-00-00")
+            zacht = isinstance(e.get("rust"), int) and e["rust"] <= 2
+            return (1 if zacht else 0, e.get("date", "0000-00-00"))
 
-        indices_to_remove = [i for i, tid in enumerate(tidal_ids) if te_oud(tid)]
-
-        if indices_to_remove:
-            for idx in sorted(indices_to_remove, reverse=True):
-                session.playlist(playlist_id).remove_by_index(idx)
-            for idx in indices_to_remove:
-                playlist_log.pop(tidal_ids[idx], None)
-            print(f"[Tidal] {len(indices_to_remove)} tracks verwijderd (ouder dan {MAX_AGE_DAYS}d, zachte na {MAX_AGE_ZACHT}d)")
-        else:
-            print(f"[Tidal] Geen tracks ouder dan {MAX_AGE_DAYS} dagen")
+        indices_to_remove = sorted(range(len(tidal_ids)), key=volgorde)[:teveel]
+        for idx in sorted(indices_to_remove, reverse=True):
+            session.playlist(playlist_id).remove_by_index(idx)
+        for idx in indices_to_remove:
+            playlist_log.pop(tidal_ids[idx], None)
+        print(f"[Tidal] {len(indices_to_remove)} oudste nummers verwijderd (grens {MAX_PLAYLIST})")
     except Exception as e:
         print(f"[Tidal] Rotatie mislukt: {e}")
     return playlist_log
@@ -1093,7 +1095,7 @@ def main():
             print(f"[Herstel] Mislukt: {e}")
 
     spotify_candidates = get_all_spotify_tracks(token) if token else []
-    lastfm_candidates  = get_lastfm_discoveries()
+    lastfm_candidates  = get_lastfm_discoveries(n_artists=20)
     # Radiobronnen gaan door dezelfde genre- en artiestfilters (opzoeken op naam)
     radio = get_program_tracks(state) + get_bbc_show_tracks(state) + get_station_tracks(seen)
     radio = [r for r in radio if normalize_key(r["artist"], r["title"]) not in seen]
