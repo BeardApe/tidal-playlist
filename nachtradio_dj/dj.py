@@ -255,17 +255,27 @@ class DJ:
         grens_artiest = (self.nu() - timedelta(hours=self.opt["zelfde_artiest_uren"])).isoformat()
         gespeeld, art = self.h["gespeeld"], self.h["artiest"]
 
-        def ok(t, streng_artiest=True):
+        def ok(t, streng_artiest=True, dagen=0):
             if t["rust"] > max_rust or t["key"] in keys_weg:
                 return False
-            if gespeeld.get(t["key"], "") >= vandaag:
+            laatst = gespeeld.get(t["key"], "")
+            if laatst >= vandaag:
+                return False
+            if dagen and laatst >= (self.nu() - timedelta(days=dagen)).isoformat():
                 return False
             ea = eerste_artiest(t["artist"])
             if streng_artiest and (ea in artiesten_weg or art.get(ea, "") >= grens_artiest):
                 return False
             return True
 
-        kandidaten = [t for t in self.pool if ok(t)] or [t for t in self.pool if ok(t, False)]
+        # Liefst niets wat de laatste x dagen speelde; zijn er te weinig nummers (bv. 's nachts), dan korter.
+        rd = int(self.opt.get("rust_dagen", 5) or 0)
+        kandidaten = []
+        for dagen in sorted({rd, (rd + 1) // 2, 0}, reverse=True):
+            kandidaten = [t for t in self.pool if ok(t, dagen=dagen)]
+            if len(kandidaten) >= 5:
+                break
+        kandidaten = kandidaten or [t for t in self.pool if ok(t, False)]
         if not kandidaten:
             # Alles van dit blok speelde vandaag al: neem wat het langst geleden speelde.
             kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in keys_weg],
