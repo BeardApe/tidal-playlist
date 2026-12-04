@@ -96,15 +96,15 @@ STRICT_SOURCES = {"TheCurrent", "DoubleJ", "WFUV-NYSlice2026", "WXPN-BestNewMusi
                   "NPR-AllSongsConsidered", "KCRW-MorningBecomesEclectic", "KCRW-Eclectic24",
                   "onbekend"}
 SOURCE_BLOCKED_GENRES = {s: _ROCK for s in STRICT_SOURCES | {"KEXP-NewThisWeek"}}
-# Studio Brussel overdag: rock mag (Queens of the Stone Age, Foo Fighters), maar streng
-# op rap, dance en het hardere werk. Zonder genre-info komt een StuBru-nummer er niet in.
-_STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house", "edm",
-           "electro house", "electroclash", "techno", "trance", "drum and bass", "dnb", "dubstep", "hardstyle",
-           "big beat", "eurodance", "reggaeton", "afro", "r&b", "urban", "jersey club",
-           "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
+# Trendzenders (Studio Brussel, BBC 6 Music, 3FM, radioeins): pop en rock mogen, ook hitparadepop
+# (Charli XCX, Merol, Eefje de Visser). Bovenop blokkades.txt alleen rap en wat PJ sowieso niet wil
+# (emo, screamo, grunge, schlager). Tot 4 december 2026 blokkeerde deze lijst ook dance, house en r&b,
+# waardoor "dance pop" (Charli XCX, Zara Larsson) wegviel; dat wilde PJ niet.
+_STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "emo", "screamo", "grunge", "schlager"}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
 SOURCE_BLOCKED_GENRES["BBC6Music"] = _STUBRU   # zelfde strenge regels als StuBru
-SOURCE_BLOCKED_GENRES["NPO3FM"] = _STUBRU      # 3FM draait veel dance en pop
+SOURCE_BLOCKED_GENRES["NPO3FM"] = _STUBRU
+SOURCE_BLOCKED_GENRES["Radioeins"] = _STUBRU
 GENRE_REQUIRED_SOURCES = STRICT_SOURCES
 # Nieuwe muziek heeft vaak nog geen genre. Bij StuBru en BBC 6 Music mag zo'n nummer
 # binnen, maar meet ReccoBeats het als stevig (rust 5), dan gaat het er meteen weer uit.
