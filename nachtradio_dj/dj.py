@@ -24,7 +24,24 @@ from zoneinfo import ZoneInfo
 STATE_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state.json"
 BLOK_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/blokkades.txt"
 HA = "http://supervisor/core/api"
-TOKEN = os.environ.get("SUPERVISOR_TOKEN", "")
+
+
+def lees_token():
+    """Het token van de Supervisor: uit de omgeving, of uit het s6-bestand als de omgeving leeg is."""
+    t = os.environ.get("SUPERVISOR_TOKEN", "")
+    if not t:
+        for pad in ("/run/s6/container_environment/SUPERVISOR_TOKEN", "/var/run/s6/container_environment/SUPERVISOR_TOKEN"):
+            try:
+                with open(pad) as f:
+                    t = f.read().strip()
+                if t:
+                    break
+            except OSError:
+                pass
+    return t
+
+
+TOKEN = lees_token()
 OPTIONS_FILE = "/data/options.json"
 HISTORIEK_FILE = "/data/historiek.json"
 
@@ -409,11 +426,16 @@ class DJ:
             log(f"verbonden met Home Assistant, tijdzone {tz}")
         except Exception as e:
             log(f"Home Assistant niet bereikbaar: {fout_tekst(e)}")
-        if state(self.speler) is None:
-            log(f"LET OP: speler {self.speler} bestaat niet. Pas de naam aan in de instellingen van de app.")
-        if state(self.schakelaar) is None:
-            log(f"LET OP: schakelaar {self.schakelaar} bestaat niet. Maak een helper 'Schakelaar' "
-                f"met die naam (Instellingen > Apparaten en diensten > Helpers).")
+        if not TOKEN:
+            log("LET OP: geen SUPERVISOR_TOKEN gevonden, Home Assistant zal weigeren (401)")
+        try:
+            if state(self.speler) is None:
+                log(f"LET OP: speler {self.speler} bestaat niet. Pas de naam aan in de instellingen van de app.")
+            if state(self.schakelaar) is None:
+                log(f"LET OP: schakelaar {self.schakelaar} bestaat niet. Maak een helper 'Schakelaar' "
+                    f"met die naam (Instellingen > Apparaten en diensten > Helpers).")
+        except Exception as e:
+            log(f"controle bij de start mislukt: {fout_tekst(e)}")
         while True:
             try:
                 self.stap()

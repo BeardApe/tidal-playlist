@@ -1,5 +1,5 @@
 name: Nachtradio DJ
-version: "0.1.0"
+version: "0.1.1"
 slug: nachtradio_dj
 description: Kiest zelf elk volgend Nachtradio-nummer, op uur en rust, zonder herhaling.
 url: https://github.com/BeardApe/tidal-playlist/tree/main/nachtradio_dj
@@ -11,7 +11,7 @@ startup: application
 boot: auto
 homeassistant_api: true
 options:
-  speler: media_player.alle_speakers
+  speler: media_player.music_assistant_syncgroup_m2e4mmht
   schakelaar: input_boolean.nachtradio_dj
   dag_vanaf: "06:00"
   avond_vanaf: "20:00"
