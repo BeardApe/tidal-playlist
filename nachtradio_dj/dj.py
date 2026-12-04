@@ -118,10 +118,26 @@ def uur(tekst):
 
 # ---------------------------------------------------------------- nummers ophalen
 
+_ETAGS, _CACHE = {}, {}
+
+
 def haal(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "nachtradio-dj", "Cache-Control": "no-cache"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8")
+    """Haalt een bestand op, maar downloadt het alleen opnieuw als het veranderd is (ETag)."""
+    headers = {"User-Agent": "nachtradio-dj"}
+    if url in _ETAGS:
+        headers["If-None-Match"] = _ETAGS[url]
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            tekst = r.read().decode("utf-8")
+            if r.headers.get("ETag"):
+                _ETAGS[url] = r.headers["ETag"]
+            _CACHE[url] = tekst
+            return tekst
+    except urllib.error.HTTPError as e:
+        if e.code == 304 and url in _CACHE:
+            return _CACHE[url]
+        raise
 
 
 def lees_blokkades(tekst):
