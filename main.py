@@ -203,6 +203,15 @@ def normalize_key(artist: str, title: str) -> str:
     return f"{artist.strip().lower()}|{title.strip().lower()}"
 
 
+def kern_key(artist: str, title: str) -> str:
+    """Ruimere sleutel tegen dubbels: eerste artiest en titel zonder versie, remix of gastartiest.
+    "Silicone Soul - Right On, Right On (Fango Remix)" en "... - Right On, Right On" worden dezelfde."""
+    a = re.split(r",| & | feat\.? | ft\.? | x | and ", (artist or "").lower())[0]
+    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", (title or "").lower())
+    t = re.split(r" - | feat\.? | ft\.? ", t)[0]
+    return re.sub(r"[^a-z0-9]", "", a) + "|" + re.sub(r"[^a-z0-9]", "", t)
+
+
 def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: dict,
                    token: str | None = None) -> dict:
     """
@@ -1178,6 +1187,9 @@ def main():
 
     rest = [c for c in candidates if c.get("alleen_zacht")]
     candidates = [c for c in candidates if not c.get("alleen_zacht")]
+    # Geen dubbels: ook geen andere versie (remix, live, remaster) van iets dat al ooit binnenkwam
+    kernen = {kern_key(*k.split("|", 1)) for k in seen if "|" in k}
+    kernen |= {kern_key(e.get("artist", ""), e.get("title", "")) for e in playlist_log.values() if isinstance(e, dict)}
     for n, candidate in enumerate(candidates):
         if len(added) >= MAX_NEW_PER_RUN:
             print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
@@ -1200,6 +1212,9 @@ def main():
                 date_seen = seen_entry.get("date", "")
             print(f"  – [{source}] {artist} — {title} (al toegevoegd op {date_seen})")
             continue
+        if kern_key(artist, title) in kernen:
+            print(f"  – [{source}] {artist} — {title} (andere versie staat er al of stond er al)")
+            continue
 
         tidal_track = candidate.get("tidal_track") or search_tidal_track(session, artist, title)
         if not tidal_track:
@@ -1221,6 +1236,7 @@ def main():
 
         added.append(tidal_track)
         existing_tidal_ids.add(tidal_id)
+        kernen.add(kern_key(artist, title))
         genres = candidate.get("genres", [])[:4]
         seen[key]              = {"date": today, "source": source}
         playlist_log[tidal_id] = {"date": today, "artist": artist, "title": title,
