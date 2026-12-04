@@ -1,0 +1,11 @@
+duyster 200 19388
+stubru_afr 200 44760
+stubru_music 200 44760
+vrt_afr 200 44760
+kink_gedraaid 200 310802
+kink_home 200 155117
+radioeins_pl 200 125012
+fluxfm_pl 200 300357
+fluxfm_charts 404 238644
+fritz_charts 404 37532
+1live_planb 200 69481
