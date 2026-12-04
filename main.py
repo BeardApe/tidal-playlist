@@ -17,7 +17,7 @@ import tidalapi
 from datetime import datetime, timedelta, timezone, date
 from zoneinfo import ZoneInfo
 from pathlib import Path
-from rust import bepaal_rust, sync_rust_playlists, verdeling, _recco, intensiteit, niveau
+from rust import bepaal_rust, sync_rust_playlists, verwijder_rust_playlists, verdeling, _recco, intensiteit, niveau
 from muziekinfo import artiest_tags, vergelijkbare_artiesten, topnummers
 
 TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
@@ -861,7 +861,7 @@ def backfill_playlist_log(session: tidalapi.Session, playlist_id: str, playlist_
 
 
 # Sinds 4 december 2026 kiest de Nachtradio DJ (Home Assistant-app) zelf op rust.
-# De Tidal-lijsten Nachtradio Avond en Nacht worden niet meer bijgewerkt (ze blijven wel bestaan).
+# De Tidal-lijsten Nachtradio Avond en Nacht worden niet meer bijgewerkt en worden (met PJ's akkoord) verwijderd.
 SYNC_RUST_PLAYLISTS = False
 
 
@@ -872,6 +872,8 @@ def rust_bijwerken(session: tidalapi.Session, state: dict, playlist_log: dict):
     print(f"[Rust] Verdeling: {verdeling(playlist_log)}")
     if SYNC_RUST_PLAYLISTS:
         sync_rust_playlists(session, state, playlist_log)
+    elif state.get("rust_playlists"):
+        verwijder_rust_playlists(session, state)
 
 
 def zachte_extras(session, rest: list, seen: dict, playlist_log: dict, existing: set, today: str) -> list:

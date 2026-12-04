@@ -139,6 +139,31 @@ def verdeling(playlist_log: dict) -> str:
     return ", ".join(f"niveau {n}: {tel[n]}" for n in tel)
 
 
+def verwijder_rust_playlists(session, state: dict):
+    """Eenmalig (december 2026): de lijsten Avond en Nacht van Tidal verwijderen.
+    De Nachtradio DJ in Home Assistant kiest sinds 4 december zelf op rust; PJ gaf akkoord om ze te schrappen."""
+    ids = state.get("rust_playlists") or {}
+    for naam, pid in list(ids.items()):
+        try:
+            pl = session.playlist(pid)
+            if not (pl.name or "").lower().startswith("nachtradio"):
+                print(f"[Rust] Playlist {pid} heet '{pl.name}', niet verwijderd")
+                continue
+            if pl.delete():
+                print(f"[Rust] Playlist '{pl.name}' verwijderd van Tidal")
+                ids.pop(naam)
+            else:
+                print(f"[Rust] Playlist '{pl.name}' verwijderen geweigerd door Tidal")
+        except Exception as e:
+            if "404" in str(e) or "not found" in str(e).lower():
+                ids.pop(naam)
+                print(f"[Rust] Playlist {naam} bestond al niet meer")
+            else:
+                print(f"[Rust] Playlist {naam} verwijderen mislukt: {e}")
+    if not ids:
+        state.pop("rust_playlists", None)
+
+
 def sync_rust_playlists(session, state: dict, playlist_log: dict):
     """Zet Avond en Nacht gelijk met de rustige nummers die nu in Nachtradio staan."""
     ids = state.setdefault("rust_playlists", {})
