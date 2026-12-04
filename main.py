@@ -11,7 +11,8 @@ import json
 import random
 import re
 import requests
-from urllib.parse import urlparse, parse_qs
+from urllib.parse import urlparse, parse_qs, unquote_plus
+import html as html_lib
 from bs4 import BeautifulSoup
 import tidalapi
 from datetime import datetime, timedelta, timezone, date
@@ -100,10 +101,14 @@ _STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "dance", "house"
            "metal", "punk", "hardcore", "emo", "grunge", "screamo", "schlager"}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
 SOURCE_BLOCKED_GENRES["BBC6Music"] = _STUBRU   # zelfde strenge regels als StuBru
+SOURCE_BLOCKED_GENRES["NPO3FM"] = _STUBRU      # 3FM draait veel dance en pop
 GENRE_REQUIRED_SOURCES = STRICT_SOURCES
 # Nieuwe muziek heeft vaak nog geen genre. Bij StuBru en BBC 6 Music mag zo'n nummer
 # binnen, maar meet ReccoBeats het als stevig (rust 5), dan gaat het er meteen weer uit.
-ONBEKEND_GENRE_MET_METING = {"StuBru", "BBC6Music"}
+ONBEKEND_GENRE_MET_METING = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins"}
+# Trendlijsten: de nieuwe muziek die alternatieve zenders nu draaien. Komen na de programma's,
+# maar voor de andere zenders, zodat de nieuwe hits niet achter de limiet van 60 vallen.
+TREND_SOURCES = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins"}
 
 RECENCY_FILTER_PLAYLISTS = set()
 
@@ -625,6 +630,81 @@ def station_stubru() -> list[tuple[str, str]]:
     return [naam[k] for k, n in tel.items() if n >= 2]
 
 
+def station_radioeins() -> list[tuple[str, str]]:
+    """radioeins (rbb, Berlijn): de playlists van de laatste 24 uur. Alleen wat minstens twee keer
+    speelde, dus de rotatie met nieuwe muziek. Duitse tegenhanger van Studio Brussel."""
+    try:
+        r = requests.get("https://www.radioeins.de/musik/playlists.html", headers=BROWSER_UA, timeout=30)
+        r.raise_for_status()
+    except Exception as e:
+        print(f"  [Web] radioeins mislukt: {e}")
+        return []
+    schoon = lambda x: html_lib.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    artiesten = [schoon(x) for x in re.findall(r'class="trackinterpret[^"]*">(.*?)</span>', r.text, re.S)]
+    titels = [schoon(x) for x in re.findall(r'class="tracktitle">(.*?)</span>', r.text, re.S)]
+    return _rotatie(list(zip(artiesten, titels)), 2)
+
+
+def station_npo3fm() -> list[tuple[str, str]]:
+    """NPO 3FM van gisteren (Nederland). Alleen wat minstens drie keer speelde: de hits van nu.
+    Zelfde strenge genreregels als Studio Brussel, want 3FM draait ook veel dance en pop."""
+    d = datetime.now(BRUSSELS).date() - timedelta(days=1)
+    plays = []
+    for page in range(1, 31):
+        try:
+            r = requests.get(f"https://www.npo3fm.nl/gedraaid/{d:%d-%m-%Y}?page={page}",
+                             headers=BROWSER_UA, timeout=30)
+            r.raise_for_status()
+            m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', r.text, re.S)
+            pp = json.loads(m.group(1))["props"]["pageProps"]
+        except Exception as e:
+            print(f"  [Web] 3FM pagina {page} mislukt: {e}")
+            break
+        plays += [(t["artist"], t["track"]) for t in pp.get("trackPlays", []) if t.get("artist") and t.get("track")]
+        if page >= (pp.get("pagination") or {}).get("maxPage", 1):
+            break
+    return _rotatie(plays, 3)
+
+
+def _rotatie(plays: list[tuple[str, str]], minimum: int) -> list[tuple[str, str]]:
+    tel, naam = {}, {}
+    for a, t in plays:
+        if not a or not t:
+            continue
+        k = normalize_key(a, t)
+        tel[k] = tel.get(k, 0) + 1
+        naam[k] = (a, t)
+    return [naam[k] for k, n in tel.items() if n >= minimum]
+
+
+def station_duyster_archief() -> list[tuple[str, str]]:
+    """Duyster-archief op duyster-online.be: elke uitzending sinds 2001, per week aangevuld.
+    Per run twee willekeurige oude uitzendingen. Veel 90s/00s, zoals PJ graag hoort.
+    (De nieuwste uitzending komt al binnen via relisten.be, bron Duyster.)"""
+    basis = "https://duyster-online.be/playlist.php"
+    try:
+        r = requests.get(basis, headers=BROWSER_UA, timeout=30)
+        r.raise_for_status()
+        laatste = int(re.search(r"playlist nr\.\s*(\d+)", r.text).group(1))
+    except Exception as e:
+        print(f"  [Web] Duyster-online mislukt: {e}")
+        return []
+    out = []
+    for pid in random.sample(range(1, laatste), 2):
+        try:
+            r = requests.get(f"{basis}?pid={pid}", headers=BROWSER_UA, timeout=30)
+            r.raise_for_status()
+        except Exception as e:
+            print(f"  [Web] Duyster-online uitzending {pid} mislukt: {e}")
+            continue
+        titel = re.search(r"<title>playlist ([0-9-]+)", r.text)
+        paren = [(unquote_plus(a), unquote_plus(t)) for a, t in
+                 re.findall(r'songs\.php\?Artiest=([^&"]*)&amp;Titel=([^"]*)"', r.text)]
+        print(f"  [Duyster-archief] uitzending {pid} ({titel.group(1) if titel else '?'}): {len(paren)} nummers")
+        out += [(a.strip(), t.strip()) for a, t in paren if a.strip() and t.strip()]
+    return out
+
+
 STATIONS = [
     ("RadioParadise-Mellow", station_radio_paradise),
     ("SomaFM-Lush",          station_somafm_lush),
@@ -635,6 +715,9 @@ STATIONS = [
     ("DoubleJ",              station_double_j),
     ("TheCurrent",           station_the_current),
     ("StuBru",               station_stubru),
+    ("Radioeins",            station_radioeins),
+    ("NPO3FM",               station_npo3fm),
+    ("Duyster-archief",      station_duyster_archief),
 ]
 
 
@@ -1069,7 +1152,7 @@ def main():
         print(f"[Artiest] {before - len(candidates)} tracks van geblokkeerde artiesten overgeslagen")
 
     random.shuffle(candidates)
-    candidates.sort(key=lambda c: c["source"] not in PRIORITY_SOURCES)
+    candidates.sort(key=lambda c: (c["source"] not in PRIORITY_SOURCES, c["source"] not in TREND_SOURCES))
     print(f"\nTotaal kandidaten na filtering: {len(candidates)}")
 
     existing_tidal_ids = get_existing_tidal_ids(session, TIDAL_PLAYLIST_ID)
