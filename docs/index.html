@@ -343,7 +343,7 @@ footer {
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <footer>
-  <div>rotatie: geen meer; pas boven 9.000 nummers gaan de oudste eruit · dedupe: eenmaal gedraaid komt niet terug</div>
+  <div>rotatie: tracks verdwijnen na 30 dagen, de zachtste na 60 · dedupe: eenmaal gedraaid komt niet terug</div>
   <div id="last-update"></div>
 </footer>
 
@@ -428,7 +428,7 @@ function renderStats() {
   const fmt = nm.toLocaleDateString('nl-BE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Brussels' });
   const time = nm.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Brussels' });
   document.getElementById('next-run').innerHTML =
-    `volgende run: <strong>${fmt} om ${time}</strong>`;
+    `volgende run: <strong>${fmt} om ${time}</strong> · tracks ouder dan ${MAX_AGE} dagen (zachte: ${MAX_AGE_ZACHT}) worden dan verwijderd`;
 }
 
 function renderCurrent() {

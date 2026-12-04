@@ -25,11 +25,10 @@ TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
 SPOTIFY_CLIENT_ID     = os.environ["SPOTIFY_CLIENT_ID"]
 SPOTIFY_CLIENT_SECRET = os.environ["SPOTIFY_CLIENT_SECRET"]
 
-MAX_AGE_DAYS   = 30   # niet meer gebruikt voor de rotatie (zie MAX_PLAYLIST), wel nog op het dashboard
-MAX_AGE_ZACHT  = 60
-# Sinds 4 december 2026 wil PJ een zo vol mogelijke lijst: geen rotatie op leeftijd meer.
-# Pas boven MAX_PLAYLIST nummers gaan de oudste eruit (zachte nummers als laatste).
-# Tidal-playlists kunnen niet onbeperkt groot worden; 9.000 houdt marge.
+MAX_AGE_DAYS   = 30   # PJ houdt de 30 dagen: zo blijft de lijst fris
+MAX_AGE_ZACHT  = 60   # rust 1-2 blijft langer
+# Veiligheidsgrens: Tidal-playlists kunnen niet onbeperkt groot worden. Komt de lijst daarboven,
+# dan gaan ook jongere nummers eruit, oudste eerst (zachte als laatste).
 MAX_PLAYLIST   = 9000
 NEW_TRACK_DAYS = 14   # prioriteitsbronnen: alles wat de laatste 14 dagen is toegevoegd
 
@@ -874,28 +873,39 @@ def get_existing_tidal_ids(session: tidalapi.Session, playlist_id: str) -> set:
 
 
 def remove_old_tracks(session: tidalapi.Session, playlist_id: str, playlist_log: dict) -> dict:
-    """Pas als de lijst boven MAX_PLAYLIST komt, gaan de oudste nummers eruit (zachte als laatste)."""
+    """Nummers ouder dan 30 dagen eruit (zachte na 60). Boven MAX_PLAYLIST ook de oudste daarna."""
+    cutoff = (datetime.now() - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    cutoff_zacht = (datetime.now() - timedelta(days=MAX_AGE_ZACHT)).strftime("%Y-%m-%d")
     try:
         tracks    = list(session.playlist(playlist_id).tracks_paginated())
         tidal_ids = [str(t.id) for t in tracks]
-        teveel = len(tidal_ids) - MAX_PLAYLIST
-        if teveel <= 0:
-            print(f"[Tidal] {len(tidal_ids)} nummers, onder de grens van {MAX_PLAYLIST}: niets uitgerouleerd")
-            return playlist_log
 
-        def volgorde(i):
+        def info(i):
             e = playlist_log.get(tidal_ids[i])
             if not isinstance(e, dict):
-                return (0, e or "0000-00-00")
-            zacht = isinstance(e.get("rust"), int) and e["rust"] <= 2
-            return (1 if zacht else 0, e.get("date", "0000-00-00"))
+                return False, (e or "9999-12-31")
+            return isinstance(e.get("rust"), int) and e["rust"] <= 2, e.get("date", "9999-12-31")
 
-        indices_to_remove = sorted(range(len(tidal_ids)), key=volgorde)[:teveel]
-        for idx in sorted(indices_to_remove, reverse=True):
-            session.playlist(playlist_id).remove_by_index(idx)
-        for idx in indices_to_remove:
-            playlist_log.pop(tidal_ids[idx], None)
-        print(f"[Tidal] {len(indices_to_remove)} oudste nummers verwijderd (grens {MAX_PLAYLIST})")
+        weg = set()
+        for i in range(len(tidal_ids)):
+            zacht, datum = info(i)
+            if datum < (cutoff_zacht if zacht else cutoff):
+                weg.add(i)
+        teveel = len(tidal_ids) - len(weg) - MAX_PLAYLIST
+        if teveel > 0:
+            rest = sorted((i for i in range(len(tidal_ids)) if i not in weg),
+                          key=lambda i: (info(i)[0], info(i)[1]))
+            weg.update(rest[:teveel])
+            print(f"[Tidal] boven de grens van {MAX_PLAYLIST}: {teveel} extra oudste nummers eruit")
+
+        if weg:
+            for idx in sorted(weg, reverse=True):
+                session.playlist(playlist_id).remove_by_index(idx)
+            for idx in weg:
+                playlist_log.pop(tidal_ids[idx], None)
+            print(f"[Tidal] {len(weg)} tracks verwijderd (ouder dan {MAX_AGE_DAYS}d, zachte na {MAX_AGE_ZACHT}d)")
+        else:
+            print(f"[Tidal] Geen tracks ouder dan {MAX_AGE_DAYS} dagen")
     except Exception as e:
         print(f"[Tidal] Rotatie mislukt: {e}")
     return playlist_log

@@ -30,7 +30,7 @@ Nachtradio is achtergrondmuziek die thuis de hele dag speelt. Ochtendjazz is zac
 
 1. `blokkades.txt` inlezen (genres en artiesten).
 2. Tidal-sessie laden uit `/tmp/tidal_session.json` (geschreven door `normalize_session.py` uit secret `TIDAL_SESSION_JSON`, geneste tidalapi-vorm, niet normaliseren).
-3. `remove_old_tracks`: sinds 4 december 2026 geen rotatie op leeftijd meer (PJ wil een zo vol mogelijke lijst). Pas boven `MAX_PLAYLIST` (9.000) gaan de oudste nummers eruit, zachte (rust 1-2) als laatste.
+3. `remove_old_tracks`: nummers ouder dan 30 dagen uit de playlist (zachte na 60). PJ wil de 30 dagen houden ("altijd een frisse playlist") maar verder een zo vol mogelijke lijst. Veiligheidsgrens `MAX_PLAYLIST` (9.000): daarboven gaan ook jongere nummers eruit, oudste eerst.
 4. `backfill_playlist_log`: ontbrekende artiest/titel aanvullen en status opruimen voor nummers die niet meer in de playlist staan.
 5. `purge_unwanted`: alles uit de playlist halen dat nu geblokkeerd is (artiest, genre, genre per bron, stopgezette bron). Genres die nog niet bekend zijn, worden eenmalig opgezocht.
 6. Kandidaten verzamelen:
