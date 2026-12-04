@@ -46,7 +46,7 @@ OPTIONS_FILE = "/data/options.json"
 HISTORIEK_FILE = "/data/historiek.json"
 
 TICK = 10            # seconden tussen twee controles
-VOORUIT = 2          # zoveel nummers houdt de DJ klaar na het huidige
+VOORUIT = 3          # zoveel nummers houdt de DJ klaar na het huidige
 VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
 PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
 DUUR = 4             # geschatte minuten per nummer, om te weten in welk blok een gepland nummer valt
@@ -218,6 +218,7 @@ class DJ:
         self.huidig = None          # key van het nummer dat nu speelt
         self.storing_sinds = None   # sinds wanneer de speler off/unavailable is
         self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
+        self.stil_sinds = None      # sinds wanneer de speler idle staat
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
         self.laatste = []           # laatste keuzes, voor de sensor
         self.plan = []              # wat er na het klaargezette nummer nog komt
@@ -491,8 +492,14 @@ class DJ:
             return
         self.vreemd_sinds = None
 
-        if sp.get("state") == "idle" and not q.get("current_item"):
-            # Wachtrij leeggelopen (bv. een nummer dat niet afspeelt): eerst zelf herstarten.
+        if sp.get("state") == "idle":
+            # Stilgevallen (bv. snel twee keer "volgende"): na 15 seconden zelf herstarten.
+            self.stil_sinds = self.stil_sinds or time.time()
+        else:
+            self.stil_sinds = None
+        if sp.get("state") == "idle" and time.time() - self.stil_sinds > 15:
+            self.stil_sinds = None
+            # Twee herstarts kort na elkaar zonder resultaat: dan pas opgeven.
             if self.herstarts and time.time() - self.herstarts[-1] < 300 and len(self.herstarts) >= 2:
                 self.zet_uit("wachtrij blijft leeg en speler staat stil")
                 self.sensor("uit")
@@ -506,7 +513,7 @@ class DJ:
 
         items = int(q.get("items") or 0)
         idx = q.get("current_index")
-        resterend = items - (int(idx) + 1) if idx is not None else (1 if q.get("next_item") else 0)
+        resterend = max(0, items - (int(idx) + 1)) if idx is not None else (1 if q.get("next_item") else 0)
         while resterend < VOORUIT:
             if not self.zet_klaar("add"):
                 break
