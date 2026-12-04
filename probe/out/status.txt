@@ -16,3 +16,4 @@ npo3fm_gedraaid 200 78969
 duyster_old 200 18922
 radioeins_dag 200 52247
 relisten_afr 200 392438
+npo3fm_dag 200 81093
