@@ -1,5 +1,5 @@
 name: Nachtradio DJ
-version: "0.1.2"
+version: "0.2.0"
 slug: nachtradio_dj
 description: Kiest zelf elk volgend Nachtradio-nummer, op uur en rust, zonder herhaling.
 url: https://github.com/BeardApe/tidal-playlist/tree/main/nachtradio_dj
@@ -20,6 +20,7 @@ options:
   max_rust_avond: 3
   max_rust_nacht: 2
   zelfde_artiest_uren: 3
+  aandeel_nieuw: 35
 schema:
   speler: str
   schakelaar: str
@@ -30,3 +31,4 @@ schema:
   max_rust_avond: int(1,5)
   max_rust_nacht: int(1,5)
   zelfde_artiest_uren: int(0,24)
+  aandeel_nieuw: "int(0,100)?"

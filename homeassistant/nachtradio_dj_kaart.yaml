@@ -1,0 +1,40 @@
+# Kaart "Nachtradio DJ": wat nu speelt, wat volgt en wat er nog komt, met knoppen.
+# Dashboard > Bewerken > Kaart toevoegen > Handmatig, en dit plakken.
+# Speler: Music Assistant-syncgroep (pas aan als die anders heet).
+type: vertical-stack
+cards:
+  - type: markdown
+    title: Nachtradio DJ
+    content: >-
+      {% set s = 'sensor.nachtradio_dj' %}
+      {% if states(s) in ['uit', 'unknown', 'unavailable', 'schakelaar ontbreekt'] %}
+      De DJ staat uit.
+      {% else %}
+      **Nu:** {{ state_attr(s, 'nu') }}
+
+      **Volgende:** {{ state_attr(s, 'volgende') }}
+
+      <small>Blok {{ state_attr(s, 'blok') }} (rust tot {{ state_attr(s, 'max_rust') }}),
+      vandaag {{ state_attr(s, 'vandaag_gespeeld') }} nummers gespeeld</small>
+
+      **Straks:**
+      {% for n in state_attr(s, 'straks') or [] %}
+      {{ loop.index }}. {{ n }}
+      {% endfor %}
+      {% endif %}
+  - type: horizontal-stack
+    cards:
+      - type: button
+        name: DJ aan/uit
+        icon: mdi:radio
+        entity: input_boolean.nachtradio_dj
+        tap_action:
+          action: toggle
+      - type: button
+        name: Volgende
+        icon: mdi:skip-next
+        tap_action:
+          action: perform-action
+          perform_action: media_player.media_next_track
+          target:
+            entity_id: media_player.music_assistant_syncgroup_m2e4mmht

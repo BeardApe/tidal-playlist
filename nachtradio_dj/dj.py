@@ -48,6 +48,9 @@ HISTORIEK_FILE = "/data/historiek.json"
 TICK = 10            # seconden tussen twee controles
 VOORUIT = 1          # zoveel nummers houdt de DJ klaar na het huidige
 VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
+PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
+DUUR = 4             # geschatte minuten per nummer, om te weten in welk blok een gepland nummer valt
+NIEUW_DAGEN = 7      # een nummer is "nieuw" als de run het de laatste 7 dagen toevoegde
 
 
 def log(msg):
@@ -157,7 +160,8 @@ def laad_pool():
         if tid in ids or norm_artist(artist) in artiesten or sleutel(artist, title) in nummers:
             continue
         pool.append({"id": str(tid), "artist": artist, "title": title,
-                     "rust": int(v.get("rust") or 3), "key": sleutel(artist, title)})
+                     "rust": int(v.get("rust") or 3), "key": sleutel(artist, title),
+                     "datum": v.get("date") or ""})
     return pool
 
 
@@ -197,14 +201,16 @@ class DJ:
         self.huidig = None          # key van het nummer dat nu speelt
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
         self.laatste = []           # laatste keuzes, voor de sensor
+        self.plan = []              # wat er na het klaargezette nummer nog komt
+        self.nu_speelt = ""
         self.fouten_uri = 0
 
     # --- tijd en blok
     def nu(self):
         return datetime.now(self.tz) if self.tz else datetime.now()
 
-    def blok(self):
-        n = self.nu()
+    def blok(self, bij=None):
+        n = bij or self.nu()
         m = n.hour * 60 + n.minute
         dag, avond, nacht = uur(self.opt["dag_vanaf"]), uur(self.opt["avond_vanaf"]), uur(self.opt["nacht_vanaf"])
         if dag <= m < avond:
@@ -222,38 +228,61 @@ class DJ:
         return start.isoformat()
 
     # --- keuze
-    def kies(self):
-        naam, max_rust = self.blok()
+    def kies(self, bij, keys_weg, artiesten_weg):
+        """Kiest één nummer voor het tijdstip `bij`. keys_weg/artiesten_weg: al gepland, niet nog eens."""
+        naam, max_rust = self.blok(bij)
         vandaag = self.dagstart()
         grens_artiest = (self.nu() - timedelta(hours=self.opt["zelfde_artiest_uren"])).isoformat()
         gespeeld, art = self.h["gespeeld"], self.h["artiest"]
 
         def ok(t, streng_artiest=True):
-            if t["rust"] > max_rust or t["key"] in self.ingepland:
+            if t["rust"] > max_rust or t["key"] in keys_weg:
                 return False
             if gespeeld.get(t["key"], "") >= vandaag:
                 return False
-            if streng_artiest and art.get(eerste_artiest(t["artist"]), "") >= grens_artiest:
+            ea = eerste_artiest(t["artist"])
+            if streng_artiest and (ea in artiesten_weg or art.get(ea, "") >= grens_artiest):
                 return False
             return True
 
         kandidaten = [t for t in self.pool if ok(t)] or [t for t in self.pool if ok(t, False)]
         if not kandidaten:
             # Alles van dit blok speelde vandaag al: neem wat het langst geleden speelde.
-            kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in self.ingepland],
+            kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in keys_weg],
                                 key=lambda t: gespeeld.get(t["key"], ""))[:20]
             log(f"blok {naam}: alles speelde vandaag al, herhaling onvermijdelijk")
         if not kandidaten:
             return None
 
+        # Zoals een radiozender: een deel nieuw (de laatste week toegevoegd), de rest gekend.
+        grens_nieuw = (self.nu() - timedelta(days=NIEUW_DAGEN)).strftime("%Y-%m-%d")
+        nieuw = [t for t in kandidaten if t["datum"] >= grens_nieuw]
+        gekend = [t for t in kandidaten if t["datum"] < grens_nieuw]
+        if nieuw and gekend:
+            kandidaten = nieuw if random.random() * 100 < self.opt.get("aandeel_nieuw", 35) else gekend
+
         def gewicht(t):
             laatst = gespeeld.get(t["key"])
             if not laatst:
-                return 30.0      # nog nooit door de DJ gespeeld: veel kans
+                return 10.0      # nog nooit door de DJ gespeeld
             dagen = (self.nu() - datetime.fromisoformat(laatst)).total_seconds() / 86400
-            return max(0.5, min(dagen, 30.0))
+            return max(0.3, min(dagen, 10.0))
 
         return random.choices(kandidaten, weights=[gewicht(t) for t in kandidaten], k=1)[0]
+
+    def vul_plan(self):
+        """Houdt een lijst bij van de volgende nummers, elk gekozen voor het blok waarin het zal spelen."""
+        pool_keys = {t["key"] for t in self.pool}
+        self.plan = [t for t in self.plan if t["key"] in pool_keys]   # pas geblokkeerd: weg
+        while len(self.plan) < PLAN:
+            bij = self.nu() + timedelta(minutes=DUUR * (len(self.plan) + 2))
+            keys = set(self.ingepland) | {t["key"] for t in self.plan}
+            artiesten = {eerste_artiest(t["artist"]) for t in self.plan} | \
+                        {eerste_artiest(t["artist"]) for t in self.pool if t["key"] in self.ingepland}
+            t = self.kies(bij, keys, artiesten)
+            if not t:
+                break
+            self.plan.append(t)
 
     # --- Music Assistant
     def speel(self, t, enqueue):
@@ -275,16 +304,20 @@ class DJ:
             return False
 
     def zet_klaar(self, enqueue="add"):
-        for _ in range(3):
-            t = self.kies()
-            if not t:
+        for _ in range(5):
+            self.vul_plan()
+            if not self.plan:
                 log("geen enkel nummer beschikbaar")
                 return False
+            t = self.plan.pop(0)
+            naam, max_rust = self.blok(self.nu() + timedelta(minutes=DUUR))
+            if t["rust"] > max_rust:
+                continue   # gepland voor vroeger op de avond, nu te stevig
             if self.speel(t, enqueue):
                 self.ingepland[t["key"]] = time.time()
-                naam, _ = self.blok()
-                self.laatste = ([f"{t['artist']} - {t['title']} (rust {t['rust']})"] + self.laatste)[:10]
+                self.laatste = ([f"{t['artist']} - {t['title']}"] + self.laatste)[:10]
                 log(f"[{naam}] {'start' if enqueue != 'add' else 'klaar'}: {t['artist']} - {t['title']} (rust {t['rust']})")
+                self.vul_plan()
                 return True
             self.ingepland[t["key"]] = time.time()  # niet meteen opnieuw proberen
         return False
@@ -323,6 +356,7 @@ class DJ:
         if not item:
             return None
         t = self.herken(item)
+        self.nu_speelt = f"{t['artist']} - {t['title']}"
         if t["key"] != self.huidig:
             self.huidig = t["key"]
             nu = self.nu().isoformat()
@@ -346,6 +380,7 @@ class DJ:
             log(f"schakelaar uitzetten lukt niet: {fout_tekst(e)}")
         self.aan_vorige = False
         self.ingepland.clear()
+        self.plan = []
 
     def sensor(self, status):
         naam, max_rust = self.blok()
@@ -355,6 +390,9 @@ class DJ:
                 "blok": naam, "max_rust": max_rust, "nummers_in_pool": len(self.pool),
                 "nummers_in_blok": sum(1 for t in self.pool if t["rust"] <= max_rust),
                 "vandaag_gespeeld": sum(1 for v in self.h["gespeeld"].values() if v >= self.dagstart()),
+                "nu": self.nu_speelt if status not in ("uit", "schakelaar ontbreekt") else "",
+                "volgende": self.laatste[0] if self.laatste and status not in ("uit", "schakelaar ontbreekt") else "",
+                "straks": [f"{t['artist']} - {t['title']}" for t in self.plan] if status not in ("uit", "schakelaar ontbreekt") else [],
                 "laatste_keuzes": self.laatste}})
         except Exception:
             pass
@@ -388,6 +426,7 @@ class DJ:
             # Net aangezet: wachtrij vervangen en meteen beginnen.
             self.aan_vorige = True
             self.ingepland.clear()
+            self.plan = []
             self.vreemd_sinds = None
             log("DJ aangezet")
             self.shuffle_uit()
