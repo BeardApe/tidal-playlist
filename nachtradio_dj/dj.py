@@ -331,6 +331,13 @@ class DJ:
             bewaar_historiek(self.h)
         return t
 
+    def shuffle_uit(self):
+        """Met shuffle aan komen de klaargezette nummers niet in volgorde; de DJ kiest zelf."""
+        try:
+            actie("media_player", "shuffle_set", {"entity_id": self.speler, "shuffle": False})
+        except Exception as e:
+            log(f"shuffle uitzetten lukt niet: {fout_tekst(e)}")
+
     def zet_uit(self, reden):
         log(f"DJ gaat uit: {reden}")
         try:
@@ -383,6 +390,7 @@ class DJ:
             self.ingepland.clear()
             self.vreemd_sinds = None
             log("DJ aangezet")
+            self.shuffle_uit()
             if self.zet_klaar("replace"):
                 self.zet_klaar("add")
             self.sensor("speelt")
@@ -395,6 +403,8 @@ class DJ:
             return
 
         q = self.wachtrij()
+        if q.get("shuffle_enabled"):
+            self.shuffle_uit()
         t = self.registreer(q)
         if t and t.get("vreemd") and sp.get("state") == "playing":
             # Er speelt iets dat niet uit Nachtradio komt. Even geduld (overgang), daarna uit.

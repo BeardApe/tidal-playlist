@@ -204,6 +204,7 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
         genre_cache = {}
         genre_cache_tags = {}
         to_remove = []
+        titel_fout = []
         for idx, track in enumerate(tracks):
             tid    = str(track.id)
             entry  = playlist_log.get(tid)
@@ -229,6 +230,10 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
                      and not artist_matches(entry["artist"], track))
             if wrong:
                 print(f"  [Purge] verkeerde versie: gezocht {entry['artist']}, kreeg {track.artist.name}")
+            # Verkeerd nummer van de juiste artiest (of een samenwerking): titel klopt niet
+            if (not wrong and src not in ("", "onbekend") and entry.get("title")
+                    and not title_matches(entry["title"], track)):
+                titel_fout.append((idx, tid, track.artist.name, track.name, entry["title"]))
             nooit = track_blocked(track.artist.name, track.name, tid)
             # Zonder genre binnengekomen via StuBru of BBC 6 Music, en gemeten als stevig
             stevig = (src in ONBEKEND_GENRE_MET_METING and not genres
@@ -237,6 +242,17 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
                 print(f"  [Purge] stevig gemeten, genre onbekend: {track.artist.name}")
             if artist_name in BLOCKED_ARTISTS or genre_hit or src in BLOCKED_SOURCES or wrong or nooit or stevig:
                 to_remove.append((idx, tid, track.artist.name, track.name))
+
+        # Titel klopt niet: alleen weghalen als het er weinig zijn. Veel tegelijk wijst eerder
+        # op een te strenge vergelijking dan op echte fouten; dan enkel melden.
+        al_weg = {x[1] for x in to_remove}
+        titel_fout = [x for x in titel_fout if x[1] not in al_weg]
+        for idx, tid, a, t, gezocht in titel_fout:
+            print(f"  [Purge] titel klopt niet: gezocht '{gezocht}', kreeg {a} - {t}")
+        if 0 < len(titel_fout) <= 10:
+            to_remove += [(idx, tid, a, t) for idx, tid, a, t, _ in titel_fout]
+        elif titel_fout:
+            print(f"[Purge] {len(titel_fout)} titelverschillen: te veel om blind weg te halen, niets verwijderd")
 
         if to_remove:
             for idx, tid, a, t in sorted(to_remove, reverse=True):
@@ -723,12 +739,32 @@ def artist_matches(wanted: str, track) -> bool:
     return False
 
 
+def _norm_titel(t: str) -> str:
+    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", (t or "").lower())
+    t = re.split(r" - | feat\.? | ft\.? ", t)[0]
+    return _norm_artist(t)
+
+
+def title_matches(wanted: str, track) -> bool:
+    """Klopt de titel van een Tidal-nummer ongeveer met de titel die we zochten?
+    Ruim: gelijk, of de ene zit in de andere, of minstens de helft van de woorden komt overeen.
+    Nodig sinds Kygo - For What It's Worth binnenkwam als Angus & Julia Stone - Cape Forestier."""
+    w, t = _norm_titel(wanted), _norm_titel(getattr(track, "name", "") or "")
+    if not w or not t:
+        return True
+    if w == t or w in t or t in w:
+        return True
+    ww = set(re.findall(r"[a-z0-9]+", (wanted or "").lower()))
+    tw = set(re.findall(r"[a-z0-9]+", (getattr(track, "name", "") or "").lower()))
+    return bool(ww) and len(ww & tw) >= max(1, len(ww) // 2)
+
+
 def search_tidal_track(session: tidalapi.Session, artist: str, title: str):
     try:
         results = session.search(f"{artist} {title}", models=[tidalapi.media.Track], limit=10)
         tracks  = results.get("tracks", [])
         for track in tracks:
-            if artist_matches(artist, track):
+            if artist_matches(artist, track) and title_matches(title, track):
                 return track
         # Geen versie van de juiste artiest: niets toevoegen.
         # Vroeger nam het script hier het eerste resultaat, zo kwam er een kinderliedjesversie
