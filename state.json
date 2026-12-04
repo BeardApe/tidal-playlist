@@ -18930,22 +18930,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "4266202": {
-      "date": "2026-11-03",
-      "artist": "Gordon Lightfoot",
-      "title": "Early Morning Rain",
-      "source": "RadioParadise-Mellow",
-      "genres": [
-        "folk rock",
-        "folk",
-        "singer-songwriter",
-        "yacht rock"
-      ],
-      "isrc": "USRE19900457",
-      "intensiteit": 0.358,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "15753781": {
       "date": "2026-11-03",
       "artist": "Boudewijn De Groot",
@@ -31204,16 +31188,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "564142891": {
-      "date": "2026-12-04",
-      "artist": "Used & Judith",
-      "title": "I Found You",
-      "source": "StuBru",
-      "genres": [],
-      "isrc": "QTA2R2613461",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "573988390": {
       "date": "2026-12-04",
       "artist": "HollySiz",
@@ -31380,7 +31354,9 @@
       "artist": "Wild Pink",
       "title": "Air Drumming Fix You",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "USA2B2400701",
       "intensiteit": 0.812,
       "rust": 5,
@@ -33437,16 +33413,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "248379377": {
-      "date": "2026-12-04",
-      "artist": "Holy Sons",
-      "title": "Family Man",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QZNWX2213694",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "407321083": {
       "date": "2026-12-04",
       "artist": "Girls of the Internet",
@@ -34722,17 +34688,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "101008405": {
-      "date": "2026-12-04",
-      "artist": "Fireside",
-      "title": "Thing On a Spring",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "SEUHA0090030",
-      "intensiteit": 0.576,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "336378943": {
       "date": "2026-12-04",
       "artist": "The Cavemen.",
@@ -34986,7 +34941,11 @@
       "artist": "Blondshell",
       "title": "Thumbtack",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "grunge",
+        "indie"
+      ],
       "isrc": "USBQU2400297",
       "intensiteit": 0.684,
       "rust": 4,
@@ -35321,28 +35280,6 @@
       "isrc": "USWB11302504",
       "intensiteit": 0.357,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "97182089": {
-      "date": "2026-12-04",
-      "artist": "Soap&Skin",
-      "title": "What A Wonderful World",
-      "source": "Deezer~Agnes Obel",
-      "genres": [],
-      "isrc": "GBENL1802207",
-      "intensiteit": 0.211,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "13166709": {
-      "date": "2026-12-04",
-      "artist": "Soap&Skin",
-      "title": "Wonder",
-      "source": "Deezer~Agnes Obel",
-      "genres": [],
-      "isrc": "BEP011100138",
-      "intensiteit": 0.175,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "89148163": {
