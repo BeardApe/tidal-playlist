@@ -134,7 +134,7 @@ BBC_SHOWS = [
 BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
 # Internationale zenders die 24/7 draaien: per run een willekeurige greep uit wat recent speelde
-STATION_PICKS_PER_RUN = 50
+STATION_PICKS_PER_RUN = 10000   # geen aantal per bron meer (PJ, 4 december 2026)
 # Max. nieuwe nummers per run. De run draait elke dag: 60 per dag geeft een playlist
 # van 1.500 tot 1.800 nummers, zodat je elk nummer in zijn maand maar 3 à 4 keer hoort.
 # Sinds 4 december 2026 wil PJ geen dagelijkse limiet meer: de Nachtradio DJ voorkomt zelf herhaling.
@@ -421,7 +421,7 @@ def get_all_spotify_tracks(token: str) -> list[dict]:
         only_recent = source_name in RECENCY_FILTER_PLAYLISTS
         try:
             tracks = get_spotify_playlist_tracks(token, playlist_id, source_name, only_recent)
-            sample = tracks if only_recent else random.sample(tracks, min(20, len(tracks)))
+            sample = tracks   # sinds 4 december 2026 geen aantal per bron meer (PJ: zo vol mogelijk)
             all_tracks.extend(sample)
             label = f" (laatste {NEW_TRACK_DAYS}d)" if only_recent else ""
             print(f"[Spotify] {source_name}{label}: {len(sample)} gekozen uit {len(tracks)}")
