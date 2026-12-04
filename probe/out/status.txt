@@ -9,3 +9,10 @@ fluxfm_pl 200 300357
 fluxfm_charts 404 238644
 fritz_charts 404 37532
 1live_planb 200 69481
+kink_playlists 200 216768
+kink_xl 404 33557
+npo3fm_megatop 404 44380
+npo3fm_gedraaid 200 78969
+duyster_old 200 18922
+radioeins_dag 200 52247
+relisten_afr 200 392438
