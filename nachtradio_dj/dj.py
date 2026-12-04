@@ -46,7 +46,7 @@ OPTIONS_FILE = "/data/options.json"
 HISTORIEK_FILE = "/data/historiek.json"
 
 TICK = 10            # seconden tussen twee controles
-VOORUIT = 1          # zoveel nummers houdt de DJ klaar na het huidige
+VOORUIT = 2          # zoveel nummers houdt de DJ klaar na het huidige
 VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
 PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
 DUUR = 4             # geschatte minuten per nummer, om te weten in welk blok een gepland nummer valt

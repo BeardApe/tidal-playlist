@@ -1,5 +1,5 @@
 name: Nachtradio DJ
-version: "0.2.2"
+version: "0.2.3"
 slug: nachtradio_dj
 description: Kiest zelf elk volgend Nachtradio-nummer, op uur en rust, zonder herhaling.
 url: https://github.com/BeardApe/tidal-playlist/tree/main/nachtradio_dj
