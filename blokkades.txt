@@ -67,6 +67,7 @@ doom
 outlaw country
 classic country
 country
+chamber music
 
 
 [artiesten]
@@ -104,6 +105,7 @@ madra salach
 lana del rey
 gordon lightfoot
 leonard cohen
+trio artemis/adalgiso ferraris
 
 
 [nummers]
@@ -145,3 +147,4 @@ lana del rey | video games | 13152062
 gordon lightfoot | early morning rain | 4266202
 leonard cohen | everybody knows | 32572488
 benjamin clementine | cornerstone | 77653503
+trio artemis/adalgiso ferraris | schwarze augen (black eyes) | 54359872
