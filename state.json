@@ -19387,19 +19387,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "32572488": {
-      "date": "2026-11-07",
-      "artist": "Leonard Cohen",
-      "title": "Everybody Knows",
-      "source": "onbekend",
-      "genres": [
-        "singer-songwriter"
-      ],
-      "isrc": "USSM10027491",
-      "intensiteit": 0.459,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "252766822": {
       "date": "2026-11-07",
       "artist": "Noah Kahan",
@@ -31525,7 +31512,10 @@
       "artist": "Kevin Morby",
       "title": "Bittersweet, TN",
       "source": "Deezer~Bill Callahan",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "indie folk"
+      ],
       "isrc": "USJ5G2131603",
       "intensiteit": 0.455,
       "rust": 3,
@@ -34389,7 +34379,10 @@
       "artist": "Kevin Morby",
       "title": "Blue Christmas",
       "source": "Deezer~Bill Callahan",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "indie folk"
+      ],
       "isrc": "USJ5G1715901",
       "intensiteit": 0.518,
       "rust": 3,
@@ -34621,7 +34614,10 @@
       "artist": "Kevin Morby",
       "title": "Badlands",
       "source": "Deezer~Bill Callahan",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "indie folk"
+      ],
       "isrc": "USJ5G2539101",
       "rust": 4,
       "rust_bron": "schatting"
@@ -35215,17 +35211,6 @@
       "isrc": "USA2B1700155",
       "intensiteit": 0.278,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "160749126": {
-      "date": "2026-12-04",
-      "artist": "Skinshape",
-      "title": "Arrogance is the Death of Men",
-      "source": "Deezer~Khruangbin",
-      "genres": [],
-      "isrc": "GBLVL1900164",
-      "intensiteit": 0.434,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "394044369": {
