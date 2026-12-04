@@ -214,7 +214,10 @@ class DJ:
         self.h = laad_historiek()
         self.aan_vorige = False
         self.ingepland = {}         # key -> tijdstip: wat de DJ zelf in de wachtrij zette
+        self.eigen = {}             # tidal-id en key -> nummer: alles wat de DJ zelf klaarzette (ook als het later uit de pool valt)
         self.huidig = None          # key van het nummer dat nu speelt
+        self.storing_sinds = None   # sinds wanneer de speler off/unavailable is
+        self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
         self.laatste = []           # laatste keuzes, voor de sensor
         self.plan = []              # wat er na het klaargezette nummer nog komt
@@ -331,6 +334,10 @@ class DJ:
                 continue   # gepland voor vroeger op de avond, nu te stevig
             if self.speel(t, enqueue):
                 self.ingepland[t["key"]] = time.time()
+                self.eigen[str(t["id"])] = t
+                self.eigen[t["key"]] = t
+                if len(self.eigen) > 400:
+                    self.eigen = dict(list(self.eigen.items())[-200:])
                 self.laatste = ([f"{t['artist']} - {t['title']}"] + self.laatste)[:10]
                 log(f"[{naam}] {'start' if enqueue != 'add' else 'klaar'}: {t['artist']} - {t['title']} (rust {t['rust']})")
                 self.vul_plan()
@@ -355,6 +362,9 @@ class DJ:
         for t in self.pool:
             if t["id"] in ids:
                 return t
+        for i in ids:
+            if i in self.eigen:
+                return self.eigen[i]
         artists = mi.get("artists") or []
         artist = artists[0].get("name") if artists and isinstance(artists[0], dict) else ""
         title = mi.get("name") or item.get("name") or ""
@@ -365,6 +375,11 @@ class DJ:
             if norm_title(t["title"]) == titel and (eerste_artiest(t["artist"]) == eerste_artiest(artist)
                                                      or eerste_artiest(artist) in norm_artist(t["artist"])):
                 return t
+        if sleutel(artist, title) in self.eigen:
+            return self.eigen[sleutel(artist, title)]
+        for t in self.eigen.values():
+            if norm_title(t["title"]) == titel:
+                return t   # zelf klaargezet, Music Assistant geeft de artiest anders weer
         return {"key": sleutel(artist, title), "artist": artist, "title": title, "vreemd": True}
 
     def registreer(self, q):
@@ -453,9 +468,15 @@ class DJ:
 
         sp = state(self.speler) or {}
         if sp.get("state") in ("off", "unavailable"):
-            self.zet_uit(f"speler staat {sp.get('state')}")
-            self.sensor("uit")
+            # Een syncgroep is soms even onbereikbaar; pas na 3 minuten opgeven.
+            self.storing_sinds = self.storing_sinds or time.time()
+            if time.time() - self.storing_sinds > 180:
+                self.zet_uit(f"speler staat al 3 minuten {sp.get('state')}")
+                self.sensor("uit")
+            else:
+                log(f"speler staat {sp.get('state')}, even afwachten")
             return
+        self.storing_sinds = None
 
         q = self.wachtrij()
         if q.get("shuffle_enabled"):
@@ -471,8 +492,16 @@ class DJ:
         self.vreemd_sinds = None
 
         if sp.get("state") == "idle" and not q.get("current_item"):
-            self.zet_uit("wachtrij is leeg en speler staat stil")
-            self.sensor("uit")
+            # Wachtrij leeggelopen (bv. een nummer dat niet afspeelt): eerst zelf herstarten.
+            if self.herstarts and time.time() - self.herstarts[-1] < 300 and len(self.herstarts) >= 2:
+                self.zet_uit("wachtrij blijft leeg en speler staat stil")
+                self.sensor("uit")
+                return
+            log("wachtrij leeg, ik start opnieuw")
+            self.herstarts = (self.herstarts + [time.time()])[-3:]
+            if self.zet_klaar("replace"):
+                self.zet_klaar("add")
+            self.sensor("speelt")
             return
 
         items = int(q.get("items") or 0)
