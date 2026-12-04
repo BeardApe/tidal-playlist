@@ -8,3 +8,4 @@ radioeins_pl https://www.radioeins.de/musik/playlists.html
 fluxfm_pl https://www.fluxfm.de/playlist/
 fluxfm_charts https://www.fluxfm.de/charts/
 fritz_charts https://www.fritz.de/musik/charts/
+1live_planb https://www1.wdr.de/radio/1live/musik/playlist/index.html
