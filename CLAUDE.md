@@ -86,6 +86,10 @@ Verloopt de Tidal-sessie, dan draait PJ lokaal `python setup.py` en plakt de JSO
 - Blokkeren met één klik: het dashboard past `blokkades.txt` aan via de GitHub-API met een fine-grained token van PJ (alleen deze repo, Contents read/write), bewaard in localStorage. Die commit start meteen een run.
 - Volgende run wordt berekend als de eerstvolgende 06:00 UTC.
 
+## Nachtradio DJ (Home Assistant-app, sinds 4 december 2026)
+
+`nachtradio_dj/` is een Home Assistant-app (add-on), geïnstalleerd via deze repo als app-repository (`repository.yaml` in de root). Ze speelt Nachtradio zonder de Tidal-playlists: leest elke 10 minuten `state.json` en `blokkades.txt` via raw.githubusercontent.com, en zet via `music_assistant.play_media` (`tidal://track/<id>`, terugval op titel + artiest) telkens 1 nummer klaar in de wachtrij van `media_player.alle_speakers`. Blok dag (6-20u, alle rust), avond (20-22u, rust 1-3), nacht (22-6u, rust 1-2); niets twee keer sinds 6u, zelfde artiest pas na 3 uur, langst niet gespeeld krijgt voorrang. Historiek in `/data/historiek.json` van de app. Aan/uit via helper `input_boolean.nachtradio_dj`; speelt er iets anders, dan zet de DJ zichzelf uit. Status in `sensor.nachtradio_dj`. Bij een codewijziging: `version` in `nachtradio_dj/config.yaml` verhogen, anders ziet Home Assistant geen update. Pushen naar `nachtradio_dj/` start geen Nachtradio-run.
+
 ## Thuis afspelen
 
 Home Assistant speelt Nachtradio via Music Assistant op een Sonos-syncgroep ("Alle speakers"), via `script.speel_playlist` (knop "Indie") en `script.muziek_poging`. Music Assistant houdt een kopie van de playlist bij en vernieuwt die niet meteen. Hoort PJ nummers die al verwijderd zijn of nooit in de lijst stonden, vergelijk dan het aantal in Music Assistant met het aantal op Tidal (zie "Huidig in playlist" in `run.log`) en laat hem de playlist in Music Assistant vernieuwen.

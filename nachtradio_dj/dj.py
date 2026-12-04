@@ -1,0 +1,427 @@
+"""Nachtradio DJ: kiest zelf elk volgend nummer en zet het in de wachtrij van Music Assistant.
+
+Werking, in het kort:
+- De nummers komen uit state.json van de dagelijkse run (playlist_log, met rust 1-5).
+- Staat de schakelaar (input_boolean) aan, dan houdt de DJ altijd 1 nummer klaar
+  in de wachtrij van de speler. Overdag mag alles, 's avonds en 's nachts alleen
+  zachtere nummers.
+- Wat sinds 6u al speelde, komt die dag niet meer terug. Dezelfde artiest komt
+  pas na een paar uur terug. Wat het langst niet speelde, krijgt voorrang.
+- Speelt er iets anders op de speler (tv, radio, een album), dan zet de DJ
+  zichzelf uit en blijft hij eraf.
+- Eigen sensor: sensor.nachtradio_dj (status, blok, laatste keuzes).
+"""
+import json
+import os
+import random
+import re
+import time
+import urllib.error
+import urllib.request
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+STATE_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state.json"
+BLOK_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/blokkades.txt"
+HA = "http://supervisor/core/api"
+TOKEN = os.environ.get("SUPERVISOR_TOKEN", "")
+OPTIONS_FILE = "/data/options.json"
+HISTORIEK_FILE = "/data/historiek.json"
+
+TICK = 10            # seconden tussen twee controles
+VOORUIT = 1          # zoveel nummers houdt de DJ klaar na het huidige
+VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
+
+
+def log(msg):
+    print(f"{datetime.now().strftime('%H:%M:%S')} {msg}", flush=True)
+
+
+# ---------------------------------------------------------------- Home Assistant
+
+def ha(method, path, body=None):
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(HA + path, data=data, method=method, headers={
+        "Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read()
+    return json.loads(raw) if raw else None
+
+
+def state(entity_id):
+    try:
+        return ha("GET", f"/states/{entity_id}")
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return None
+        raise
+
+
+def actie(domain, service, data, antwoord=False):
+    path = f"/services/{domain}/{service}" + ("?return_response" if antwoord else "")
+    res = ha("POST", path, data)
+    return res.get("service_response") if antwoord and isinstance(res, dict) else res
+
+
+def fout_tekst(e):
+    if isinstance(e, urllib.error.HTTPError):
+        try:
+            return f"HTTP {e.code}: {e.read().decode()[:300]}"
+        except Exception:
+            return f"HTTP {e.code}"
+    return str(e)
+
+
+# ---------------------------------------------------------------- hulpjes
+
+def norm_title(title):
+    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", (title or "").lower())
+    return t.split(" - ")[0].strip()
+
+
+def norm_artist(a):
+    return (a or "").lower().strip()
+
+
+def sleutel(artist, title):
+    return f"{norm_artist(artist)}|{norm_title(title)}"
+
+
+def eerste_artiest(a):
+    return re.split(r",| & | feat\.? | ft\.? | x ", norm_artist(a))[0].strip()
+
+
+def uur(tekst):
+    h, m = tekst.split(":")
+    return int(h) * 60 + int(m)
+
+
+# ---------------------------------------------------------------- nummers ophalen
+
+def haal(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "nachtradio-dj", "Cache-Control": "no-cache"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode("utf-8")
+
+
+def lees_blokkades(tekst):
+    artiesten, nummers, ids = set(), set(), set()
+    sectie = None
+    for raw in tekst.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("[") and line.endswith("]"):
+            sectie = line[1:-1].strip().lower()
+            continue
+        if sectie == "artiesten":
+            artiesten.add(line.lower())
+        elif sectie == "nummers":
+            parts = [x.strip() for x in line.split("|")]
+            if len(parts) >= 2:
+                nummers.add(sleutel(parts[0], parts[1]))
+            if len(parts) >= 3 and parts[2]:
+                ids.add(parts[2])
+    return artiesten, nummers, ids
+
+
+def laad_pool():
+    st = json.loads(haal(STATE_URL))
+    try:
+        artiesten, nummers, ids = lees_blokkades(haal(BLOK_URL))
+    except Exception as e:
+        log(f"blokkades.txt niet opgehaald ({e}), ga verder zonder")
+        artiesten, nummers, ids = set(), set(), set()
+    pool = []
+    for tid, v in st.get("playlist_log", {}).items():
+        artist, title = v.get("artist") or "", v.get("title") or ""
+        if not artist or not title:
+            continue
+        if tid in ids or norm_artist(artist) in artiesten or sleutel(artist, title) in nummers:
+            continue
+        pool.append({"id": str(tid), "artist": artist, "title": title,
+                     "rust": int(v.get("rust") or 3), "key": sleutel(artist, title)})
+    return pool
+
+
+# ---------------------------------------------------------------- historiek
+
+def laad_historiek():
+    try:
+        with open(HISTORIEK_FILE) as f:
+            return json.load(f)
+    except Exception:
+        return {"gespeeld": {}, "artiest": {}}
+
+
+def bewaar_historiek(h):
+    # Alleen de laatste 90 dagen bijhouden
+    grens = (datetime.now() - timedelta(days=90)).isoformat()
+    h["gespeeld"] = {k: v for k, v in h["gespeeld"].items() if v >= grens}
+    h["artiest"] = {k: v for k, v in h["artiest"].items() if v >= grens}
+    tmp = HISTORIEK_FILE + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(h, f)
+    os.replace(tmp, HISTORIEK_FILE)
+
+
+# ---------------------------------------------------------------- de DJ
+
+class DJ:
+    def __init__(self, opt):
+        self.opt = opt
+        self.speler = opt["speler"]
+        self.schakelaar = opt["schakelaar"]
+        self.tz = None
+        self.pool, self.pool_tijd = [], 0
+        self.h = laad_historiek()
+        self.aan_vorige = False
+        self.ingepland = {}         # key -> tijdstip: wat de DJ zelf in de wachtrij zette
+        self.huidig = None          # key van het nummer dat nu speelt
+        self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
+        self.laatste = []           # laatste keuzes, voor de sensor
+        self.fouten_uri = 0
+
+    # --- tijd en blok
+    def nu(self):
+        return datetime.now(self.tz) if self.tz else datetime.now()
+
+    def blok(self):
+        n = self.nu()
+        m = n.hour * 60 + n.minute
+        dag, avond, nacht = uur(self.opt["dag_vanaf"]), uur(self.opt["avond_vanaf"]), uur(self.opt["nacht_vanaf"])
+        if dag <= m < avond:
+            return "dag", self.opt["max_rust_dag"]
+        if avond <= m < nacht:
+            return "avond", self.opt["max_rust_avond"]
+        return "nacht", self.opt["max_rust_nacht"]
+
+    def dagstart(self):
+        """Begin van de muziekdag (6u): wat daarna speelde, telt als 'vandaag'."""
+        n = self.nu()
+        start = n.replace(hour=0, minute=0, second=0, microsecond=0) + timedelta(minutes=uur(self.opt["dag_vanaf"]))
+        if n < start:
+            start -= timedelta(days=1)
+        return start.isoformat()
+
+    # --- keuze
+    def kies(self):
+        naam, max_rust = self.blok()
+        vandaag = self.dagstart()
+        grens_artiest = (self.nu() - timedelta(hours=self.opt["zelfde_artiest_uren"])).isoformat()
+        gespeeld, art = self.h["gespeeld"], self.h["artiest"]
+
+        def ok(t, streng_artiest=True):
+            if t["rust"] > max_rust or t["key"] in self.ingepland:
+                return False
+            if gespeeld.get(t["key"], "") >= vandaag:
+                return False
+            if streng_artiest and art.get(eerste_artiest(t["artist"]), "") >= grens_artiest:
+                return False
+            return True
+
+        kandidaten = [t for t in self.pool if ok(t)] or [t for t in self.pool if ok(t, False)]
+        if not kandidaten:
+            # Alles van dit blok speelde vandaag al: neem wat het langst geleden speelde.
+            kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in self.ingepland],
+                                key=lambda t: gespeeld.get(t["key"], ""))[:20]
+            log(f"blok {naam}: alles speelde vandaag al, herhaling onvermijdelijk")
+        if not kandidaten:
+            return None
+
+        def gewicht(t):
+            laatst = gespeeld.get(t["key"])
+            if not laatst:
+                return 30.0      # nog nooit door de DJ gespeeld: veel kans
+            dagen = (self.nu() - datetime.fromisoformat(laatst)).total_seconds() / 86400
+            return max(0.5, min(dagen, 30.0))
+
+        return random.choices(kandidaten, weights=[gewicht(t) for t in kandidaten], k=1)[0]
+
+    # --- Music Assistant
+    def speel(self, t, enqueue):
+        basis = {"entity_id": self.speler, "enqueue": enqueue}
+        try:
+            actie("music_assistant", "play_media", {**basis, "media_id": f"tidal://track/{t['id']}",
+                                                     "media_type": "track"})
+            self.fouten_uri = 0
+            return True
+        except Exception as e:
+            self.fouten_uri += 1
+            log(f"Tidal-id {t['id']} lukt niet ({fout_tekst(e)}), probeer op naam")
+        try:
+            actie("music_assistant", "play_media", {**basis, "media_id": t["title"], "artist": t["artist"],
+                                                     "media_type": "track"})
+            return True
+        except Exception as e:
+            log(f"ook op naam lukt het niet: {t['artist']} - {t['title']} ({fout_tekst(e)})")
+            return False
+
+    def zet_klaar(self, enqueue="add"):
+        for _ in range(3):
+            t = self.kies()
+            if not t:
+                log("geen enkel nummer beschikbaar")
+                return False
+            if self.speel(t, enqueue):
+                self.ingepland[t["key"]] = time.time()
+                naam, _ = self.blok()
+                self.laatste = ([f"{t['artist']} - {t['title']} (rust {t['rust']})"] + self.laatste)[:10]
+                log(f"[{naam}] {'start' if enqueue != 'add' else 'klaar'}: {t['artist']} - {t['title']} (rust {t['rust']})")
+                return True
+            self.ingepland[t["key"]] = time.time()  # niet meteen opnieuw proberen
+        return False
+
+    def wachtrij(self):
+        res = actie("music_assistant", "get_queue", {"entity_id": self.speler}, antwoord=True) or {}
+        return res.get(self.speler) or (next(iter(res.values())) if res else {})
+
+    # --- wat speelt er nu
+    def herken(self, item):
+        """Zoekt het nummer dat nu speelt terug in de pool: eerst op Tidal-id, dan op titel en artiest."""
+        mi = item.get("media_item") or {}
+        ids = set()
+        for u in [mi.get("uri") or ""] + [m.get("url") or "" for m in mi.get("provider_mappings") or []]:
+            ids.update(re.findall(r"track/(\d+)", u))
+        for m in mi.get("provider_mappings") or []:
+            if "tidal" in str(m.get("provider_domain") or m.get("provider_instance") or ""):
+                ids.add(str(m.get("item_id")))
+        for t in self.pool:
+            if t["id"] in ids:
+                return t
+        artists = mi.get("artists") or []
+        artist = artists[0].get("name") if artists and isinstance(artists[0], dict) else ""
+        title = mi.get("name") or item.get("name") or ""
+        if not artist and " - " in title:
+            artist, title = title.split(" - ", 1)
+        titel = norm_title(title)
+        for t in self.pool:
+            if norm_title(t["title"]) == titel and (eerste_artiest(t["artist"]) == eerste_artiest(artist)
+                                                     or eerste_artiest(artist) in norm_artist(t["artist"])):
+                return t
+        return {"key": sleutel(artist, title), "artist": artist, "title": title, "vreemd": True}
+
+    def registreer(self, q):
+        item = q.get("current_item") or {}
+        if not item:
+            return None
+        t = self.herken(item)
+        if t["key"] != self.huidig:
+            self.huidig = t["key"]
+            nu = self.nu().isoformat()
+            self.h["gespeeld"][t["key"]] = nu
+            self.h["artiest"][eerste_artiest(t["artist"])] = nu
+            bewaar_historiek(self.h)
+        return t
+
+    def zet_uit(self, reden):
+        log(f"DJ gaat uit: {reden}")
+        try:
+            actie("input_boolean", "turn_off", {"entity_id": self.schakelaar})
+        except Exception as e:
+            log(f"schakelaar uitzetten lukt niet: {fout_tekst(e)}")
+        self.aan_vorige = False
+        self.ingepland.clear()
+
+    def sensor(self, status):
+        naam, max_rust = self.blok()
+        try:
+            ha("POST", "/states/sensor.nachtradio_dj", {"state": status, "attributes": {
+                "friendly_name": "Nachtradio DJ", "icon": "mdi:radio",
+                "blok": naam, "max_rust": max_rust, "nummers_in_pool": len(self.pool),
+                "nummers_in_blok": sum(1 for t in self.pool if t["rust"] <= max_rust),
+                "vandaag_gespeeld": sum(1 for v in self.h["gespeeld"].values() if v >= self.dagstart()),
+                "laatste_keuzes": self.laatste}})
+        except Exception:
+            pass
+
+    # --- één controle
+    def stap(self):
+        if time.time() - self.pool_tijd > VERVERS_POOL or not self.pool:
+            try:
+                self.pool = laad_pool()
+                self.pool_tijd = time.time()
+                log(f"{len(self.pool)} nummers geladen uit state.json")
+            except Exception as e:
+                log(f"state.json ophalen mislukt: {e}")
+                if not self.pool:
+                    return
+        # Oude inplanningen vergeten na 2 uur
+        grens = time.time() - 7200
+        self.ingepland = {k: v for k, v in self.ingepland.items() if v > grens}
+
+        s = state(self.schakelaar)
+        if s is None:
+            self.sensor("schakelaar ontbreekt")
+            return
+        aan = s.get("state") == "on"
+        if not aan:
+            self.aan_vorige = False
+            self.sensor("uit")
+            return
+
+        if not self.aan_vorige:
+            # Net aangezet: wachtrij vervangen en meteen beginnen.
+            self.aan_vorige = True
+            self.ingepland.clear()
+            self.vreemd_sinds = None
+            log("DJ aangezet")
+            if self.zet_klaar("replace"):
+                self.zet_klaar("add")
+            self.sensor("speelt")
+            return
+
+        sp = state(self.speler) or {}
+        if sp.get("state") in ("off", "unavailable"):
+            self.zet_uit(f"speler staat {sp.get('state')}")
+            self.sensor("uit")
+            return
+
+        q = self.wachtrij()
+        t = self.registreer(q)
+        if t and t.get("vreemd") and sp.get("state") == "playing":
+            # Er speelt iets dat niet uit Nachtradio komt. Even geduld (overgang), daarna uit.
+            self.vreemd_sinds = self.vreemd_sinds or time.time()
+            if time.time() - self.vreemd_sinds > 60:
+                self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})")
+                self.sensor("uit")
+            return
+        self.vreemd_sinds = None
+
+        if sp.get("state") == "idle" and not q.get("current_item"):
+            self.zet_uit("wachtrij is leeg en speler staat stil")
+            self.sensor("uit")
+            return
+
+        items = int(q.get("items") or 0)
+        idx = q.get("current_index")
+        resterend = items - (int(idx) + 1) if idx is not None else (1 if q.get("next_item") else 0)
+        while resterend < VOORUIT:
+            if not self.zet_klaar("add"):
+                break
+            resterend += 1
+        self.sensor("speelt" if sp.get("state") == "playing" else sp.get("state", "?"))
+
+    def start(self):
+        try:
+            tz = (ha("GET", "/config") or {}).get("time_zone")
+            self.tz = ZoneInfo(tz) if tz else None
+            log(f"verbonden met Home Assistant, tijdzone {tz}")
+        except Exception as e:
+            log(f"Home Assistant niet bereikbaar: {fout_tekst(e)}")
+        if state(self.speler) is None:
+            log(f"LET OP: speler {self.speler} bestaat niet. Pas de naam aan in de instellingen van de app.")
+        if state(self.schakelaar) is None:
+            log(f"LET OP: schakelaar {self.schakelaar} bestaat niet. Maak een helper 'Schakelaar' "
+                f"met die naam (Instellingen > Apparaten en diensten > Helpers).")
+        while True:
+            try:
+                self.stap()
+            except Exception as e:
+                log(f"fout: {fout_tekst(e)}")
+            time.sleep(TICK)
+
+
+if __name__ == "__main__":
+    with open(OPTIONS_FILE) as f:
+        DJ(json.load(f)).start()

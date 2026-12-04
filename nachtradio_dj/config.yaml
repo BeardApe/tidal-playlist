@@ -1,0 +1,32 @@
+name: Nachtradio DJ
+version: "0.1.0"
+slug: nachtradio_dj
+description: Kiest zelf elk volgend Nachtradio-nummer, op uur en rust, zonder herhaling.
+url: https://github.com/BeardApe/tidal-playlist/tree/main/nachtradio_dj
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+homeassistant_api: true
+options:
+  speler: media_player.alle_speakers
+  schakelaar: input_boolean.nachtradio_dj
+  dag_vanaf: "06:00"
+  avond_vanaf: "20:00"
+  nacht_vanaf: "22:00"
+  max_rust_dag: 5
+  max_rust_avond: 3
+  max_rust_nacht: 2
+  zelfde_artiest_uren: 3
+schema:
+  speler: str
+  schakelaar: str
+  dag_vanaf: match(^\d{1,2}:\d{2}$)
+  avond_vanaf: match(^\d{1,2}:\d{2}$)
+  nacht_vanaf: match(^\d{1,2}:\d{2}$)
+  max_rust_dag: int(1,5)
+  max_rust_avond: int(1,5)
+  max_rust_nacht: int(1,5)
+  zelfde_artiest_uren: int(0,24)
