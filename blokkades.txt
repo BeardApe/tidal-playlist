@@ -68,6 +68,8 @@ outlaw country
 classic country
 country
 chamber music
+math rock
+krautrock
 
 
 [artiesten]
@@ -148,3 +150,4 @@ gordon lightfoot | early morning rain | 4266202
 leonard cohen | everybody knows | 32572488
 benjamin clementine | cornerstone | 77653503
 trio artemis/adalgiso ferraris | schwarze augen (black eyes) | 54359872
+tortoise | speakeasy | 279507617
