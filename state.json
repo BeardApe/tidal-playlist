@@ -21278,22 +21278,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "279507617": {
-      "date": "2026-11-10",
-      "artist": "Tortoise",
-      "title": "Speakeasy",
-      "source": "Duyster",
-      "genres": [
-        "post-rock",
-        "math rock",
-        "krautrock",
-        "slowcore"
-      ],
-      "isrc": "USTJ20308910",
-      "intensiteit": 0.453,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "6828902": {
       "date": "2026-11-10",
       "artist": "Benjamin Francis Leftwich",
@@ -22313,20 +22297,6 @@
       "isrc": "BEN581800277",
       "intensiteit": 0.707,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "78268620": {
-      "date": "2026-11-17",
-      "artist": "Caspian",
-      "title": "Rioseco",
-      "source": "Vuurland",
-      "genres": [
-        "post-rock",
-        "math rock"
-      ],
-      "isrc": "US72W1511354",
-      "intensiteit": 0.547,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "3044524": {
@@ -37333,7 +37303,7 @@
         "singer songwriter"
       ],
       "isrc": "GBLDH2600001",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "404648557": {
@@ -37412,17 +37382,6 @@
       "isrc": "QZNWP2552186",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "27133332": {
-      "date": "2026-12-05",
-      "artist": "Br. Danielson",
-      "title": "Physician Heal Yourself",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US38W0410266",
-      "intensiteit": 0.406,
-      "rust": 2,
-      "rust_bron": "reccobeats"
     },
     "445528429": {
       "date": "2026-12-05",
@@ -38035,21 +37994,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "27132592": {
-      "date": "2026-12-05",
-      "artist": "Ativin",
-      "title": "Sleep Well",
-      "source": "Duyster-archief",
-      "genres": [
-        "post-rock",
-        "math rock",
-        "slowcore"
-      ],
-      "isrc": "US38W0405910",
-      "intensiteit": 0.388,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "544764293": {
       "date": "2026-12-05",
       "artist": "Mac DeMarco",
@@ -38263,7 +38207,7 @@
         "singer songwriter"
       ],
       "isrc": "GBLDH2600007",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "330980374": {
@@ -39795,22 +39739,6 @@
       ],
       "isrc": "USAT29901738",
       "intensiteit": 0.665,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "279503286": {
-      "date": "2026-12-05",
-      "artist": "Tortoise",
-      "title": "Salt the Skies",
-      "source": "Duyster-archief",
-      "genres": [
-        "post-rock",
-        "math rock",
-        "krautrock",
-        "slowcore"
-      ],
-      "isrc": "USTJ20411510",
-      "intensiteit": 0.643,
       "rust": 4,
       "rust_bron": "reccobeats"
     },
