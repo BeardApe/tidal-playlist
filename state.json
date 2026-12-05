@@ -27846,17 +27846,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "108287796": {
-      "date": "2026-12-02",
-      "artist": "Cristine Combe",
-      "title": "Transformations",
-      "source": "DreamTime",
-      "genres": [],
-      "isrc": "FR0Q11900917",
-      "intensiteit": 0.357,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "273245636": {
       "date": "2026-12-02",
       "artist": "Loren Auerbach & Bert Jansch",
@@ -36901,7 +36890,11 @@
       "artist": "The Bony King of Nowhere",
       "title": "Silent Days",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "belgium",
+        "indie folk",
+        "singer songwriter belgium"
+      ],
       "isrc": "BEN581800455",
       "intensiteit": 0.622,
       "rust": 4,
@@ -37103,7 +37096,11 @@
       "artist": "The Bony King of Nowhere",
       "title": "Like Lovers Do",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "belgium",
+        "indie folk",
+        "singer songwriter belgium"
+      ],
       "isrc": "BEN581800453",
       "intensiteit": 0.664,
       "rust": 4,
@@ -38971,7 +38968,11 @@
       "artist": "The Bony King of Nowhere",
       "title": "The Sunset",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "belgium",
+        "indie folk",
+        "singer songwriter belgium"
+      ],
       "isrc": "BEW670800066",
       "intensiteit": 0.372,
       "rust": 2,
