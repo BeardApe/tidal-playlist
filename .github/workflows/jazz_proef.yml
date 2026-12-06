@@ -3,7 +3,7 @@ name: Proef jazzlijsten
 on:
   push:
     branches: [main]
-    paths: ["probe/jazz_lijsten.txt", "probe/jazz_proef.py"]
+    paths: ["probe/jazz_lijsten.txt", "probe/jazz_proef.py", "probe/jazz_proef2.py"]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
         env:
           SPOTIFY_CLIENT_ID:     ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
-        run: python probe/jazz_proef.py
+        run: python probe/jazz_proef2.py
       - name: Resultaat opslaan
         run: |
           git config user.name  "github-actions[bot]"
