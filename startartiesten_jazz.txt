@@ -1,0 +1,26 @@
+# Startartiesten voor Ochtendjazz
+#
+# Elke run kiest 6 artiesten uit [actief] en zoekt via Deezer 3 vergelijkbare
+# artiesten; van elk gaan de 3 populairste nummers door de meting (max. 0,35).
+# Alleen [actief] telt. [voorstel] zijn suggesties van Claude: keur ze goed of
+# schrap ze in het dashboard (tab Startartiesten, onderdeel Ochtendjazz).
+
+[actief]
+Stan Getz
+Chet Baker
+João Gilberto
+Astrud Gilberto
+Nina Simone
+Billie Holiday
+
+[voorstel]
+Antônio Carlos Jobim
+Elis Regina
+Nara Leão
+Rosa Passos
+Luiz Bonfá
+Lisa Ono
+Ryo Fukui
+Salvador Sobral
+Cesária Évora
+Madeleine Peyroux

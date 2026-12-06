@@ -181,9 +181,9 @@ footer {
 <div class="container">
 
 <header>
-  <div class="eyebrow"><span class="dot"></span>on air — wekelijkse rotatie</div>
+  <div class="eyebrow"><span class="dot"></span>on air — dagelijkse rotatie</div>
   <h1>Ochtendjazz</h1>
-  <p class="sub">Zachte cocktailbarjazz uit een vaste lijst albums, afwisselend zang en instrumentaal · <a href="https://github.com/BeardApe/tidal-playlist" rel="noopener">broncode</a></p>
+  <p class="sub">Zachte cocktailbarjazz uit een vaste lijst albums, Spotify-lijsten, KMHD en startartiesten, afwisselend zang en instrumentaal. Alles gemeten: niets boven intensiteit 0,35 · <a href="https://github.com/BeardApe/tidal-playlist" rel="noopener">broncode</a></p>
 </header>
 
 <div class="stats" id="stats">
@@ -232,7 +232,7 @@ footer {
 </div>
 
 <footer>
-  <div>rotatie: playlist wordt aangevuld tot 200 nummers · tracks verdwijnen na 49 dagen · een nummer mag na 150 dagen terugkomen</div>
+  <div>rotatie: elke dag nieuwe nummers (10 uit de albums, tot 100 uit de andere bronnen) · tracks verdwijnen na 30 dagen · een nummer mag na 150 dagen terugkomen · startartiesten keur je goed in het <a href="index.html">Nachtradio-dashboard</a>, tab Startartiesten</div>
   <div id="last-update"></div>
 </footer>
 
@@ -240,7 +240,7 @@ footer {
 
 <script>
 const STATE_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state_jazz.json";
-const MAX_AGE = 49;
+const MAX_AGE = 30;
 const TARGET = 200;
 
 let state = null;
@@ -266,19 +266,14 @@ function genreLine(t) {
 }
 function shortSrc(s) {
   if (!s) return '?';
-  return s.replace('Album~', '').replace('Pick~', '♪ ').replace('LastFM~', '♪ ').replace('-latest','').replace('-Official','').replace('-JustAdded','');
+  return s.replace('Album~', '').replace('Spotify~', '').replace('Deezer~', '≈ ').replace('Pick~', '♪ ').replace('LastFM~', '♪ ').replace('-latest','').replace('-Official','').replace('-JustAdded','');
 }
 
 function nextMonday() {
   const now = new Date();
   const next = new Date(now);
-  const day = now.getUTCDay();
-  let add = (0 - day + 7) % 7;
-  if (add === 0 && (now.getUTCHours() > 6 || (now.getUTCHours() === 6 && now.getUTCMinutes() > 0))) add = 7;
-  if (add === 0) add = 0;
-  next.setUTCDate(now.getUTCDate() + add);
   next.setUTCHours(6, 0, 0, 0);
-  if (next <= now) next.setUTCDate(next.getUTCDate() + 7);
+  if (next <= now) next.setUTCDate(next.getUTCDate() + 1);
   return next;
 }
 
@@ -320,7 +315,7 @@ function renderStats() {
   const sources = new Set(Object.values(state.seen || {}).map(getSource).filter(Boolean));
   const s = document.getElementById('stats');
   s.innerHTML = `
-    <div class="stat"><div class="stat-n">${cur}</div><div class="stat-l">Nu in playlist (doel ${TARGET})</div></div>
+    <div class="stat"><div class="stat-n">${cur}</div><div class="stat-l">Nu in playlist</div></div>
     <div class="stat"><div class="stat-n">${total}</div><div class="stat-l">Ooit toegevoegd</div></div>
     <div class="stat"><div class="stat-n">${Math.max(0, total - cur)}</div><div class="stat-l">Uitgerouleerd</div></div>
     <div class="stat"><div class="stat-n">${sources.size}</div><div class="stat-l">Bronnen</div></div>`;
@@ -329,7 +324,7 @@ function renderStats() {
   const fmt = nm.toLocaleDateString('nl-BE', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Brussels' });
   const time = nm.toLocaleTimeString('nl-BE', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Brussels' });
   document.getElementById('next-run').innerHTML =
-    `volgende run: <strong>${fmt} om ${time}</strong> · tracks ouder dan ${MAX_AGE} dagen gaan eruit, de playlist wordt aangevuld tot ${TARGET}`;
+    `volgende run: <strong>${fmt} om ${time}</strong> · tracks ouder dan ${MAX_AGE} dagen gaan eruit, er komen nieuwe bij`;
 }
 
 function renderCurrent() {

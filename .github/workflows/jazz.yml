@@ -1,8 +1,8 @@
-name: Wekelijkse Jazz Playlist Update
+name: Dagelijkse Jazz Playlist Update
 
 on:
   schedule:
-    - cron: "0 6 * * 0"   # elke zondag om 06:00 UTC, zodat maandagochtend klaar is
+    - cron: "0 6 * * *"   # elke dag om 06:00 UTC (sinds 6-12-2026; daarvoor op zondag)
   workflow_dispatch:        # ook handmatig te starten
     inputs:
       alleen_meten:
@@ -13,6 +13,7 @@ on:
     branches: [main]
     paths:
       - jazz.py
+      - jazz_bronnen.py
       - rust.py
       - .github/workflows/jazz.yml
 

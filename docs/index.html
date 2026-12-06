@@ -298,6 +298,22 @@ footer {
       <button class="btn primary" type="button" id="seed-add">Toevoegen</button>
     </div>
   </div>
+  <h3 style="margin:24px 0 8px">Ochtendjazz</h3>
+  <p class="sub" style="margin-bottom:16px">Elke dag kiest de jazz-run 6 actieve startartiesten en zoekt er vergelijkbare artiesten bij. Alles gaat door de meting (max. 0,35).</p>
+  <div class="block-card">
+    <h3>Voorstellen</h3>
+    <p>Suggesties die nog niet meetellen. ✓ keurt goed, × schrapt.</p>
+    <div class="chips" id="chips-voorstel-jazz"><span class="msg" style="padding:0">Laden...</span></div>
+  </div>
+  <div class="block-card">
+    <h3>Actief</h3>
+    <p>× haalt een artiest uit de lijst.</p>
+    <div class="chips" id="chips-actief-jazz"><span class="msg" style="padding:0">Laden...</span></div>
+    <div class="add-row" style="margin-top:12px">
+      <input type="text" id="seed-new-jazz" placeholder="Artiest toevoegen">
+      <button class="btn primary" type="button" id="seed-add-jazz">Toevoegen</button>
+    </div>
+  </div>
 </div>
 
 <div class="panel" id="panel-blocks">
@@ -668,9 +684,11 @@ async function changeBlock(section, value, action) {
 }
 
 /* ---------- Startartiesten goedkeuren ---------- */
-const SEEDS_API = "https://api.github.com/repos/BeardApe/tidal-playlist/contents/startartiesten.txt";
-const RAW_SEEDS = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/startartiesten.txt";
-let seeds = { actief: [], voorstel: [] };
+const SEED_FILES = { indie: "startartiesten.txt", jazz: "startartiesten_jazz.txt" };
+const seedApi = w => "https://api.github.com/repos/BeardApe/tidal-playlist/contents/" + SEED_FILES[w];
+const seedRaw = w => "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/" + SEED_FILES[w];
+const seedSuffix = w => w === 'jazz' ? '-jazz' : '';
+let seedsBy = { indie: { actief: [], voorstel: [] }, jazz: { actief: [], voorstel: [] } };
 
 function parseSeeds(text) {
   const out = { actief: [], voorstel: [] }; let cur = null;
@@ -684,8 +702,8 @@ function parseSeeds(text) {
   return out;
 }
 
-async function ghGetSeeds() {
-  const r = await fetch(SEEDS_API + '?t=' + Date.now(), { headers: { Authorization: 'Bearer ' + getToken(), Accept: 'application/vnd.github+json' } });
+async function ghGetSeeds(w) {
+  const r = await fetch(seedApi(w) + '?t=' + Date.now(), { headers: { Authorization: 'Bearer ' + getToken(), Accept: 'application/vnd.github+json' } });
   if (r.status === 401 || r.status === 403) throw new Error('Je token werkt niet (meer). Koppel opnieuw.');
   if (!r.ok) throw new Error('GitHub antwoordde met ' + r.status);
   const d = await r.json();
@@ -693,42 +711,45 @@ async function ghGetSeeds() {
 }
 
 async function loadSeeds() {
-  try {
-    let text;
-    if (getToken()) text = (await ghGetSeeds()).text;
-    else text = await (await fetch(RAW_SEEDS + '?t=' + Date.now())).text();
-    seeds = parseSeeds(text);
-  } catch (e) { toast(e.message, true); }
-  renderSeeds();
+  for (const w of Object.keys(SEED_FILES)) {
+    try {
+      let text;
+      if (getToken()) text = (await ghGetSeeds(w)).text;
+      else text = await (await fetch(seedRaw(w) + '?t=' + Date.now())).text();
+      seedsBy[w] = parseSeeds(text);
+    } catch (e) { toast(e.message, true); }
+    renderSeeds(w);
+  }
 }
 
-function renderSeeds() {
-  const v = document.getElementById('chips-voorstel'), a = document.getElementById('chips-actief');
+function renderSeeds(w) {
+  const seeds = seedsBy[w], sx = seedSuffix(w);
+  const v = document.getElementById('chips-voorstel' + sx), a = document.getElementById('chips-actief' + sx);
   v.innerHTML = seeds.voorstel.length
-    ? seeds.voorstel.map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="approve" data-value="${esc(n)}" title="Goedkeuren" aria-label="${esc(n)} goedkeuren">✓</button><button type="button" data-seed="drop" data-value="${esc(n)}" title="Schrappen" aria-label="${esc(n)} schrappen">×</button></span>`).join('')
+    ? seeds.voorstel.map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="approve" data-which="${w}" data-value="${esc(n)}" title="Goedkeuren" aria-label="${esc(n)} goedkeuren">✓</button><button type="button" data-seed="drop" data-which="${w}" data-value="${esc(n)}" title="Schrappen" aria-label="${esc(n)} schrappen">×</button></span>`).join('')
     : '<span class="msg" style="padding:0">Geen voorstellen</span>';
-  a.innerHTML = [...seeds.actief].sort((x, y) => x.localeCompare(y)).map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="remove" data-value="${esc(n)}" title="Uit de lijst" aria-label="${esc(n)} uit de lijst">×</button></span>`).join('');
+  a.innerHTML = [...seeds.actief].sort((x, y) => x.localeCompare(y)).map(n => `<span class="chip">${esc(n)}<button type="button" data-seed="remove" data-which="${w}" data-value="${esc(n)}" title="Uit de lijst" aria-label="${esc(n)} uit de lijst">×</button></span>`).join('');
 }
 
-async function changeSeed(action, name) {
+async function changeSeed(action, name, w = 'indie') {
   name = (name || '').trim();
   if (!name) return;
   if (!getToken()) { switchTab('blocks'); toast('Koppel eerst je GitHub in de tab Blokkades.', true); return; }
   try {
-    const { text, sha } = await ghGetSeeds();
+    const { text, sha } = await ghGetSeeds(w);
     let t = text;
     if (action === 'approve' || action === 'drop') t = editBlocks(t, 'voorstel', name, 'remove');
     if (action === 'remove') t = editBlocks(t, 'actief', name, 'remove');
     if (action === 'approve' || action === 'add') t = editBlocks(t, 'actief', name, 'add');
     if (t === text) { toast(`Niets veranderd voor "${name}".`); return; }
     const msg = { approve: 'Startartiest goedgekeurd', drop: 'Voorstel geschrapt', remove: 'Startartiest geschrapt', add: 'Startartiest toegevoegd' }[action];
-    const r = await fetch(SEEDS_API, {
+    const r = await fetch(seedApi(w), {
       method: 'PUT',
       headers: { Authorization: 'Bearer ' + getToken(), Accept: 'application/vnd.github+json' },
-      body: JSON.stringify({ message: `${msg}: ${name}`, content: b64encode(t), sha })
+      body: JSON.stringify({ message: `${msg}${w === 'jazz' ? ' (jazz)' : ''}: ${name}`, content: b64encode(t), sha })
     });
     if (!r.ok) throw new Error(r.status === 409 ? 'Het bestand veranderde net. Probeer opnieuw.' : 'Opslaan mislukt (' + r.status + ')');
-    seeds = parseSeeds(t); renderSeeds();
+    seedsBy[w] = parseSeeds(t); renderSeeds(w);
     toast(`${msg}: ${name}. Telt mee vanaf de volgende run.`);
   } catch (e) { toast(e.message, true); }
 }
@@ -736,6 +757,10 @@ async function changeSeed(action, name) {
 document.getElementById('seed-add').addEventListener('click', () => {
   const inp = document.getElementById('seed-new');
   changeSeed('add', inp.value).then(() => { inp.value = ''; });
+});
+document.getElementById('seed-add-jazz').addEventListener('click', () => {
+  const inp = document.getElementById('seed-new-jazz');
+  changeSeed('add', inp.value, 'jazz').then(() => { inp.value = ''; });
 });
 
 function switchTab(name) {
@@ -765,7 +790,7 @@ document.addEventListener('click', e => {
   if (b.dataset.blockGenre) changeBlock('genres', b.dataset.blockGenre, 'add');
   else if (b.dataset.blockArtist) changeBlock('artiesten', b.dataset.blockArtist, 'add');
   else if (b.dataset.unblock) changeBlock(b.dataset.unblock, b.dataset.value, 'remove');
-  else if (b.dataset.seed) changeSeed(b.dataset.seed, b.dataset.value);
+  else if (b.dataset.seed) changeSeed(b.dataset.seed, b.dataset.value, b.dataset.which || 'indie');
 });
 
 async function init() {

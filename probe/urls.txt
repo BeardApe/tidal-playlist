@@ -1,3 +1,0 @@
-rb_jazzfm https://de1.api.radio-browser.info/json/stations/byname/jazz.fm91
-rb_cjrt https://de1.api.radio-browser.info/json/stations/byname/CJRT
-mytuner_cjrt https://mytuner-radio.com/radio/cjrt-fm-jazzfm91-407457/

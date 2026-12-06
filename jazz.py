@@ -17,6 +17,7 @@ State (state_jazz.json in repo):
 """
 
 import os
+import re
 import json
 import random
 import unicodedata
@@ -26,16 +27,21 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from rust import _recco, intensiteit
 from muziekinfo import artiest_tags
+from jazz_bronnen import alle_kandidaten, spotify_token, zoek_isrc
 
 # Het id uit de Tidal-playlist-URL. Niet geheim, dus gewoon hier.
 TIDAL_PLAYLIST_ID     = "efc92d5f-7912-453b-9576-8a63bde1dd29"
 SPOTIFY_CLIENT_ID     = os.environ.get("SPOTIFY_CLIENT_ID", "")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "")
 
-TARGET_SIZE       = 350   # de playlist wordt elke run aangevuld tot dit aantal (6-12-2026: was 200;
-                          # de Jazz DJ speelt een nummer pas na 5 dagen opnieuw, ~55 nummers per ochtend)
-MAX_AGE_DAYS      = 49    # na zeven weken schuift een nummer eruit
-NIEUW_PER_WEEK    = 50    # elke week gaan minstens zoveel van de oudste eruit, zodat er elke week nieuwe nummers komen
+# Sinds 6-12-2026 draait de run elke dag en is de lijst zo groot mogelijk (PJ: "zo groot mogelijke, verse lijst").
+# Geen doelaantal meer: elke dag komen er nummers bij, na MAX_AGE_DAYS gaan ze eruit.
+MAX_AGE_DAYS      = 30    # na een maand schuift een nummer eruit (was 49)
+ALBUM_PER_DAG     = 10    # zoveel nieuwe per dag uit de vaste albumlijst (die raakt anders snel op)
+EXTRA_PER_DAG     = 100   # veiligheidsgrens voor de extra bronnen (Spotify-lijsten, KMHD, startartiesten)
+MAX_METEN         = 800   # hoogstens zoveel extra kandidaten per run meten
+MAX_PLAYLIST      = 3000  # veiligheidsgrens: daarboven gaan ook jongere nummers eruit, oudste eerst
+AFGEKEURD_DAGEN   = 60    # te wakker gemeten: zo lang niet opnieuw meten
 MAX_PER_ARTIEST   = 20    # hoogstens zoveel nummers van dezelfde artiest in de playlist
 SEEN_EXPIRY_DAYS  = 150   # daarna mag een track opnieuw gekozen worden
 MAX_PER_ALBUM     = 3     # per run hoogstens zoveel nummers uit hetzelfde album
@@ -367,13 +373,16 @@ def te_wakker(waarde) -> bool:
     return MAX_INTENSITEIT is not None and waarde is not None and waarde > MAX_INTENSITEIT
 
 
+BRONNEN = ("Album~", "Pick~", "Spotify~", "KMHD", "Deezer~")
+
+
 def cleanup_playlist(session, playlist_id: str, playlist_log: dict, pool_ids: set) -> dict:
     """
     Haalt tracks weg:
       - ouder dan MAX_AGE_DAYS
       - niet afkomstig uit de vaste lijst (alles van de vorige, vrije versie)
       - niet (meer) op een album uit de lijst (een verkeerd gevonden album)
-      - de oudste, tot er plaats is voor NIEUW_PER_WEEK nieuwe
+      - de oudste, als de lijst boven MAX_PLAYLIST zou gaan
     """
     cutoff = (datetime.now() - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
     try:
@@ -385,7 +394,7 @@ def cleanup_playlist(session, playlist_id: str, playlist_log: dict, pool_ids: se
                 to_remove.append(i)
                 continue
             source = entry.get("source", "")
-            if not (source.startswith("Album~") or source.startswith("Pick~")):
+            if not source.startswith(BRONNEN):
                 to_remove.append(i)
             elif source.startswith("Album~") and source in GEVONDEN and tid not in pool_ids:
                 print(f"  ✗ niet van het juiste album: {entry.get('artist')} / {entry.get('title')} ({source})")
@@ -397,13 +406,13 @@ def cleanup_playlist(session, playlist_id: str, playlist_log: dict, pool_ids: se
                 to_remove.append(i)
             elif entry.get("date", "9999-12-31") < cutoff:
                 to_remove.append(i)
-        # Elke week verversen: de oudste eruit tot er plaats is voor NIEUW_PER_WEEK nieuwe
-        over = len(tidal_ids) - len(to_remove) - (TARGET_SIZE - NIEUW_PER_WEEK)
+        # Veiligheidsgrens: plaats houden voor een volle run nieuwe nummers
+        over = len(tidal_ids) - len(to_remove) - (MAX_PLAYLIST - ALBUM_PER_DAG - EXTRA_PER_DAG)
         if over > 0:
             blijven = [i for i in range(len(tidal_ids)) if i not in to_remove]
             blijven.sort(key=lambda i: (playlist_log.get(tidal_ids[i]) or {}).get("date", ""))
             to_remove = sorted(to_remove + blijven[:over])
-            print(f"  {over} oudste nummers eruit voor de wekelijkse verversing")
+            print(f"  {over} oudste nummers eruit (veiligheidsgrens {MAX_PLAYLIST})")
         for idx in sorted(to_remove, reverse=True):
             session.playlist(playlist_id).remove_by_index(idx)
         for idx in to_remove:
@@ -444,6 +453,80 @@ def next_ok(pool, seen, existing_ids, per_group, per_artiest=None):
             continue
         return c
     return None
+
+
+def tidal_versie(session, c):
+    """Het nummer op Tidal: eerst op ISRC, anders zoeken op artiest en titel (zelfde ISRC of zelfde titel)."""
+    wie, wat = simplify(c["artist"]), simplify(re.split(r" - |\(|\[", c["title"])[0])
+
+    def past(t, op_titel):
+        a = simplify(t.artist.name)
+        if not wie or not (wie in a or a in wie):
+            return False
+        if not MIN_DURATION <= (getattr(t, "duration", 0) or 0) <= MAX_DURATION:
+            return False
+        return (getattr(t, "isrc", "") or "").upper() == c["isrc"] or (op_titel and simplify(t.name).startswith(wat))
+    try:
+        for t in session.get_tracks_by_isrc(c["isrc"]):
+            if past(t, True):
+                return t
+    except Exception:
+        pass
+    try:
+        kort = re.split(r" - |\(", c["title"])[0]
+        res = session.search(f"{c['artist']} {kort}", models=[tidalapi.media.Track], limit=10)
+        tracks = res.get("tracks", [])
+        return next((t for t in tracks if past(t, False)), None) or next((t for t in tracks if past(t, True)), None)
+    except Exception:
+        return None
+
+
+def extra_nummers(session, seen, existing_ids, per_artiest, afgekeurd, lookup) -> list:
+    """Kandidaten uit de extra bronnen: meten, alleen zacht genoeg, en dan het juiste nummer op Tidal (via ISRC)."""
+    print("\n[Extra bronnen]")
+    token = spotify_token(SPOTIFY_CLIENT_ID, SPOTIFY_CLIENT_SECRET)
+    kandidaten, gezien = [], set()
+    for c in alle_kandidaten(token):
+        key = normalize_key(c["artist"], c["title"])
+        if key in seen or key in afgekeurd or key in gezien or is_skipped(c["title"]):
+            continue
+        gezien.add(key)
+        kandidaten.append(c)
+    print(f"  {len(kandidaten)} nieuwe kandidaten")
+    today = datetime.now().strftime("%Y-%m-%d")
+    goed, gemeten, start = [], 0, 0
+    while len(goed) < EXTRA_PER_DAG and gemeten < MAX_METEN and start < len(kandidaten):
+        deel = kandidaten[start:start + 50]
+        start += 50
+        deel = [c for c in deel if per_artiest.get(artiest_sleutel(c["artist"]), 0) < MAX_PER_ARTIEST]
+        for c in deel:
+            if not c.get("isrc"):
+                c["isrc"] = zoek_isrc(token, c["artist"], c["title"])
+        deel = [c for c in deel if c.get("isrc")]
+        gemeten += len(deel)
+        f = _recco(sorted({c["isrc"] for c in deel}))
+        for c in deel:
+            feat = f.get(c["isrc"])
+            key = normalize_key(c["artist"], c["title"])
+            if not feat or feat.get("energy") is None:
+                continue
+            c["intensiteit"] = intensiteit(feat)
+            if te_wakker(c["intensiteit"]):
+                afgekeurd[key] = today
+                continue
+            if len(goed) >= EXTRA_PER_DAG or per_artiest.get(artiest_sleutel(c["artist"]), 0) >= MAX_PER_ARTIEST:
+                continue
+            track = tidal_versie(session, c)
+            if not track or str(track.id) in existing_ids:
+                continue
+            c.update({"track": track, "energy": feat.get("energy"), "tempo": round(feat.get("tempo") or 0),
+                      "loudness": feat.get("loudness"), "acousticness": feat.get("acousticness"),
+                      "kind": "instrumentaal" if (feat.get("instrumentalness") or 0) >= 0.5 else "zang"})
+            existing_ids.add(str(track.id))
+            per_artiest[artiest_sleutel(c["artist"])] = per_artiest.get(artiest_sleutel(c["artist"]), 0) + 1
+            goed.append(c)
+    print(f"  {gemeten} gemeten, {len(goed)} zacht genoeg en op Tidal gevonden")
+    return goed
 
 
 def main():
@@ -490,8 +573,8 @@ def main():
             c.update(metingen.get(str(c["track"].id), {}))
 
     today = datetime.now().strftime("%Y-%m-%d")
-    needed = max(0, TARGET_SIZE - len(existing_ids))
-    print(f"\nIn playlist: {len(existing_ids)}, aan te vullen: {needed}\n")
+    needed = ALBUM_PER_DAG
+    print(f"\nIn playlist: {len(existing_ids)}, uit de albums: {needed}\n")
 
     # Reserve: nummers die al eens gedraaid hebben, oudste eerst. Alleen
     # gebruikt als de verse kandidaten op zijn.
@@ -534,8 +617,27 @@ def main():
         playlist_log[tid].update({k: c[k] for k in ("intensiteit", "energy", "tempo", "loudness", "acousticness") if k in c})
         print(f"  ✓ [{c['source']}] {c['artist']} / {c['title']}")
 
+    # Extra bronnen: Spotify-lijsten, Coffee Table Jazz, KMHD, startartiesten
+    afgekeurd = {k: v for k, v in state.get("afgekeurd", {}).items()
+                 if v >= (datetime.now() - timedelta(days=AFGEKEURD_DAGEN)).strftime("%Y-%m-%d")}
+    for c in extra_nummers(session, seen, existing_ids, per_artiest, afgekeurd, lookup):
+        track = c["track"]
+        tid = str(track.id)
+        added.append(track)
+        existing_ids.add(tid)
+        genres = lookup.get(c["artist"])
+        seen[normalize_key(c["artist"], c["title"])] = {
+            "date": today, "source": c["source"], "artist": c["artist"],
+            "title": c["title"], "kind": c["kind"], "genres": genres}
+        playlist_log[tid] = {"date": today, "artist": c["artist"], "title": c["title"],
+                             "source": c["source"], "kind": c["kind"], "genres": genres, "isrc": c["isrc"]}
+        playlist_log[tid].update({k: c[k] for k in ("intensiteit", "energy", "tempo", "loudness", "acousticness") if k in c})
+        print(f"  ✓ [{c['source']}] {c['artist']} / {c['title']} ({c['kind']}, {c['intensiteit']})")
+    state["afgekeurd"] = afgekeurd
+
     if added:
-        session.playlist(TIDAL_PLAYLIST_ID).add([t.id for t in added])
+        for i in range(0, len(added), 100):
+            session.playlist(TIDAL_PLAYLIST_ID).add([t.id for t in added[i:i + 100]])
         print(f"\n[Tidal] {len(added)} tracks toegevoegd ✓")
     else:
         print("\n[Tidal] Geen nieuwe tracks gevonden.")
