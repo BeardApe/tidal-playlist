@@ -30,3 +30,9 @@ nrk_jazz2 200 14982
 swissjazz_dag 200 130403
 wdcb_spin 200 164549
 jazz24_composer 404 37
+ctj_embed 200 151793
+ctj_page 200 189422
+orb_jazzfm91 200 81572
+orb_jazzfm91_b 200 81572
+orb_jazzfm91_1 200 81572
+mytuner_jazzfm91 404 31037
