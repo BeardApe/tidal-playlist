@@ -115,43 +115,43 @@ milyo kolarov
 [nummers]
 # Losse nummers die nooit meer mogen spelen, meestal via de knop
 # "Nooit meer" in Home Assistant. Vorm: artiest | titel | tidal-id
-madonna | music | 1757694
+madonna | music | 1757694 | DoubleJ
 randy newman | simon smith and the amazing dancing bear (2002 remaster) | 212943
-gorki | beste bill (2005 remastered version2004 - remaster) | 1475286
-kara jackson | recognized | 265275767
+gorki | beste bill (2005 remastered version2004 - remaster) | 1475286 | LastFM~Marble Sounds
+kara jackson | recognized | 265275767 | LastFM~Moses Sumney
 dām-funk | hood biz | 108120623
 björk | it's oh so quiet | 3309
 pnau | change | 565767798
-pedro mizutani | queria ter nove | 508413572
-the school | valentine | 418739209
+pedro mizutani | queria ter nove | 508413572 | NPR-AllSongsConsidered
+the school | valentine | 418739209 | LastFM~Camera Obscura
 tori amos | spark | 4074156
-sneaky sound system | shiver | 419279907
+sneaky sound system | shiver | 419279907 | DoubleJ
 emilíana torrini | sea people | 341261897
-abel ghekiere | caroline (single) | 413581432
-smush | milkweed butterfly | 558010007
+abel ghekiere | caroline (single) | 413581432 | Duyster
+smush | milkweed butterfly | 558010007 | KCRW-MorningBecomesEclectic
 disclosure/rivo/eliza doolittle | you & me (rivo remix) | 335334419
-the suburbs | waiting (live) | 339564
-dizzy gillespie | caravan | 94441288
-lcd soundsystem | movement | 1413354
-amanda palmer | drowning in the sound | 473579141
-portishead | magic doors | 4023
+the suburbs | waiting (live) | 339564 | TheCurrent
+dizzy gillespie | caravan | 94441288 | TheCurrent
+lcd soundsystem | movement | 1413354 | DoubleJ
+amanda palmer | drowning in the sound | 473579141 | TheCurrent
+portishead | magic doors | 4023 | SomaFM-Lush
 sweetback | au natural | 1311323
-goldscammer | it gets old | 574363929
+goldscammer | it gets old | 574363929 | Duyster
 noise addict/ben lee | i wish i was him (single version) | 71380192
-for nina | swallow | 438821733
-hot butter | popcorn (instrumental) | 13859745
+for nina | swallow | 438821733 | KCRW-MorningBecomesEclectic
+hot butter | popcorn (instrumental) | 13859745 | TheCurrent
 hope sandoval and the warm inventions | for the rest of your life | 214192217
-the brown hornet | pogo | 235712276
-johnny cash | i walk the line | 26484963
-dean martin | ain't that a kick in the head | 35217377
-harry belafonte | the banana boat song (day-o) | 31795
-sampa the great | simon says | 558110898
-madra salach | ribbon factory | 564202721
-lana del rey | video games | 13152062
-gordon lightfoot | early morning rain | 4266202
+the brown hornet | pogo | 235712276 | DoubleJ
+johnny cash | i walk the line | 26484963 | TheCurrent
+dean martin | ain't that a kick in the head | 35217377 | TheCurrent
+harry belafonte | the banana boat song (day-o) | 31795 | Duyster
+sampa the great | simon says | 558110898 | DoubleJ
+madra salach | ribbon factory | 564202721 | WXPN-BestNewMusic
+lana del rey | video games | 13152062 | DoubleJ
+gordon lightfoot | early morning rain | 4266202 | RadioParadise-Mellow
 leonard cohen | everybody knows | 32572488
-benjamin clementine | cornerstone | 77653503
+benjamin clementine | cornerstone | 77653503 | Deezer~Agnes Obel
 trio artemis/adalgiso ferraris | schwarze augen (black eyes) | 54359872
-tortoise | speakeasy | 279507617
-cristine combe | transformations | 108287796
-milyo kolarov | analogue beam | 125972791
+tortoise | speakeasy | 279507617 | Duyster
+cristine combe | transformations | 108287796 | DreamTime
+milyo kolarov | analogue beam | 125972791 | DreamTime
