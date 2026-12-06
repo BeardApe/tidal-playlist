@@ -36,3 +36,5 @@ orb_jazzfm91 200 81572
 orb_jazzfm91_b 200 81572
 orb_jazzfm91_1 200 81572
 mytuner_jazzfm91 404 31037
+orb_cjrt0 200 94171
+orb_cjrt1 200 94284
