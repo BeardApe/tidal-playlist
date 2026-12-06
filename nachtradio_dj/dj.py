@@ -22,6 +22,7 @@ from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 STATE_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state.json"
+JAZZ_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/state_jazz.json"
 BLOK_URL = "https://raw.githubusercontent.com/BeardApe/tidal-playlist/main/blokkades.txt"
 HA = "http://supervisor/core/api"
 
@@ -161,8 +162,8 @@ def lees_blokkades(tekst):
     return artiesten, nummers, ids
 
 
-def laad_pool():
-    st = json.loads(haal(STATE_URL))
+def laad_pool(url=STATE_URL, jazz=False):
+    st = json.loads(haal(url))
     try:
         artiesten, nummers, ids = lees_blokkades(haal(BLOK_URL))
     except Exception as e:
@@ -176,42 +177,61 @@ def laad_pool():
         if tid in ids or norm_artist(artist) in artiesten or sleutel(artist, title) in nummers:
             continue
         pool.append({"id": str(tid), "artist": artist, "title": title,
-                     "rust": int(v.get("rust") or 3), "key": sleutel(artist, title),
-                     "datum": v.get("date") or ""})
+                     "rust": 1 if jazz else int(v.get("rust") or 3), "key": sleutel(artist, title),
+                     "datum": v.get("date") or "", "soort": v.get("kind") or ""})
     return pool
 
 
 # ---------------------------------------------------------------- historiek
 
-def laad_historiek():
+def laad_historiek(pad=HISTORIEK_FILE):
     try:
-        with open(HISTORIEK_FILE) as f:
+        with open(pad) as f:
             return json.load(f)
     except Exception:
         return {"gespeeld": {}, "artiest": {}}
 
 
-def bewaar_historiek(h):
+def bewaar_historiek(h, pad=HISTORIEK_FILE):
     # Alleen de laatste 90 dagen bijhouden
     grens = (datetime.now() - timedelta(days=90)).isoformat()
     h["gespeeld"] = {k: v for k, v in h["gespeeld"].items() if v >= grens}
     h["artiest"] = {k: v for k, v in h["artiest"].items() if v >= grens}
-    tmp = HISTORIEK_FILE + ".tmp"
+    tmp = pad + ".tmp"
     with open(tmp, "w") as f:
         json.dump(h, f)
-    os.replace(tmp, HISTORIEK_FILE)
+    os.replace(tmp, pad)
 
 
 # ---------------------------------------------------------------- de DJ
 
+NACHTRADIO = {"naam": "Nachtradio DJ", "sensor": "sensor.nachtradio_dj", "icoon": "mdi:radio",
+              "url": STATE_URL, "historiek": HISTORIEK_FILE, "jazz": False}
+JAZZ = {"naam": "Jazz DJ", "sensor": "sensor.jazz_dj", "icoon": "mdi:saxophone",
+        "url": JAZZ_URL, "historiek": "/data/historiek_jazz.json", "jazz": True}
+
+
+def jazz_opties(opt):
+    """De jazz-DJ: dezelfde speler, eigen schakelaar, geen blokken (alles is zacht), geen nieuw/gekend-mix."""
+    j = dict(opt)
+    j.update({"schakelaar": opt.get("jazz_schakelaar") or "input_boolean.jazz_dj",
+              "max_rust_dag": 5, "max_rust_avond": 5, "max_rust_nacht": 5,
+              "zelfde_artiest_uren": int(opt.get("jazz_zelfde_artiest_uren", 1) or 0),
+              "rust_dagen": int(opt.get("jazz_rust_dagen", 5) or 0),
+              "aandeel_nieuw": None})
+    return j
+
+
 class DJ:
-    def __init__(self, opt):
+    def __init__(self, opt, profiel=NACHTRADIO, andere=None):
         self.opt = opt
+        self.profiel = profiel
+        self.andere = andere        # schakelaar van de andere DJ: die gaat uit als deze aangaat
         self.speler = opt["speler"]
         self.schakelaar = opt["schakelaar"]
         self.tz = None
         self.pool, self.pool_tijd = [], 0
-        self.h = laad_historiek()
+        self.h = laad_historiek(profiel["historiek"])
         self.aan_vorige = False
         self.ingepland = {}         # key -> tijdstip: wat de DJ zelf in de wachtrij zette
         self.eigen = {}             # tidal-id en key -> nummer: alles wat de DJ zelf klaarzette (ook als het later uit de pool valt)
@@ -224,6 +244,7 @@ class DJ:
         self.plan = []              # wat er na het klaargezette nummer nog komt
         self.nu_speelt = ""
         self.fouten_uri = 0
+        self.laatste_soort = ""    # jazz: zang of instrumentaal, om af te wisselen
 
     # --- tijd en blok
     def nu(self):
@@ -248,7 +269,7 @@ class DJ:
         return start.isoformat()
 
     # --- keuze
-    def kies(self, bij, keys_weg, artiesten_weg):
+    def kies(self, bij, keys_weg, artiesten_weg, niet_soort=""):
         """Kiest één nummer voor het tijdstip `bij`. keys_weg/artiesten_weg: al gepland, niet nog eens."""
         naam, max_rust = self.blok(bij)
         vandaag = self.dagstart()
@@ -280,15 +301,20 @@ class DJ:
             # Alles van dit blok speelde vandaag al: neem wat het langst geleden speelde.
             kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in keys_weg],
                                 key=lambda t: gespeeld.get(t["key"], ""))[:20]
-            log(f"blok {naam}: alles speelde vandaag al, herhaling onvermijdelijk")
+            self.log(f"blok {naam}: alles speelde vandaag al, herhaling onvermijdelijk")
         if not kandidaten:
             return None
+
+        # Jazz: zang en instrumentaal om beurten.
+        if niet_soort:
+            ander = [t for t in kandidaten if t["soort"] and t["soort"] != niet_soort]
+            kandidaten = ander or kandidaten
 
         # Zoals een radiozender: een deel nieuw (de laatste week toegevoegd), de rest gekend.
         grens_nieuw = (self.nu() - timedelta(days=NIEUW_DAGEN)).strftime("%Y-%m-%d")
         nieuw = [t for t in kandidaten if t["datum"] >= grens_nieuw]
         gekend = [t for t in kandidaten if t["datum"] < grens_nieuw]
-        if nieuw and gekend:
+        if nieuw and gekend and self.opt.get("aandeel_nieuw") is not None:
             kandidaten = nieuw if random.random() * 100 < self.opt.get("aandeel_nieuw", 35) else gekend
 
         def gewicht(t):
@@ -309,7 +335,8 @@ class DJ:
             keys = set(self.ingepland) | {t["key"] for t in self.plan}
             artiesten = {eerste_artiest(t["artist"]) for t in self.plan} | \
                         {eerste_artiest(t["artist"]) for t in self.pool if t["key"] in self.ingepland}
-            t = self.kies(bij, keys, artiesten)
+            vorige = self.plan[-1]["soort"] if self.plan else self.laatste_soort
+            t = self.kies(bij, keys, artiesten, vorige)
             if not t:
                 break
             self.plan.append(t)
@@ -324,20 +351,20 @@ class DJ:
             return True
         except Exception as e:
             self.fouten_uri += 1
-            log(f"Tidal-id {t['id']} lukt niet ({fout_tekst(e)}), probeer op naam")
+            self.log(f"Tidal-id {t['id']} lukt niet ({fout_tekst(e)}), probeer op naam")
         try:
             actie("music_assistant", "play_media", {**basis, "media_id": t["title"], "artist": t["artist"],
                                                      "media_type": "track"})
             return True
         except Exception as e:
-            log(f"ook op naam lukt het niet: {t['artist']} - {t['title']} ({fout_tekst(e)})")
+            self.log(f"ook op naam lukt het niet: {t['artist']} - {t['title']} ({fout_tekst(e)})")
             return False
 
     def zet_klaar(self, enqueue="add"):
         for _ in range(5):
             self.vul_plan()
             if not self.plan:
-                log("geen enkel nummer beschikbaar")
+                self.log("geen enkel nummer beschikbaar")
                 return False
             t = self.plan.pop(0)
             naam, max_rust = self.blok(self.nu() + timedelta(minutes=DUUR))
@@ -350,7 +377,9 @@ class DJ:
                 if len(self.eigen) > 400:
                     self.eigen = dict(list(self.eigen.items())[-200:])
                 self.laatste = ([f"{t['artist']} - {t['title']}"] + self.laatste)[:10]
-                log(f"[{naam}] {'start' if enqueue != 'add' else 'klaar'}: {t['artist']} - {t['title']} (rust {t['rust']})")
+                self.laatste_soort = t.get("soort", "")
+                extra = t.get("soort") if self.profiel["jazz"] else f"{naam}, rust {t['rust']}"
+                self.log(f"{'start' if enqueue != 'add' else 'klaar'}: {t['artist']} - {t['title']} ({extra})")
                 self.vul_plan()
                 return True
             self.ingepland[t["key"]] = time.time()  # niet meteen opnieuw proberen
@@ -404,7 +433,7 @@ class DJ:
             nu = self.nu().isoformat()
             self.h["gespeeld"][t["key"]] = nu
             self.h["artiest"][eerste_artiest(t["artist"])] = nu
-            bewaar_historiek(self.h)
+            bewaar_historiek(self.h, self.profiel["historiek"])
         return t
 
     def shuffle_uit(self):
@@ -412,14 +441,14 @@ class DJ:
         try:
             actie("media_player", "shuffle_set", {"entity_id": self.speler, "shuffle": False})
         except Exception as e:
-            log(f"shuffle uitzetten lukt niet: {fout_tekst(e)}")
+            self.log(f"shuffle uitzetten lukt niet: {fout_tekst(e)}")
 
     def zet_uit(self, reden):
-        log(f"DJ gaat uit: {reden}")
+        self.log(f"DJ gaat uit: {reden}")
         try:
             actie("input_boolean", "turn_off", {"entity_id": self.schakelaar})
         except Exception as e:
-            log(f"schakelaar uitzetten lukt niet: {fout_tekst(e)}")
+            self.log(f"schakelaar uitzetten lukt niet: {fout_tekst(e)}")
         self.aan_vorige = False
         self.ingepland.clear()
         self.plan = []
@@ -427,8 +456,8 @@ class DJ:
     def sensor(self, status):
         naam, max_rust = self.blok()
         try:
-            ha("POST", "/states/sensor.nachtradio_dj", {"state": status, "attributes": {
-                "friendly_name": "Nachtradio DJ", "icon": "mdi:radio",
+            ha("POST", f"/states/{self.profiel['sensor']}", {"state": status, "attributes": {
+                "friendly_name": self.profiel["naam"], "icon": self.profiel["icoon"],
                 "blok": naam, "max_rust": max_rust, "nummers_in_pool": len(self.pool),
                 "nummers_in_blok": sum(1 for t in self.pool if t["rust"] <= max_rust),
                 "vandaag_gespeeld": sum(1 for v in self.h["gespeeld"].values() if v >= self.dagstart()),
@@ -443,11 +472,11 @@ class DJ:
     def stap(self):
         if time.time() - self.pool_tijd > VERVERS_POOL or not self.pool:
             try:
-                self.pool = laad_pool()
+                self.pool = laad_pool(self.profiel["url"], self.profiel["jazz"])
                 self.pool_tijd = time.time()
-                log(f"{len(self.pool)} nummers geladen uit state.json")
+                self.log(f"{len(self.pool)} nummers geladen uit state.json")
             except Exception as e:
-                log(f"state.json ophalen mislukt: {e}")
+                self.log(f"state.json ophalen mislukt: {e}")
                 if not self.pool:
                     return
         # Oude inplanningen vergeten na 2 uur
@@ -470,7 +499,13 @@ class DJ:
             self.ingepland.clear()
             self.plan = []
             self.vreemd_sinds = None
-            log("DJ aangezet")
+            self.log("DJ aangezet")
+            if self.andere and (state(self.andere) or {}).get("state") == "on":
+                # Maar één DJ tegelijk op de speler
+                try:
+                    actie("input_boolean", "turn_off", {"entity_id": self.andere})
+                except Exception as e:
+                    self.log(f"andere DJ uitzetten lukt niet: {fout_tekst(e)}")
             self.shuffle_uit()
             if self.zet_klaar("replace"):
                 self.zet_klaar("add")
@@ -485,7 +520,7 @@ class DJ:
                 self.zet_uit(f"speler staat al 3 minuten {sp.get('state')}")
                 self.sensor("uit")
             else:
-                log(f"speler staat {sp.get('state')}, even afwachten")
+                self.log(f"speler staat {sp.get('state')}, even afwachten")
             return
         self.storing_sinds = None
 
@@ -514,7 +549,7 @@ class DJ:
                 self.zet_uit("wachtrij blijft leeg en speler staat stil")
                 self.sensor("uit")
                 return
-            log("wachtrij leeg, ik start opnieuw")
+            self.log("wachtrij leeg, ik start opnieuw")
             self.herstarts = (self.herstarts + [time.time()])[-3:]
             if self.zet_klaar("replace"):
                 self.zet_klaar("add")
@@ -534,27 +569,40 @@ class DJ:
         try:
             tz = (ha("GET", "/config") or {}).get("time_zone")
             self.tz = ZoneInfo(tz) if tz else None
-            log(f"verbonden met Home Assistant, tijdzone {tz}")
+            self.log(f"verbonden met Home Assistant, tijdzone {tz}")
         except Exception as e:
-            log(f"Home Assistant niet bereikbaar: {fout_tekst(e)}")
+            self.log(f"Home Assistant niet bereikbaar: {fout_tekst(e)}")
         if not TOKEN:
-            log("LET OP: geen SUPERVISOR_TOKEN gevonden, Home Assistant zal weigeren (401)")
+            self.log("LET OP: geen SUPERVISOR_TOKEN gevonden, Home Assistant zal weigeren (401)")
         try:
             if state(self.speler) is None:
-                log(f"LET OP: speler {self.speler} bestaat niet. Pas de naam aan in de instellingen van de app.")
+                self.log(f"LET OP: speler {self.speler} bestaat niet. Pas de naam aan in de instellingen van de app.")
             if state(self.schakelaar) is None:
-                log(f"LET OP: schakelaar {self.schakelaar} bestaat niet. Maak een helper 'Schakelaar' "
+                self.log(f"LET OP: schakelaar {self.schakelaar} bestaat niet. Maak een helper 'Schakelaar' "
                     f"met die naam (Instellingen > Apparaten en diensten > Helpers).")
         except Exception as e:
-            log(f"controle bij de start mislukt: {fout_tekst(e)}")
-        while True:
+            self.log(f"controle bij de start mislukt: {fout_tekst(e)}")
+
+    def log(self, msg):
+        log(f"[{self.profiel['naam']}] {msg}")
+
+
+def main():
+    with open(OPTIONS_FILE) as f:
+        opt = json.load(f)
+    jazz = jazz_opties(opt)
+    djs = [DJ(opt, NACHTRADIO, andere=jazz["schakelaar"]),
+           DJ(jazz, JAZZ, andere=opt["schakelaar"])]
+    for dj in djs:
+        dj.start()
+    while True:
+        for dj in djs:
             try:
-                self.stap()
+                dj.stap()
             except Exception as e:
-                log(f"fout: {fout_tekst(e)}")
-            time.sleep(TICK)
+                dj.log(f"fout: {fout_tekst(e)}")
+        time.sleep(TICK)
 
 
 if __name__ == "__main__":
-    with open(OPTIONS_FILE) as f:
-        DJ(json.load(f)).start()
+    main()

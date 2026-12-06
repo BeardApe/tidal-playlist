@@ -32,8 +32,11 @@ TIDAL_PLAYLIST_ID     = "efc92d5f-7912-453b-9576-8a63bde1dd29"
 SPOTIFY_CLIENT_ID     = os.environ.get("SPOTIFY_CLIENT_ID", "")
 SPOTIFY_CLIENT_SECRET = os.environ.get("SPOTIFY_CLIENT_SECRET", "")
 
-TARGET_SIZE       = 200   # de playlist wordt elke run aangevuld tot dit aantal
-MAX_AGE_DAYS      = 49    # na zeven weken schuift een nummer eruit (~30 per week)
+TARGET_SIZE       = 350   # de playlist wordt elke run aangevuld tot dit aantal (6-12-2026: was 200;
+                          # de Jazz DJ speelt een nummer pas na 5 dagen opnieuw, ~55 nummers per ochtend)
+MAX_AGE_DAYS      = 49    # na zeven weken schuift een nummer eruit
+NIEUW_PER_WEEK    = 50    # elke week gaan minstens zoveel van de oudste eruit, zodat er elke week nieuwe nummers komen
+MAX_PER_ARTIEST   = 20    # hoogstens zoveel nummers van dezelfde artiest in de playlist
 SEEN_EXPIRY_DAYS  = 150   # daarna mag een track opnieuw gekozen worden
 MAX_PER_ALBUM     = 3     # per run hoogstens zoveel nummers uit hetzelfde album
 MIN_DURATION      = 140   # seconden
@@ -281,7 +284,10 @@ def find_album(session: tidalapi.Session, artist: str, title: str):
                  if want in simplify(a.name) and who in simplify(a.artist.name)]
         if exact:
             return min(exact, key=lambda a: len(a.name))
-        loose = [a for a in albums if want in simplify(a.name)]
+        # Ook goed: de artiest staat bij de andere artiesten van het album (duo-albums).
+        # Nooit een album met de juiste titel van een vreemde artiest (Here's to Life van Sarah Morrau).
+        loose = [a for a in albums if want in simplify(a.name)
+                 and any(who in simplify(x.name) for x in (getattr(a, "artists", None) or [a.artist]))]
         if loose:
             return min(loose, key=lambda a: len(a.name))
     except Exception as e:
@@ -303,6 +309,9 @@ def find_track(session: tidalapi.Session, artist: str, title: str):
 MISSING = []   # wat Tidal niet vond; komt in state_jazz.json onder last_run
 
 
+GEVONDEN = set()   # bronnen (Album~titel, Pick~artiest) die deze run op Tidal gevonden zijn
+
+
 def build_pool(session, albums, picks, label) -> list:
     """Alle kandidaat-tracks van één soort (zang of instrumentaal)."""
     pool = []
@@ -312,6 +321,7 @@ def build_pool(session, albums, picks, label) -> list:
             print(f"  ✗ Album niet gevonden: {artist} / {album_title}")
             MISSING.append(f"{artist} / {album_title}")
             continue
+        GEVONDEN.add(f"Album~{album_title}")
         try:
             for track in album.tracks():
                 pool.append({"track": track, "artist": track.artist.name,
@@ -324,6 +334,7 @@ def build_pool(session, albums, picks, label) -> list:
         if not track:
             MISSING.append(f"{artist} / {title} (nummer)")
             continue
+        GEVONDEN.add(f"Pick~{artist}")
         if track:
             pool.append({"track": track, "artist": track.artist.name,
                          "title": track.name, "group": f"pick:{artist}", "kind": label,
@@ -356,11 +367,13 @@ def te_wakker(waarde) -> bool:
     return MAX_INTENSITEIT is not None and waarde is not None and waarde > MAX_INTENSITEIT
 
 
-def cleanup_playlist(session, playlist_id: str, playlist_log: dict) -> dict:
+def cleanup_playlist(session, playlist_id: str, playlist_log: dict, pool_ids: set) -> dict:
     """
-    Haalt twee soorten tracks weg:
+    Haalt tracks weg:
       - ouder dan MAX_AGE_DAYS
       - niet afkomstig uit de vaste lijst (alles van de vorige, vrije versie)
+      - niet (meer) op een album uit de lijst (een verkeerd gevonden album)
+      - de oudste, tot er plaats is voor NIEUW_PER_WEEK nieuwe
     """
     cutoff = (datetime.now() - timedelta(days=MAX_AGE_DAYS)).strftime("%Y-%m-%d")
     try:
@@ -374,6 +387,9 @@ def cleanup_playlist(session, playlist_id: str, playlist_log: dict) -> dict:
             source = entry.get("source", "")
             if not (source.startswith("Album~") or source.startswith("Pick~")):
                 to_remove.append(i)
+            elif source.startswith("Album~") and source in GEVONDEN and tid not in pool_ids:
+                print(f"  ✗ niet van het juiste album: {entry.get('artist')} / {entry.get('title')} ({source})")
+                to_remove.append(i)
             elif is_skipped(entry.get("title", "")):
                 to_remove.append(i)
             elif te_wakker(entry.get("intensiteit")):
@@ -381,6 +397,13 @@ def cleanup_playlist(session, playlist_id: str, playlist_log: dict) -> dict:
                 to_remove.append(i)
             elif entry.get("date", "9999-12-31") < cutoff:
                 to_remove.append(i)
+        # Elke week verversen: de oudste eruit tot er plaats is voor NIEUW_PER_WEEK nieuwe
+        over = len(tidal_ids) - len(to_remove) - (TARGET_SIZE - NIEUW_PER_WEEK)
+        if over > 0:
+            blijven = [i for i in range(len(tidal_ids)) if i not in to_remove]
+            blijven.sort(key=lambda i: (playlist_log.get(tidal_ids[i]) or {}).get("date", ""))
+            to_remove = sorted(to_remove + blijven[:over])
+            print(f"  {over} oudste nummers eruit voor de wekelijkse verversing")
         for idx in sorted(to_remove, reverse=True):
             session.playlist(playlist_id).remove_by_index(idx)
         for idx in to_remove:
@@ -397,7 +420,11 @@ def prune_seen(seen: dict) -> dict:
             if (v.get("date", "") if isinstance(v, dict) else (v or "")) >= cutoff}
 
 
-def next_ok(pool, seen, existing_ids, per_group):
+def artiest_sleutel(name: str) -> str:
+    return simplify(name.split(",")[0].split("&")[0].split(" with ")[0].split(" With ")[0])
+
+
+def next_ok(pool, seen, existing_ids, per_group, per_artiest=None):
     """Geeft de volgende bruikbare kandidaat uit de pool terug, of None."""
     while pool:
         c = pool.pop()
@@ -408,6 +435,8 @@ def next_ok(pool, seen, existing_ids, per_group):
         if key in seen or tid in existing_ids or is_skipped(c["title"]):
             continue
         if per_group.get(c["group"], 0) >= MAX_PER_ALBUM:
+            continue
+        if per_artiest is not None and per_artiest.get(artiest_sleutel(c["artist"]), 0) >= MAX_PER_ARTIEST:
             continue
         if duration and not (MIN_DURATION <= duration <= MAX_DURATION):
             continue
@@ -445,11 +474,16 @@ def main():
         save_state(state)
         return
 
-    playlist_log = cleanup_playlist(session, TIDAL_PLAYLIST_ID, playlist_log)
-    existing_ids = {str(t.id) for t in session.playlist(TIDAL_PLAYLIST_ID).tracks()}
-
     vocal = build_pool(session, VOCAL_ALBUMS, VOCAL_PICKS, "zang")
     instr = build_pool(session, INSTRUMENTAL_ALBUMS, INSTRUMENTAL_PICKS, "instrumentaal")
+    pool_ids = {str(c["track"].id) for c in vocal + instr}
+
+    playlist_log = cleanup_playlist(session, TIDAL_PLAYLIST_ID, playlist_log, pool_ids)
+    existing_ids = {str(t.id) for t in session.playlist(TIDAL_PLAYLIST_ID).tracks()}
+    per_artiest = {}
+    for tid in existing_ids:
+        a = artiest_sleutel((playlist_log.get(tid) or {}).get("artist", ""))
+        per_artiest[a] = per_artiest.get(a, 0) + 1
     if MAX_INTENSITEIT is not None:
         metingen = meet([c["track"] for c in vocal + instr])
         for c in vocal + instr:
@@ -476,10 +510,10 @@ def main():
         is_vocal = turn % 2 == 0
         turn += 1
         pool = vocal if is_vocal else instr
-        c = next_ok(pool, seen, existing_ids, per_group)
+        c = next_ok(pool, seen, existing_ids, per_group, per_artiest)
         if not c:
             reserve = reserve_v if is_vocal else reserve_i
-            c = next_ok(reserve, no_seen, existing_ids, per_group)
+            c = next_ok(reserve, no_seen, existing_ids, per_group, per_artiest)
         if not c:
             misses += 1
             continue
@@ -489,6 +523,8 @@ def main():
         added.append(track)
         existing_ids.add(tid)
         per_group[c["group"]] = per_group.get(c["group"], 0) + 1
+        a = artiest_sleutel(c["artist"])
+        per_artiest[a] = per_artiest.get(a, 0) + 1
         genres = lookup.get(c["artist"])
         seen[normalize_key(c["artist"], c["title"])] = {
             "date": today, "source": c["source"], "artist": c["artist"],

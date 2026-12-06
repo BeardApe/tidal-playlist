@@ -19,3 +19,11 @@ Aanzetten = wachtrij vervangen en beginnen. Speelt er iets anders op de speler
 
 `sensor.nachtradio_dj`: status, blok (dag/avond/nacht), aantal nummers in het blok,
 hoeveel er vandaag al speelden en de laatste keuzes.
+
+## Jazz DJ (sinds 0.4.0)
+
+Dezelfde app speelt ook Ochtendjazz. Schakelaar `input_boolean.jazz_dj`, sensor `sensor.jazz_dj`.
+Hij leest `state_jazz.json`, wisselt zang en instrumentaal af en speelt een nummer pas na
+5 dagen opnieuw (`jazz_rust_dagen`; zakt naar 3 dagen als er te weinig keuze is).
+Dezelfde artiest pas na 1 uur (`jazz_zelfde_artiest_uren`). Er speelt altijd maar één DJ:
+zet je de ene aan, dan gaat de andere uit.
