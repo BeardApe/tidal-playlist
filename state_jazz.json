@@ -1331,7 +1331,7 @@
       ]
     },
     "paul desmond|embarcadero": {
-      "date": "2026-09-21",
+      "date": "2026-12-06",
       "source": "Album~Take Ten",
       "artist": "Paul Desmond",
       "title": "Embarcadero",
@@ -1611,7 +1611,7 @@
       ]
     },
     "chet baker|how high the moon": {
-      "date": "2026-09-21",
+      "date": "2026-12-06",
       "source": "Album~Chet",
       "artist": "Chet Baker",
       "title": "How High The Moon",
@@ -1887,7 +1887,7 @@
       ]
     },
     "coleman hawkins|trouble is a man": {
-      "date": "2026-09-21",
+      "date": "2026-12-06",
       "source": "Album~At Ease with Coleman Hawkins",
       "artist": "Coleman Hawkins",
       "title": "Trouble Is A Man",
@@ -8506,359 +8506,161 @@
         "jazz",
         "jazz pop"
       ]
-    }
-  },
-  "playlist_log": {
-    "3974259": {
-      "date": "2026-11-08",
-      "artist": "Pat Metheny",
-      "title": "Cinema Paradiso [Love Theme]",
-      "source": "Album~Beyond the Missouri Sky",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz fusion",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.118,
-      "energy": 0.0721,
-      "tempo": 78,
-      "loudness": -18.523,
-      "acousticness": 0.977
     },
-    "11169949": {
-      "date": "2026-11-08",
-      "artist": "Julie London",
-      "title": "It Never Entered My Mind",
-      "source": "Album~Julie Is Her Name",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "adult standards"
-      ],
-      "intensiteit": 0.148,
-      "energy": 0.0445,
-      "tempo": 93,
-      "loudness": -16.115,
-      "acousticness": 0.963
-    },
-    "3686799": {
-      "date": "2026-11-08",
-      "artist": "Ben Webster",
-      "title": "Sophisticated Lady",
-      "source": "Album~Music for Loving",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "cool jazz",
-        "bebop"
-      ],
-      "intensiteit": 0.306,
-      "energy": 0.136,
-      "tempo": 134,
-      "loudness": -11.541,
-      "acousticness": 0.891
-    },
-    "1398916": {
-      "date": "2026-11-08",
-      "artist": "Frank Sinatra",
-      "title": "Laura",
-      "source": "Album~Where Are You",
+    "nat king cole|i wish i knew the way to your heart": {
+      "date": "2026-12-06",
+      "source": "Album~The Very Thought of You",
+      "artist": "Nat King Cole",
+      "title": "I Wish I Knew The Way To Your Heart",
       "kind": "zang",
       "genres": [
         "christmas",
-        "big band",
         "adult standards",
-        "swing music"
-      ],
-      "intensiteit": 0.229,
-      "energy": 0.181,
-      "tempo": 53,
-      "loudness": -12.603,
-      "acousticness": 0.963
+        "vocal jazz"
+      ]
     },
-    "11628102": {
-      "date": "2026-11-08",
-      "artist": "Charlie Haden",
-      "title": "Take My Hand Precious Lord",
+    "charlie haden|give me that old time religion": {
+      "date": "2026-12-06",
       "source": "Album~Come Sunday",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.081,
-      "energy": 0.0155,
-      "tempo": 124,
-      "loudness": -28.139,
-      "acousticness": 0.964
-    },
-    "93058766": {
-      "date": "2026-11-08",
-      "artist": "Ella Fitzgerald",
-      "title": "Isn't This A Lovely Day?",
-      "source": "Album~Ella and Louis",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "swing music",
-        "big band"
-      ],
-      "intensiteit": 0.224,
-      "energy": 0.135,
-      "tempo": 82,
-      "loudness": -12.451,
-      "acousticness": 0.935
-    },
-    "2987952": {
-      "date": "2026-11-08",
-      "artist": "Paul Desmond",
-      "title": "The Night Has a Thousand Eyes",
-      "source": "Album~Bossa Antigua",
-      "kind": "instrumentaal",
-      "genres": [
-        "cool jazz",
-        "jazz",
-        "bossa nova",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.233,
-      "energy": 0.238,
-      "tempo": 89,
-      "loudness": -17.855,
-      "acousticness": 0.953
-    },
-    "3164764": {
-      "date": "2026-11-08",
-      "artist": "Melody Gardot",
-      "title": "My One And Only Thrill",
-      "source": "Album~My One and Only Thrill",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "french jazz",
-        "jazz"
-      ],
-      "intensiteit": 0.193,
-      "energy": 0.133,
-      "tempo": 82,
-      "loudness": -15.281,
-      "acousticness": 0.952
-    },
-    "4859224": {
-      "date": "2026-11-08",
       "artist": "Charlie Haden",
-      "title": "Go Down Moses",
-      "source": "Album~Steal Away",
+      "title": "Give Me That Old Time Religion",
       "kind": "instrumentaal",
       "genres": [
         "jazz",
         "jazz ballads",
         "free jazz",
         "cool jazz"
-      ],
-      "intensiteit": 0.032,
-      "energy": 0.0445,
-      "tempo": 58,
-      "loudness": -26.267,
-      "acousticness": 0.951
+      ]
     },
-    "56221373": {
-      "date": "2026-11-08",
-      "artist": "Duke Jordan",
-      "title": "How Deep Is the Ocean",
-      "source": "Album~Flight to Denmark",
-      "kind": "instrumentaal",
-      "genres": [
-        "hard bop",
-        "jazz",
-        "bebop",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.199,
-      "energy": 0.189,
-      "tempo": 76,
-      "loudness": -17.298,
-      "acousticness": 0.932
-    },
-    "502834015": {
-      "date": "2026-11-08",
-      "artist": "Stacey Kent",
-      "title": "Little Girl Blue",
-      "source": "Album~Dreamsville",
+    "blossom dearie|more than you know": {
+      "date": "2026-12-06",
+      "source": "Album~Blossom Dearie",
+      "artist": "Blossom Dearie",
+      "title": "More Than You Know",
       "kind": "zang",
       "genres": [
         "french jazz",
         "vocal jazz",
-        "jazz",
-        "bossa nova"
-      ],
-      "intensiteit": 0.216,
-      "energy": 0.0634,
-      "tempo": 123,
-      "loudness": -14.106,
-      "acousticness": 0.955
+        "jazz"
+      ]
     },
-    "4020923": {
-      "date": "2026-11-08",
-      "artist": "Tommy Flanagan",
-      "title": "Come Sunday",
-      "source": "Album~Tommy Flanagan Trio",
+    "dexter gordon|don't explain": {
+      "date": "2026-12-06",
+      "source": "Album~Ballads",
+      "artist": "DEXTER GORDON",
+      "title": "Don't Explain",
       "kind": "instrumentaal",
       "genres": [
         "hard bop",
         "jazz",
-        "bebop",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.048,
-      "energy": 0.0285,
-      "tempo": 79,
-      "loudness": -23.035,
-      "acousticness": 0.995
+        "jazz ballads",
+        "bebop"
+      ]
     },
-    "73383383": {
-      "date": "2026-11-08",
-      "artist": "Jeri Southern",
-      "title": "Something I Dreamed Last Night",
-      "source": "Album~You Better Go Now",
+    "sarah vaughan|black coffee": {
+      "date": "2026-12-06",
+      "source": "Album~After Hours",
+      "artist": "Sarah Vaughan",
+      "title": "Black Coffee",
       "kind": "zang",
       "genres": [
         "vocal jazz",
-        "jazz"
-      ],
-      "intensiteit": 0.18,
-      "energy": 0.102,
-      "tempo": 84,
-      "loudness": -15.429,
-      "acousticness": 0.93
+        "jazz",
+        "jazz ballads"
+      ]
     },
-    "3700179": {
-      "date": "2026-11-08",
-      "artist": "Zoot Sims",
-      "title": "You Go To My Head",
-      "source": "Album~Waiting Game",
+    "ike quebec|count every star": {
+      "date": "2026-12-06",
+      "source": "Album~Blue and Sentimental",
+      "artist": "Ike Quebec",
+      "title": "Count Every Star",
       "kind": "instrumentaal",
       "genres": [
-        "cool jazz",
+        "hard bop",
+        "bossa nova",
         "jazz",
+        "jazz ballads"
+      ]
+    },
+    "jimmy scott|how deep is the ocean": {
+      "date": "2026-12-06",
+      "source": "Album~Falling in Love Is Wonderful",
+      "artist": "JIMMY SCOTT",
+      "title": "How Deep Is The Ocean",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "charlie haden|tres palabras (three words)": {
+      "date": "2026-12-06",
+      "source": "Album~Nocturne",
+      "artist": "Charlie Haden",
+      "title": "Tres Palabras (Three Words)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ]
+    },
+    "john coltrane|they say it's wonderful": {
+      "date": "2026-12-06",
+      "source": "Album~John Coltrane and Johnny Hartman",
+      "artist": "John Coltrane",
+      "title": "They Say It's Wonderful",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ]
+    },
+    "harry carney|(i don't stand) a ghost of a chance (with you)": {
+      "date": "2026-12-06",
+      "source": "Album~Music for Loving",
+      "artist": "Harry Carney",
+      "title": "(I Don't Stand) A Ghost Of A Chance (With You)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz",
+        "big band"
+      ]
+    },
+    "peggy lee|you're my thrill": {
+      "date": "2026-12-06",
+      "source": "Album~Black Coffee",
+      "artist": "Peggy Lee",
+      "title": "You're My Thrill",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "bill evans|medley: all the things you are / midnight mood": {
+      "date": "2026-12-06",
+      "source": "Album~Alone",
+      "artist": "Bill Evans",
+      "title": "Medley: All The Things You Are / Midnight Mood",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
         "jazz ballads",
         "hard bop"
-      ],
-      "intensiteit": 0.345,
-      "energy": 0.267,
-      "tempo": 131,
-      "loudness": -13.26,
-      "acousticness": 0.966
-    },
-    "502819396": {
-      "date": "2026-11-08",
-      "artist": "Irene Kral",
-      "title": "When I Look In Your Eyes",
-      "source": "Album~Where Is Love",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz"
-      ],
-      "intensiteit": 0.072,
-      "energy": 0.0177,
-      "tempo": 106,
-      "loudness": -23.473,
-      "acousticness": 0.985
-    },
-    "11628104": {
-      "date": "2026-11-08",
-      "artist": "Charlie Haden",
-      "title": "Down By The Riverside",
-      "source": "Album~Come Sunday",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.037,
-      "energy": 0.0334,
-      "tempo": 83,
-      "loudness": -26.003,
-      "acousticness": 0.986
-    },
-    "13372620": {
-      "date": "2026-11-08",
-      "artist": "Shirley Horn",
-      "title": "I Wanna Be Loved",
-      "source": "Album~Close Enough for Love",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.022,
-      "energy": 0.0074,
-      "tempo": 76,
-      "loudness": -29.91,
-      "acousticness": 0.935
-    },
-    "175014906": {
-      "date": "2026-11-08",
-      "artist": "Chet Baker",
-      "title": "Alone Together",
-      "source": "Album~Chet",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "cool jazz",
-        "vocal jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.234,
-      "energy": 0.0927,
-      "tempo": 111,
-      "loudness": -14.553,
-      "acousticness": 0.814
-    },
-    "150044112": {
-      "date": "2026-11-08",
-      "artist": "Carmen McRae",
-      "title": "The Thrill Is Gone",
-      "source": "Album~Book of Ballads",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz"
       ]
     },
-    "3686793": {
-      "date": "2026-11-08",
-      "artist": "Ben Webster",
-      "title": "Under A Blanket Of Blue",
-      "source": "Album~Music for Loving",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "cool jazz",
-        "bebop"
-      ],
-      "intensiteit": 0.298,
-      "energy": 0.225,
-      "tempo": 77,
-      "loudness": -12.035,
-      "acousticness": 0.758
-    },
-    "134372462": {
-      "date": "2026-11-08",
+    "ella fitzgerald|stars fell on alabama": {
+      "date": "2026-12-06",
+      "source": "Album~Ella and Louis",
       "artist": "Ella Fitzgerald",
-      "title": "One For My Baby",
-      "source": "Album~Let No Man Write My Epitaph",
+      "title": "Stars Fell On Alabama",
       "kind": "zang",
       "genres": [
         "vocal jazz",
@@ -8867,486 +8669,426 @@
         "big band"
       ]
     },
-    "1577516": {
-      "date": "2026-11-08",
-      "artist": "Frank Sinatra",
-      "title": "What Is This Thing Called Love",
-      "source": "Album~In the Wee Small Hours",
-      "kind": "zang",
-      "genres": [
-        "christmas",
-        "big band",
-        "adult standards",
-        "swing music"
-      ],
-      "intensiteit": 0.248,
-      "energy": 0.135,
-      "tempo": 120,
-      "loudness": -16.029,
-      "acousticness": 0.86
-    },
-    "3970988": {
-      "date": "2026-11-08",
-      "artist": "Charlie Haden",
-      "title": "Moonlight (Claro de Luna)",
-      "source": "Album~Nocturne",
+    "the bill evans trio|it might as well be spring": {
+      "date": "2026-12-06",
+      "source": "Album~Moon Beams",
+      "artist": "The Bill Evans Trio",
+      "title": "It Might as Well Be Spring",
       "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.283,
-      "energy": 0.253,
-      "tempo": 89,
-      "loudness": -13.722,
-      "acousticness": 0.951
+      "genres": []
     },
-    "68713486": {
-      "date": "2026-11-08",
-      "artist": "JIMMY SCOTT",
-      "title": "Angel Eyes",
-      "source": "Album~All the Way",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz"
-      ]
-    },
-    "93422950": {
-      "date": "2026-11-15",
-      "artist": "The Ink Spots",
-      "title": "If I Didn't Care",
-      "source": "Pick~The Ink Spots",
-      "kind": "zang",
-      "genres": [
-        "adult standards"
-      ],
-      "intensiteit": 0.237,
-      "energy": 0.123,
-      "tempo": 137,
-      "loudness": -16.572,
-      "acousticness": 0.993
-    },
-    "11628103": {
-      "date": "2026-11-15",
-      "artist": "Charlie Haden",
-      "title": "God Rest Ye Merry Gentlemen",
-      "source": "Album~Come Sunday",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.084,
-      "energy": 0.0501,
-      "tempo": 113,
-      "loudness": -27.646,
-      "acousticness": 0.978
-    },
-    "1151099": {
-      "date": "2026-11-15",
-      "artist": "Johnny Hartman",
-      "title": "Kiss & Run",
-      "source": "Album~I Just Dropped By to Say Hello",
+    "chet baker|it's always you": {
+      "date": "2026-12-06",
+      "source": "Album~Chet Baker Sings",
+      "artist": "Chet Baker",
+      "title": "It's Always You",
       "kind": "zang",
       "genres": [
         "jazz",
+        "cool jazz",
         "vocal jazz",
         "jazz ballads"
-      ],
-      "intensiteit": 0.201,
-      "energy": 0.117,
-      "tempo": 117,
-      "loudness": -19.359,
-      "acousticness": 0.857
+      ]
     },
-    "49796407": {
-      "date": "2026-11-15",
-      "artist": "Oscar Peterson With Strings",
-      "title": "It Could Happen to You",
-      "source": "Album~In a Romantic Mood",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "piano",
-        "jazz piano",
-        "swing"
-      ],
-      "intensiteit": 0.109,
-      "energy": 0.071,
-      "tempo": 76,
-      "loudness": -19.213,
-      "acousticness": 0.971
-    },
-    "3686772": {
-      "date": "2026-11-15",
-      "artist": "Ben Webster",
-      "title": "Chelsea Bridge",
+    "ben webster|blue moon": {
+      "date": "2026-12-06",
       "source": "Album~Music for Loving",
+      "artist": "Ben Webster",
+      "title": "Blue Moon",
       "kind": "instrumentaal",
       "genres": [
         "jazz",
         "jazz ballads",
         "cool jazz",
         "bebop"
-      ],
-      "intensiteit": 0.327,
-      "energy": 0.245,
-      "tempo": 86,
-      "loudness": -10.555,
-      "acousticness": 0.817
+      ]
     },
-    "3559043": {
-      "date": "2026-11-15",
-      "artist": "Sarah Vaughan",
-      "title": "My Reverie",
-      "source": "Album~After Hours",
+    "peggy lee|a woman alone with the blues": {
+      "date": "2026-12-06",
+      "source": "Album~Black Coffee",
+      "artist": "Peggy Lee",
+      "title": "A Woman Alone With The Blues",
       "kind": "zang",
       "genres": [
         "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.087,
-      "energy": 0.0582,
-      "tempo": 71,
-      "loudness": -21.39,
-      "acousticness": 0.877
-    },
-    "11628107": {
-      "date": "2026-11-15",
-      "artist": "Charlie Haden",
-      "title": "It Came Upon The Midnight Clear",
-      "source": "Album~Come Sunday",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.079,
-      "energy": 0.0421,
-      "tempo": 112,
-      "loudness": -26.853,
-      "acousticness": 0.981
-    },
-    "101524156": {
-      "date": "2026-11-15",
-      "artist": "Gerry Mulligan Sextet",
-      "title": "In The Wee Small Hours Of The Morning",
-      "source": "Album~Night Lights",
-      "kind": "instrumentaal",
-      "genres": [
-        "cool jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.074,
-      "energy": 0.00894,
-      "tempo": 115,
-      "loudness": -24.142,
-      "acousticness": 0.974
-    },
-    "334026682": {
-      "date": "2026-11-15",
-      "artist": "Tony Bennett",
-      "title": "But Beautiful",
-      "source": "Album~The Tony Bennett / Bill Evans Album",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "christmas",
-        "big band",
-        "adult standards"
-      ],
-      "intensiteit": 0.104,
-      "energy": 0.059,
-      "tempo": 78,
-      "loudness": -19.018,
-      "acousticness": 0.989
-    },
-    "2987950": {
-      "date": "2026-11-15",
-      "artist": "Paul Desmond",
-      "title": "Alianca",
-      "source": "Album~Bossa Antigua",
-      "kind": "instrumentaal",
-      "genres": [
-        "cool jazz",
-        "jazz",
-        "bossa nova",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.235,
-      "energy": 0.176,
-      "tempo": 117,
-      "loudness": -19.215,
-      "acousticness": 0.85
-    },
-    "11628111": {
-      "date": "2026-11-15",
-      "artist": "Charlie Haden",
-      "title": "Sweet Hour Of Prayer",
-      "source": "Album~Come Sunday",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.077,
-      "energy": 0.0673,
-      "tempo": 96,
-      "loudness": -24.515,
-      "acousticness": 0.983
-    },
-    "3872147": {
-      "date": "2026-11-15",
-      "artist": "Helen Merrill",
-      "title": "Dream Of You",
-      "source": "Album~Dream of You",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz ballads",
-        "jazz"
-      ],
-      "intensiteit": 0.071,
-      "energy": 0.0484,
-      "tempo": 78,
-      "loudness": -22.624,
-      "acousticness": 0.927
-    },
-    "1610223": {
-      "date": "2026-11-15",
-      "artist": "Duke Ellington",
-      "title": "My Little Brown Book",
-      "source": "Album~Duke Ellington & John Coltrane",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "big band",
         "swing music",
-        "cool jazz"
-      ],
-      "intensiteit": 0.137,
-      "energy": 0.0914,
-      "tempo": 70,
-      "loudness": -16.564,
-      "acousticness": 0.985
-    },
-    "3164752": {
-      "date": "2026-11-15",
-      "artist": "Melody Gardot",
-      "title": "The Rain",
-      "source": "Album~My One and Only Thrill",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "french jazz",
+        "big band",
         "jazz"
-      ],
-      "intensiteit": 0.32,
-      "energy": 0.283,
-      "tempo": 130,
-      "loudness": -16.438,
-      "acousticness": 0.976
+      ]
     },
-    "158972": {
-      "date": "2026-11-15",
-      "artist": "Chet Baker",
-      "title": "What Is There To Say",
-      "source": "Album~Embraceable You",
+    "ike quebec|blues for charlie": {
+      "date": "2026-12-06",
+      "source": "Album~Blue and Sentimental",
+      "artist": "Ike Quebec",
+      "title": "Blues for Charlie",
       "kind": "instrumentaal",
       "genres": [
+        "hard bop",
+        "bossa nova",
         "jazz",
-        "cool jazz",
-        "vocal jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.161,
-      "energy": 0.0269,
-      "tempo": 118,
-      "loudness": -16.548,
-      "acousticness": 0.985
-    },
-    "158163": {
-      "date": "2026-11-15",
-      "artist": "Chet Baker",
-      "title": "There Will Never Be Another You",
-      "source": "Album~Chet Baker Sings",
-      "kind": "zang",
-      "genres": [
-        "jazz",
-        "cool jazz",
-        "vocal jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.258,
-      "energy": 0.112,
-      "tempo": 167,
-      "loudness": -16.154,
-      "acousticness": 0.949
-    },
-    "58993643": {
-      "date": "2026-11-15",
-      "artist": "Gerry Mulligan",
-      "title": "Sunday",
-      "source": "Album~Gerry Mulligan Meets Ben Webster",
-      "kind": "instrumentaal",
-      "genres": [
-        "cool jazz",
-        "jazz",
-        "bebop",
         "jazz ballads"
       ]
     },
-    "158164": {
-      "date": "2026-11-15",
-      "artist": "Chet Baker",
-      "title": "The Thrill Is Gone",
-      "source": "Album~Chet Baker Sings",
+    "johnny hartman|i just dropped by to say hello": {
+      "date": "2026-12-06",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "artist": "Johnny Hartman",
+      "title": "I Just Dropped By To Say Hello",
       "kind": "zang",
       "genres": [
         "jazz",
-        "cool jazz",
         "vocal jazz",
         "jazz ballads"
-      ],
-      "intensiteit": 0.145,
-      "energy": 0.0452,
-      "tempo": 112,
-      "loudness": -18.647,
-      "acousticness": 0.973
+      ]
     },
-    "1398920": {
-      "date": "2026-11-15",
+    "the bill evans trio|stairway to the stars": {
+      "date": "2026-12-06",
+      "source": "Album~Moon Beams",
+      "artist": "The Bill Evans Trio",
+      "title": "Stairway to the Stars",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "frank sinatra|willow weep for me": {
+      "date": "2026-12-06",
+      "source": "Album~Only the Lonely",
       "artist": "Frank Sinatra",
-      "title": "I Think Of You",
-      "source": "Album~Where Are You",
+      "title": "Willow Weep For Me",
       "kind": "zang",
       "genres": [
         "christmas",
         "big band",
         "adult standards",
         "swing music"
-      ],
-      "intensiteit": 0.18,
-      "energy": 0.0923,
-      "tempo": 81,
-      "loudness": -16.827,
-      "acousticness": 0.771
+      ]
     },
-    "2894497": {
-      "date": "2026-11-15",
-      "artist": "Nat King Cole",
-      "title": "Stay As Sweet As You Are",
-      "source": "Album~Love Is the Thing",
-      "kind": "zang",
-      "genres": [
-        "christmas",
-        "adult standards",
-        "vocal jazz"
-      ],
-      "intensiteit": 0.261,
-      "energy": 0.207,
-      "tempo": 78,
-      "loudness": -14.747,
-      "acousticness": 0.771
-    },
-    "93120397": {
-      "date": "2026-11-15",
-      "artist": "Billie Holiday",
-      "title": "Moonlight In Vermont",
-      "source": "Album~Body and Soul",
-      "kind": "zang",
-      "genres": [
-        "jazz",
-        "vocal jazz",
-        "big band",
-        "swing music"
-      ],
-      "intensiteit": 0.205,
-      "energy": 0.0948,
-      "tempo": 111,
-      "loudness": -16.514,
-      "acousticness": 0.893
-    },
-    "101524155": {
-      "date": "2026-11-15",
-      "artist": "Gerry Mulligan Sextet",
-      "title": "Morning Of The Carnival",
-      "source": "Album~Night Lights",
+    "ben webster|teach me tonight": {
+      "date": "2026-12-06",
+      "source": "Album~Music for Loving",
+      "artist": "Ben Webster",
+      "title": "Teach Me Tonight",
       "kind": "instrumentaal",
       "genres": [
-        "cool jazz",
         "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.222,
-      "energy": 0.129,
-      "tempo": 151,
-      "loudness": -21.279,
-      "acousticness": 0.91
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ]
     },
-    "1398914": {
-      "date": "2026-11-15",
-      "artist": "Frank Sinatra",
-      "title": "I Cover The Waterfront",
-      "source": "Album~Where Are You",
-      "kind": "zang",
-      "genres": [
-        "christmas",
-        "big band",
-        "adult standards",
-        "swing music"
-      ],
-      "intensiteit": 0.244,
-      "energy": 0.181,
-      "tempo": 80,
-      "loudness": -13.637,
-      "acousticness": 0.878
-    },
-    "2894492": {
-      "date": "2026-11-15",
+    "nat king cole|the very thought of you": {
+      "date": "2026-12-06",
+      "source": "Album~The Very Thought of You",
       "artist": "Nat King Cole",
-      "title": "When I Fall In Love",
-      "source": "Album~Love Is the Thing",
+      "title": "The Very Thought Of You",
       "kind": "zang",
       "genres": [
         "christmas",
         "adult standards",
         "vocal jazz"
-      ],
-      "intensiteit": 0.277,
-      "energy": 0.215,
-      "tempo": 82,
-      "loudness": -15.413,
-      "acousticness": 0.676
+      ]
     },
-    "2451020": {
-      "date": "2026-11-15",
-      "artist": "Stanley Turrentine",
-      "title": "God Bless The Child",
+    "the bill evans trio|in love in vain": {
+      "date": "2026-12-06",
+      "source": "Album~Moon Beams",
+      "artist": "The Bill Evans Trio",
+      "title": "In Love in Vain",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "peggy lee|please be kind": {
+      "date": "2026-12-06",
+      "source": "Album~The Man I Love",
+      "artist": "Peggy Lee",
+      "title": "Please Be Kind",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "charlie haden|contigo en la distancia / en nosostros": {
+      "date": "2026-12-06",
+      "source": "Album~Nocturne",
+      "artist": "Charlie Haden",
+      "title": "Contigo En La Distancia / En Nosostros",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ]
+    },
+    "johnny hartman|joey, joey, joey": {
+      "date": "2026-12-06",
+      "source": "Album~The Voice That Is",
+      "artist": "Johnny Hartman",
+      "title": "Joey, Joey, Joey",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "stanley turrentine|they all say i'm the biggest fool": {
+      "date": "2026-12-06",
       "source": "Album~Ballads",
+      "artist": "Stanley Turrentine",
+      "title": "They All Say I'm The Biggest Fool",
       "kind": "instrumentaal",
       "genres": [
         "hard bop",
         "jazz",
         "soul jazz",
         "jazz ballads"
-      ],
-      "intensiteit": 0.189,
-      "energy": 0.0596,
-      "tempo": 131,
-      "loudness": -18.218,
-      "acousticness": 0.918
+      ]
     },
+    "ella fitzgerald|i hadn't anyone till you": {
+      "date": "2026-12-06",
+      "source": "Album~Let No Man Write My Epitaph",
+      "artist": "Ella Fitzgerald",
+      "title": "I Hadn't Anyone Till You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "paul desmond|stranger in town": {
+      "date": "2026-12-06",
+      "source": "Album~Glad to Be Unhappy",
+      "artist": "Paul Desmond",
+      "title": "Stranger In Town",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "helen merrill|bye bye blackbird": {
+      "date": "2026-12-06",
+      "source": "Album~The Nearness of You",
+      "artist": "Helen Merrill",
+      "title": "Bye Bye Blackbird",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz ballads",
+        "jazz"
+      ]
+    },
+    "zoot sims|once we loved": {
+      "date": "2026-12-06",
+      "source": "Album~Waiting Game",
+      "artist": "Zoot Sims",
+      "title": "Once We Loved",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ]
+    },
+    "peggy lee|there is no greater love": {
+      "date": "2026-12-06",
+      "source": "Album~The Man I Love",
+      "artist": "Peggy Lee",
+      "title": "There Is No Greater Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "charlie haden|wade in the water": {
+      "date": "2026-12-06",
+      "source": "Album~Steal Away",
+      "artist": "Charlie Haden",
+      "title": "Wade In The Water",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ]
+    },
+    "nat king cole|impossible": {
+      "date": "2026-12-06",
+      "source": "Album~The Very Thought of You",
+      "artist": "Nat King Cole",
+      "title": "Impossible",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "stanley turrentine|someone to watch over me": {
+      "date": "2026-12-06",
+      "source": "Album~Ballads",
+      "artist": "Stanley Turrentine",
+      "title": "Someone to Watch Over Me",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ]
+    },
+    "ella fitzgerald|i'm getting sentimental over you": {
+      "date": "2026-12-06",
+      "source": "Album~Let No Man Write My Epitaph",
+      "artist": "Ella Fitzgerald",
+      "title": "I'm Getting Sentimental Over You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "bill evans|sometime ago": {
+      "date": "2026-12-06",
+      "source": "Album~You Must Believe in Spring",
+      "artist": "Bill Evans",
+      "title": "Sometime Ago",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "hard bop"
+      ]
+    },
+    "irene kral|i like you, you're nice": {
+      "date": "2026-12-06",
+      "source": "Album~Where Is Love",
+      "artist": "Irene Kral",
+      "title": "I Like You, You're Nice",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "charlie haden|bringing in the sheaves": {
+      "date": "2026-12-06",
+      "source": "Album~Come Sunday",
+      "artist": "Charlie Haden",
+      "title": "Bringing In The Sheaves",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ]
+    },
+    "frank sinatra|i'm a fool to want you": {
+      "date": "2026-12-06",
+      "source": "Album~Where Are You",
+      "artist": "Frank Sinatra",
+      "title": "I'm A Fool To Want You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "ike quebec|like": {
+      "date": "2026-12-06",
+      "source": "Album~Blue and Sentimental",
+      "artist": "Ike Quebec",
+      "title": "Like",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bossa nova",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "ella fitzgerald|then you've never been blue": {
+      "date": "2026-12-06",
+      "source": "Album~Let No Man Write My Epitaph",
+      "artist": "Ella Fitzgerald",
+      "title": "Then You've Never Been Blue",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "bill evans|here's that rainy day": {
+      "date": "2026-12-06",
+      "source": "Album~Alone",
+      "artist": "Bill Evans",
+      "title": "Here's That Rainy Day",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "hard bop"
+      ]
+    },
+    "johnny hartman|our time": {
+      "date": "2026-12-06",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "artist": "Johnny Hartman",
+      "title": "Our Time",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "johnny hartman|how sweet it is to be in love": {
+      "date": "2026-12-06",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "artist": "Johnny Hartman",
+      "title": "How Sweet It Is To Be In Love",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "frank sinatra|when your lover has gone": {
+      "date": "2026-12-06",
+      "source": "Album~In the Wee Small Hours",
+      "artist": "Frank Sinatra",
+      "title": "When Your Lover Has Gone",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    }
+  },
+  "playlist_log": {
     "155503987": {
       "date": "2026-11-15",
       "artist": "Peggy Lee",
@@ -9359,24 +9101,6 @@
         "big band",
         "jazz"
       ]
-    },
-    "4859226": {
-      "date": "2026-11-15",
-      "artist": "Charlie Haden",
-      "title": "Hymn Medley: Abide With Me / Just As I Am Without One Plea / What A Friend We Have In Jesus / Amazing Grace",
-      "source": "Album~Steal Away",
-      "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "jazz ballads",
-        "free jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.027,
-      "energy": 0.039,
-      "tempo": 69,
-      "loudness": -27.684,
-      "acousticness": 0.96
     },
     "1577511": {
       "date": "2026-11-15",
@@ -14408,11 +14132,805 @@
       "tempo": 93,
       "loudness": -11.339,
       "acousticness": 0.95
+    },
+    "123179889": {
+      "date": "2026-12-06",
+      "artist": "Nat King Cole",
+      "title": "I Wish I Knew The Way To Your Heart",
+      "source": "Album~The Very Thought of You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "11628110": {
+      "date": "2026-12-06",
+      "artist": "Charlie Haden",
+      "title": "Give Me That Old Time Religion",
+      "source": "Album~Come Sunday",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.071,
+      "energy": 0.0571,
+      "tempo": 77,
+      "loudness": -22.397,
+      "acousticness": 0.971
+    },
+    "77658911": {
+      "date": "2026-12-06",
+      "artist": "Blossom Dearie",
+      "title": "More Than You Know",
+      "source": "Album~Blossom Dearie",
+      "kind": "zang",
+      "genres": [
+        "french jazz",
+        "vocal jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.102,
+      "energy": 0.0659,
+      "tempo": 102,
+      "loudness": -22.646,
+      "acousticness": 0.989
+    },
+    "147293": {
+      "date": "2026-12-06",
+      "artist": "DEXTER GORDON",
+      "title": "Don't Explain",
+      "source": "Album~Ballads",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "jazz ballads",
+        "bebop"
+      ],
+      "intensiteit": 0.177,
+      "energy": 0.063,
+      "tempo": 112,
+      "loudness": -16.716,
+      "acousticness": 0.955
+    },
+    "3559045": {
+      "date": "2026-12-06",
+      "artist": "Sarah Vaughan",
+      "title": "Black Coffee",
+      "source": "Album~After Hours",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.25,
+      "energy": 0.155,
+      "tempo": 94,
+      "loudness": -11.977,
+      "acousticness": 0.973
+    },
+    "31610726": {
+      "date": "2026-12-06",
+      "artist": "Ike Quebec",
+      "title": "Count Every Star",
+      "source": "Album~Blue and Sentimental",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bossa nova",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "150158153": {
+      "date": "2026-12-06",
+      "artist": "JIMMY SCOTT",
+      "title": "How Deep Is The Ocean",
+      "source": "Album~Falling in Love Is Wonderful",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "3970994": {
+      "date": "2026-12-06",
+      "artist": "Charlie Haden",
+      "title": "Tres Palabras (Three Words)",
+      "source": "Album~Nocturne",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.187,
+      "energy": 0.146,
+      "tempo": 81,
+      "loudness": -16.14,
+      "acousticness": 0.976
+    },
+    "77623370": {
+      "date": "2026-12-06",
+      "artist": "John Coltrane",
+      "title": "They Say It's Wonderful",
+      "source": "Album~John Coltrane and Johnny Hartman",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ],
+      "intensiteit": 0.197,
+      "energy": 0.154,
+      "tempo": 65,
+      "loudness": -14.863,
+      "acousticness": 0.924
+    },
+    "3686802": {
+      "date": "2026-12-06",
+      "artist": "Harry Carney",
+      "title": "(I Don't Stand) A Ghost Of A Chance (With You)",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz",
+        "big band"
+      ],
+      "intensiteit": 0.339,
+      "energy": 0.316,
+      "tempo": 78,
+      "loudness": -11.116,
+      "acousticness": 0.889
+    },
+    "1603293": {
+      "date": "2026-12-06",
+      "artist": "Peggy Lee",
+      "title": "You're My Thrill",
+      "source": "Album~Black Coffee",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "intensiteit": 0.143,
+      "energy": 0.0558,
+      "tempo": 109,
+      "loudness": -19.867,
+      "acousticness": 0.921
+    },
+    "95362961": {
+      "date": "2026-12-06",
+      "artist": "Bill Evans",
+      "title": "Medley: All The Things You Are / Midnight Mood",
+      "source": "Album~Alone",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.287,
+      "energy": 0.279,
+      "tempo": 91,
+      "loudness": -14.458,
+      "acousticness": 0.986
+    },
+    "93058772": {
+      "date": "2026-12-06",
+      "artist": "Ella Fitzgerald",
+      "title": "Stars Fell On Alabama",
+      "source": "Album~Ella and Louis",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ],
+      "intensiteit": 0.156,
+      "energy": 0.0822,
+      "tempo": 80,
+      "loudness": -15.874,
+      "acousticness": 0.959
+    },
+    "194910002": {
+      "date": "2026-12-06",
+      "artist": "The Bill Evans Trio",
+      "title": "It Might as Well Be Spring",
+      "source": "Album~Moon Beams",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "158154": {
+      "date": "2026-12-06",
+      "artist": "Chet Baker",
+      "title": "It's Always You",
+      "source": "Album~Chet Baker Sings",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.204,
+      "energy": 0.125,
+      "tempo": 82,
+      "loudness": -14.159,
+      "acousticness": 0.924
+    },
+    "3686778": {
+      "date": "2026-12-06",
+      "artist": "Ben Webster",
+      "title": "Blue Moon",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "intensiteit": 0.271,
+      "energy": 0.182,
+      "tempo": 68,
+      "loudness": -11.569,
+      "acousticness": 0.756
+    },
+    "1603289": {
+      "date": "2026-12-06",
+      "artist": "Peggy Lee",
+      "title": "A Woman Alone With The Blues",
+      "source": "Album~Black Coffee",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "intensiteit": 0.175,
+      "energy": 0.0863,
+      "tempo": 104,
+      "loudness": -17.913,
+      "acousticness": 0.907
+    },
+    "31610724": {
+      "date": "2026-12-06",
+      "artist": "Ike Quebec",
+      "title": "Blues for Charlie",
+      "source": "Album~Blue and Sentimental",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bossa nova",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "1151101": {
+      "date": "2026-12-06",
+      "artist": "Johnny Hartman",
+      "title": "I Just Dropped By To Say Hello",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.094,
+      "energy": 0.0512,
+      "tempo": 101,
+      "loudness": -23.066,
+      "acousticness": 0.949
+    },
+    "194910000": {
+      "date": "2026-12-06",
+      "artist": "The Bill Evans Trio",
+      "title": "Stairway to the Stars",
+      "source": "Album~Moon Beams",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "315114293": {
+      "date": "2026-12-06",
+      "artist": "Frank Sinatra",
+      "title": "Willow Weep For Me",
+      "source": "Album~Only the Lonely",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "3686775": {
+      "date": "2026-12-06",
+      "artist": "Ben Webster",
+      "title": "Teach Me Tonight",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "intensiteit": 0.282,
+      "energy": 0.162,
+      "tempo": 66,
+      "loudness": -9.301,
+      "acousticness": 0.763
+    },
+    "123179886": {
+      "date": "2026-12-06",
+      "artist": "Nat King Cole",
+      "title": "The Very Thought Of You",
+      "source": "Album~The Very Thought of You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "194910003": {
+      "date": "2026-12-06",
+      "artist": "The Bill Evans Trio",
+      "title": "In Love in Vain",
+      "source": "Album~Moon Beams",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "3491638": {
+      "date": "2026-12-06",
+      "artist": "Peggy Lee",
+      "title": "Please Be Kind",
+      "source": "Album~The Man I Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "intensiteit": 0.248,
+      "energy": 0.228,
+      "tempo": 78,
+      "loudness": -14.509,
+      "acousticness": 0.954
+    },
+    "3970995": {
+      "date": "2026-12-06",
+      "artist": "Charlie Haden",
+      "title": "Contigo En La Distancia / En Nosostros",
+      "source": "Album~Nocturne",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.175,
+      "energy": 0.143,
+      "tempo": 87,
+      "loudness": -18.215,
+      "acousticness": 0.951
+    },
+    "3853984": {
+      "date": "2026-12-06",
+      "artist": "Johnny Hartman",
+      "title": "Joey, Joey, Joey",
+      "source": "Album~The Voice That Is",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.198,
+      "energy": 0.161,
+      "tempo": 78,
+      "loudness": -17.703,
+      "acousticness": 0.829
+    },
+    "2451018": {
+      "date": "2026-12-06",
+      "artist": "Stanley Turrentine",
+      "title": "They All Say I'm The Biggest Fool",
+      "source": "Album~Ballads",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.274,
+      "energy": 0.123,
+      "tempo": 165,
+      "loudness": -15.181,
+      "acousticness": 0.946
+    },
+    "134372458": {
+      "date": "2026-12-06",
+      "artist": "Ella Fitzgerald",
+      "title": "I Hadn't Anyone Till You",
+      "source": "Album~Let No Man Write My Epitaph",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "72330": {
+      "date": "2026-12-06",
+      "artist": "Paul Desmond",
+      "title": "Stranger In Town",
+      "source": "Album~Glad to Be Unhappy",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.068,
+      "energy": 0.0592,
+      "tempo": 83,
+      "loudness": -23.586,
+      "acousticness": 0.97
+    },
+    "103014038": {
+      "date": "2026-12-06",
+      "artist": "Helen Merrill",
+      "title": "Bye Bye Blackbird",
+      "source": "Album~The Nearness of You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz ballads",
+        "jazz"
+      ],
+      "intensiteit": 0.249,
+      "energy": 0.163,
+      "tempo": 120,
+      "loudness": -16.548,
+      "acousticness": 0.923
+    },
+    "3700173": {
+      "date": "2026-12-06",
+      "artist": "Zoot Sims",
+      "title": "Once We Loved",
+      "source": "Album~Waiting Game",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.263,
+      "energy": 0.2,
+      "tempo": 75,
+      "loudness": -12.645,
+      "acousticness": 0.847
+    },
+    "3491647": {
+      "date": "2026-12-06",
+      "artist": "Peggy Lee",
+      "title": "There Is No Greater Love",
+      "source": "Album~The Man I Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "intensiteit": 0.147,
+      "energy": 0.113,
+      "tempo": 68,
+      "loudness": -17.501,
+      "acousticness": 0.935
+    },
+    "4859216": {
+      "date": "2026-12-06",
+      "artist": "Charlie Haden",
+      "title": "Wade In The Water",
+      "source": "Album~Steal Away",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.208,
+      "energy": 0.153,
+      "tempo": 116,
+      "loudness": -20.475,
+      "acousticness": 0.855
+    },
+    "123179888": {
+      "date": "2026-12-06",
+      "artist": "Nat King Cole",
+      "title": "Impossible",
+      "source": "Album~The Very Thought of You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "2451017": {
+      "date": "2026-12-06",
+      "artist": "Stanley Turrentine",
+      "title": "Someone to Watch Over Me",
+      "source": "Album~Ballads",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.124,
+      "energy": 0.0792,
+      "tempo": 56,
+      "loudness": -17.604,
+      "acousticness": 0.956
+    },
+    "134372464": {
+      "date": "2026-12-06",
+      "artist": "Ella Fitzgerald",
+      "title": "I'm Getting Sentimental Over You",
+      "source": "Album~Let No Man Write My Epitaph",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "231053729": {
+      "date": "2026-12-06",
+      "artist": "Bill Evans",
+      "title": "Sometime Ago",
+      "source": "Album~You Must Believe in Spring",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.15,
+      "energy": 0.139,
+      "tempo": 115,
+      "loudness": -24.056,
+      "acousticness": 0.942
+    },
+    "502819394": {
+      "date": "2026-12-06",
+      "artist": "Irene Kral",
+      "title": "I Like You, You're Nice",
+      "source": "Album~Where Is Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.16,
+      "energy": 0.0176,
+      "tempo": 172,
+      "loudness": -20.145,
+      "acousticness": 0.99
+    },
+    "11628108": {
+      "date": "2026-12-06",
+      "artist": "Charlie Haden",
+      "title": "Bringing In The Sheaves",
+      "source": "Album~Come Sunday",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.026,
+      "energy": 0.0337,
+      "tempo": 72,
+      "loudness": -25.788,
+      "acousticness": 0.968
+    },
+    "1398919": {
+      "date": "2026-12-06",
+      "artist": "Frank Sinatra",
+      "title": "I'm A Fool To Want You",
+      "source": "Album~Where Are You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.211,
+      "energy": 0.149,
+      "tempo": 87,
+      "loudness": -15.884,
+      "acousticness": 0.889
+    },
+    "31610725": {
+      "date": "2026-12-06",
+      "artist": "Ike Quebec",
+      "title": "Like",
+      "source": "Album~Blue and Sentimental",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bossa nova",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "134372457": {
+      "date": "2026-12-06",
+      "artist": "Ella Fitzgerald",
+      "title": "Then You've Never Been Blue",
+      "source": "Album~Let No Man Write My Epitaph",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "95362956": {
+      "date": "2026-12-06",
+      "artist": "Bill Evans",
+      "title": "Here's That Rainy Day",
+      "source": "Album~Alone",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.128,
+      "energy": 0.0765,
+      "tempo": 101,
+      "loudness": -20.347,
+      "acousticness": 0.995
+    },
+    "1151103": {
+      "date": "2026-12-06",
+      "artist": "Johnny Hartman",
+      "title": "Our Time",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.091,
+      "energy": 0.0397,
+      "tempo": 89,
+      "loudness": -20.729,
+      "acousticness": 0.981
+    },
+    "143265767": {
+      "date": "2026-12-06",
+      "artist": "Coleman Hawkins",
+      "title": "Trouble Is A Man",
+      "source": "Album~At Ease with Coleman Hawkins",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "bebop",
+        "cool jazz"
+      ]
+    },
+    "1151105": {
+      "date": "2026-12-06",
+      "artist": "Johnny Hartman",
+      "title": "How Sweet It Is To Be In Love",
+      "source": "Album~I Just Dropped By to Say Hello",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.207,
+      "energy": 0.146,
+      "tempo": 105,
+      "loudness": -18.06,
+      "acousticness": 0.909
+    },
+    "2993275": {
+      "date": "2026-12-06",
+      "artist": "Paul Desmond",
+      "title": "Embarcadero",
+      "source": "Album~Take Ten",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.221,
+      "energy": 0.211,
+      "tempo": 87,
+      "loudness": -20.747,
+      "acousticness": 0.72
+    },
+    "1577515": {
+      "date": "2026-12-06",
+      "artist": "Frank Sinatra",
+      "title": "When Your Lover Has Gone",
+      "source": "Album~In the Wee Small Hours",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.233,
+      "energy": 0.0635,
+      "tempo": 173,
+      "loudness": -17.523,
+      "acousticness": 0.843
+    },
+    "175014909": {
+      "date": "2026-12-06",
+      "artist": "Chet Baker",
+      "title": "How High The Moon",
+      "source": "Album~Chet",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.246,
+      "energy": 0.148,
+      "tempo": 115,
+      "loudness": -16.462,
+      "acousticness": 0.848
     }
   },
   "last_run": {
     "date": "2026-12-06",
-    "added": 196,
+    "added": 50,
     "size": 350,
     "missing": [
       "Shirley Horn / Here's to Life"
