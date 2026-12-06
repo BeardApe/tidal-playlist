@@ -1,6 +1,2 @@
-ctj_embed https://open.spotify.com/embed/playlist/37i9dQZF1DWVqfgj8NZEp1
-ctj_page https://open.spotify.com/playlist/37i9dQZF1DWVqfgj8NZEp1
-orb_jazzfm91 https://onlineradiobox.com/ca/jazzfm91/playlist/
-orb_jazzfm91_b https://onlineradiobox.com/ca/jazzfm/playlist/
-orb_jazzfm91_1 https://onlineradiobox.com/ca/jazzfm91/playlist/1
-mytuner_jazzfm91 https://mytuner-radio.com/radio/jazzfm91-406447/
+orb_cjrt0 https://onlineradiobox.com/ca/cjrt/playlist/?lang=en
+orb_cjrt1 https://onlineradiobox.com/ca/cjrt/playlist/1?lang=en
