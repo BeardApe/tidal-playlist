@@ -109,6 +109,7 @@ gordon lightfoot
 leonard cohen
 trio artemis/adalgiso ferraris
 cristine combe
+milyo kolarov
 
 
 [nummers]
@@ -153,3 +154,4 @@ benjamin clementine | cornerstone | 77653503
 trio artemis/adalgiso ferraris | schwarze augen (black eyes) | 54359872
 tortoise | speakeasy | 279507617
 cristine combe | transformations | 108287796
+milyo kolarov | analogue beam | 125972791
