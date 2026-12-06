@@ -10,3 +10,4 @@ nrk_jazz https://psapi.nrk.no/channels/jazz/liveelements/now
 nrk_jazz2 https://psapi.nrk.no/radio/channels/livebuffer/jazz
 swissjazz_dag https://www.radioswissjazz.ch/de/musikprogramm?date=2026-12-05
 wdcb_spin https://spinitron.com/WDCB/
+jazz24_composer https://api.composer.nprstations.org/v1/widget/5187f37de1c8a4ee2ee8a95b/day
