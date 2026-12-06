@@ -455,6 +455,36 @@ def next_ok(pool, seen, existing_ids, per_group, per_artiest=None):
     return None
 
 
+ZANG_ARTIESTEN = {artiest_sleutel(a) for a, _ in VOCAL_ALBUMS + VOCAL_PICKS} - {"stangetz", "johncoltrane"}  # met zangers op hun zangalbums
+INSTR_ARTIESTEN = {artiest_sleutel(a) for a, _ in INSTRUMENTAL_ALBUMS + INSTRUMENTAL_PICKS}
+INSTR_GRENS = 0.15  # oude jazzopnames krijgen bij ReccoBeats vaak een lage instrumentalness
+
+
+def soort(artist: str, feat: dict) -> str:
+    """Zang of instrumentaal: eerst wat we van de artiest weten, anders de meting."""
+    a = artiest_sleutel(artist)
+    if a in INSTR_ARTIESTEN and a not in ZANG_ARTIESTEN:
+        return "instrumentaal"
+    if a in ZANG_ARTIESTEN and a not in INSTR_ARTIESTEN:
+        return "zang"
+    return "instrumentaal" if (feat.get("instrumentalness") or 0) >= INSTR_GRENS else "zang"
+
+
+def herzie_soort(playlist_log: dict):
+    """Extra nummers zonder opgeslagen instrumentalness: opnieuw meten en zang/instrumentaal opnieuw bepalen."""
+    todo = {e["isrc"]: e for e in playlist_log.values() if isinstance(e, dict) and e.get("isrc")
+            and "instrumentalness" not in e and not str(e.get("source", "")).startswith(("Album~", "Pick~"))}
+    if not todo:
+        return
+    f = _recco(list(todo))
+    for isrc, e in todo.items():
+        if isrc in f:
+            e["instrumentalness"] = f[isrc].get("instrumentalness")
+            e["speechiness"] = f[isrc].get("speechiness")
+            e["kind"] = soort(e.get("artist", ""), f[isrc])
+    print(f"[Soort] {len(todo)} extra nummers opnieuw ingedeeld")
+
+
 def tidal_versie(session, c):
     """Het nummer op Tidal: eerst op ISRC, anders zoeken op artiest en titel (zelfde ISRC of zelfde titel)."""
     wie, wat = simplify(c["artist"]), simplify(re.split(r" - |\(|\[", c["title"])[0])
@@ -521,7 +551,8 @@ def extra_nummers(session, seen, existing_ids, per_artiest, afgekeurd, lookup) -
                 continue
             c.update({"track": track, "energy": feat.get("energy"), "tempo": round(feat.get("tempo") or 0),
                       "loudness": feat.get("loudness"), "acousticness": feat.get("acousticness"),
-                      "kind": "instrumentaal" if (feat.get("instrumentalness") or 0) >= 0.5 else "zang"})
+                      "instrumentalness": feat.get("instrumentalness"), "speechiness": feat.get("speechiness"),
+                      "kind": soort(c["artist"], feat)})
             existing_ids.add(str(track.id))
             per_artiest[artiest_sleutel(c["artist"])] = per_artiest.get(artiest_sleutel(c["artist"]), 0) + 1
             goed.append(c)
@@ -562,6 +593,7 @@ def main():
     pool_ids = {str(c["track"].id) for c in vocal + instr}
 
     playlist_log = cleanup_playlist(session, TIDAL_PLAYLIST_ID, playlist_log, pool_ids)
+    herzie_soort(playlist_log)
     existing_ids = {str(t.id) for t in session.playlist(TIDAL_PLAYLIST_ID).tracks()}
     per_artiest = {}
     for tid in existing_ids:
@@ -631,7 +663,8 @@ def main():
             "title": c["title"], "kind": c["kind"], "genres": genres}
         playlist_log[tid] = {"date": today, "artist": c["artist"], "title": c["title"],
                              "source": c["source"], "kind": c["kind"], "genres": genres, "isrc": c["isrc"]}
-        playlist_log[tid].update({k: c[k] for k in ("intensiteit", "energy", "tempo", "loudness", "acousticness") if k in c})
+        playlist_log[tid].update({k: c[k] for k in ("intensiteit", "energy", "tempo", "loudness", "acousticness",
+                                                     "instrumentalness", "speechiness") if k in c})
         print(f"  ✓ [{c['source']}] {c['artist']} / {c['title']} ({c['kind']}, {c['intensiteit']})")
     state["afgekeurd"] = afgekeurd
 
