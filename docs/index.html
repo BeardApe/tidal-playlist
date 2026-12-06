@@ -648,8 +648,12 @@ function renderBlocks() {
   ['genres', 'artiesten', 'nummers'].forEach(sec => {
     const el = document.getElementById('chips-' + sec);
     const items = [...blocks[sec]].sort((a, b) => a.localeCompare(b));
-    // Nummers staan als "artiest | titel | tidal-id"; toon alleen artiest en titel
-    const toon = v => sec === 'nummers' ? v.split('|').slice(0, 2).map(x => x.trim()).join(' · ') : v;
+    // Nummers staan als "artiest | titel | tidal-id | bron"; toon artiest, titel en bron
+    const toon = v => {
+      if (sec !== 'nummers') return v;
+      const p = v.split('|').map(x => x.trim());
+      return p.slice(0, 2).join(' · ') + (p[3] ? ` (bron: ${p[3]})` : '');
+    };
     el.innerHTML = items.length
       ? items.map(v => `<span class="chip">${esc(toon(v))}<button type="button" data-unblock="${sec}" data-value="${esc(v)}" aria-label="${esc(v)} weer toelaten" title="Weer toelaten">×</button></span>`).join('')
       : '<span class="msg" style="padding:0">Niets geblokkeerd</span>';

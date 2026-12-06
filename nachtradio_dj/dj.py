@@ -112,6 +112,17 @@ def eerste_artiest(a):
     return re.split(r",| & | feat\.? | ft\.? | x ", norm_artist(a))[0].strip()
 
 
+def leesbare_bron(b):
+    """'Album~Lady in Satin' -> 'album Lady in Satin', 'Deezer~Nina Simone' -> 'lijkt op Nina Simone'."""
+    if not b:
+        return ""
+    soort, _, naam = b.partition("~")
+    if not naam:
+        return soort
+    return {"Album": "album", "Pick": "gekozen nummer van", "Deezer": "lijkt op", "LastFM": "lijkt op",
+            "Spotify": "Spotify-lijst"}.get(soort, soort) + " " + naam
+
+
 def uur(tekst):
     h, m = tekst.split(":")
     return int(h) * 60 + int(m)
@@ -178,7 +189,8 @@ def laad_pool(url=STATE_URL, jazz=False):
             continue
         pool.append({"id": str(tid), "artist": artist, "title": title,
                      "rust": 1 if jazz else int(v.get("rust") or 3), "key": sleutel(artist, title),
-                     "datum": v.get("date") or "", "soort": v.get("kind") or ""})
+                     "datum": v.get("date") or "", "soort": v.get("kind") or "",
+                     "bron": v.get("source") or ""})
     return pool
 
 
@@ -243,6 +255,7 @@ class DJ:
         self.laatste = []           # laatste keuzes, voor de sensor
         self.plan = []              # wat er na het klaargezette nummer nog komt
         self.nu_speelt = ""
+        self.nu_bron = ""
         self.fouten_uri = 0
         self.laatste_soort = ""    # jazz: zang of instrumentaal, om af te wisselen
 
@@ -428,6 +441,7 @@ class DJ:
             return None
         t = self.herken(item)
         self.nu_speelt = f"{t['artist']} - {t['title']}"
+        self.nu_bron = leesbare_bron(t.get("bron", ""))
         if t["key"] != self.huidig:
             self.huidig = t["key"]
             nu = self.nu().isoformat()
@@ -462,6 +476,7 @@ class DJ:
                 "nummers_in_blok": sum(1 for t in self.pool if t["rust"] <= max_rust),
                 "vandaag_gespeeld": sum(1 for v in self.h["gespeeld"].values() if v >= self.dagstart()),
                 "nu": self.nu_speelt if status not in ("uit", "schakelaar ontbreekt") else "",
+                "bron": self.nu_bron if status not in ("uit", "schakelaar ontbreekt") else "",
                 "volgende": self.laatste[0] if self.laatste and status not in ("uit", "schakelaar ontbreekt") else "",
                 "straks": [f"{t['artist']} - {t['title']}" for t in self.plan] if status not in ("uit", "schakelaar ontbreekt") else [],
                 "laatste_keuzes": self.laatste}})
