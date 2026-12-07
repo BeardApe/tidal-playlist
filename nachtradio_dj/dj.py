@@ -302,14 +302,14 @@ class DJ:
                 return False
             return True
 
-        # Liefst niets wat de laatste x dagen speelde; zijn er te weinig nummers (bv. 's nachts), dan korter.
+        # Liefst niets wat de laatste x dagen speelde. Zijn er te weinig nummers (bv. 's nachts), dan de
+        # 20 die het langst geleden speelden: zo komt een nummer zo laat mogelijk terug (0.4.2; daarvoor
+        # zakte de grens naar 3 dagen en dan naar "niet sinds 6u", waardoor 's nachts na een dag herhaling kwam).
         rd = int(self.opt.get("rust_dagen", 5) or 0)
-        kandidaten = []
-        for dagen in sorted({rd, (rd + 1) // 2, 0}, reverse=True):
-            kandidaten = [t for t in self.pool if ok(t, dagen=dagen)]
-            if len(kandidaten) >= 5:
-                break
-        kandidaten = kandidaten or [t for t in self.pool if ok(t, False)]
+        kandidaten = [t for t in self.pool if ok(t, dagen=rd)]
+        if len(kandidaten) < 5:
+            rest = [t for t in self.pool if ok(t, dagen=0)] or [t for t in self.pool if ok(t, False)]
+            kandidaten = sorted(rest, key=lambda t: gespeeld.get(t["key"], ""))[:20]
         if not kandidaten:
             # Alles van dit blok speelde vandaag al: neem wat het langst geleden speelde.
             kandidaten = sorted([t for t in self.pool if t["rust"] <= max_rust and t["key"] not in keys_weg],
@@ -557,6 +557,11 @@ class DJ:
             self.stil_sinds = self.stil_sinds or time.time()
         else:
             self.stil_sinds = None
+        if sp.get("state") == "idle" and time.time() - self.stil_sinds > 15 and self.blok()[0] == "nacht":
+            # 's Nachts nooit zelf herstarten: wie de muziek stopt, wil slapen (7-12-2026).
+            self.zet_uit("speler viel 's nachts stil")
+            self.sensor("uit")
+            return
         if sp.get("state") == "idle" and time.time() - self.stil_sinds > 15:
             self.stil_sinds = None
             # Twee herstarts kort na elkaar zonder resultaat: dan pas opgeven.
