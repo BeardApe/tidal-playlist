@@ -44875,20 +44875,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "17981371": {
-      "date": "2026-12-06",
-      "artist": "The Prodigy",
-      "title": "Firestarter",
-      "source": "TheCurrent",
-      "genres": [
-        "big beat",
-        "breakbeat"
-      ],
-      "isrc": "GBBKS9700080",
-      "intensiteit": 0.959,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "35356590": {
       "date": "2026-12-06",
       "artist": "Laura Marling",
@@ -49231,7 +49217,10 @@
       "artist": "Bon Iver",
       "title": "S P E Y S I D E",
       "source": "Deezer~Sufjan Stevens",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "US38Y2446602",
       "intensiteit": 0.346,
       "rust": 2,
