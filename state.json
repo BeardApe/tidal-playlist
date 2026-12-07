@@ -33959,19 +33959,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "318862612": {
-      "date": "2026-12-04",
-      "artist": "SAMPHA",
-      "title": "Spirit 2.0",
-      "source": "Deezer~Moses Sumney",
-      "genres": [
-        "indie soul"
-      ],
-      "isrc": "UK7MC2200178",
-      "intensiteit": 0.565,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "22732945": {
       "date": "2026-12-04",
       "artist": "Fossil Collective",
@@ -34250,19 +34237,6 @@
       ],
       "isrc": "GBDCA0300256",
       "intensiteit": 0.378,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "33998332": {
-      "date": "2026-12-04",
-      "artist": "SAMPHA",
-      "title": "Indecision",
-      "source": "Deezer~Moses Sumney",
-      "genres": [
-        "indie soul"
-      ],
-      "isrc": "GB6HK1400076",
-      "intensiteit": 0.424,
       "rust": 2,
       "rust_bron": "reccobeats"
     },
@@ -42718,7 +42692,12 @@
       "artist": "Justin Timberlake",
       "title": "Rock Your Body",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "pop",
+        "dance pop",
+        "r&b",
+        "disco"
+      ],
       "isrc": "USJI10200367",
       "intensiteit": 0.699,
       "rust": 4,
@@ -42844,7 +42823,11 @@
       "artist": "Teddy Swims",
       "title": "Perfect Man",
       "source": "NPO3FM",
-      "genres": [],
+      "genres": [
+        "soul",
+        "pop",
+        "pop soul"
+      ],
       "isrc": "USWB12603444",
       "rust": 4,
       "rust_bron": "schatting"
@@ -43391,7 +43374,9 @@
       "artist": "Liz Green",
       "title": "The Quiet",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dance and electronica"
+      ],
       "isrc": "GBENL1100556",
       "intensiteit": 0.213,
       "rust": 1,
@@ -44303,17 +44288,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "77780917": {
-      "date": "2026-12-06",
-      "artist": "The Avener",
-      "title": "To Let Myself Go",
-      "source": "Deezer~Parov Stelar",
-      "genres": [],
-      "isrc": "FRV601400160",
-      "intensiteit": 0.852,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "356354": {
       "date": "2026-12-06",
       "artist": "Regina Spektor",
@@ -44325,17 +44299,6 @@
       "isrc": "USWB10601320",
       "intensiteit": 0.495,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "77780916": {
-      "date": "2026-12-06",
-      "artist": "The Avener",
-      "title": "Castle In The Snow",
-      "source": "Deezer~Parov Stelar",
-      "genres": [],
-      "isrc": "FRV601400155",
-      "intensiteit": 0.826,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "3105744": {
@@ -44518,7 +44481,9 @@
       "artist": "Liz Green",
       "title": "Displacement Song",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dance and electronica"
+      ],
       "isrc": "GBENL1100520",
       "intensiteit": 0.396,
       "rust": 2,
@@ -44979,17 +44944,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "31125480": {
-      "date": "2026-12-06",
-      "artist": "CocoRosie",
-      "title": "Smokey Taboo",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USTG31033502",
-      "intensiteit": 0.549,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "354332298": {
       "date": "2026-12-06",
       "artist": "The Mercury Program",
@@ -45178,17 +45132,6 @@
       "isrc": "DGA052510270",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "226795972": {
-      "date": "2026-12-06",
-      "artist": "The Avener",
-      "title": "Quando Quando",
-      "source": "Deezer~Parov Stelar",
-      "genres": [],
-      "isrc": "FRV602200022",
-      "intensiteit": 0.829,
-      "rust": 5,
-      "rust_bron": "reccobeats"
     },
     "500471345": {
       "date": "2026-12-06",
@@ -46252,7 +46195,11 @@
       "artist": "Angel Olsen",
       "title": "All The Good Times",
       "source": "Deezer~Camera Obscura",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "singer songwriter",
+        "folk rock"
+      ],
       "isrc": "US38Y2142401",
       "intensiteit": 0.53,
       "rust": 3,
@@ -46410,17 +46357,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "19090983": {
-      "date": "2026-12-06",
-      "artist": "Devendra Banhart",
-      "title": "Mi Negrita",
-      "source": "Deezer~Cat Power",
-      "genres": [],
-      "isrc": "USNO11200495",
-      "intensiteit": 0.428,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "206970711": {
       "date": "2026-12-06",
       "artist": "Luke Sital-Singh",
@@ -46475,17 +46411,6 @@
       ],
       "isrc": "GB6TW1000023",
       "intensiteit": 0.287,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "491636824": {
-      "date": "2026-12-06",
-      "artist": "Devendra Banhart",
-      "title": "Scenescof",
-      "source": "Deezer~Cat Power",
-      "genres": [],
-      "isrc": "GB5KW2000315",
-      "intensiteit": 0.131,
       "rust": 1,
       "rust_bron": "reccobeats"
     },
@@ -46592,17 +46517,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "418779563": {
-      "date": "2026-12-06",
-      "artist": "Devendra Banhart",
-      "title": "A Ribbon",
-      "source": "Deezer~Cat Power",
-      "genres": [],
-      "isrc": "GBBKS0461534",
-      "intensiteit": 0.443,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "459850338": {
       "date": "2026-12-06",
       "artist": "M. Ward",
@@ -46615,36 +46529,6 @@
       "intensiteit": 0.251,
       "rust": 1,
       "rust_bron": "reccobeats"
-    },
-    "569129311": {
-      "date": "2026-12-06",
-      "artist": "Blackwave.",
-      "title": "Villains",
-      "source": "StuBru",
-      "genres": [],
-      "isrc": "BE1FM2600001",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "568272820": {
-      "date": "2026-12-06",
-      "artist": "Within Temptation & S10",
-      "title": "Through Fire & Ashes",
-      "source": "StuBru",
-      "genres": [],
-      "isrc": "NLR262600015",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "524405551": {
-      "date": "2026-12-06",
-      "artist": "Aitch",
-      "title": "Rmb (Ring My Bell)",
-      "source": "NPO3FM",
-      "genres": [],
-      "isrc": "QT8BV2690158",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "266758164": {
       "date": "2026-12-06",
@@ -46729,23 +46613,14 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "25841306": {
-      "date": "2026-12-06",
-      "artist": "Christina Vantzou",
-      "title": "Going Backwards to Recover What Was Left Behind",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USNCB1418602",
-      "intensiteit": 0.308,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "31124857": {
       "date": "2026-12-06",
       "artist": "Few Bits",
       "title": "People",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dream pop"
+      ],
       "isrc": "BEW161214009",
       "intensiteit": 0.6,
       "rust": 4,
@@ -46822,7 +46697,9 @@
       "artist": "Mud Flow",
       "title": "My Fair Lady Audrey",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E0700020",
       "intensiteit": 0.709,
       "rust": 4,
@@ -46895,16 +46772,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "566002865": {
-      "date": "2026-12-06",
-      "artist": "Gert Keunen",
-      "title": "Sognefjord",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "BEJV72200015",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "4527464": {
       "date": "2026-12-06",
       "artist": "Tim Buckley",
@@ -46937,7 +46804,9 @@
       "artist": "Ady Suleiman",
       "title": "Memories",
       "source": "Deezer~Lianne La Havas",
-      "genres": [],
+      "genres": [
+        "r&b"
+      ],
       "isrc": "GBGLW1700238",
       "intensiteit": 0.674,
       "rust": 4,
@@ -46967,17 +46836,6 @@
       "isrc": "US38W1633517",
       "intensiteit": 0.214,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "334889042": {
-      "date": "2026-12-06",
-      "artist": "Hauschka",
-      "title": "Who Lived Here?",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "DED621401128",
-      "intensiteit": 0.313,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "455059624": {
@@ -47203,7 +47061,9 @@
       "artist": "The Flaming Lips",
       "title": "Waitin' for a Superman",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "neo-psychedelic"
+      ],
       "isrc": "USWB11602524",
       "rust": 4,
       "rust_bron": "schatting"
@@ -47317,7 +47177,10 @@
       "artist": "Maria BC",
       "title": "Adelaide",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "indie folk"
+      ],
       "isrc": "UKEMS2000013",
       "intensiteit": 0.071,
       "rust": 1,
@@ -47358,7 +47221,12 @@
       "artist": "Shine",
       "title": "Ramed",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "chinese",
+        "duo",
+        "2000s",
+        "teen pop"
+      ],
       "isrc": "FR12Q0700270",
       "intensiteit": 0.426,
       "rust": 2,
@@ -47440,17 +47308,6 @@
       "isrc": "GBCEN1300607",
       "intensiteit": 0.316,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "160159956": {
-      "date": "2026-12-06",
-      "artist": "Four Tet",
-      "title": "Plastic People",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCEL0900706",
-      "intensiteit": 0.73,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "574488204": {
@@ -47577,7 +47434,9 @@
       "artist": "Farmer Dave & The Wizards Of The West",
       "title": "Cave Walls",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "neo-psychedelic"
+      ],
       "isrc": "GBRSX2000132",
       "intensiteit": 0.799,
       "rust": 5,
@@ -47895,7 +47754,9 @@
       "artist": "Skinshape",
       "title": "Left with a Gun",
       "source": "Deezer~Khruangbin",
-      "genres": [],
+      "genres": [
+        "psychedelic"
+      ],
       "isrc": "GBLVL1500020",
       "intensiteit": 0.546,
       "rust": 3,
@@ -48009,23 +47870,14 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "160451147": {
-      "date": "2026-12-06",
-      "artist": "A Winged Victory For The Sullen",
-      "title": "So That The City Can Begin to Exist",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QMAN92000001",
-      "intensiteit": 0.128,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "120490977": {
       "date": "2026-12-06",
       "artist": "Panda Bear",
       "title": "Last Night at the Jetty",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "neo-psychedelic"
+      ],
       "isrc": "QM2CM1500089",
       "intensiteit": 0.814,
       "rust": 5,
@@ -48170,7 +48022,12 @@
       "artist": "Motorpsycho + Jaga Jazzist Horns",
       "title": "Pills, Powders and Passion Plays",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "norsk rock",
+        "progressive rock",
+        "stoner rock",
+        "space rock"
+      ],
       "isrc": "NLH980300002",
       "intensiteit": 0.524,
       "rust": 3,
@@ -48290,9 +48147,11 @@
       "artist": "Small Sur",
       "title": "Rays of Light",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "GBHLW2201354",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "406141153": {
@@ -48300,7 +48159,10 @@
       "artist": "Imogen Heap",
       "title": "Closing In",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "electropop"
+      ],
       "isrc": "GBJPX0500011",
       "intensiteit": 0.756,
       "rust": 5,
@@ -48524,17 +48386,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "61691572": {
-      "date": "2026-12-06",
-      "artist": "Rachel's",
-      "title": "Water from the Same Source",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA4C0307502",
-      "intensiteit": 0.47,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "368739221": {
       "date": "2026-12-06",
       "artist": "The Solid Doctor",
@@ -48620,7 +48471,9 @@
       "artist": "Mud Flow",
       "title": "The Sense of Me",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E0302120",
       "intensiteit": 0.634,
       "rust": 4,
@@ -48710,7 +48563,9 @@
       "artist": "Mud Flow",
       "title": "Pm in a Bar",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E0100260",
       "intensiteit": 0.928,
       "rust": 5,
@@ -48721,7 +48576,9 @@
       "artist": "Angela McCluskey",
       "title": "It's Been Done",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "singer songwriter"
+      ],
       "isrc": "USMR80300011",
       "intensiteit": 0.647,
       "rust": 4,
@@ -48745,7 +48602,10 @@
       "artist": "Kevin Drew",
       "title": "My God",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock and indie",
+        "indie rock"
+      ],
       "isrc": "CAAA11308508",
       "intensiteit": 0.236,
       "rust": 1,
@@ -48854,9 +48714,12 @@
       "artist": "Rivulets",
       "title": "The Fire",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "anti-folk"
+      ],
       "isrc": "USCGH1458278",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "52685": {
@@ -48922,7 +48785,10 @@
       "artist": "Black Country, New Road",
       "title": "Concorde",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "art rock",
+        "post-rock"
+      ],
       "isrc": "GBCFB2100667",
       "intensiteit": 0.508,
       "rust": 3,
@@ -49169,7 +49035,12 @@
       "artist": "Elbow",
       "title": "Charge",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative rock",
+        "british",
+        "dream pop"
+      ],
       "isrc": "GBUM71308464",
       "intensiteit": 0.664,
       "rust": 4,
@@ -49295,7 +49166,9 @@
       "artist": "Skinshape",
       "title": "Shangri-La",
       "source": "Deezer~Khruangbin",
-      "genres": [],
+      "genres": [
+        "psychedelic"
+      ],
       "isrc": "GRMT11400004",
       "intensiteit": 0.705,
       "rust": 4,
@@ -49356,17 +49229,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "123964849": {
-      "date": "2026-12-06",
-      "artist": "Celeste",
-      "title": "Both Sides Of The Moon",
-      "source": "Deezer~Lianne La Havas",
-      "genres": [],
-      "isrc": "GBUM71806286",
-      "intensiteit": 0.299,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "459864453": {
       "date": "2026-12-06",
       "artist": "M. Ward",
@@ -49416,17 +49278,6 @@
       "genres": [],
       "isrc": "US38Y2446602",
       "intensiteit": 0.346,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "170516129": {
-      "date": "2026-12-06",
-      "artist": "Celeste",
-      "title": "Ideal Woman",
-      "source": "Deezer~Lianne La Havas",
-      "genres": [],
-      "isrc": "GBUM72000452",
-      "intensiteit": 0.318,
       "rust": 2,
       "rust_bron": "reccobeats"
     },
