@@ -85,7 +85,8 @@ def track_blocked(artist: str, title: str, tidal_id: str = "") -> bool:
     return any(b["artist"] == a and b["title"] == t for b in BLOCKED_TRACKS)
 
 # Bronnen die zijn stopgezet: bestaande tracks hiervan worden gepurged
-BLOCKED_SOURCES = {"FIP-Live", "Vuurland-zender", "KEXP-NewThisWeek"}
+# DreamTime (BBC 6 Music, Zakia) geschrapt op 7-12-2026: slaapliedjes, kinderkoren, klassiek.
+BLOCKED_SOURCES = {"FIP-Live", "Vuurland-zender", "KEXP-NewThisWeek", "DreamTime"}
 
 # Genres die alleen voor een specifieke bron geblokkeerd zijn.
 # Rock via Studio Brussel of Radio 1 blijft welkom; alleen KEXP levert te rauw.
@@ -129,7 +130,6 @@ PROGRAM_LOOKBACK_DAYS = 14
 # (naam, titel zoals in het schema, weekdag 0=maandag)
 BBC_SHOWS = [
     ("CerysMatthews", "Cerys Matthews", 6),   # zondagochtend
-    ("DreamTime",     "Dream Time",     6),   # zondagavond, Zakia: "melancholy dreams"
 ]
 BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
@@ -145,9 +145,9 @@ MAX_NEW_PER_RUN = 300   # veiligheidsgrens, geen dagelijkse limiet
 # Alleen gemeten nummers, geen schattingen. Wat niet zacht is, blijft kandidaat voor een volgende run.
 EXTRA_ZACHT      = 20
 EXTRA_ZOEKLIMIET = 150   # hoogstens zoveel Tidal-zoekopdrachten voor de extra's
-ZACHTE_BRONNEN   = ("DreamTime", "RadioParadise-Mellow", "SomaFM-Lush", "Duyster", "Deezer", "LastFM", "Vuurland")
+ZACHTE_BRONNEN   = ("RadioParadise-Mellow", "SomaFM-Lush", "Duyster", "Deezer", "LastFM", "Vuurland")
 # Programma's eerst, zodat een volledige uitzending nooit achter de limiet valt
-PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews", "DreamTime"}
+PRIORITY_SOURCES = {"Duyster", "Vuurland", "Vox", "CerysMatthews"}
 BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126 Safari/537.36"}
 
 SPOTIFY_PLAYLISTS = [
@@ -364,8 +364,15 @@ def resolve_genres(spotify_genres: list[str], artist_name: str, cache: dict) -> 
     return cache[artist_name]
 
 
+# Moderne varianten van klassiek (Duyster, Vuurland: Grandbrothers, Balmorhea...)
+# vallen niet onder de blokkade "classical". Echte klassiek en opera wel.
+GENRE_UITZONDERINGEN = {"neoclassical", "modern classical", "contemporary classical",
+                        "electronic classical", "indian classical"}
+
+
 def genres_blocked(genres: list[str]) -> bool:
-    return any(blocked in g for g in genres for blocked in BLOCKED_GENRES)
+    return any(blocked in g for g in genres for blocked in BLOCKED_GENRES
+               if g not in GENRE_UITZONDERINGEN)
 
 
 # Seed-artiesten zijn immuun voor genre-blokkades (niet voor BLOCKED_ARTISTS)
