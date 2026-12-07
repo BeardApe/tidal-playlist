@@ -110,6 +110,7 @@ leonard cohen
 trio artemis/adalgiso ferraris
 cristine combe
 milyo kolarov
+sampha
 
 
 [nummers]
@@ -155,3 +156,4 @@ trio artemis/adalgiso ferraris | schwarze augen (black eyes) | 54359872
 tortoise | speakeasy | 279507617 | Duyster
 cristine combe | transformations | 108287796 | DreamTime
 milyo kolarov | analogue beam | 125972791 | DreamTime
+sampha | spirit 2.0 | 318862612 | lijkt op Moses Sumney
