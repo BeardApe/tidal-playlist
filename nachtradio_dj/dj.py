@@ -251,6 +251,8 @@ class DJ:
         self.storing_sinds = None   # sinds wanneer de speler off/unavailable is
         self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
         self.stil_sinds = None      # sinds wanneer de speler idle staat
+        self.vorige_staat = None    # staat van de speler bij de vorige controle
+        self.stop_vermoed = None    # stilval met volle wachtrij, wacht op bevestiging
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
         self.laatste = []           # laatste keuzes, voor de sensor
         self.plan = []              # wat er na het klaargezette nummer nog komt
@@ -511,6 +513,8 @@ class DJ:
         if not self.aan_vorige:
             # Net aangezet: wachtrij vervangen en meteen beginnen.
             self.aan_vorige = True
+            self.vorige_staat = None
+            self.stop_vermoed = None
             self.ingepland.clear()
             self.plan = []
             self.vreemd_sinds = None
@@ -552,17 +556,43 @@ class DJ:
             return
         self.vreemd_sinds = None
 
-        if sp.get("state") == "idle":
-            # Stilgevallen (bv. snel twee keer "volgende"): na 15 seconden zelf herstarten.
+        items = int(q.get("items") or 0)
+        idx = q.get("current_index")
+        resterend = max(0, items - (int(idx) + 1)) if idx is not None else (1 if q.get("next_item") else 0)
+        staat = sp.get("state")
+        vorige, self.vorige_staat = self.vorige_staat, staat
+
+        # Bewuste stop of glitch? (0.4.3) De DJ houdt altijd nummers klaar. Stopt de muziek terwijl er
+        # nog nummers in de wachtrij staan, of gaf een persoon de opdracht, dan is het bewust: DJ uit.
+        # Een glitch laat de wachtrij leeglopen of herstelt zich binnen enkele seconden.
+        # Pauze is altijd bewust: daarop herstart de DJ nooit.
+        if staat == "idle" and vorige == "playing":
+            persoon = ((sp.get("context") or {}).get("user_id"))
+            if persoon:
+                self.zet_uit("muziek gestopt door een persoon")
+                self.sensor("uit")
+                return
+            if resterend > 0:
+                self.stop_vermoed = time.time()
+                self.log(f"speler stil met nog {resterend} nummers klaar, even kijken of het een stop is")
+        if self.stop_vermoed:
+            if staat == "idle" and resterend > 0 and time.time() - self.stop_vermoed >= TICK - 1:
+                self.stop_vermoed = None
+                self.zet_uit(f"muziek bewust gestopt (nog {resterend} nummers in de wachtrij)")
+                self.sensor("uit")
+                return
+            if staat != "idle" or resterend == 0:
+                self.stop_vermoed = None
+            else:
+                self.sensor(staat)
+                return
+
+        if staat == "idle":
+            # Stilgevallen met lege wachtrij (bv. snel twee keer "volgende"): na 15 seconden zelf herstarten.
             self.stil_sinds = self.stil_sinds or time.time()
         else:
             self.stil_sinds = None
-        if sp.get("state") == "idle" and time.time() - self.stil_sinds > 15 and self.blok()[0] == "nacht":
-            # 's Nachts nooit zelf herstarten: wie de muziek stopt, wil slapen (7-12-2026).
-            self.zet_uit("speler viel 's nachts stil")
-            self.sensor("uit")
-            return
-        if sp.get("state") == "idle" and time.time() - self.stil_sinds > 15:
+        if staat == "idle" and time.time() - self.stil_sinds > 15:
             self.stil_sinds = None
             # Twee herstarts kort na elkaar zonder resultaat: dan pas opgeven.
             if self.herstarts and time.time() - self.herstarts[-1] < 300 and len(self.herstarts) >= 2:
@@ -576,9 +606,6 @@ class DJ:
             self.sensor("speelt")
             return
 
-        items = int(q.get("items") or 0)
-        idx = q.get("current_index")
-        resterend = max(0, items - (int(idx) + 1)) if idx is not None else (1 if q.get("next_item") else 0)
         while resterend < VOORUIT:
             if not self.zet_klaar("add"):
                 break
