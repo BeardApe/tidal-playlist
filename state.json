@@ -29896,19 +29896,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "119440479": {
-      "date": "2026-12-02",
-      "artist": "Monty Python",
-      "title": "Wonderful World of Sound",
-      "source": "CerysMatthews",
-      "genres": [
-        "comedy"
-      ],
-      "isrc": "GBAAA7200136",
-      "intensiteit": 0.452,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "551114846": {
       "date": "2026-12-02",
       "artist": "Duo Ruut & Andrew Maaker",
@@ -42928,7 +42915,11 @@
       "artist": "Sohn",
       "title": "Paralysed",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "singer songwriter",
+        "indie pop"
+      ],
       "isrc": "GBAFL1400009",
       "intensiteit": 0.262,
       "rust": 1,
@@ -43260,7 +43251,12 @@
       "artist": "Mountain Man",
       "title": "Soft Skin",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "bella union",
+        "molly erin sarle",
+        "alexandra sauser monnig",
+        "amelia randall meath"
+      ],
       "isrc": "USBQU1000049",
       "intensiteit": 0.266,
       "rust": 1,
@@ -43568,17 +43564,6 @@
       "isrc": "US64G0501404",
       "intensiteit": 0.223,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "70209701": {
-      "date": "2026-12-06",
-      "artist": "Vancouver Sleep Clinic",
-      "title": "Killing Me To Love You",
-      "source": "Deezer~Novo Amor",
-      "genres": [],
-      "isrc": "USQX91600718",
-      "intensiteit": 0.743,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "483118613": {
@@ -43964,17 +43949,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "70209700": {
-      "date": "2026-12-06",
-      "artist": "Vancouver Sleep Clinic",
-      "title": "Whispers",
-      "source": "Deezer~Novo Amor",
-      "genres": [],
-      "isrc": "USQX91601684",
-      "intensiteit": 0.706,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "104948059": {
       "date": "2026-12-06",
       "artist": "The Boxer Rebellion",
@@ -44247,19 +44221,6 @@
       ],
       "isrc": "GBX721800253",
       "intensiteit": 0.542,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "234346": {
-      "date": "2026-12-06",
-      "artist": "Adam Sandler",
-      "title": "The Chanukah Song",
-      "source": "TheCurrent",
-      "genres": [
-        "comedy"
-      ],
-      "isrc": "USWB19500184",
-      "intensiteit": 0.496,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -46269,16 +46230,6 @@
       "intensiteit": 0.442,
       "rust": 2,
       "rust_bron": "reccobeats"
-    },
-    "518872104": {
-      "date": "2026-12-06",
-      "artist": "Vancouver Sleep Clinic",
-      "title": "valley of my prime",
-      "source": "Deezer~Novo Amor",
-      "genres": [],
-      "isrc": "QT6G62555036",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "20392279": {
       "date": "2026-12-06",
@@ -48629,7 +48580,10 @@
       "artist": "Patrick Watson",
       "title": "Peter And The Wolf (Radio Edit)",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "chamber pop"
+      ],
       "isrc": "CA0RZ2500044",
       "rust": 4,
       "rust_bron": "schatting"
@@ -49156,7 +49110,9 @@
       "artist": "Selah Sue",
       "title": "Guiding You",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "soul"
+      ],
       "isrc": "FR6P12503430",
       "rust": 3,
       "rust_bron": "schatting"
