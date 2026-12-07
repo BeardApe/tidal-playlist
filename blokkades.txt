@@ -70,6 +70,7 @@ country
 chamber music
 math rock
 krautrock
+comedy
 
 
 [artiesten]
@@ -111,6 +112,7 @@ trio artemis/adalgiso ferraris
 cristine combe
 milyo kolarov
 sampha
+monty python
 
 
 [nummers]
@@ -157,3 +159,4 @@ tortoise | speakeasy | 279507617 | Duyster
 cristine combe | transformations | 108287796 | DreamTime
 milyo kolarov | analogue beam | 125972791 | DreamTime
 sampha | spirit 2.0 | 318862612 | lijkt op Moses Sumney
+monty python | wonderful world of sound | 119440479 | CerysMatthews
