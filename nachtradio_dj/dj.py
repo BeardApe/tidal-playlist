@@ -47,6 +47,9 @@ OPTIONS_FILE = "/data/options.json"
 HISTORIEK_FILE = "/data/historiek.json"
 
 TICK = 10            # seconden tussen twee controles
+STOP_BEVESTIG = 2 * TICK - 1   # zo lang moet de speler stil blijven voor de DJ een stop gelooft (0.4.5).
+# Overslaan ("Nooit meer", "volgende") geeft 1-3 s stilte, met een haperende speaker 7-10 s.
+# Niet korter zetten: tests/test_dj.py bewaakt dit.
 VOORUIT = 3          # zoveel nummers houdt de DJ klaar na het huidige
 VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
 PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
@@ -570,7 +573,9 @@ class DJ:
         # 0.4.4: ook een stop van een persoon pas na de volgende controle geloven. "Nooit meer" en
         # "volgende" springen naar het volgende nummer: de speler staat dan 1 à 3 s idle met de
         # user_id van wie drukte, en speelt daarna gewoon verder (met een haperende speaker soms pas
-        # na 7-10 s). Dat is geen stop. Daarom wacht de DJ bij een persoon twee controles (~20 s).
+        # na 7-10 s). Dat is geen stop. Daarom wacht de DJ altijd twee controles (~20 s), ook
+        # zonder persoon. Dit is de enige plek die beslist dat de muziek bewust stopte: de
+        # HA-automation 1789100000002 die hetzelfde deed (na 5 s), staat sinds 8-12-2026 uit.
         if staat == "idle" and vorige == "playing":
             persoon = ((sp.get("context") or {}).get("user_id"))
             if persoon or resterend > 0:
@@ -580,7 +585,7 @@ class DJ:
                          + ", even kijken of het een stop is of een sprong naar het volgende nummer")
         if self.stop_vermoed:
             persoon = getattr(self, "stop_persoon", False)
-            if staat == "idle" and (resterend > 0 or persoon) and time.time() - self.stop_vermoed >= (2 * TICK if persoon else TICK) - 1:
+            if staat == "idle" and (resterend > 0 or persoon) and time.time() - self.stop_vermoed >= STOP_BEVESTIG:
                 self.stop_vermoed = None
                 self.stop_persoon = False
                 self.zet_uit("muziek gestopt door een persoon" if persoon
