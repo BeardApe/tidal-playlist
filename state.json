@@ -50884,20 +50884,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "22954745": {
-      "date": "2026-12-06",
-      "artist": "Low",
-      "title": "When I Go Deaf",
-      "source": "Duyster-archief",
-      "genres": [
-        "slowcore",
-        "indie rock"
-      ],
-      "isrc": "USSUB0400267",
-      "intensiteit": 0.357,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "25054746": {
       "date": "2026-12-06",
       "artist": "Okkervil River",
@@ -59576,7 +59562,10 @@
       "artist": "Wye Oak",
       "title": "Archaic Smile",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "indie rock"
+      ],
       "isrc": "USMRG0832104",
       "intensiteit": 0.327,
       "rust": 2,
@@ -61907,7 +61896,10 @@
       "artist": "Enon",
       "title": "In This City",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock",
+        "indie rock"
+      ],
       "isrc": "USTG30223503",
       "intensiteit": 0.725,
       "rust": 4,
