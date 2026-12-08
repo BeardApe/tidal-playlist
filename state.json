@@ -36276,7 +36276,9 @@
       "artist": "School Is Cool",
       "title": "I'm Not Fine",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "BEV881700008",
       "rust": 4,
       "rust_bron": "schatting"
@@ -56909,21 +56911,6 @@
       "rust": 3,
       "rust_bron": "schatting"
     },
-    "3738887": {
-      "date": "2026-12-07",
-      "artist": "Hood",
-      "title": "How Can You Drag Your Body Blindly Through?",
-      "source": "Duyster-archief",
-      "genres": [
-        "post rock",
-        "lo fi",
-        "slowcore"
-      ],
-      "isrc": "GBCEL9900048",
-      "intensiteit": 0.384,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "25056079": {
       "date": "2026-12-07",
       "artist": "Volcano Choir",
@@ -58728,9 +58715,12 @@
       "artist": "Noah Kahan",
       "title": "Draw You Out",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "pop",
+        "folk pop"
+      ],
       "isrc": "USUG12608043",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "573974596": {
@@ -58750,7 +58740,12 @@
       "artist": "Glass Animals",
       "title": "Heat Waves",
       "source": "NPO3FM",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "indie rock",
+        "indie",
+        "pop"
+      ],
       "isrc": "GBUM72000433",
       "intensiteit": 0.567,
       "rust": 3,
@@ -58948,7 +58943,9 @@
       "artist": "Whip",
       "title": "Crows",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock and indie"
+      ],
       "isrc": "UST1D0502008",
       "rust": 4,
       "rust_bron": "schatting"
@@ -59373,17 +59370,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "61685618": {
-      "date": "2026-12-08",
-      "artist": "Shannon Wright",
-      "title": "Method of Sleeping",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA4C0107207",
-      "intensiteit": 0.434,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "523680425": {
       "date": "2026-12-08",
       "artist": "Fruition",
@@ -59432,9 +59418,14 @@
       "artist": "Libby Ember",
       "title": "Pool Life",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "singer songwriter",
+        "indie pop",
+        "indie folk",
+        "dream pop"
+      ],
       "isrc": "CAENV2668316",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "503507807": {
@@ -59927,7 +59918,10 @@
       "artist": "Howie Day",
       "title": "Ghost",
       "source": "RadioParadise-Mellow",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "pop rock"
+      ],
       "isrc": "QM7YK1500167",
       "intensiteit": 0.547,
       "rust": 3,
@@ -60251,7 +60245,9 @@
       "artist": "Gemma Hayes",
       "title": "To Be Your Honey",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "UK5AQ1400070",
       "intensiteit": 0.275,
       "rust": 1,
@@ -60567,7 +60563,9 @@
       "artist": "Lanterns On The Lake",
       "title": "I Love You, Sleepyhead",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GBBRP1130010",
       "intensiteit": 0.369,
       "rust": 2,
@@ -60656,7 +60654,12 @@
       "artist": "Emily Wells",
       "title": "Piece of It",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "acoustic",
+        "folktronica",
+        "folk"
+      ],
       "isrc": "USBQU1100138",
       "intensiteit": 0.262,
       "rust": 1,
@@ -60906,7 +60909,9 @@
       "artist": "National, The",
       "title": "I'll Destroy You",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GBAFL1700213",
       "intensiteit": 0.829,
       "rust": 5,
@@ -60971,7 +60976,9 @@
       "artist": "Gemma Hayes",
       "title": "Wicked Game",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "TCABE1219309",
       "intensiteit": 0.272,
       "rust": 1,
@@ -61360,7 +61367,9 @@
       "artist": "Gemma Hayes",
       "title": "Back Of My Hand",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "GBDCG0200280",
       "intensiteit": 0.794,
       "rust": 5,
@@ -61854,7 +61863,11 @@
       "artist": "Bliss",
       "title": "Mercy",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "afrogospel",
+        "gospel",
+        "worship"
+      ],
       "isrc": "DGA072301198",
       "intensiteit": 0.649,
       "rust": 4,
@@ -61964,7 +61977,12 @@
       "artist": "Her",
       "title": "Blossom Roses",
       "source": "Deezer~Rhye",
-      "genres": [],
+      "genres": [
+        "r&b",
+        "soul",
+        "deep soul",
+        "neo soul"
+      ],
       "isrc": "FR9W11703257",
       "intensiteit": 0.394,
       "rust": 2,
@@ -61975,7 +61993,12 @@
       "artist": "Everything But The Girl",
       "title": "No One Knows We're Dancing (Radio Edit)",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "dance",
+        "jazz pop",
+        "sophisti pop"
+      ],
       "isrc": "GBFYT2200034",
       "intensiteit": 0.61,
       "rust": 4,
@@ -62160,17 +62183,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "181274759": {
-      "date": "2026-12-08",
-      "artist": "Trentemoller",
-      "title": "Come Undone (Feat. Kazu Makino Of Blonde Redhead)",
-      "source": "SomaFM-Lush",
-      "genres": [],
-      "isrc": "DEL021470125",
-      "intensiteit": 0.721,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "37164383": {
       "date": "2026-12-08",
       "artist": "Nick Mulvey",
@@ -62196,17 +62208,6 @@
       "isrc": "QM5BK1900325",
       "intensiteit": 0.381,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "97182086": {
-      "date": "2026-12-08",
-      "artist": "Soap&Skin",
-      "title": "Safe With Me",
-      "source": "Deezer~Agnes Obel",
-      "genres": [],
-      "isrc": "GBENL1802204",
-      "intensiteit": 0.294,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "561727974": {
@@ -62276,7 +62277,9 @@
       "artist": "Maya Hawke",
       "title": "Thérèse",
       "source": "Deezer~Phoebe Bridgers",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "USQE92100340",
       "intensiteit": 0.376,
       "rust": 2,
@@ -62287,7 +62290,10 @@
       "artist": "Youth Lagoon",
       "title": "Prizefighter",
       "source": "Deezer~Grizzly Bear",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "chillwave"
+      ],
       "isrc": "USFP72282003",
       "intensiteit": 0.429,
       "rust": 2,
@@ -62311,7 +62317,10 @@
       "artist": "Youth Lagoon",
       "title": "17",
       "source": "Deezer~Grizzly Bear",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "chillwave"
+      ],
       "isrc": "USFP71125504",
       "intensiteit": 0.34,
       "rust": 2,
