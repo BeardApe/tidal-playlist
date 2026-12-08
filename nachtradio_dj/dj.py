@@ -251,6 +251,7 @@ class DJ:
         self.storing_sinds = None   # sinds wanneer de speler off/unavailable is
         self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
         self.stil_sinds = None      # sinds wanneer de speler idle staat
+        self.stop_persoon = False   # de vermoede stop kwam van een persoon
         self.vorige_staat = None    # staat van de speler bij de vorige controle
         self.stop_vermoed = None    # stilval met volle wachtrij, wacht op bevestiging
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
@@ -566,23 +567,31 @@ class DJ:
         # nog nummers in de wachtrij staan, of gaf een persoon de opdracht, dan is het bewust: DJ uit.
         # Een glitch laat de wachtrij leeglopen of herstelt zich binnen enkele seconden.
         # Pauze is altijd bewust: daarop herstart de DJ nooit.
+        # 0.4.4: ook een stop van een persoon pas na de volgende controle geloven. "Nooit meer" en
+        # "volgende" springen naar het volgende nummer: de speler staat dan 1 à 3 s idle met de
+        # user_id van wie drukte, en speelt daarna gewoon verder (met een haperende speaker soms pas
+        # na 7-10 s). Dat is geen stop. Daarom wacht de DJ bij een persoon twee controles (~20 s).
         if staat == "idle" and vorige == "playing":
             persoon = ((sp.get("context") or {}).get("user_id"))
-            if persoon:
-                self.zet_uit("muziek gestopt door een persoon")
-                self.sensor("uit")
-                return
-            if resterend > 0:
+            if persoon or resterend > 0:
                 self.stop_vermoed = time.time()
-                self.log(f"speler stil met nog {resterend} nummers klaar, even kijken of het een stop is")
+                self.stop_persoon = bool(persoon)
+                self.log("speler stil" + (" door een persoon" if persoon else f" met nog {resterend} nummers klaar")
+                         + ", even kijken of het een stop is of een sprong naar het volgende nummer")
         if self.stop_vermoed:
-            if staat == "idle" and resterend > 0 and time.time() - self.stop_vermoed >= TICK - 1:
+            persoon = getattr(self, "stop_persoon", False)
+            if staat == "idle" and (resterend > 0 or persoon) and time.time() - self.stop_vermoed >= (2 * TICK if persoon else TICK) - 1:
                 self.stop_vermoed = None
-                self.zet_uit(f"muziek bewust gestopt (nog {resterend} nummers in de wachtrij)")
+                self.stop_persoon = False
+                self.zet_uit("muziek gestopt door een persoon" if persoon
+                             else f"muziek bewust gestopt (nog {resterend} nummers in de wachtrij)")
                 self.sensor("uit")
                 return
-            if staat != "idle" or resterend == 0:
+            if staat != "idle" or (resterend == 0 and not persoon):
+                if staat == "playing":
+                    self.log("speelt weer verder, het was een sprong naar het volgende nummer")
                 self.stop_vermoed = None
+                self.stop_persoon = False
             else:
                 self.sensor(staat)
                 return
