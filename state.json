@@ -27725,19 +27725,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "539094877": {
-      "date": "2026-12-02",
-      "artist": "Gotu Jim",
-      "title": "Cherokee",
-      "source": "Radio1-Top30",
-      "genres": [
-        "hard house",
-        "nederpop"
-      ],
-      "isrc": "NLZ7B2600512",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "374235063": {
       "date": "2026-12-02",
       "artist": "Ry X Ft. Hermanos Gutiérrez",
@@ -44210,18 +44197,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "570207968": {
-      "date": "2026-12-06",
-      "artist": "Lammer Ft. Mikii",
-      "title": "Fallin",
-      "source": "NPO3FM",
-      "genres": [
-        "hard house"
-      ],
-      "isrc": "QTA7X2676638",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "545920006": {
       "date": "2026-12-06",
       "artist": "Sven Cilliers",
@@ -55595,7 +55570,9 @@
       "artist": "Gemma Hayes",
       "title": "The Christmas Song",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "IEDGZ1200007",
       "intensiteit": 0.502,
       "rust": 3,
@@ -56256,7 +56233,9 @@
       "artist": "Gemma Hayes",
       "title": "High & Low",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "UKW3Z2301190",
       "intensiteit": 0.263,
       "rust": 1,
@@ -57023,7 +57002,9 @@
       "artist": "Gemma Hayes",
       "title": "Laughter",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "UK5AQ1400010",
       "intensiteit": 0.822,
       "rust": 5,
