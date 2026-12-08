@@ -115,6 +115,7 @@ cristine combe
 milyo kolarov
 sampha
 monty python
+paul simon
 
 
 [nummers]
@@ -164,3 +165,4 @@ sampha | spirit 2.0 | 318862612 | lijkt op Moses Sumney
 monty python | wonderful world of sound | 119440479 | CerysMatthews
 the prodigy | firestarter | 17981371 | TheCurrent
 the chorus of the bancroft school for boys/carl orff | sleep, baby sleep | 41813374 | DreamTime
+paul simon | still crazy after all these years | 4157861 | Spotify-lijst Jazz Hands
