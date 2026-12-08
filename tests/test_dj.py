@@ -25,8 +25,19 @@ class DJGedrag(unittest.TestCase):
     def setUp(self):
         self.w = w = Wereld()
         self._oud = (dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool)
-        dj.state = lambda e: {"state": w.schakelaar} if e.startswith("input_boolean") else w.speler
-        dj.actie = lambda d, s, data, antwoord=False: w.acties.append((d, s, data.get("entity_id"))) or {}
+        w.andere = "off"
+
+        def state(e):
+            if e == "input_boolean.andere_dj":
+                return {"state": w.andere}
+            return {"state": w.schakelaar} if e.startswith("input_boolean") else w.speler
+
+        def actie(d, s, data, antwoord=False):
+            w.acties.append((d, s, data.get("entity_id")))
+            if d == "input_boolean" and data.get("entity_id") == "input_boolean.test_dj":
+                w.schakelaar = "on" if s == "turn_on" else "off"
+            return {}
+        dj.state, dj.actie = state, actie
         dj.time.time = lambda: w.nu
         dj.laad_historiek = lambda *a, **k: {}
         dj.laad_pool = lambda *a, **k: [1]
@@ -38,13 +49,17 @@ class DJGedrag(unittest.TestCase):
         dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool = self._oud
 
     def maak(self, profiel, items=10, index=3):
-        d = dj.DJ({"speler": "media_player.x", "schakelaar": "input_boolean.test_dj"}, profiel)
+        d = dj.DJ({"speler": "media_player.x", "schakelaar": "input_boolean.test_dj"}, profiel,
+                  andere="input_boolean.andere_dj")
         d.pool, d.pool_tijd = [1], self.w.nu
         d.aan_vorige, d.vorige_staat = True, "playing"
         d.wachtrij = lambda: {"items": items, "current_index": index}
         d.registreer = lambda q: None
         d.sensor = lambda s: None
-        d.zet_klaar = lambda enqueue="add": True
+        self.huidig_nummer = {"key": "a|b", "artist": "A", "title": "B"}
+        d.registreer = lambda q: self.huidig_nummer
+        d.vervangen = []
+        d.zet_klaar = lambda enqueue="add": d.vervangen.append(enqueue) or True
         d.shuffle_uit = lambda: None
         d.log = lambda m: None
         return d
@@ -101,6 +116,42 @@ class DJGedrag(unittest.TestCase):
         self.tik("paused", "pj")
         self.tik("paused", "pj")
         self.assertEqual(self.uit(), [])
+
+    def test_pauze_als_idle_daarna_play_dj_komt_terug(self):
+        """Music Assistant meldt pauze als idle: DJ gaat uit. Druk je daarna play, dan komt hij terug
+        zonder de wachtrij te vervangen (8-12-2026 16:09 pauze, 16:30 play, 16:53 stil)."""
+        for _ in range(3):
+            self.tik("idle", "pj")
+        self.assertEqual(self.w.schakelaar, "off")
+        self.w.nu += 1200
+        self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "on")
+        self.d.wachtrij = lambda: {"items": 4, "current_index": 3}   # laatste klaargezette nummer speelt
+        self.tik("playing")
+        self.assertNotIn("replace", self.d.vervangen)
+        self.assertIn("add", self.d.vervangen)
+
+    def test_na_stop_iets_anders_spelen_dj_blijft_uit(self):
+        for _ in range(3):
+            self.tik("idle", "pj")
+        self.huidig_nummer = {"key": "x|y", "artist": "X", "title": "Y", "vreemd": True}
+        self.tik("playing")
+        self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "off")
+
+    def test_na_stop_andere_dj_aan_blijft_uit(self):
+        for _ in range(3):
+            self.tik("idle", "pj")
+        self.w.andere = "on"
+        self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "off")
+
+    def test_hervatten_vervalt_na_lange_tijd(self):
+        for _ in range(3):
+            self.tik("idle", "pj")
+        self.w.nu += (dj.HERVAT_UREN + 1) * 3600
+        self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "off")
 
     def test_bevestiging_niet_korter_dan_twee_controles(self):
         self.assertGreaterEqual(dj.STOP_BEVESTIG, 2 * dj.TICK - 1)

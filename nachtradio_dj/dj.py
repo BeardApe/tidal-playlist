@@ -47,6 +47,7 @@ OPTIONS_FILE = "/data/options.json"
 HISTORIEK_FILE = "/data/historiek.json"
 
 TICK = 10            # seconden tussen twee controles
+HERVAT_UREN = 12     # zo lang na een stop komt de DJ vanzelf terug als iemand zijn muziek hervat (0.4.6)
 STOP_BEVESTIG = 2 * TICK - 1   # zo lang moet de speler stil blijven voor de DJ een stop gelooft (0.4.5).
 # Overslaan ("Nooit meer", "volgende") geeft 1-3 s stilte, met een haperende speaker 7-10 s.
 # Niet korter zetten: tests/test_dj.py bewaakt dit.
@@ -255,6 +256,7 @@ class DJ:
         self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
         self.stil_sinds = None      # sinds wanneer de speler idle staat
         self.stop_persoon = False   # de vermoede stop kwam van een persoon
+        self.gestopt_om = None      # wanneer de DJ uitging door een stop: hervat iemand daarna zijn muziek, dan komt hij terug
         self.vorige_staat = None    # staat van de speler bij de vorige controle
         self.stop_vermoed = None    # stilval met volle wachtrij, wacht op bevestiging
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
@@ -463,8 +465,9 @@ class DJ:
         except Exception as e:
             self.log(f"shuffle uitzetten lukt niet: {fout_tekst(e)}")
 
-    def zet_uit(self, reden):
+    def zet_uit(self, reden, hervatbaar=True):
         self.log(f"DJ gaat uit: {reden}")
+        self.gestopt_om = time.time() if hervatbaar else None
         try:
             actie("input_boolean", "turn_off", {"entity_id": self.schakelaar})
         except Exception as e:
@@ -511,6 +514,8 @@ class DJ:
         aan = s.get("state") == "on"
         if not aan:
             self.aan_vorige = False
+            if self.hervat_na_stop():
+                return
             self.sensor("uit")
             return
 
@@ -555,7 +560,7 @@ class DJ:
             # Er speelt iets dat niet uit Nachtradio komt. Even geduld (overgang), daarna uit.
             self.vreemd_sinds = self.vreemd_sinds or time.time()
             if time.time() - self.vreemd_sinds > 60:
-                self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})")
+                self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})", hervatbaar=False)
                 self.sensor("uit")
             return
         self.vreemd_sinds = None
@@ -625,6 +630,43 @@ class DJ:
                 break
             resterend += 1
         self.sensor("speelt" if sp.get("state") == "playing" else sp.get("state", "?"))
+
+    def hervat_na_stop(self):
+        """0.4.6: de DJ ging uit door een stop of pauze, en iemand drukt daarna weer op play.
+
+        Music Assistant meldt een pauze van de syncgroep als 'idle', dus voor de DJ lijkt een
+        pauze op een stop. Speelt de speler daarna opnieuw een nummer dat de DJ zelf klaarzette,
+        dan is dat een hervatting: schakelaar weer aan en verder vullen, zonder de wachtrij te
+        vervangen (anders begint het nummer opnieuw). Zonder dit liep de wachtrij na een pauze
+        leeg en viel het huis stil (8-12-2026 16:53).
+        """
+        if not self.gestopt_om:
+            return False
+        if time.time() - self.gestopt_om > HERVAT_UREN * 3600:
+            self.gestopt_om = None
+            return False
+        if (state(self.speler) or {}).get("state") != "playing":
+            return False
+        if self.andere and (state(self.andere) or {}).get("state") == "on":
+            self.gestopt_om = None   # de andere DJ speelt nu
+            return False
+        t = self.registreer(self.wachtrij())
+        if not t or t.get("vreemd"):
+            self.gestopt_om = None   # er speelt iets anders: niet terugkomen
+            return False
+        self.log(f"muziek hervat met mijn nummer ({t['artist']} - {t['title']}), DJ weer aan")
+        self.gestopt_om = None
+        self.aan_vorige = True       # geen 'net aangezet': wachtrij niet vervangen
+        self.vorige_staat = "playing"
+        self.stop_vermoed = None
+        try:
+            actie("input_boolean", "turn_on", {"entity_id": self.schakelaar})
+        except Exception as e:
+            self.log(f"schakelaar aanzetten lukt niet: {fout_tekst(e)}")
+            self.aan_vorige = False
+            return False
+        self.sensor("speelt")
+        return True
 
     def start(self):
         try:
