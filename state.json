@@ -24702,93 +24702,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "452874939": {
-      "date": "2026-11-07",
-      "artist": "The Replacements",
-      "title": "Unsatisfied (2025 Remaster)",
-      "source": "TheCurrent",
-      "genres": [
-        "power pop",
-        "jangle pop"
-      ],
-      "isrc": "USRH12502470",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "2819697": {
-      "date": "2026-11-07",
-      "artist": "Anita Baker",
-      "title": "Good Love",
-      "source": "onbekend",
-      "genres": [
-        "quiet storm",
-        "smooth jazz",
-        "classic soul"
-      ],
-      "isrc": "USAT20104362",
-      "intensiteit": 0.654,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "68639547": {
-      "date": "2026-11-07",
-      "artist": "The Shins",
-      "title": "Kissing the Lipless",
-      "source": "onbekend",
-      "genres": [
-        "indie",
-        "indie pop"
-      ],
-      "isrc": "USSUB1562501",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "426730500": {
-      "date": "2026-11-07",
-      "artist": "Merpire",
-      "title": "Leaving With You",
-      "source": "DoubleJ",
-      "genres": [
-        "dream pop",
-        "alternative",
-        "indie pop",
-        "australia"
-      ],
-      "isrc": "AUQ8F2400001",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
-    "89277020": {
-      "date": "2026-11-07",
-      "artist": "Leif Vollebekk",
-      "title": "Elegy",
-      "source": "onbekend",
-      "genres": [
-        "folk",
-        "canadian",
-        "singer songwriter",
-        "indie folk"
-      ],
-      "isrc": "CA0RZ1600073",
-      "intensiteit": 0.488,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "391724": {
-      "date": "2026-11-07",
-      "artist": "Anita Baker",
-      "title": "Caught Up in the Rapture",
-      "source": "onbekend",
-      "genres": [
-        "quiet storm",
-        "smooth jazz",
-        "classic soul"
-      ],
-      "isrc": "USAT20104369",
-      "intensiteit": 0.546,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "186410342": {
       "date": "2026-11-07",
       "artist": "Lucy Dacus",
@@ -24804,33 +24717,6 @@
       "intensiteit": 0.323,
       "rust": 2,
       "rust_bron": "reccobeats"
-    },
-    "2819694": {
-      "date": "2026-11-07",
-      "artist": "Anita Baker",
-      "title": "No One in the World",
-      "source": "onbekend",
-      "genres": [
-        "quiet storm",
-        "smooth jazz",
-        "classic soul"
-      ],
-      "isrc": "USAT20104372",
-      "intensiteit": 0.553,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "559948574": {
-      "date": "2026-11-07",
-      "artist": "Soccer Mommy",
-      "title": "Rings Of Saturn",
-      "source": "TheCurrent",
-      "genres": [
-        "indie"
-      ],
-      "isrc": "USC4R2669283",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "119181782": {
       "date": "2026-11-07",
@@ -24848,108 +24734,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "570558052": {
-      "date": "2026-11-07",
-      "artist": "Silvana Estrada",
-      "title": "Pensarte",
-      "source": "NPR-AllSongsConsidered",
-      "genres": [
-        "latin folk",
-        "latin indie",
-        "mexican indie"
-      ],
-      "isrc": "AEA2M2672634",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
-    "391412": {
-      "date": "2026-11-07",
-      "artist": "Otis Redding",
-      "title": "(I Can't Get No) Satisfaction",
-      "source": "onbekend",
-      "genres": [
-        "motown",
-        "soul",
-        "classic soul",
-        "soul blues"
-      ],
-      "isrc": "USAT29902020",
-      "intensiteit": 0.723,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "426871890": {
-      "date": "2026-11-07",
-      "artist": "room3",
-      "title": "Don't Forget 2 Breathe (feat. Jada Lynn & Alex Browne)",
-      "source": "onbekend",
-      "genres": [
-        "jazz fusion"
-      ],
-      "isrc": "QZHNB2581352",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "252766822": {
-      "date": "2026-11-07",
-      "artist": "Noah Kahan",
-      "title": "Orange Juice",
-      "source": "onbekend",
-      "genres": [
-        "indie",
-        "folk",
-        "singer songwriter",
-        "acoustic"
-      ],
-      "isrc": "USUM72217174",
-      "intensiteit": 0.49,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "79155457": {
-      "date": "2026-11-07",
-      "artist": "Nick Mulvey",
-      "title": "Unconditional",
-      "source": "onbekend",
-      "genres": [
-        "singer songwriter",
-        "acoustic",
-        "british",
-        "folk"
-      ],
-      "isrc": "GBUM71701762",
-      "intensiteit": 0.811,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "446820599": {
-      "date": "2026-11-07",
-      "artist": "The Strumbellas",
-      "title": "Hanging Out In My Head",
-      "source": "onbekend",
-      "genres": [
-        "folk pop"
-      ],
-      "isrc": "QMBZ92530233",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
-    "212047906": {
-      "date": "2026-11-07",
-      "artist": "Lucy Dacus",
-      "title": "Kissing Lessons",
-      "source": "onbekend",
-      "genres": [
-        "indie",
-        "indie rock",
-        "folk",
-        "singer songwriter"
-      ],
-      "isrc": "USMTD2100850",
-      "intensiteit": 0.893,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "29145355": {
       "date": "2026-11-07",
       "artist": "Nick Mulvey",
@@ -24964,65 +24748,6 @@
       "isrc": "GBUM71308745",
       "intensiteit": 0.407,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "297959228": {
-      "date": "2026-11-07",
-      "artist": "Noah Kahan",
-      "title": "You’re Gonna Go Far",
-      "source": "onbekend",
-      "genres": [
-        "indie",
-        "folk",
-        "singer songwriter",
-        "acoustic"
-      ],
-      "isrc": "USUM72307687",
-      "intensiteit": 0.516,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "77660702": {
-      "date": "2026-11-07",
-      "artist": "Nick Mulvey",
-      "title": "Fever To The Form",
-      "source": "onbekend",
-      "genres": [
-        "singer songwriter",
-        "acoustic",
-        "british",
-        "folk"
-      ],
-      "isrc": "GBUM71308779",
-      "intensiteit": 0.537,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "410491853": {
-      "date": "2026-11-07",
-      "artist": "She's Green",
-      "title": "graze",
-      "source": "onbekend",
-      "genres": [
-        "shoegaze",
-        "dream pop"
-      ],
-      "isrc": "QZ47A2500100",
-      "intensiteit": 0.788,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "6551577": {
-      "date": "2026-11-07",
-      "artist": "Florence + the Machine",
-      "title": "Drumming Song",
-      "source": "onbekend",
-      "genres": [
-        "baroque pop"
-      ],
-      "isrc": "GBUM70904756",
-      "intensiteit": 0.901,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "573490243": {
@@ -51438,7 +51163,9 @@
       "artist": "The Bug Club",
       "title": "Cut to Black",
       "source": "CerysMatthews",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "USSUB2572704",
       "rust": 4,
       "rust_bron": "schatting"
@@ -52357,7 +52084,10 @@
       "artist": "Sharon Van Etten",
       "title": "Blue Christmas",
       "source": "Deezer~Mazzy Star",
-      "genres": [],
+      "genres": [
+        "folk",
+        "singer songwriter"
+      ],
       "isrc": "US38Y2036401",
       "intensiteit": 0.309,
       "rust": 2,
@@ -54111,7 +53841,10 @@
       "artist": "Sharon Van Etten",
       "title": "Southern Life (What It Must Be Like)",
       "source": "Deezer~Mazzy Star",
-      "genres": [],
+      "genres": [
+        "folk",
+        "singer songwriter"
+      ],
       "isrc": "US38Y2446408",
       "intensiteit": 0.753,
       "rust": 5,
@@ -54283,7 +54016,10 @@
       "artist": "Sharon Van Etten",
       "title": "(What's So Funny 'Bout) Peace, Love and Understanding?",
       "source": "Deezer~Fleet Foxes",
-      "genres": [],
+      "genres": [
+        "folk",
+        "singer songwriter"
+      ],
       "isrc": "USANG2079126",
       "intensiteit": 0.41,
       "rust": 2,
@@ -54725,7 +54461,10 @@
       "artist": "Grandaddy",
       "title": "Goodbye?",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "lo fi"
+      ],
       "isrc": "USVT10500194",
       "intensiteit": 0.402,
       "rust": 2,
@@ -55072,7 +54811,10 @@
       "artist": "Richy Mitch & The Coal Miners",
       "title": "Solstice",
       "source": "Vuurland",
-      "genres": [],
+      "genres": [
+        "americana",
+        "indie folk"
+      ],
       "isrc": "SEYOK1802801",
       "intensiteit": 0.297,
       "rust": 1,
@@ -55165,7 +54907,9 @@
       "artist": "Nick Mulvey",
       "title": "Begin Again",
       "source": "Vuurland",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "GBUM72002139",
       "intensiteit": 0.538,
       "rust": 3,
@@ -55213,17 +54957,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "18735229": {
-      "date": "2026-12-07",
-      "artist": "Lali Puna",
-      "title": "The Daily Match",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "DEX260505610",
-      "intensiteit": 0.56,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "73987594": {
       "date": "2026-12-07",
       "artist": "Rena Jones",
@@ -55254,9 +54987,11 @@
       "artist": "Macha Loved Bedhead",
       "title": "Only the Bodies Survive",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "USCW62593305",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "173567536": {
@@ -55264,7 +54999,9 @@
       "artist": "Mogwai",
       "title": "Dry Fantasy",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock"
+      ],
       "isrc": "GBGDZ2000119",
       "intensiteit": 0.688,
       "rust": 4,
@@ -55415,9 +55152,13 @@
       "artist": "Swim Camp",
       "title": "Stupid Thing",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "lo-fi indie",
+        "bedroom pop",
+        "slowcore"
+      ],
       "isrc": "QZ2RP2130001",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "562877589": {
@@ -55472,17 +55213,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "459867142": {
-      "date": "2026-12-07",
-      "artist": "Friendship",
-      "title": "Fee Association",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USMRG2586104",
-      "intensiteit": 0.643,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "198392945": {
       "date": "2026-12-07",
       "artist": "Mr Peel",
@@ -55501,7 +55231,10 @@
       "artist": "Great Lake Swimmers",
       "title": "Song For the Angels",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "CAH400500001",
       "intensiteit": 0.198,
       "rust": 1,
@@ -55544,16 +55277,6 @@
       "intensiteit": 0.902,
       "rust": 5,
       "rust_bron": "reccobeats"
-    },
-    "244161200": {
-      "date": "2026-12-07",
-      "artist": "Jim O'Rourke",
-      "title": "The Workplace",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US58L0517803",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "637045": {
       "date": "2026-12-07",
@@ -55718,7 +55441,11 @@
       "artist": "Travis",
       "title": "Closer",
       "source": "Deezer~The Cardigans",
-      "genres": [],
+      "genres": [
+        "britpop",
+        "indie rock",
+        "alternative rock"
+      ],
       "isrc": "GBBPF0701578",
       "intensiteit": 0.658,
       "rust": 4,
@@ -55874,17 +55601,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "232742720": {
-      "date": "2026-12-07",
-      "artist": "Toledo",
-      "title": "What Happened To The Menorah?",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QM5BK1900553",
-      "intensiteit": 0.569,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "560938503": {
       "date": "2026-12-07",
       "artist": "Lisa LeBlanc",
@@ -56008,7 +55724,10 @@
       "artist": "Bon Iver",
       "title": "Wash.",
       "source": "Deezer~Sufjan Stevens",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "US38Y1113507",
       "intensiteit": 0.239,
       "rust": 1,
@@ -56136,7 +55855,11 @@
       "artist": "Hood",
       "title": "How Can You Drag Your Body Blindly Through?",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "lo fi",
+        "slowcore"
+      ],
       "isrc": "GBCEL9900048",
       "intensiteit": 0.384,
       "rust": 2,
@@ -56201,7 +55924,11 @@
       "artist": "Travis",
       "title": "Love Will Come Through",
       "source": "Deezer~The Cardigans",
-      "genres": [],
+      "genres": [
+        "britpop",
+        "indie rock",
+        "alternative rock"
+      ],
       "isrc": "GBBPF0301068",
       "intensiteit": 0.843,
       "rust": 5,
@@ -56265,7 +55992,10 @@
       "artist": "Courtney Barnett",
       "title": "Don't Do It (feat. Vagabon)",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "singer songwriter"
+      ],
       "isrc": "USCPT2116705",
       "intensiteit": 0.626,
       "rust": 4,
@@ -56286,7 +56016,9 @@
       "artist": "Pinback",
       "title": "June",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "USY6C1728604",
       "intensiteit": 0.56,
       "rust": 3,
@@ -56312,7 +56044,12 @@
       "artist": "Dans Dans",
       "title": "Naiad",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "psychedelic blues",
+        "blues",
+        "garage jazz"
+      ],
       "isrc": "BEN582100191",
       "intensiteit": 0.266,
       "rust": 1,
@@ -56345,17 +56082,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "413347642": {
-      "date": "2026-12-07",
-      "artist": "John Glacier",
-      "title": "Heavens Sent",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "UK7MC2400204",
-      "intensiteit": 0.293,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "169052913": {
       "date": "2026-12-07",
       "artist": "Dinosaur Jr.",
@@ -56368,17 +56094,6 @@
       "isrc": "US38Y2036605",
       "intensiteit": 0.775,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "153839203": {
-      "date": "2026-12-07",
-      "artist": "Royal City",
-      "title": "Bring My Father a Gift",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCVZ0300812",
-      "intensiteit": 0.551,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "66144855": {
@@ -56503,7 +56218,10 @@
       "artist": "Jonathan Personne",
       "title": "Vision",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "pop québécoise",
+        "rock québécois"
+      ],
       "isrc": "CAZ842400107",
       "intensiteit": 0.588,
       "rust": 3,
@@ -56549,7 +56267,9 @@
       "artist": "Big Thief",
       "title": "Off You",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GBAFL2100056",
       "intensiteit": 0.544,
       "rust": 3,
@@ -56704,7 +56424,10 @@
       "artist": "Valery Trails",
       "title": "Leonard Said",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "power pop",
+        "jangle pop"
+      ],
       "isrc": "AU2PH2200018",
       "rust": 4,
       "rust_bron": "schatting"
@@ -56714,7 +56437,10 @@
       "artist": "The Tallest Man On Earth",
       "title": "Like the Wheel",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "USJ5G1034403",
       "intensiteit": 0.343,
       "rust": 2,
@@ -56747,16 +56473,6 @@
       "intensiteit": 0.784,
       "rust": 5,
       "rust_bron": "reccobeats"
-    },
-    "194273460": {
-      "date": "2026-12-07",
-      "artist": "Siem Reap",
-      "title": "Happiness Is Other People",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QMFME2186483",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "395109223": {
       "date": "2026-12-07",
@@ -56837,17 +56553,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "199465518": {
-      "date": "2026-12-07",
-      "artist": "We Are The City",
-      "title": "Bottom Of The Lake",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "CAA171330012",
-      "intensiteit": 0.8,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "73987595": {
       "date": "2026-12-07",
       "artist": "Rena Jones",
@@ -56914,9 +56619,12 @@
       "artist": "Michael Nau",
       "title": "But Never Tips",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "folk",
+        "singer songwriter"
+      ],
       "isrc": "QZTAW2639031",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "572281111": {
@@ -56924,7 +56632,10 @@
       "artist": "Calla",
       "title": "Your Worst Enemy",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "post-rock"
+      ],
       "isrc": "CBEYJ2620138",
       "rust": 4,
       "rust_bron": "schatting"
@@ -56995,23 +56706,12 @@
       "artist": "James Vincent McMorrow",
       "title": "Glu",
       "source": "RadioParadise-Mellow",
-      "genres": [],
+      "genres": [
+        "indie pop"
+      ],
       "isrc": "CAN112401994",
       "intensiteit": 0.412,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "92512925": {
-      "date": "2026-12-07",
-      "artist": "Paul Simon",
-      "title": "Love Is Eternal Sacred Light",
-      "source": "KCRW-Eclectic24",
-      "genres": [
-        "singer-songwriter"
-      ],
-      "isrc": "USHC41001791",
-      "intensiteit": 0.814,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "84057657": {
@@ -57097,7 +56797,12 @@
       "artist": "Tennis",
       "title": "Take Me Somewhere",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie pop",
+        "lo fi",
+        "synth pop",
+        "dream pop"
+      ],
       "isrc": "USFP71023601",
       "intensiteit": 0.675,
       "rust": 4,
@@ -57411,16 +57116,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "430132171": {
-      "date": "2026-12-07",
-      "artist": "chelsea wolfe & Emma Ruth Rundle",
-      "title": "Anhedonia",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA2P2045362",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "2206107": {
       "date": "2026-12-07",
       "artist": "Cocteau Twins",
@@ -57535,7 +57230,10 @@
       "artist": "Imogen Heap",
       "title": "Headlock",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "electropop"
+      ],
       "isrc": "GBJPX0500001",
       "intensiteit": 0.441,
       "rust": 2,
@@ -57747,7 +57445,9 @@
       "artist": "Fiona Apple",
       "title": "I Know",
       "source": "Deezer~Mazzy Star",
-      "genres": [],
+      "genres": [
+        "art pop"
+      ],
       "isrc": "USSM19910364",
       "intensiteit": 0.328,
       "rust": 2,
