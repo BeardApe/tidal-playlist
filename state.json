@@ -46134,17 +46134,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "16213869": {
-      "date": "2026-12-06",
-      "artist": "Husky",
-      "title": "Tidal Wave",
-      "source": "Deezer~Marble Sounds",
-      "genres": [],
-      "isrc": "AULI01178900",
-      "intensiteit": 0.439,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "19327279": {
       "date": "2026-12-06",
       "artist": "Sufjan Stevens",
@@ -57038,7 +57027,9 @@
       "artist": "Bonner Kramer & Thurston Moore",
       "title": "Insight",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "avant-garde"
+      ],
       "isrc": "USA2Z2600119",
       "rust": 4,
       "rust_bron": "schatting"
