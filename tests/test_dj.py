@@ -153,6 +153,25 @@ class DJGedrag(unittest.TestCase):
         self.tik("playing")
         self.assertEqual(self.w.schakelaar, "off")
 
+    def test_herkent_eigen_nummer_met_andere_apostrof(self):
+        """9-12-2026 03:03: pool 'It’s a Fire', Music Assistant 'It's A Fire' (andere Tidal-id)."""
+        d = dj.DJ({"speler": "media_player.x", "schakelaar": "input_boolean.test_dj"}, dj.NACHTRADIO)
+        d.pool = [{"id": "1765482", "key": "portishead|it’s a fire", "artist": "Portishead",
+                   "title": "It’s a Fire"}]
+        item = {"media_item": {"uri": "tidal://track/999", "name": "It's A Fire",
+                               "artists": [{"name": "Portishead"}]}}
+        self.assertFalse(d.herken(item).get("vreemd"))
+
+    def test_vergeet_venster_een_keer(self):
+        h = {"gespeeld": {"a|x": "2026-12-09T01:10:00+01:00", "b|y": "2026-12-08T23:00:00+01:00"},
+             "artiest": {"a": "2026-12-09T01:10:00+01:00", "b": "2026-12-08T23:00:00+01:00"}}
+        v = [("2026-12-09T00:30:00+01:00", "2026-12-09T03:05:00+01:00")]
+        self.assertEqual(dj.vergeet_vensters(h, v), ["a|x"])
+        self.assertEqual(list(h["gespeeld"]), ["b|y"])
+        self.assertEqual(list(h["artiest"]), ["b"])
+        h["gespeeld"]["c|z"] = "2026-12-09T01:00:00+01:00"     # later opnieuw: niet nog eens wissen
+        self.assertEqual(dj.vergeet_vensters(h, v), [])
+
     def test_bevestiging_niet_korter_dan_twee_controles(self):
         self.assertGreaterEqual(dj.STOP_BEVESTIG, 2 * dj.TICK - 1)
 

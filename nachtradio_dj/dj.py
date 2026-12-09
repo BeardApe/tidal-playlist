@@ -99,13 +99,19 @@ def fout_tekst(e):
 
 # ---------------------------------------------------------------- hulpjes
 
+_QUOTES = str.maketrans({"’": "'", "‘": "'", "ʼ": "'", "`": "'", "´": "'",
+                         "“": '"', "”": '"', "–": "-", "—": "-"})
+
+
 def norm_title(title):
-    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", (title or "").lower())
+    # 0.4.7: krullende en rechte apostrof gelijk ("It’s a Fire" in de pool, "It's A Fire" in Music
+    # Assistant). Anders hield de DJ zijn eigen nummer voor "iets anders" en zette hij zich uit (9-12-2026 03:03).
+    t = re.sub(r"\s*[\(\[].*?[\)\]]", "", (title or "").lower().translate(_QUOTES))
     return t.split(" - ")[0].strip()
 
 
 def norm_artist(a):
-    return (a or "").lower().strip()
+    return (a or "").lower().translate(_QUOTES).strip()
 
 
 def sleutel(artist, title):
@@ -208,6 +214,35 @@ def laad_historiek(pad=HISTORIEK_FILE):
         return {"gespeeld": {}, "artiest": {}}
 
 
+# Nummers die speelden terwijl iedereen sliep, tellen niet als gespeeld (PJ, 9-12-2026).
+# Elk venster wordt één keer toegepast (h["vergeten"]); de nummers vallen uit "gespeeld" en "artiest".
+VERGEET_VENSTERS = [("2026-12-09T00:30:00+01:00", "2026-12-09T03:05:00+01:00")]
+
+
+def vergeet_vensters(h, vensters=VERGEET_VENSTERS):
+    weg = []
+    gedaan = h.setdefault("vergeten", [])
+    for van, tot in vensters:
+        sleutel_v = f"{van}/{tot}"
+        if sleutel_v in gedaan:
+            continue
+        a, b = datetime.fromisoformat(van), datetime.fromisoformat(tot)
+        for soort in ("gespeeld", "artiest"):
+            for k, v in list(h.get(soort, {}).items()):
+                try:
+                    d = datetime.fromisoformat(v)
+                    if d.tzinfo is None:
+                        d = d.replace(tzinfo=a.tzinfo)
+                except Exception:
+                    continue
+                if a <= d <= b:
+                    del h[soort][k]
+                    if soort == "gespeeld":
+                        weg.append(k)
+        gedaan.append(sleutel_v)
+    return weg
+
+
 def bewaar_historiek(h, pad=HISTORIEK_FILE):
     # Alleen de laatste 90 dagen bijhouden
     grens = (datetime.now() - timedelta(days=90)).isoformat()
@@ -248,6 +283,10 @@ class DJ:
         self.tz = None
         self.pool, self.pool_tijd = [], 0
         self.h = laad_historiek(profiel["historiek"])
+        vergeten = vergeet_vensters(self.h)
+        if vergeten:
+            print(f"[{profiel['naam']}] {len(vergeten)} nummers van tijdens de slaap weer vrij: " + "; ".join(vergeten), flush=True)
+            bewaar_historiek(self.h, profiel["historiek"])
         self.aan_vorige = False
         self.ingepland = {}         # key -> tijdstip: wat de DJ zelf in de wachtrij zette
         self.eigen = {}             # tidal-id en key -> nummer: alles wat de DJ zelf klaarzette (ook als het later uit de pool valt)
