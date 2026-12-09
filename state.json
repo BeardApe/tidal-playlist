@@ -52881,19 +52881,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "332952795": {
-      "date": "2026-12-06",
-      "artist": "Allred & Broderick",
-      "title": "Shadow Diver",
-      "source": "Duyster-archief",
-      "genres": [
-        "indie folk"
-      ],
-      "isrc": "DEX262100033",
-      "intensiteit": 0.221,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "13705953": {
       "date": "2026-12-06",
       "artist": "The Shins",
@@ -68090,7 +68077,10 @@
       "artist": "Bill Ryder-Jones",
       "title": "Don't Be Scared, I Love You",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "indie folk"
+      ],
       "isrc": "GBCEL1800626",
       "intensiteit": 0.147,
       "rust": 1,
@@ -68809,7 +68799,9 @@
       "artist": "Westside Cowboy",
       "title": "Well Done Kid You Did It",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GBUM72603074",
       "rust": 4,
       "rust_bron": "schatting"
@@ -68968,7 +68960,9 @@
       "artist": "King Of Woolworths",
       "title": "This Is Radio Theydon",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "electronic"
+      ],
       "isrc": "GBBKU0200139",
       "intensiteit": 0.726,
       "rust": 4,
