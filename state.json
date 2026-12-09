@@ -44188,22 +44188,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "81115691": {
-      "date": "2026-12-05",
-      "artist": "Lata Mangeshkar",
-      "title": "Aye Dil Juba Na Khol",
-      "source": "KCRW-Eclectic24",
-      "genres": [
-        "ghazal",
-        "bollywood",
-        "hindi pop",
-        "bhajan"
-      ],
-      "isrc": "INH100701207",
-      "intensiteit": 0.389,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "219191740": {
       "date": "2026-12-05",
       "artist": "Angel Olsen",
@@ -53854,21 +53838,6 @@
       "isrc": "IEACJ2600002",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "494770640": {
-      "date": "2026-12-07",
-      "artist": "Ajay Gogavale & Chinmayee Sripada",
-      "title": "Sairat Jhala Ji",
-      "source": "CerysMatthews",
-      "genres": [
-        "marathi pop",
-        "devotional",
-        "bhajan"
-      ],
-      "isrc": "INZ031401286",
-      "intensiteit": 0.541,
-      "rust": 3,
-      "rust_bron": "reccobeats"
     },
     "377705246": {
       "date": "2026-12-07",
@@ -67332,16 +67301,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "561405546": {
-      "date": "2026-12-09",
-      "artist": "Martin Garrix",
-      "title": "This Dream Of You",
-      "source": "NPO3FM",
-      "genres": [],
-      "isrc": "USA2P2665918",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "44566990": {
       "date": "2026-12-09",
       "artist": "Villagers",
@@ -67363,7 +67322,9 @@
       "artist": "The Impossible Shapes",
       "title": "Florida Silver Springs",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "neo-psychedelic"
+      ],
       "isrc": "US38W0613202",
       "intensiteit": 0.533,
       "rust": 3,
@@ -67449,7 +67410,10 @@
       "artist": "Kevin Morby",
       "title": "Bible Belt",
       "source": "Deezer~Warhaus",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "indie folk"
+      ],
       "isrc": "USJ5G2539109",
       "rust": 4,
       "rust_bron": "schatting"
@@ -67485,7 +67449,9 @@
       "artist": "Antony & The Johnsons",
       "title": "Divine",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "US38W0410304",
       "intensiteit": 0.434,
       "rust": 2,
@@ -67544,7 +67510,9 @@
       "artist": "Explosions In The Sky",
       "title": "Peace or Quiet",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock"
+      ],
       "isrc": "USY6C2341404",
       "intensiteit": 0.251,
       "rust": 1,
@@ -67673,9 +67641,13 @@
       "artist": "The Goalie's Anxiety At The Penalty Kick",
       "title": "The Cat Stands On My Arm",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "lo-fi indie",
+        "midwest emo"
+      ],
       "isrc": "QMQRB2000047",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "174448509": {
@@ -67697,7 +67669,9 @@
       "artist": "Maestro Echoplex",
       "title": "My Eyes Are Disconnected from My Head Is Disconnected from My Body",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock and indie"
+      ],
       "isrc": "USYS50700014",
       "intensiteit": 0.459,
       "rust": 3,
@@ -67745,7 +67719,10 @@
       "artist": "serpentwithfeet",
       "title": "Sailors' Superstition",
       "source": "Deezer~Moses Sumney",
-      "genres": [],
+      "genres": [
+        "r&b",
+        "art pop"
+      ],
       "isrc": "US38W2039606",
       "intensiteit": 0.608,
       "rust": 4,
@@ -67963,7 +67940,12 @@
       "artist": "Matt Berninger",
       "title": "Take Me Out of Town",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative",
+        "lyricist",
+        "los angeles"
+      ],
       "isrc": "USC4R2007363",
       "intensiteit": 0.565,
       "rust": 3,
@@ -68011,7 +67993,10 @@
       "artist": "The Black Heart Procession",
       "title": "Return to Burn",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "indie rock"
+      ],
       "isrc": "USTG30627106",
       "intensiteit": 0.357,
       "rust": 2,
@@ -68176,17 +68161,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "77555829": {
-      "date": "2026-12-09",
-      "artist": "Sonic Youth",
-      "title": "Peace Attack",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USIR10400205",
-      "intensiteit": 0.781,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "368736940": {
       "date": "2026-12-09",
       "artist": "Steve Cobby",
@@ -68210,17 +68184,6 @@
       ],
       "isrc": "GBUM72400960",
       "intensiteit": 0.601,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "61692245": {
-      "date": "2026-12-09",
-      "artist": "The For Carnation",
-      "title": "A Tribute to",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USTG30021402",
-      "intensiteit": 0.619,
       "rust": 4,
       "rust_bron": "reccobeats"
     },
@@ -68287,17 +68250,6 @@
       "isrc": "GBCFB0903204",
       "intensiteit": 0.615,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "15464936": {
-      "date": "2026-12-09",
-      "artist": "Alabaster Deplume",
-      "title": "Visit Croatia",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GB5RU1200012",
-      "intensiteit": 0.198,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "426823702": {
@@ -68381,7 +68333,10 @@
       "artist": "serpentwithfeet",
       "title": "puckish",
       "source": "Deezer~Moses Sumney",
-      "genres": [],
+      "genres": [
+        "r&b",
+        "art pop"
+      ],
       "isrc": "GBBTF2600244",
       "rust": 4,
       "rust_bron": "schatting"
@@ -68416,7 +68371,9 @@
       "artist": "Antony & The Johnsons",
       "title": "Fistful Of Love",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "US38W0510533",
       "intensiteit": 0.52,
       "rust": 3,
@@ -68611,7 +68568,11 @@
       "artist": "Maribou State",
       "title": "Glasshouses",
       "source": "Deezer~Bonobo",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "downtempo",
+        "house"
+      ],
       "isrc": "GBCFB1800180",
       "intensiteit": 0.501,
       "rust": 3,
@@ -68763,17 +68724,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "88969758": {
-      "date": "2026-12-09",
-      "artist": "Do Make Say Think",
-      "title": "Classic Noodlanding",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "CACQ20702001",
-      "intensiteit": 0.649,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "94755876": {
       "date": "2026-12-09",
       "artist": "Villagers",
@@ -68869,7 +68819,9 @@
       "artist": "Antony & The Johnsons",
       "title": "You Are My Sister",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "US38W0510531",
       "intensiteit": 0.341,
       "rust": 2,
@@ -68880,7 +68832,10 @@
       "artist": "Weekend Players",
       "title": "Jericho",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "downtempo",
+        "electronica"
+      ],
       "isrc": "GBAWV0202831",
       "intensiteit": 0.576,
       "rust": 3,
@@ -68929,7 +68884,10 @@
       "artist": "Land of Talk",
       "title": "Your Beautiful Self",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative rock"
+      ],
       "isrc": "US2U62337002",
       "intensiteit": 0.503,
       "rust": 3,
@@ -68969,7 +68927,11 @@
       "artist": "Maribou State",
       "title": "The Clown",
       "source": "Deezer~Bonobo",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "downtempo",
+        "house"
+      ],
       "isrc": "GBCFB1500101",
       "intensiteit": 0.635,
       "rust": 4,
@@ -69039,23 +69001,14 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "149760735": {
-      "date": "2026-12-09",
-      "artist": "Dizzy",
-      "title": "Good And Right",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "GB6TW2000090",
-      "intensiteit": 0.823,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "31125972": {
       "date": "2026-12-09",
       "artist": "Sparklehorse + Fennesz",
       "title": "Goodnight Sweetheart",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "NLH980900002",
       "intensiteit": 0.366,
       "rust": 2,
@@ -69213,7 +69166,10 @@
       "artist": "Joshua Burnside",
       "title": "And You Evade Him/Born in the Blood",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "southern gothic",
+        "indie folk"
+      ],
       "isrc": "QM6MZ2053660",
       "intensiteit": 0.4,
       "rust": 2,
@@ -69272,22 +69228,17 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "14830884": {
-      "date": "2026-12-09",
-      "artist": "Juana Molina",
-      "title": "Un beso llega",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCEL0600035",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "351104174": {
       "date": "2026-12-09",
       "artist": "Elbow",
       "title": "Very Heaven",
       "source": "KCRW-Eclectic24",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative rock",
+        "british",
+        "dream pop"
+      ],
       "isrc": "GBUM72309205",
       "intensiteit": 0.602,
       "rust": 4,
@@ -69345,28 +69296,6 @@
       "isrc": "QM7282554170",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "346125985": {
-      "date": "2026-12-09",
-      "artist": "Whispering Sons",
-      "title": "Cold City",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "BEP012310003",
-      "intensiteit": 0.372,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "161210555": {
-      "date": "2026-12-09",
-      "artist": "Celeste",
-      "title": "A Little Love",
-      "source": "Deezer~Lianne La Havas",
-      "genres": [],
-      "isrc": "GBUM72005879",
-      "intensiteit": 0.433,
-      "rust": 2,
-      "rust_bron": "reccobeats"
     },
     "94327170": {
       "date": "2026-12-09",
@@ -69482,7 +69411,10 @@
       "artist": "The Shins",
       "title": "The Past and Pending",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie",
+        "indie pop"
+      ],
       "isrc": "USSUB0311676",
       "intensiteit": 0.373,
       "rust": 2,
@@ -69542,17 +69474,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "20122239": {
-      "date": "2026-12-09",
-      "artist": "Timesbold",
-      "title": "Gin I Win",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "UST1D0101001",
-      "intensiteit": 0.528,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "506954923": {
       "date": "2026-12-09",
       "artist": "Patrick Watson",
@@ -69606,7 +69527,9 @@
       "artist": "I Hear Sirens",
       "title": "Broken Crowns",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock"
+      ],
       "isrc": "TCAFC2000001",
       "intensiteit": 0.617,
       "rust": 4,
@@ -69741,7 +69664,9 @@
       "artist": "Jeff Buckley",
       "title": "Lilac Wine",
       "source": "Deezer~Mazzy Star",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "USSM19400914",
       "intensiteit": 0.258,
       "rust": 1,
@@ -69752,7 +69677,9 @@
       "artist": "Benjamin Francis Leftwich",
       "title": "Don't Go Slow",
       "source": "Deezer~Isbells",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "GBK3W1000034",
       "intensiteit": 0.431,
       "rust": 2,
@@ -69774,7 +69701,9 @@
       "artist": "Jeff Buckley",
       "title": "Hallelujah",
       "source": "Deezer~Mazzy Star",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "USSM19400915",
       "intensiteit": 0.274,
       "rust": 1,
