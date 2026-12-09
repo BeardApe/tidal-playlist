@@ -1082,6 +1082,27 @@ def main():
     session = load_tidal_session()
     print("[Tidal] Ingelogd ✓\n")
 
+    # "Nooit meer" ongedaan maken (9 december 2026): terugzetten.json = {tidal-id: playlist_log-entry}.
+    # Elk id wordt één keer teruggezet (state["teruggezet"]), vóór de backfill, die anders
+    # entries opruimt die niet op Tidal staan. Haal ook de regel uit blokkades.txt, anders purge.
+    terugzet = Path("terugzetten.json")
+    if terugzet.exists():
+        try:
+            terug = json.loads(terugzet.read_text(encoding="utf-8") or "{}")
+            gedaan = state.setdefault("teruggezet", {})
+            ids = [tid for tid in terug if tid not in gedaan]
+            if ids:
+                present = {str(t.id) for t in session.playlist(TIDAL_PLAYLIST_ID).tracks_paginated()}
+                nieuw = [tid for tid in ids if tid not in present]
+                if nieuw:
+                    session.playlist(TIDAL_PLAYLIST_ID).add([int(t) for t in nieuw])
+                for tid in ids:
+                    playlist_log[tid] = terug[tid]
+                    gedaan[tid] = datetime.now().strftime("%Y-%m-%d")
+                print(f"[Terugzetten] {len(ids)} nummer(s) teruggezet: {', '.join(ids)}")
+        except Exception as e:
+            print(f"[Terugzetten] Mislukt: {e}")
+
     playlist_log = backfill_playlist_log(session, TIDAL_PLAYLIST_ID, playlist_log, seen)
     playlist_log = remove_old_tracks(session, TIDAL_PLAYLIST_ID, playlist_log)
 

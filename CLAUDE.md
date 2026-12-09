@@ -56,6 +56,7 @@ Sinds 4 december 2026 geen dagelijkse limiet meer op vraag van PJ: `MAX_NEW_PER_
   - `StuBru` en `BBC6Music`: rock en pop mogen (ook hitparadepop: Charli XCX, Merol, Eefje de Visser; PJ wil trendy pop, 4 december 2026), alleen rap, emo, screamo, grunge en schlager worden extra tegengehouden (`_STUBRU`, geldt ook voor 3FM en radioeins; daarvoor ook dance, house en r&b, waardoor "dance pop" wegviel). Zonder genre-info mag een nummer wel binnen (nieuwe artiesten hebben zelden al een genre), maar meet ReccoBeats het als rust 5, dan haalt de purge het meteen weer weg (`ONBEKEND_GENRE_MET_METING`). Bij namen met meerdere artiesten ("X, Y", "X Ft. Y", "X & Y") wordt het genre van de eerste artiest opgezocht als de hele naam niets oplevert (`eerste_artiest`). PJ wil mee zijn met nieuwe muziek, maar "echt goede muziek".
   - `BLOCKED_SOURCES`: stopgezette bronnen waarvan alles gepurged wordt (FIP-Live, Vuurland-zender, KEXP-NewThisWeek).
 - Een bron schrappen = uit de lijst halen én in `BLOCKED_SOURCES` zetten, zodat de bestaande nummers ook weg gaan.
+- **"Nooit meer" ongedaan maken** (sinds 9 december 2026): (1) de regel uit `blokkades.txt` halen, (2) in `terugzetten.json` het id met zijn oude `playlist_log`-entry zetten (uit een vorige `state.json` in git), (3) in Home Assistant het item uit `todo.nooit_meer` halen (anders slaat automation 1788000000001 het over). De volgende run zet het nummer terug in de Tidal-playlist en de status, één keer per id (`state["teruggezet"]`). Eerste keer: Husky - Tidal Wave (16213869).
 
 ## `state.json`
 
