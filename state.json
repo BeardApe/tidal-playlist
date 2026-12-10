@@ -32937,19 +32937,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "563065386": {
-      "date": "2026-12-02",
-      "artist": "Royal Blood",
-      "title": "Dead Company",
-      "source": "StuBru",
-      "genres": [
-        "garage rock",
-        "rock"
-      ],
-      "isrc": "GBAHT2602301",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "16229288": {
       "date": "2026-12-02",
       "artist": "Absynthe Minded",
@@ -36964,17 +36951,6 @@
       "rust": 3,
       "rust_bron": "schatting"
     },
-    "6168342": {
-      "date": "2026-12-04",
-      "artist": "Halsted",
-      "title": "Cast No Shadow",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "USD2A1010001",
-      "intensiteit": 0.732,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "194546229": {
       "date": "2026-12-04",
       "artist": "Potlatch",
@@ -39196,21 +39172,6 @@
       "isrc": "GBAHT1500384",
       "intensiteit": 0.809,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "88517041": {
-      "date": "2026-12-04",
-      "artist": "She Keeps Bees",
-      "title": "Feather Lighter",
-      "source": "Duyster-archief",
-      "genres": [
-        "blues rock",
-        "indie rock",
-        "garage rock"
-      ],
-      "isrc": "USQY51487276",
-      "intensiteit": 0.279,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "428847": {
@@ -41983,21 +41944,6 @@
       ],
       "isrc": "USJ5G1715901",
       "intensiteit": 0.518,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "169434302": {
-      "date": "2026-12-04",
-      "artist": "She Keeps Bees",
-      "title": "Wasichu/Greasy Grass",
-      "source": "Duyster-archief",
-      "genres": [
-        "blues rock",
-        "indie rock",
-        "garage rock"
-      ],
-      "isrc": "USQY51487283",
-      "intensiteit": 0.523,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -56331,19 +56277,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "107714224": {
-      "date": "2026-12-07",
-      "artist": "Jeff The Brotherhood",
-      "title": "Coat Check Girl",
-      "source": "SomaFM-IndiePop",
-      "genres": [
-        "garage rock"
-      ],
-      "isrc": "US4NP1500026",
-      "intensiteit": 0.851,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "4076862": {
       "date": "2026-12-07",
       "artist": "The Ocean Blue",
@@ -66211,19 +66144,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "448483490": {
-      "date": "2026-12-09",
-      "artist": "Belair Lip Bombs",
-      "title": "Another World",
-      "source": "SomaFM-IndiePop",
-      "genres": [
-        "indie rock",
-        "garage rock"
-      ],
-      "isrc": "US3JJ2501247",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "394020772": {
       "date": "2026-12-09",
       "artist": "Soccer Mommy",
@@ -67958,7 +67878,9 @@
       "artist": "Mono",
       "title": "Moonlight",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock"
+      ],
       "isrc": "USY6C0609806",
       "intensiteit": 0.455,
       "rust": 3,
@@ -69069,19 +68991,6 @@
       "isrc": "USAT21500037",
       "intensiteit": 0.777,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "85646993": {
-      "date": "2026-12-09",
-      "artist": "Leche",
-      "title": "Between My Sores",
-      "source": "SomaFM-Lush",
-      "genres": [
-        "garage rock"
-      ],
-      "isrc": "GBLFP1809464",
-      "intensiteit": 0.63,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "18735917": {
