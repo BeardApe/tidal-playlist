@@ -78,6 +78,7 @@ funky house
 devotional
 bhajan
 marathi pop
+garage rock
 
 
 [artiesten]
@@ -127,6 +128,7 @@ thelonious monk
 anthony braxton
 chinmayee sripada/ajay gogavale
 allred & broderick
+royal blood
 
 
 [nummers]
@@ -185,3 +187,4 @@ thelonious monk | epistrophy (take 1) (album version) | 2044551 | Spotify-lijst 
 anthony braxton | n-wh-70 (opus 38a) | 76906252 | KMHD
 chinmayee sripada/ajay gogavale | sairat jhala ji | 494770640 | CerysMatthews
 allred & broderick | shadow diver | 332952795 | Duyster-archief
+royal blood | dead company | 563065386 | StuBru
