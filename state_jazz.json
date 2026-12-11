@@ -2801,7 +2801,7 @@
       ]
     },
     "pat metheny|precious jewel": {
-      "date": "2026-09-30",
+      "date": "2026-12-11",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "Precious Jewel",
@@ -2849,7 +2849,7 @@
       ]
     },
     "gerry mulligan|for bessie": {
-      "date": "2026-09-30",
+      "date": "2026-12-11",
       "source": "Album~Gerry Mulligan Meets Ben Webster",
       "artist": "Gerry Mulligan",
       "title": "For Bessie",
@@ -2923,17 +2923,12 @@
       ]
     },
     "oscar peterson with strings|i only have eyes for you": {
-      "date": "2026-09-30",
+      "date": "2026-12-11",
       "source": "Album~In a Romantic Mood",
       "artist": "Oscar Peterson With Strings",
       "title": "I Only Have Eyes for You",
       "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "piano",
-        "jazz piano",
-        "swing"
-      ]
+      "genres": []
     },
     "carmen mcrae|how long has this been going on?": {
       "date": "2026-09-30",
@@ -3251,7 +3246,7 @@
       ]
     },
     "paul desmond|angel eyes": {
-      "date": "2026-09-30",
+      "date": "2026-12-11",
       "source": "Album~Glad to Be Unhappy",
       "artist": "Paul Desmond",
       "title": "Angel Eyes",
@@ -3274,7 +3269,7 @@
       ]
     },
     "paul desmond|ill wind": {
-      "date": "2026-09-30",
+      "date": "2026-12-11",
       "source": "Album~Desmond Blue",
       "artist": "Paul Desmond",
       "title": "Ill Wind",
@@ -14431,7 +14426,10 @@
       "artist": "Jon Batiste",
       "title": "Is It Over",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "jazz",
+        "soul"
+      ]
     },
     "dinah washington|teach me tonight": {
       "date": "2026-12-09",
@@ -15724,7 +15722,9 @@
       "artist": "Jeff Buckley",
       "title": "Lilac Wine",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "alternative rock"
+      ]
     },
     "björk|it's oh so quiet": {
       "date": "2026-12-10",
@@ -16132,7 +16132,10 @@
       "artist": "Nick Cave & The Bad Seeds",
       "title": "Green Eyes",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "alternative rock",
+        "post punk"
+      ]
     },
     "dizzy gillespie|this lovely feeling": {
       "date": "2026-12-10",
@@ -16678,6 +16681,1189 @@
       "title": "Taiwa",
       "kind": "instrumentaal",
       "genres": [
+        "jazz"
+      ]
+    },
+    "nat king cole|cherie, i love you": {
+      "date": "2026-12-11",
+      "source": "Album~The Very Thought of You",
+      "artist": "Nat King Cole",
+      "title": "Cherie, I Love You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "julie london|i should care": {
+      "date": "2026-12-11",
+      "source": "Album~Julie Is Her Name",
+      "artist": "Julie London",
+      "title": "I Should Care",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "adult standards"
+      ]
+    },
+    "helen merrill|any place i hang my hat is my home": {
+      "date": "2026-12-11",
+      "source": "Album~Dream of You",
+      "artist": "Helen Merrill",
+      "title": "Any Place I Hang My Hat Is My Home",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz ballads",
+        "jazz"
+      ]
+    },
+    "chris connor|he's coming home": {
+      "date": "2026-12-11",
+      "source": "Album~Sings Lullabys of Birdland",
+      "artist": "Chris Connor",
+      "title": "He's Coming Home",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "cool jazz"
+      ]
+    },
+    "chris connor|a cottage for sale": {
+      "date": "2026-12-11",
+      "source": "Album~Sings Lullabys of Birdland",
+      "artist": "Chris Connor",
+      "title": "A Cottage for Sale",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "cool jazz"
+      ]
+    },
+    "mel tormé|that old feeling": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Mel Tormé",
+      "title": "That Old Feeling",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "adult standards",
+        "big band",
+        "christmas"
+      ]
+    },
+    "blue mitchell|sweet pumpkin": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Blue Mitchell",
+      "title": "Sweet Pumpkin",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "soul jazz"
+      ]
+    },
+    "stan getz|the lady in red": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Stan Getz",
+      "title": "The Lady In Red",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ]
+    },
+    "hazel scott|git up from there": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Hazel Scott",
+      "title": "Git Up From There",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "john coltrane|after the rain": {
+      "date": "2026-12-11",
+      "source": "Deezer~Chet Baker",
+      "artist": "John Coltrane",
+      "title": "After The Rain",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ]
+    },
+    "the vernon spring|mother's love": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "The Vernon Spring",
+      "title": "Mother's Love",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient jazz"
+      ]
+    },
+    "vince guaraldi trio|moon river": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Moon River",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "charles lloyd|forest flower (sunset)": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Charles Lloyd",
+      "title": "Forest Flower (Sunset)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "free jazz"
+      ]
+    },
+    "howard shore|recon": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Howard Shore",
+      "title": "Recon",
+      "kind": "instrumentaal",
+      "genres": [
+        "soundtrack",
+        "score"
+      ]
+    },
+    "june christy|i fall in love too easily - remastered": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "June Christy",
+      "title": "I Fall In Love Too Easily - Remastered",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band",
+        "cool jazz",
+        "swing music"
+      ]
+    },
+    "ahmad jamal|will you still be mine?": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Ahmad Jamal",
+      "title": "Will You Still Be Mine?",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "hank jones trio|wine and brandy": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Hank Jones Trio",
+      "title": "Wine And Brandy",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz"
+      ]
+    },
+    "samara joy|stardust": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Samara Joy",
+      "title": "Stardust",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "tony bennett|on a clear day you can see forever": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Tony Bennett",
+      "title": "On A Clear Day You Can See Forever",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ]
+    },
+    "antony and the johnsons|hope there's someone": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Antony and the Johnsons",
+      "title": "Hope There's Someone",
+      "kind": "zang",
+      "genres": [
+        "baroque pop"
+      ]
+    },
+    "kate kortum|you are there": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Kate Kortum",
+      "title": "You Are There",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "smooth jazz"
+      ]
+    },
+    "lee wiley|stormy weather": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Lee Wiley",
+      "title": "Stormy Weather",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band"
+      ]
+    },
+    "rosemary clooney|brazil": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Rosemary Clooney",
+      "title": "Brazil",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band"
+      ]
+    },
+    "paul desmond|here's that rainy day": {
+      "date": "2026-12-11",
+      "source": "Deezer~Stan Getz",
+      "artist": "Paul Desmond",
+      "title": "Here's That Rainy Day",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "john coltrane|everytime we say goodbye": {
+      "date": "2026-12-11",
+      "source": "Deezer~Chet Baker",
+      "artist": "John Coltrane",
+      "title": "Everytime We Say Goodbye",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ]
+    },
+    "ben lively|little havana": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ben Lively",
+      "title": "Little Havana",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "earl klugh|jamaica farewell": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Earl Klugh",
+      "title": "Jamaica Farewell",
+      "kind": "instrumentaal",
+      "genres": [
+        "smooth jazz",
+        "jazz",
+        "jazz fusion",
+        "cool jazz"
+      ]
+    },
+    "the latin jazz quintet & eric dolphy|spring is here": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "The Latin Jazz Quintet & Eric Dolphy",
+      "title": "Spring Is Here",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "melody gardot|after the rain": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Melody Gardot",
+      "title": "After The Rain",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ]
+    },
+    "jill barber|be my man": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Jill Barber",
+      "title": "Be My Man",
+      "kind": "zang",
+      "genres": [
+        "french jazz"
+      ]
+    },
+    "ryuichi sakamoto|snake eyes (short version)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ryuichi Sakamoto",
+      "title": "Snake Eyes (Short Version)",
+      "kind": "instrumentaal",
+      "genres": [
+        "japanese classical",
+        "ambient",
+        "minimalism"
+      ]
+    },
+    "tony bennett|(i left my heart) in san francisco": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Tony Bennett",
+      "title": "(I Left My Heart) In San Francisco",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ]
+    },
+    "vince guaraldi trio|the christmas song - remastered 2012": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Vince Guaraldi Trio",
+      "title": "The Christmas Song - Remastered 2012",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "rahsaan roland kirk|\"you did it, you did it\"": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Rahsaan Roland Kirk",
+      "title": "\"You Did It, You Did It\"",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "dion|my one and only love": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dion",
+      "title": "My One And Only Love",
+      "kind": "zang",
+      "genres": [
+        "doo-wop"
+      ]
+    },
+    "johnny depp|a little priest": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Johnny Depp",
+      "title": "A Little Priest",
+      "kind": "zang",
+      "genres": [
+        "musicals"
+      ]
+    },
+    "ray charles|you don't know me": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ray Charles",
+      "title": "You Don't Know Me",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "classic soul"
+      ]
+    },
+    "rare silk|storm": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Rare Silk",
+      "title": "Storm",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "john wright trio|sin corner": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "John Wright Trio",
+      "title": "Sin Corner",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "doris day|bewitched, bothered and bewildered (with the mellomen)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Doris Day",
+      "title": "Bewitched, Bothered and Bewildered (with The Mellomen)",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "big band"
+      ]
+    },
+    "junior mance|lilacs in the rain": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Junior Mance",
+      "title": "Lilacs in the Rain",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "june christy|lazy afternoon": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "June Christy",
+      "title": "Lazy Afternoon",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band",
+        "cool jazz",
+        "swing music"
+      ]
+    },
+    "ennio morricone|sospetti e tenerezze": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Ennio Morricone",
+      "title": "Sospetti E Tenerezze",
+      "kind": "zang",
+      "genres": [
+        "soundtrack"
+      ]
+    },
+    "dizzy gillespie|lullaby of the leaves": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dizzy Gillespie",
+      "title": "Lullaby Of The Leaves",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "jazz",
+        "afro-cuban jazz",
+        "hard bop"
+      ]
+    },
+    "dezron douglas|gospel trane": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dezron Douglas",
+      "title": "Gospel Trane",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "dizzy gillespie|all the things you are": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dizzy Gillespie",
+      "title": "All The Things You Are",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "jazz",
+        "afro-cuban jazz",
+        "hard bop"
+      ]
+    },
+    "lena horne|summertime": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Lena Horne",
+      "title": "Summertime",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "hubert laws|all soul": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Hubert Laws",
+      "title": "All Soul",
+      "kind": "zang",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "soul jazz"
+      ]
+    },
+    "roberta flack|do what you gotta do": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Roberta Flack",
+      "title": "Do What You Gotta Do",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ]
+    },
+    "abbey lincoln|lucky to be me": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Abbey Lincoln",
+      "title": "Lucky To Be Me",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "spellling|sweet talk": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "SPELLLING",
+      "title": "Sweet Talk",
+      "kind": "zang",
+      "genres": [
+        "art pop",
+        "baroque pop"
+      ]
+    },
+    "gerry mulligan|stardust": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Gerry Mulligan",
+      "title": "Stardust",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "bobby kapp & matthew shipp|cactus": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Bobby Kapp & Matthew Shipp",
+      "title": "Cactus",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz"
+      ]
+    },
+    "gregory uhlmann, josh johnson, sam wilkes|marvis": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Gregory Uhlmann, Josh Johnson, Sam Wilkes",
+      "title": "Marvis",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "vera lynn|the village of saint bernadette - 2016 remaster": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Vera Lynn",
+      "title": "The Village of Saint Bernadette - 2016 Remaster",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ]
+    },
+    "lloyd vaan|present": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Lloyd Vaan",
+      "title": "Present",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "pee wee russell|pee wee blues": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Pee Wee Russell",
+      "title": "Pee Wee Blues",
+      "kind": "zang",
+      "genres": [
+        "ragtime",
+        "jazz",
+        "jazz ballads",
+        "big band"
+      ]
+    },
+    "martin denny|harlem nocturne": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Martin Denny",
+      "title": "Harlem Nocturne",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica",
+        "lounge",
+        "easy listening"
+      ]
+    },
+    "harry belafonte|merci bon dieu": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Harry Belafonte",
+      "title": "Merci bon Dieu",
+      "kind": "zang",
+      "genres": [
+        "calypso",
+        "pop",
+        "folk",
+        "contemporary folk"
+      ]
+    },
+    "frank wess quartet|star eyes": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Frank Wess Quartet",
+      "title": "Star Eyes",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "yusef lateef|i loved": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Yusef Lateef",
+      "title": "I Loved",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ]
+    },
+    "green-house|far more other": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Green-House",
+      "title": "Far More Other",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient"
+      ]
+    },
+    "akiko yano|water ways flow backward again": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Akiko Yano",
+      "title": "WATER WAYS FLOW BACKWARD AGAIN",
+      "kind": "instrumentaal",
+      "genres": [
+        "city pop",
+        "art pop",
+        "shibuya-kei",
+        "kayōkyoku"
+      ]
+    },
+    "lester young & oscar peterson trio|stardust": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Lester Young & Oscar Peterson Trio",
+      "title": "Stardust",
+      "kind": "zang",
+      "genres": []
+    },
+    "roberta flack|mr. magic": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Roberta Flack",
+      "title": "Mr. Magic",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ]
+    },
+    "time grove|piano bubbles": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Time Grove",
+      "title": "Piano Bubbles",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "miles davis|the duke": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Miles Davis",
+      "title": "The Duke",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "medasin|magic": {
+      "date": "2026-12-11",
+      "source": "KMHD",
+      "artist": "Medasin",
+      "title": "Magic",
+      "kind": "instrumentaal",
+      "genres": [
+        "future bass"
+      ]
+    },
+    "miles davis|drad dog (feat. hank mobley, wynton kelly, paul chambers & jimmy cobb)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Miles Davis",
+      "title": "Drad Dog (feat. Hank Mobley, Wynton Kelly, Paul Chambers & Jimmy Cobb)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "carpenters|this masquerade": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Carpenters",
+      "title": "This Masquerade",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards"
+      ]
+    },
+    "michael giacchino|the glory days": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Michael Giacchino",
+      "title": "The Glory Days",
+      "kind": "instrumentaal",
+      "genres": [
+        "soundtrack",
+        "score"
+      ]
+    },
+    "etta james|the man i love": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Etta James",
+      "title": "The Man I Love",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "vocal jazz"
+      ]
+    },
+    "susie arioli|here's that rainy day": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Susie Arioli",
+      "title": "Here's That Rainy Day",
+      "kind": "zang",
+      "genres": [
+        "french jazz",
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "the dave brubeck quartet|alice in wonderland - mono version": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Alice in Wonderland - Mono Version",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "carmen mcrae|lover man (oh, where can you be?)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Carmen McRae",
+      "title": "Lover Man (Oh, Where Can You Be?)",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "sufjan stevens|enjoy your rabbit (arr. michael atkinson)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sufjan Stevens",
+      "title": "Enjoy Your Rabbit (arr. Michael Atkinson)",
+      "kind": "instrumentaal",
+      "genres": [
+        "baroque pop"
+      ]
+    },
+    "tom waits|rain dogs - 2023 remaster": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Tom Waits",
+      "title": "Rain Dogs - 2023 Remaster",
+      "kind": "zang",
+      "genres": [
+        "singer-songwriter",
+        "southern gothic"
+      ]
+    },
+    "chick corea|crystal silence": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chick Corea",
+      "title": "Crystal Silence",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "latin jazz",
+        "free jazz"
+      ]
+    },
+    "judy garland|over the rainbow": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Judy Garland",
+      "title": "Over The Rainbow",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "count basie|if i were a bell": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Count Basie",
+      "title": "If I Were a Bell",
+      "kind": "zang",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz",
+        "vocal jazz"
+      ]
+    },
+    "dinah washington|wishing well": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dinah Washington",
+      "title": "Wishing Well",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "lauren coleman|i'll be seeing you": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Lauren Coleman",
+      "title": "I'll Be Seeing You",
+      "kind": "zang",
+      "genres": [
+        "smooth jazz",
+        "vocal jazz",
+        "jazz pop"
+      ]
+    },
+    "etta james|my funny valentine": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Etta James",
+      "title": "My Funny Valentine",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "vocal jazz"
+      ]
+    },
+    "miles davis|my funny valentine - live at kohseinenken hall, tokyo, japan - july 1964": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Miles Davis",
+      "title": "My Funny Valentine - Live at Kohseinenken Hall, Tokyo, Japan - July 1964",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "lena horne|paradise - remastered": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Lena Horne",
+      "title": "Paradise - Remastered",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "beverly kenney|born to be blue": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Beverly Kenney",
+      "title": "Born To Be Blue",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "anita ellis|you can’t see the sun when you’re cryin’—from the film “shall we dance”": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Anita Ellis",
+      "title": "You Can’t See The Sun When You’re Cryin’—from the film “Shall We Dance”",
+      "kind": "zang",
+      "genres": []
+    },
+    "ryuichi sakamoto|night garden": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ryuichi Sakamoto",
+      "title": "Night Garden",
+      "kind": "instrumentaal",
+      "genres": [
+        "japanese classical",
+        "ambient",
+        "minimalism"
+      ]
+    },
+    "peggy lee|johnny guitar": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Peggy Lee",
+      "title": "Johnny Guitar",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "tony bennett|look for the silver lining": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Tony Bennett",
+      "title": "Look For the Silver Lining",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ]
+    },
+    "group of boys in new york city|why can't i get it too": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Group of boys in New York City",
+      "title": "Why Can't I Get It Too",
+      "kind": "zang",
+      "genres": [
+        "plunderphonics"
+      ]
+    },
+    "etta jones|if i had you": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Etta Jones",
+      "title": "If I Had You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "the ink spots|we'll meet again": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "The Ink Spots",
+      "title": "We'll Meet Again",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ]
+    },
+    "glenn miller|in the mood": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Glenn Miller",
+      "title": "In the Mood",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz"
+      ]
+    },
+    "harry nilsson|mr. richland's favorite song": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Harry Nilsson",
+      "title": "Mr. Richland's Favorite Song",
+      "kind": "zang",
+      "genres": [
+        "baroque pop",
+        "singer-songwriter"
+      ]
+    },
+    "dinah washington|cry me a river": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dinah Washington",
+      "title": "Cry Me A River",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "mel tormé|moonlight cocktail": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Mel Tormé",
+      "title": "Moonlight Cocktail",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "adult standards",
+        "big band",
+        "christmas"
+      ]
+    },
+    "judy garland|come rain or come shine": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Judy Garland",
+      "title": "Come Rain Or Come Shine",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "carmen mcrae|strange fruit": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Carmen McRae",
+      "title": "Strange Fruit",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "judy collins|just like tom thumb's blues": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Judy Collins",
+      "title": "Just Like Tom Thumb's Blues",
+      "kind": "zang",
+      "genres": [
+        "folk",
+        "folk rock",
+        "baroque pop"
+      ]
+    },
+    "sophie wellington|duke ellington's sound of love": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sophie Wellington",
+      "title": "Duke Ellington's Sound of Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ]
+    },
+    "stan getz|but beautiful": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Stan Getz",
+      "title": "But Beautiful",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ]
+    },
+    "the ink spots|i'm beginning to see the light": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "The Ink Spots",
+      "title": "I'm Beginning To See The Light",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ]
+    },
+    "antônio carlos jobim|quiet nights of quiet stars (corcovado)": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Antônio Carlos Jobim",
+      "title": "Quiet Nights of Quiet Stars (Corcovado)",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "mpb",
+        "latin jazz"
+      ]
+    },
+    "dinah washington|ill wind": {
+      "date": "2026-12-11",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Dinah Washington",
+      "title": "Ill Wind",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
         "jazz"
       ]
     }
@@ -31305,7 +32491,10 @@
       "title": "Is It Over",
       "source": "Spotify~Jazz Intro",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "soul"
+      ],
       "isrc": "USUG11801450",
       "intensiteit": 0.324,
       "energy": 0.198,
@@ -33543,7 +34732,9 @@
       "title": "Lilac Wine",
       "source": "Spotify~Jazz Hands",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "USSM19400914",
       "intensiteit": 0.258,
       "energy": 0.0847,
@@ -34231,7 +35422,10 @@
       "title": "Green Eyes",
       "source": "Spotify~Jazz Hands",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "post punk"
+      ],
       "isrc": "GBAJH1000660",
       "intensiteit": 0.223,
       "energy": 0.149,
@@ -35163,12 +36357,2089 @@
       "acousticness": 0.927,
       "instrumentalness": 0.918,
       "speechiness": 0.0371
+    },
+    "123179895": {
+      "date": "2026-12-11",
+      "artist": "Nat King Cole",
+      "title": "Cherie, I Love You",
+      "source": "Album~The Very Thought of You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ]
+    },
+    "72763": {
+      "date": "2026-12-11",
+      "artist": "Paul Desmond",
+      "title": "Angel Eyes",
+      "source": "Album~Glad to Be Unhappy",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.127,
+      "energy": 0.0784,
+      "tempo": 89,
+      "loudness": -20.699,
+      "acousticness": 0.886
+    },
+    "11169943": {
+      "date": "2026-12-11",
+      "artist": "Julie London",
+      "title": "I Should Care",
+      "source": "Album~Julie Is Her Name",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "adult standards"
+      ],
+      "intensiteit": 0.193,
+      "energy": 0.0629,
+      "tempo": 122,
+      "loudness": -16.488,
+      "acousticness": 0.94
+    },
+    "49796404": {
+      "date": "2026-12-11",
+      "artist": "Oscar Peterson With Strings",
+      "title": "I Only Have Eyes for You",
+      "source": "Album~In a Romantic Mood",
+      "kind": "instrumentaal",
+      "genres": [],
+      "intensiteit": 0.131,
+      "energy": 0.0599,
+      "tempo": 93,
+      "loudness": -18.719,
+      "acousticness": 0.959
+    },
+    "3872141": {
+      "date": "2026-12-11",
+      "artist": "Helen Merrill",
+      "title": "Any Place I Hang My Hat Is My Home",
+      "source": "Album~Dream of You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz ballads",
+        "jazz"
+      ],
+      "intensiteit": 0.194,
+      "energy": 0.144,
+      "tempo": 77,
+      "loudness": -15.342,
+      "acousticness": 0.932
+    },
+    "58993637": {
+      "date": "2026-12-11",
+      "artist": "Gerry Mulligan",
+      "title": "For Bessie",
+      "source": "Album~Gerry Mulligan Meets Ben Webster",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "370626945": {
+      "date": "2026-12-11",
+      "artist": "Chris Connor",
+      "title": "He's Coming Home",
+      "source": "Album~Sings Lullabys of Birdland",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.021,
+      "energy": 0.0148,
+      "tempo": 78,
+      "loudness": -26.222,
+      "acousticness": 0.978
+    },
+    "150160726": {
+      "date": "2026-12-11",
+      "artist": "Paul Desmond",
+      "title": "Ill Wind",
+      "source": "Album~Desmond Blue",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "370626940": {
+      "date": "2026-12-11",
+      "artist": "Chris Connor",
+      "title": "A Cottage for Sale",
+      "source": "Album~Sings Lullabys of Birdland",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.081,
+      "energy": 0.0095,
+      "tempo": 130,
+      "loudness": -25.676,
+      "acousticness": 0.992
+    },
+    "3974255": {
+      "date": "2026-12-11",
+      "artist": "Pat Metheny",
+      "title": "Precious Jewel",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.232,
+      "energy": 0.262,
+      "tempo": 67,
+      "loudness": -19.33,
+      "acousticness": 0.794
+    },
+    "3988961": {
+      "date": "2026-12-11",
+      "artist": "Mel Tormé",
+      "title": "That Old Feeling",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "adult standards",
+        "big band",
+        "christmas"
+      ],
+      "isrc": "USF095925640",
+      "intensiteit": 0.315,
+      "energy": 0.187,
+      "tempo": 120,
+      "loudness": -11.493,
+      "acousticness": 0.901,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0418
+    },
+    "1275054": {
+      "date": "2026-12-11",
+      "artist": "Blue Mitchell",
+      "title": "Sweet Pumpkin",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "soul jazz"
+      ],
+      "isrc": "USFI86000178",
+      "intensiteit": 0.298,
+      "energy": 0.253,
+      "tempo": 93,
+      "loudness": -15.091,
+      "acousticness": 0.796,
+      "instrumentalness": 0.165,
+      "speechiness": 0.0362
+    },
+    "1285920": {
+      "date": "2026-12-11",
+      "artist": "Stan Getz",
+      "title": "The Lady In Red",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "isrc": "USFI85000007",
+      "intensiteit": 0.238,
+      "energy": 0.186,
+      "tempo": 92,
+      "loudness": -15.865,
+      "acousticness": 0.885,
+      "instrumentalness": 0.000382,
+      "speechiness": 0.0728
+    },
+    "151981883": {
+      "date": "2026-12-11",
+      "artist": "Hazel Scott",
+      "title": "Git Up From There",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USFI85500104",
+      "intensiteit": 0.175,
+      "energy": 0.151,
+      "tempo": 125,
+      "loudness": -24.151,
+      "acousticness": 0.901,
+      "instrumentalness": 0.922,
+      "speechiness": 0.0404
+    },
+    "3763807": {
+      "date": "2026-12-11",
+      "artist": "John Coltrane",
+      "title": "After The Rain",
+      "source": "Deezer~Chet Baker",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ],
+      "isrc": "USMC16352616",
+      "intensiteit": 0.225,
+      "energy": 0.0961,
+      "tempo": 133,
+      "loudness": -15.973,
+      "acousticness": 0.979,
+      "instrumentalness": 0.0503,
+      "speechiness": 0.0347
+    },
+    "251575425": {
+      "date": "2026-12-11",
+      "artist": "The Vernon Spring",
+      "title": "Mother's Love",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient jazz"
+      ],
+      "isrc": "UKJ2N2000023",
+      "intensiteit": 0.029,
+      "energy": 0.0423,
+      "tempo": 73,
+      "loudness": -26.469,
+      "acousticness": 0.982,
+      "instrumentalness": 0.943,
+      "speechiness": 0.0495
+    },
+    "4508113": {
+      "date": "2026-12-11",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Moon River",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USC4R1016826",
+      "intensiteit": 0.241,
+      "energy": 0.157,
+      "tempo": 191,
+      "loudness": -19.728,
+      "acousticness": 0.987,
+      "instrumentalness": 0.849,
+      "speechiness": 0.0368
+    },
+    "16204264": {
+      "date": "2026-12-11",
+      "artist": "Charles Lloyd",
+      "title": "Forest Flower (Sunset)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "free jazz"
+      ],
+      "isrc": "USAT20105066",
+      "intensiteit": 0.342,
+      "energy": 0.253,
+      "tempo": 150,
+      "loudness": -20.218,
+      "acousticness": 0.632,
+      "instrumentalness": 0.742,
+      "speechiness": 0.0483
+    },
+    "35123505": {
+      "date": "2026-12-11",
+      "artist": "Howard Shore",
+      "title": "Recon",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "soundtrack",
+        "score"
+      ],
+      "isrc": "US3M50126704",
+      "intensiteit": 0.261,
+      "energy": 0.293,
+      "tempo": 112,
+      "loudness": -25.543,
+      "acousticness": 0.686,
+      "instrumentalness": 0.901,
+      "speechiness": 0.0412
+    },
+    "2890670": {
+      "date": "2026-12-11",
+      "artist": "June Christy",
+      "title": "I Fall In Love Too Easily - Remastered",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band",
+        "cool jazz",
+        "swing music"
+      ],
+      "isrc": "USBN20600404",
+      "intensiteit": 0.178,
+      "energy": 0.0576,
+      "tempo": 128,
+      "loudness": -18.131,
+      "acousticness": 0.961,
+      "instrumentalness": 0.00413,
+      "speechiness": 0.0397
+    },
+    "540010": {
+      "date": "2026-12-11",
+      "artist": "Ahmad Jamal",
+      "title": "Will You Still Be Mine?",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USSM10026772",
+      "intensiteit": 0.062,
+      "energy": 0.0728,
+      "tempo": 80,
+      "loudness": -24.226,
+      "acousticness": 0.989,
+      "instrumentalness": 0.933,
+      "speechiness": 0.045
+    },
+    "16873575": {
+      "date": "2026-12-11",
+      "artist": "Hank Jones Trio",
+      "title": "Wine And Brandy",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz"
+      ],
+      "isrc": "GBLGL1075861",
+      "intensiteit": 0.181,
+      "energy": 0.127,
+      "tempo": 100,
+      "loudness": -20.074,
+      "acousticness": 0.835,
+      "instrumentalness": 0.291,
+      "speechiness": 0.0766
+    },
+    "222676659": {
+      "date": "2026-12-11",
+      "artist": "Samara Joy",
+      "title": "Stardust",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "GB4DA2100044",
+      "intensiteit": 0.257,
+      "energy": 0.0835,
+      "tempo": 170,
+      "loudness": -14.21,
+      "acousticness": 0.979,
+      "instrumentalness": 6.52e-05,
+      "speechiness": 0.0389
+    },
+    "1099412": {
+      "date": "2026-12-11",
+      "artist": "Tony Bennett",
+      "title": "On A Clear Day You Can See Forever",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ],
+      "isrc": "USSM17000003",
+      "intensiteit": 0.285,
+      "energy": 0.252,
+      "tempo": 79,
+      "loudness": -14.131,
+      "acousticness": 0.828,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0334
+    },
+    "2212015": {
+      "date": "2026-12-11",
+      "artist": "Antony and the Johnsons",
+      "title": "Hope There's Someone",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "US38W0510527",
+      "intensiteit": 0.299,
+      "energy": 0.161,
+      "tempo": 119,
+      "loudness": -10.383,
+      "acousticness": 0.979,
+      "instrumentalness": 0.0225,
+      "speechiness": 0.0375
+    },
+    "290071069": {
+      "date": "2026-12-11",
+      "artist": "Kate Kortum",
+      "title": "You Are There",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "smooth jazz"
+      ],
+      "isrc": "QM6N22332443",
+      "intensiteit": 0.267,
+      "energy": 0.14,
+      "tempo": 122,
+      "loudness": -13.633,
+      "acousticness": 0.921,
+      "instrumentalness": 1.34e-05,
+      "speechiness": 0.0407
+    },
+    "61242727": {
+      "date": "2026-12-11",
+      "artist": "Lee Wiley",
+      "title": "Stormy Weather",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band"
+      ],
+      "isrc": "GBDAG0501396",
+      "intensiteit": 0.223,
+      "energy": 0.126,
+      "tempo": 112,
+      "loudness": -15.02,
+      "acousticness": 0.99,
+      "instrumentalness": 0.00655,
+      "speechiness": 0.0418
+    },
+    "194761044": {
+      "date": "2026-12-11",
+      "artist": "Rosemary Clooney",
+      "title": "Brazil",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band"
+      ],
+      "isrc": "USC4R0300632",
+      "intensiteit": 0.323,
+      "energy": 0.259,
+      "tempo": 129,
+      "loudness": -15.611,
+      "acousticness": 0.917,
+      "instrumentalness": 0.00748,
+      "speechiness": 0.0547
+    },
+    "1865083": {
+      "date": "2026-12-11",
+      "artist": "Paul Desmond",
+      "title": "Here's That Rainy Day",
+      "source": "Deezer~Stan Getz",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "isrc": "USBB16501032",
+      "intensiteit": 0.145,
+      "energy": 0.0889,
+      "tempo": 126,
+      "loudness": -22.922,
+      "acousticness": 0.97,
+      "instrumentalness": 0.758,
+      "speechiness": 0.0497
+    },
+    "285034": {
+      "date": "2026-12-11",
+      "artist": "John Coltrane",
+      "title": "Everytime We Say Goodbye",
+      "source": "Deezer~Chet Baker",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ],
+      "isrc": "USAT20002142",
+      "intensiteit": 0.195,
+      "energy": 0.121,
+      "tempo": 122,
+      "loudness": -21.562,
+      "acousticness": 0.803,
+      "instrumentalness": 0.777,
+      "speechiness": 0.0378
+    },
+    "307540697": {
+      "date": "2026-12-11",
+      "artist": "Ben Lively",
+      "title": "Little Havana",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "SEXGF2399525",
+      "intensiteit": 0.243,
+      "energy": 0.179,
+      "tempo": 118,
+      "loudness": -16.938,
+      "acousticness": 0.976,
+      "instrumentalness": 0.574,
+      "speechiness": 0.0408
+    },
+    "1381645": {
+      "date": "2026-12-11",
+      "artist": "Earl Klugh",
+      "title": "Jamaica Farewell",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "smooth jazz",
+        "jazz",
+        "jazz fusion",
+        "cool jazz"
+      ],
+      "isrc": "USBN29801069",
+      "intensiteit": 0.313,
+      "energy": 0.25,
+      "tempo": 121,
+      "loudness": -15.979,
+      "acousticness": 0.857,
+      "instrumentalness": 0.579,
+      "speechiness": 0.0841
+    },
+    "1705287": {
+      "date": "2026-12-11",
+      "artist": "The Latin Jazz Quintet & Eric Dolphy",
+      "title": "Spring Is Here",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USFI86100757",
+      "intensiteit": 0.339,
+      "energy": 0.283,
+      "tempo": 125,
+      "loudness": -15.565,
+      "acousticness": 0.868,
+      "instrumentalness": 0.486,
+      "speechiness": 0.037
+    },
+    "77654462": {
+      "date": "2026-12-11",
+      "artist": "Melody Gardot",
+      "title": "After The Rain",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "isrc": "GBUM71501286",
+      "intensiteit": 0.104,
+      "energy": 0.0434,
+      "tempo": 132,
+      "loudness": -29.266,
+      "acousticness": 0.984,
+      "instrumentalness": 0.771,
+      "speechiness": 0.0352
+    },
+    "111668180": {
+      "date": "2026-12-11",
+      "artist": "Jill Barber",
+      "title": "Be My Man",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "french jazz"
+      ],
+      "isrc": "CAO370804202",
+      "intensiteit": 0.258,
+      "energy": 0.166,
+      "tempo": 76,
+      "loudness": -10.788,
+      "acousticness": 0.886,
+      "instrumentalness": 4.66e-05,
+      "speechiness": 0.0304
+    },
+    "272476309": {
+      "date": "2026-12-11",
+      "artist": "Ryuichi Sakamoto",
+      "title": "Snake Eyes (Short Version)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "japanese classical",
+        "ambient",
+        "minimalism"
+      ],
+      "isrc": "USHR19815501",
+      "intensiteit": 0.203,
+      "energy": 0.11,
+      "tempo": 114,
+      "loudness": -17.682,
+      "acousticness": 0.904,
+      "instrumentalness": 0.888,
+      "speechiness": 0.0407
+    },
+    "20570869": {
+      "date": "2026-12-11",
+      "artist": "Tony Bennett",
+      "title": "(I Left My Heart) In San Francisco",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ],
+      "isrc": "USSM19909797",
+      "intensiteit": 0.196,
+      "energy": 0.078,
+      "tempo": 128,
+      "loudness": -17.583,
+      "acousticness": 0.955,
+      "instrumentalness": 4.48e-06,
+      "speechiness": 0.0332
+    },
+    "77675126": {
+      "date": "2026-12-11",
+      "artist": "Vince Guaraldi Trio",
+      "title": "The Christmas Song - Remastered 2012",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USC4R1201103",
+      "intensiteit": 0.27,
+      "energy": 0.154,
+      "tempo": 170,
+      "loudness": -16.553,
+      "acousticness": 0.993,
+      "instrumentalness": 0.932,
+      "speechiness": 0.039
+    },
+    "3764923": {
+      "date": "2026-12-11",
+      "artist": "Rahsaan Roland Kirk",
+      "title": "\"You Did It, You Did It\"",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "USPR36100011",
+      "intensiteit": 0.313,
+      "energy": 0.192,
+      "tempo": 173,
+      "loudness": -16.054,
+      "acousticness": 0.878,
+      "instrumentalness": 0.484,
+      "speechiness": 0.212
+    },
+    "83083861": {
+      "date": "2026-12-11",
+      "artist": "Dion",
+      "title": "My One And Only Love",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "doo-wop"
+      ],
+      "isrc": "USUM71713951",
+      "intensiteit": 0.243,
+      "energy": 0.2,
+      "tempo": 84,
+      "loudness": -14.856,
+      "acousticness": 0.904,
+      "instrumentalness": 1.64e-06,
+      "speechiness": 0.0351
+    },
+    "1604282": {
+      "date": "2026-12-11",
+      "artist": "Johnny Depp",
+      "title": "A Little Priest",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "musicals"
+      ],
+      "isrc": "USNO10750804",
+      "intensiteit": 0.278,
+      "energy": 0.203,
+      "tempo": 106,
+      "loudness": -14.7,
+      "acousticness": 0.874,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0778
+    },
+    "503041431": {
+      "date": "2026-12-11",
+      "artist": "Ray Charles",
+      "title": "You Don't Know Me",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "classic soul"
+      ],
+      "isrc": "USC4R0919277",
+      "intensiteit": 0.143,
+      "energy": 0.102,
+      "tempo": 111,
+      "loudness": -22.367,
+      "acousticness": 0.944,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0354
+    },
+    "234094062": {
+      "date": "2026-12-11",
+      "artist": "Rare Silk",
+      "title": "Storm",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USDNB8541706",
+      "intensiteit": 0.217,
+      "energy": 0.176,
+      "tempo": 92,
+      "loudness": -16.804,
+      "acousticness": 0.923,
+      "instrumentalness": 0.215,
+      "speechiness": 0.0478
+    },
+    "199557173": {
+      "date": "2026-12-11",
+      "artist": "John Wright Trio",
+      "title": "Sin Corner",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USFI86001157",
+      "intensiteit": 0.234,
+      "energy": 0.247,
+      "tempo": 76,
+      "loudness": -19.082,
+      "acousticness": 0.788,
+      "instrumentalness": 0.93,
+      "speechiness": 0.0456
+    },
+    "27046802": {
+      "date": "2026-12-11",
+      "artist": "Doris Day",
+      "title": "Bewitched, Bothered and Bewildered (with The Mellomen)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "big band"
+      ],
+      "isrc": "USSM10023150",
+      "intensiteit": 0.155,
+      "energy": 0.0776,
+      "tempo": 84,
+      "loudness": -17.88,
+      "acousticness": 0.838,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0354
+    },
+    "166458473": {
+      "date": "2026-12-11",
+      "artist": "Junior Mance",
+      "title": "Lilacs in the Rain",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "AUXN22116517",
+      "intensiteit": 0.224,
+      "energy": 0.0645,
+      "tempo": 182,
+      "loudness": -21.663,
+      "acousticness": 0.634,
+      "instrumentalness": 0.695,
+      "speechiness": 0.0536
+    },
+    "74648377": {
+      "date": "2026-12-11",
+      "artist": "June Christy",
+      "title": "Lazy Afternoon",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band",
+        "cool jazz",
+        "swing music"
+      ],
+      "isrc": "USCA29801310",
+      "intensiteit": 0.163,
+      "energy": 0.0656,
+      "tempo": 98,
+      "loudness": -17.795,
+      "acousticness": 0.87,
+      "instrumentalness": 1.33e-06,
+      "speechiness": 0.0341
+    },
+    "548221112": {
+      "date": "2026-12-11",
+      "artist": "Ennio Morricone",
+      "title": "Sospetti E Tenerezze",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "soundtrack"
+      ],
+      "isrc": "ITC002200665",
+      "intensiteit": 0.27,
+      "energy": 0.219,
+      "tempo": 75,
+      "loudness": -13.432,
+      "acousticness": 0.816,
+      "instrumentalness": 0.0255,
+      "speechiness": 0.03
+    },
+    "145962506": {
+      "date": "2026-12-11",
+      "artist": "Dizzy Gillespie",
+      "title": "Lullaby Of The Leaves",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "jazz",
+        "afro-cuban jazz",
+        "hard bop"
+      ],
+      "isrc": "JPCO05901760",
+      "intensiteit": 0.273,
+      "energy": 0.152,
+      "tempo": 138,
+      "loudness": -16.544,
+      "acousticness": 0.861,
+      "instrumentalness": 0.359,
+      "speechiness": 0.0367
+    },
+    "185033690": {
+      "date": "2026-12-11",
+      "artist": "Dezron Douglas",
+      "title": "Gospel Trane",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "QM84B2038002",
+      "intensiteit": 0.253,
+      "energy": 0.263,
+      "tempo": 75,
+      "loudness": -16.467,
+      "acousticness": 0.892,
+      "instrumentalness": 0.924,
+      "speechiness": 0.0357
+    },
+    "145962473": {
+      "date": "2026-12-11",
+      "artist": "Dizzy Gillespie",
+      "title": "All The Things You Are",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "jazz",
+        "afro-cuban jazz",
+        "hard bop"
+      ],
+      "isrc": "USSJ10200003",
+      "intensiteit": 0.196,
+      "energy": 0.0822,
+      "tempo": 127,
+      "loudness": -17.658,
+      "acousticness": 0.962,
+      "instrumentalness": 0.583,
+      "speechiness": 0.0453
+    },
+    "60342136": {
+      "date": "2026-12-11",
+      "artist": "Lena Horne",
+      "title": "Summertime",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ],
+      "isrc": "USRC15907107",
+      "intensiteit": 0.328,
+      "energy": 0.254,
+      "tempo": 100,
+      "loudness": -11.343,
+      "acousticness": 0.908,
+      "instrumentalness": 2.53e-06,
+      "speechiness": 0.0319
+    },
+    "284949": {
+      "date": "2026-12-11",
+      "artist": "Hubert Laws",
+      "title": "All Soul",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "soul jazz"
+      ],
+      "isrc": "USAT20106001",
+      "intensiteit": 0.163,
+      "energy": 0.137,
+      "tempo": 96,
+      "loudness": -20.336,
+      "acousticness": 0.949,
+      "instrumentalness": 0.0108,
+      "speechiness": 0.0478
+    },
+    "4116394": {
+      "date": "2026-12-11",
+      "artist": "Roberta Flack",
+      "title": "Do What You Gotta Do",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ],
+      "isrc": "USAT20002981",
+      "intensiteit": 0.334,
+      "energy": 0.24,
+      "tempo": 107,
+      "loudness": -13.719,
+      "acousticness": 0.71,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0301
+    },
+    "3639935": {
+      "date": "2026-12-11",
+      "artist": "Abbey Lincoln",
+      "title": "Lucky To Be Me",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "FRZ020080090",
+      "intensiteit": 0.309,
+      "energy": 0.219,
+      "tempo": 122,
+      "loudness": -14.577,
+      "acousticness": 0.873,
+      "instrumentalness": 0.000349,
+      "speechiness": 0.039
+    },
+    "178361804": {
+      "date": "2026-12-11",
+      "artist": "SPELLLING",
+      "title": "Sweet Talk",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "art pop",
+        "baroque pop"
+      ],
+      "isrc": "US5NR2124312",
+      "intensiteit": 0.242,
+      "energy": 0.182,
+      "tempo": 71,
+      "loudness": -13.532,
+      "acousticness": 0.828,
+      "instrumentalness": 0.00306,
+      "speechiness": 0.0353
+    },
+    "1556151": {
+      "date": "2026-12-11",
+      "artist": "Gerry Mulligan",
+      "title": "Stardust",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USBN28600309",
+      "intensiteit": 0.124,
+      "energy": 0.0671,
+      "tempo": 85,
+      "loudness": -18.633,
+      "acousticness": 0.966,
+      "instrumentalness": 0.787,
+      "speechiness": 0.039
+    },
+    "111427492": {
+      "date": "2026-12-11",
+      "artist": "Bobby Kapp & Matthew Shipp",
+      "title": "Cactus",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz"
+      ],
+      "isrc": "USWEX1600128",
+      "intensiteit": 0.349,
+      "energy": 0.357,
+      "tempo": 127,
+      "loudness": -20.43,
+      "acousticness": 0.762,
+      "instrumentalness": 0.83,
+      "speechiness": 0.0636
+    },
+    "402503644": {
+      "date": "2026-12-11",
+      "artist": "Gregory Uhlmann, Josh Johnson, Sam Wilkes",
+      "title": "Marvis",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "QM84B2595001",
+      "intensiteit": 0.27,
+      "energy": 0.227,
+      "tempo": 99,
+      "loudness": -15.071,
+      "acousticness": 0.938,
+      "instrumentalness": 0.925,
+      "speechiness": 0.416
+    },
+    "70930852": {
+      "date": "2026-12-11",
+      "artist": "Vera Lynn",
+      "title": "The Village of Saint Bernadette - 2016 Remaster",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ],
+      "isrc": "GBAYE1700694",
+      "intensiteit": 0.27,
+      "energy": 0.135,
+      "tempo": 128,
+      "loudness": -12.782,
+      "acousticness": 0.986,
+      "instrumentalness": 0.015,
+      "speechiness": 0.036
+    },
+    "200267556": {
+      "date": "2026-12-11",
+      "artist": "Lloyd Vaan",
+      "title": "Present",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "SE6SA2128770",
+      "intensiteit": 0.009,
+      "energy": 0.00268,
+      "tempo": 64,
+      "loudness": -27.348,
+      "acousticness": 0.951,
+      "instrumentalness": 0.912,
+      "speechiness": 0.06
+    },
+    "8427875": {
+      "date": "2026-12-11",
+      "artist": "Pee Wee Russell",
+      "title": "Pee Wee Blues",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "ragtime",
+        "jazz",
+        "jazz ballads",
+        "big band"
+      ],
+      "isrc": "USEEC0615035",
+      "intensiteit": 0.175,
+      "energy": 0.107,
+      "tempo": 75,
+      "loudness": -15.616,
+      "acousticness": 0.893,
+      "instrumentalness": 0.0183,
+      "speechiness": 0.066
+    },
+    "2956939": {
+      "date": "2026-12-11",
+      "artist": "Martin Denny",
+      "title": "Harlem Nocturne",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica",
+        "lounge",
+        "easy listening"
+      ],
+      "isrc": "USEM39500235",
+      "intensiteit": 0.316,
+      "energy": 0.226,
+      "tempo": 120,
+      "loudness": -18.22,
+      "acousticness": 0.589,
+      "instrumentalness": 0.211,
+      "speechiness": 0.0389
+    },
+    "57724231": {
+      "date": "2026-12-11",
+      "artist": "Harry Belafonte",
+      "title": "Merci bon Dieu",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "calypso",
+        "pop",
+        "folk",
+        "contemporary folk"
+      ],
+      "isrc": "USRC19901641",
+      "intensiteit": 0.238,
+      "energy": 0.114,
+      "tempo": 136,
+      "loudness": -16.219,
+      "acousticness": 0.97,
+      "instrumentalness": 4.22e-05,
+      "speechiness": 0.0448
+    },
+    "392609957": {
+      "date": "2026-12-11",
+      "artist": "Frank Wess Quartet",
+      "title": "Star Eyes",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USFI86000937",
+      "intensiteit": 0.179,
+      "energy": 0.203,
+      "tempo": 76,
+      "loudness": -19.59,
+      "acousticness": 0.96,
+      "instrumentalness": 0.358,
+      "speechiness": 0.0625
+    },
+    "3972044": {
+      "date": "2026-12-11",
+      "artist": "Yusef Lateef",
+      "title": "I Loved",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ],
+      "isrc": "USGR19900097",
+      "intensiteit": 0.123,
+      "energy": 0.117,
+      "tempo": 63,
+      "loudness": -20.275,
+      "acousticness": 0.927,
+      "instrumentalness": 0.366,
+      "speechiness": 0.0862
+    },
+    "304469529": {
+      "date": "2026-12-11",
+      "artist": "Green-House",
+      "title": "Far More Other",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient"
+      ],
+      "isrc": "USA2P2336023",
+      "intensiteit": 0.198,
+      "energy": 0.0876,
+      "tempo": 133,
+      "loudness": -18.109,
+      "acousticness": 0.982,
+      "instrumentalness": 0.968,
+      "speechiness": 0.0328
+    },
+    "376833728": {
+      "date": "2026-12-11",
+      "artist": "Akiko Yano",
+      "title": "WATER WAYS FLOW BACKWARD AGAIN",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "city pop",
+        "art pop",
+        "shibuya-kei",
+        "kayōkyoku"
+      ],
+      "isrc": "JPA301100127",
+      "intensiteit": 0.227,
+      "energy": 0.247,
+      "tempo": 82,
+      "loudness": -17.591,
+      "acousticness": 0.98,
+      "instrumentalness": 0.909,
+      "speechiness": 0.0586
+    },
+    "94441976": {
+      "date": "2026-12-11",
+      "artist": "Lester Young & Oscar Peterson Trio",
+      "title": "Stardust",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USPR35252005",
+      "intensiteit": 0.247,
+      "energy": 0.0968,
+      "tempo": 123,
+      "loudness": -12.502,
+      "acousticness": 0.981,
+      "instrumentalness": 0.0134,
+      "speechiness": 0.0554
+    },
+    "309957": {
+      "date": "2026-12-11",
+      "artist": "Roberta Flack",
+      "title": "Mr. Magic",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ],
+      "isrc": "USAT20101394",
+      "intensiteit": 0.322,
+      "energy": 0.343,
+      "tempo": 75,
+      "loudness": -16.212,
+      "acousticness": 0.738,
+      "instrumentalness": 0.134,
+      "speechiness": 0.0418
+    },
+    "145674546": {
+      "date": "2026-12-11",
+      "artist": "Time Grove",
+      "title": "Piano Bubbles",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "GBLQT1800055",
+      "intensiteit": 0.246,
+      "energy": 0.193,
+      "tempo": 128,
+      "loudness": -18.415,
+      "acousticness": 0.989,
+      "instrumentalness": 0.925,
+      "speechiness": 0.0375
+    },
+    "4990802": {
+      "date": "2026-12-11",
+      "artist": "Miles Davis",
+      "title": "The Duke",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USSM15700147",
+      "intensiteit": 0.205,
+      "energy": 0.108,
+      "tempo": 118,
+      "loudness": -20.858,
+      "acousticness": 0.704,
+      "instrumentalness": 0.0394,
+      "speechiness": 0.0368
+    },
+    "346831821": {
+      "date": "2026-12-11",
+      "artist": "Medasin",
+      "title": "Magic",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "future bass"
+      ],
+      "isrc": "QMANG2229186",
+      "intensiteit": 0.11,
+      "energy": 0.156,
+      "tempo": 85,
+      "loudness": -25.616,
+      "acousticness": 0.957,
+      "instrumentalness": 0.905,
+      "speechiness": 0.0318
+    },
+    "4949913": {
+      "date": "2026-12-11",
+      "artist": "Miles Davis",
+      "title": "Drad Dog (feat. Hank Mobley, Wynton Kelly, Paul Chambers & Jimmy Cobb)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USSM16101249",
+      "intensiteit": 0.22,
+      "energy": 0.139,
+      "tempo": 98,
+      "loudness": -15.319,
+      "acousticness": 0.924,
+      "instrumentalness": 0.000596,
+      "speechiness": 0.032
+    },
+    "94405310": {
+      "date": "2026-12-11",
+      "artist": "Carpenters",
+      "title": "This Masquerade",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards"
+      ],
+      "isrc": "USAM17300065",
+      "intensiteit": 0.234,
+      "energy": 0.19,
+      "tempo": 113,
+      "loudness": -18.876,
+      "acousticness": 0.903,
+      "instrumentalness": 0.00156,
+      "speechiness": 0.0356
+    },
+    "36847582": {
+      "date": "2026-12-11",
+      "artist": "Michael Giacchino",
+      "title": "The Glory Days",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "soundtrack",
+        "score"
+      ],
+      "isrc": "USWD10423817",
+      "intensiteit": 0.305,
+      "energy": 0.262,
+      "tempo": 80,
+      "loudness": -14.193,
+      "acousticness": 0.732,
+      "instrumentalness": 0.388,
+      "speechiness": 0.0391
+    },
+    "660979": {
+      "date": "2026-12-11",
+      "artist": "Etta James",
+      "title": "The Man I Love",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "vocal jazz"
+      ],
+      "isrc": "USPM19401050",
+      "intensiteit": 0.346,
+      "energy": 0.209,
+      "tempo": 204,
+      "loudness": -13.677,
+      "acousticness": 0.881,
+      "instrumentalness": 5.62e-06,
+      "speechiness": 0.0575
+    },
+    "53306446": {
+      "date": "2026-12-11",
+      "artist": "Susie Arioli",
+      "title": "Here's That Rainy Day",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "french jazz",
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "CAS741232005",
+      "intensiteit": 0.342,
+      "energy": 0.273,
+      "tempo": 100,
+      "loudness": -12.47,
+      "acousticness": 0.81,
+      "instrumentalness": 0.00138,
+      "speechiness": 0.0311
+    },
+    "13099587": {
+      "date": "2026-12-11",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Alice in Wonderland - Mono Version",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USSM10010245",
+      "intensiteit": 0.305,
+      "energy": 0.304,
+      "tempo": 82,
+      "loudness": -13.668,
+      "acousticness": 0.936,
+      "instrumentalness": 0.723,
+      "speechiness": 0.0432
+    },
+    "641580": {
+      "date": "2026-12-11",
+      "artist": "Carmen McRae",
+      "title": "Lover Man (Oh, Where Can You Be?)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USSM16100109",
+      "intensiteit": 0.182,
+      "energy": 0.0955,
+      "tempo": 103,
+      "loudness": -16.534,
+      "acousticness": 0.975,
+      "instrumentalness": 0.00141,
+      "speechiness": 0.0521
+    },
+    "19326978": {
+      "date": "2026-12-11",
+      "artist": "Sufjan Stevens",
+      "title": "Enjoy Your Rabbit (arr. Michael Atkinson)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "US64G0904902",
+      "intensiteit": 0.348,
+      "energy": 0.306,
+      "tempo": 96,
+      "loudness": -10.767,
+      "acousticness": 0.969,
+      "instrumentalness": 0.349,
+      "speechiness": 0.0568
+    },
+    "303883685": {
+      "date": "2026-12-11",
+      "artist": "Tom Waits",
+      "title": "Rain Dogs - 2023 Remaster",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "singer-songwriter",
+        "southern gothic"
+      ],
+      "isrc": "USIR20080214",
+      "intensiteit": 0.346,
+      "energy": 0.228,
+      "tempo": 136,
+      "loudness": -16.571,
+      "acousticness": 0.641,
+      "instrumentalness": 4.23e-05,
+      "speechiness": 0.104
+    },
+    "6333827": {
+      "date": "2026-12-11",
+      "artist": "Chick Corea",
+      "title": "Crystal Silence",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "latin jazz",
+        "free jazz"
+      ],
+      "isrc": "DEB337202202",
+      "intensiteit": 0.028,
+      "energy": 0.0186,
+      "tempo": 77,
+      "loudness": -24.277,
+      "acousticness": 0.985,
+      "instrumentalness": 0.377,
+      "speechiness": 0.0408
+    },
+    "49236722": {
+      "date": "2026-12-11",
+      "artist": "Judy Garland",
+      "title": "Over The Rainbow",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USCA28700508",
+      "intensiteit": 0.24,
+      "energy": 0.15,
+      "tempo": 85,
+      "loudness": -12.214,
+      "acousticness": 0.934,
+      "instrumentalness": 0.0154,
+      "speechiness": 0.0349
+    },
+    "1348702": {
+      "date": "2026-12-11",
+      "artist": "Count Basie",
+      "title": "If I Were a Bell",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz",
+        "vocal jazz"
+      ],
+      "isrc": "GBAYE6000144",
+      "intensiteit": 0.338,
+      "energy": 0.252,
+      "tempo": 117,
+      "loudness": -12.562,
+      "acousticness": 0.888,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0842
+    },
+    "126624528": {
+      "date": "2026-12-11",
+      "artist": "Dinah Washington",
+      "title": "Wishing Well",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USGR10200633",
+      "intensiteit": 0.339,
+      "energy": 0.247,
+      "tempo": 87,
+      "loudness": -9.896,
+      "acousticness": 0.797,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0449
+    },
+    "269311720": {
+      "date": "2026-12-11",
+      "artist": "Lauren Coleman",
+      "title": "I'll Be Seeing You",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "smooth jazz",
+        "vocal jazz",
+        "jazz pop"
+      ],
+      "isrc": "TCAGR2256317",
+      "intensiteit": 0.2,
+      "energy": 0.146,
+      "tempo": 79,
+      "loudness": -14.436,
+      "acousticness": 0.977,
+      "instrumentalness": 0.000987,
+      "speechiness": 0.0402
+    },
+    "50672": {
+      "date": "2026-12-11",
+      "artist": "Etta James",
+      "title": "My Funny Valentine",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "soul",
+        "soul blues",
+        "blues",
+        "vocal jazz"
+      ],
+      "isrc": "USPM19501019",
+      "intensiteit": 0.178,
+      "energy": 0.0608,
+      "tempo": 102,
+      "loudness": -14.989,
+      "acousticness": 0.966,
+      "instrumentalness": 0.0018,
+      "speechiness": 0.0337
+    },
+    "77648515": {
+      "date": "2026-12-11",
+      "artist": "Miles Davis",
+      "title": "My Funny Valentine - Live at Kohseinenken Hall, Tokyo, Japan - July 1964",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USSM16400963",
+      "intensiteit": 0.159,
+      "energy": 0.069,
+      "tempo": 86,
+      "loudness": -16.369,
+      "acousticness": 0.903,
+      "instrumentalness": 0.754,
+      "speechiness": 0.0379
+    },
+    "4473863": {
+      "date": "2026-12-11",
+      "artist": "Lena Horne",
+      "title": "Paradise - Remastered",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ],
+      "isrc": "USRC16101145",
+      "intensiteit": 0.213,
+      "energy": 0.121,
+      "tempo": 112,
+      "loudness": -18.879,
+      "acousticness": 0.783,
+      "instrumentalness": 0.000783,
+      "speechiness": 0.0373
+    },
+    "96586879": {
+      "date": "2026-12-11",
+      "artist": "Beverly Kenney",
+      "title": "Born To Be Blue",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ],
+      "isrc": "USUM71204390",
+      "intensiteit": 0.168,
+      "energy": 0.114,
+      "tempo": 87,
+      "loudness": -18.051,
+      "acousticness": 0.899,
+      "instrumentalness": 0.00361,
+      "speechiness": 0.0327
+    },
+    "12511847": {
+      "date": "2026-12-11",
+      "artist": "Anita Ellis",
+      "title": "You Can’t See The Sun When You’re Cryin’—from the film “Shall We Dance”",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "US53D0426241",
+      "intensiteit": 0.317,
+      "energy": 0.257,
+      "tempo": 81,
+      "loudness": -9.784,
+      "acousticness": 0.938,
+      "instrumentalness": 1.88e-05,
+      "speechiness": 0.0318
+    },
+    "417046409": {
+      "date": "2026-12-11",
+      "artist": "Ryuichi Sakamoto",
+      "title": "Night Garden",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "japanese classical",
+        "ambient",
+        "minimalism"
+      ],
+      "isrc": "US5941411369",
+      "intensiteit": 0.3,
+      "energy": 0.252,
+      "tempo": 143,
+      "loudness": -18.446,
+      "acousticness": 0.975,
+      "instrumentalness": 0.984,
+      "speechiness": 0.0509
+    },
+    "93428481": {
+      "date": "2026-12-11",
+      "artist": "Peggy Lee",
+      "title": "Johnny Guitar",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "isrc": "USMC15407583",
+      "intensiteit": 0.273,
+      "energy": 0.235,
+      "tempo": 80,
+      "loudness": -13.42,
+      "acousticness": 0.902,
+      "instrumentalness": 0.000532,
+      "speechiness": 0.0307
+    },
+    "51509054": {
+      "date": "2026-12-11",
+      "artist": "Tony Bennett",
+      "title": "Look For the Silver Lining",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ],
+      "isrc": "USSM11506408",
+      "intensiteit": 0.274,
+      "energy": 0.132,
+      "tempo": 168,
+      "loudness": -15.029,
+      "acousticness": 0.987,
+      "instrumentalness": 0.00145,
+      "speechiness": 0.0433
+    },
+    "45576782": {
+      "date": "2026-12-11",
+      "artist": "Group of boys in New York City",
+      "title": "Why Can't I Get It Too",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "plunderphonics"
+      ],
+      "isrc": "USSF15958911",
+      "intensiteit": 0.296,
+      "energy": 0.165,
+      "tempo": 131,
+      "loudness": -12.472,
+      "acousticness": 0.974,
+      "instrumentalness": 0.0,
+      "speechiness": 0.151
+    },
+    "92096926": {
+      "date": "2026-12-11",
+      "artist": "Etta Jones",
+      "title": "If I Had You",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USFI86000019",
+      "intensiteit": 0.099,
+      "energy": 0.0206,
+      "tempo": 118,
+      "loudness": -22.868,
+      "acousticness": 0.961,
+      "instrumentalness": 0.000435,
+      "speechiness": 0.0486
+    },
+    "93422971": {
+      "date": "2026-12-11",
+      "artist": "The Ink Spots",
+      "title": "We'll Meet Again",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ],
+      "isrc": "USMC14168656",
+      "intensiteit": 0.147,
+      "energy": 0.121,
+      "tempo": 85,
+      "loudness": -19.327,
+      "acousticness": 0.967,
+      "instrumentalness": 7.29e-05,
+      "speechiness": 0.0454
+    },
+    "13158256": {
+      "date": "2026-12-11",
+      "artist": "Glenn Miller",
+      "title": "In the Mood",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz"
+      ],
+      "isrc": "USBB10200858",
+      "intensiteit": 0.326,
+      "energy": 0.337,
+      "tempo": 81,
+      "loudness": -13.332,
+      "acousticness": 0.932,
+      "instrumentalness": 0.095,
+      "speechiness": 0.0823
+    },
+    "113769514": {
+      "date": "2026-12-11",
+      "artist": "Harry Nilsson",
+      "title": "Mr. Richland's Favorite Song",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "baroque pop",
+        "singer-songwriter"
+      ],
+      "isrc": "USRC16701002",
+      "intensiteit": 0.331,
+      "energy": 0.222,
+      "tempo": 98,
+      "loudness": -15.065,
+      "acousticness": 0.499,
+      "instrumentalness": 0.0,
+      "speechiness": 0.444
+    },
+    "100002912": {
+      "date": "2026-12-11",
+      "artist": "Dinah Washington",
+      "title": "Cry Me A River",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USPR35982205",
+      "intensiteit": 0.26,
+      "energy": 0.205,
+      "tempo": 99,
+      "loudness": -16.618,
+      "acousticness": 0.823,
+      "instrumentalness": 0.00102,
+      "speechiness": 0.0312
+    },
+    "4023291": {
+      "date": "2026-12-11",
+      "artist": "Mel Tormé",
+      "title": "Moonlight Cocktail",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "adult standards",
+        "big band",
+        "christmas"
+      ],
+      "isrc": "USPR36082212",
+      "intensiteit": 0.235,
+      "energy": 0.148,
+      "tempo": 117,
+      "loudness": -17.043,
+      "acousticness": 0.898,
+      "instrumentalness": 4.56e-06,
+      "speechiness": 0.0381
+    },
+    "49236724": {
+      "date": "2026-12-11",
+      "artist": "Judy Garland",
+      "title": "Come Rain Or Come Shine",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USCA28700620",
+      "intensiteit": 0.322,
+      "energy": 0.285,
+      "tempo": 83,
+      "loudness": -13.676,
+      "acousticness": 0.766,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0858
+    },
+    "641814": {
+      "date": "2026-12-11",
+      "artist": "Carmen McRae",
+      "title": "Strange Fruit",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USSM16100105",
+      "intensiteit": 0.119,
+      "energy": 0.0299,
+      "tempo": 85,
+      "loudness": -17.07,
+      "acousticness": 0.971,
+      "instrumentalness": 1.71e-05,
+      "speechiness": 0.0516
+    },
+    "10923021": {
+      "date": "2026-12-11",
+      "artist": "Judy Collins",
+      "title": "Just Like Tom Thumb's Blues",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "folk",
+        "folk rock",
+        "baroque pop"
+      ],
+      "isrc": "USEE10001069",
+      "intensiteit": 0.166,
+      "energy": 0.0607,
+      "tempo": 90,
+      "loudness": -14.503,
+      "acousticness": 0.983,
+      "instrumentalness": 3.22e-05,
+      "speechiness": 0.0364
+    },
+    "217494459": {
+      "date": "2026-12-11",
+      "artist": "Sophie Wellington",
+      "title": "Duke Ellington's Sound of Love",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz"
+      ],
+      "isrc": "TCAGB2253543",
+      "intensiteit": 0.216,
+      "energy": 0.143,
+      "tempo": 88,
+      "loudness": -14.007,
+      "acousticness": 0.969,
+      "instrumentalness": 0.0163,
+      "speechiness": 0.0333
+    },
+    "93613981": {
+      "date": "2026-12-11",
+      "artist": "Stan Getz",
+      "title": "But Beautiful",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "isrc": "USPR36470038",
+      "intensiteit": 0.131,
+      "energy": 0.0987,
+      "tempo": 74,
+      "loudness": -18.113,
+      "acousticness": 0.978,
+      "instrumentalness": 0.0373,
+      "speechiness": 0.0415
+    },
+    "93422982": {
+      "date": "2026-12-11",
+      "artist": "The Ink Spots",
+      "title": "I'm Beginning To See The Light",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "adult standards"
+      ],
+      "isrc": "USMC15472746",
+      "intensiteit": 0.263,
+      "energy": 0.135,
+      "tempo": 113,
+      "loudness": -13.644,
+      "acousticness": 0.855,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0659
+    },
+    "22869845": {
+      "date": "2026-12-11",
+      "artist": "Antônio Carlos Jobim",
+      "title": "Quiet Nights of Quiet Stars (Corcovado)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "mpb",
+        "latin jazz"
+      ],
+      "isrc": "USRH10800980",
+      "intensiteit": 0.267,
+      "energy": 0.213,
+      "tempo": 108,
+      "loudness": -17.548,
+      "acousticness": 0.816,
+      "instrumentalness": 0.0523,
+      "speechiness": 0.0334
+    },
+    "99999447": {
+      "date": "2026-12-11",
+      "artist": "Dinah Washington",
+      "title": "Ill Wind",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USGR10200657",
+      "intensiteit": 0.265,
+      "energy": 0.123,
+      "tempo": 137,
+      "loudness": -14.182,
+      "acousticness": 0.959,
+      "instrumentalness": 0.000104,
+      "speechiness": 0.0412
     }
   },
   "last_run": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "added": 110,
-    "size": 993,
+    "size": 1103,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -36118,6 +39389,246 @@
     "the weather station|loss": "2026-12-10",
     "the four seasons|beggin'": "2026-12-10",
     "etta james|stormy weather": "2026-12-10",
-    "bob crosby & the bob cats|call me a taxi": "2026-12-10"
+    "bob crosby & the bob cats|call me a taxi": "2026-12-10",
+    "tom jones|the impossible dream": "2026-12-11",
+    "astrud gilberto|berimbau": "2026-12-11",
+    "george benson|sack o' woe": "2026-12-11",
+    "lonnie liston smith|a chance for peace": "2026-12-11",
+    "natalie cole|ahmad's blues": "2026-12-11",
+    "maynard ferguson|invitation": "2026-12-11",
+    "horace parlan|congalegre": "2026-12-11",
+    "solange|where do we go": "2026-12-11",
+    "donald byrd|woman of the world": "2026-12-11",
+    "lynda carter|train train": "2026-12-11",
+    "dizzy reece|i wished on the moon": "2026-12-11",
+    "joyce|aldeia de ogum": "2026-12-11",
+    "ryuichi sakamoto|m31 tokyo melody": "2026-12-11",
+    "elis regina|how insensitive - ao vivo": "2026-12-11",
+    "daniel villarreal|activo": "2026-12-11",
+    "the beatles|martha my dear - remastered 2009": "2026-12-11",
+    "peggy lee|somebody else is taking my place": "2026-12-11",
+    "jack wilkins|red clay": "2026-12-11",
+    "judy garland|puttin' on the ritz": "2026-12-11",
+    "christer norden|reality": "2026-12-11",
+    "yuji ohno|epilogue -sunrise": "2026-12-11",
+    "the friends of distinction|when a little love began to die": "2026-12-11",
+    "clifford jordan|i've got a feeling for you": "2026-12-11",
+    "david t. walker|with a little help from my friends": "2026-12-11",
+    "hank crawford|it's all good": "2026-12-11",
+    "akiko yano|rose garden": "2026-12-11",
+    "ramsey lewis|song for my father": "2026-12-11",
+    "lou rawls|whispering grass": "2026-12-11",
+    "les mccann|sometimes i cry": "2026-12-11",
+    "ramsey lewis|rocky raccoon": "2026-12-11",
+    "joni mitchell|hejira (live)": "2026-12-11",
+    "miles davis|springsville": "2026-12-11",
+    "prince lasha quintet|juanita (remastered 2001)": "2026-12-11",
+    "mccoy tyner|message from the nile": "2026-12-11",
+    "nu vintage|layers": "2026-12-11",
+    "deodato|love island": "2026-12-11",
+    "rotary connection|memory band": "2026-12-11",
+    "the j.b.'s|you can have watergate just gimme some bucks and l'll be straight": "2026-12-11",
+    "justin robinson|the apocalypse": "2026-12-11",
+    "stevie wonder|hello young lovers": "2026-12-11",
+    "hank mobley|this i dig of you": "2026-12-11",
+    "lord kitchener|pan in harmony": "2026-12-11",
+    "norman connors|invitation": "2026-12-11",
+    "brandee younger|the windmills of your mind (feat. 9th wonder)": "2026-12-11",
+    "jon hassell|toucan ocean": "2026-12-11",
+    "finis africae|juana y rosalía": "2026-12-11",
+    "the crusaders|journey from within": "2026-12-11",
+    "spirits rejoice|music is our purpose": "2026-12-11",
+    "toshio matsuura group|high noon": "2026-12-11",
+    "mae.sun|acceptance": "2026-12-11",
+    "miles davis|e.s.p.": "2026-12-11",
+    "gary burton|open your eyes, you can fly": "2026-12-11",
+    "sonny rollins|mangoes": "2026-12-11",
+    "curtis fuller|the breeze and i": "2026-12-11",
+    "the weather station|moonlight": "2026-12-11",
+    "alice coltrane|journey in satchidananda": "2026-12-11",
+    "hank mobley|east of the village": "2026-12-11",
+    "lionel loueke|bouriyan": "2026-12-11",
+    "larry young|heaven on earth": "2026-12-11",
+    "stan getz|keep dreaming": "2026-12-11",
+    "dionne warwick|i say a little prayer": "2026-12-11",
+    "merl saunders quintet|soul grooving": "2026-12-11",
+    "sade|punch drunk": "2026-12-11",
+    "masaru imada|blue marine": "2026-12-11",
+    "weldon irvine|i love you": "2026-12-11",
+    "dizzy gillespie|after hours": "2026-12-11",
+    "benny carter|jeepers creepers": "2026-12-11",
+    "larry carlton|smiles and smiles to go": "2026-12-11",
+    "melodiesinfonie|strong ankles": "2026-12-11",
+    "resavoir|midday": "2026-12-11",
+    "blu|burgundy whip - instrumental": "2026-12-11",
+    "zerosen|sunrise": "2026-12-11",
+    "janet jackson|funky big band": "2026-12-11",
+    "les mccann|doin' that thing": "2026-12-11",
+    "minnie riperton|come to my garden": "2026-12-11",
+    "manny oquendo|little sunflower": "2026-12-11",
+    "ramin djawadi|house of the rising sun": "2026-12-11",
+    "charlie parker|april in paris": "2026-12-11",
+    "oneness of juju|poo too": "2026-12-11",
+    "chick corea|now he sings, now he sobs": "2026-12-11",
+    "pat metheny & brad mehldau|ring of life": "2026-12-11",
+    "zerosen|cool head": "2026-12-11",
+    "donny mccaslin|what about the body": "2026-12-11",
+    "the modern jazz quartet|softly as in a morning sunrise": "2026-12-11",
+    "stanley turrentine|hope that we can be together soon": "2026-12-11",
+    "herb alpert|behind the rain": "2026-12-11",
+    "al jarreau|burst in with the dawn": "2026-12-11",
+    "monk higgins|little green apples": "2026-12-11",
+    "sam cooke|just for you": "2026-12-11",
+    "sutton foster|not for the life of me": "2026-12-11",
+    "hank mobley|bossa de luxe": "2026-12-11",
+    "badbadnotgood & tim bernardes|poeira cosmica": "2026-12-11",
+    "hugh masekela|baby, baby, baby": "2026-12-11",
+    "david matthews|space oddity": "2026-12-11",
+    "chip wickham|peaceful ones": "2026-12-11",
+    "sonny rollins|don't stop the carnival (1997 remastered)": "2026-12-11",
+    "gary bartz|music is my sanctuary": "2026-12-11",
+    "charlie parker|my little suede shoes": "2026-12-11",
+    "eliane elias|nightimer": "2026-12-11",
+    "d.k.|journey to the sun": "2026-12-11",
+    "ray charles|joy ride": "2026-12-11",
+    "funk factory|rien ne va plus": "2026-12-11",
+    "lou ragland|understand each other": "2026-12-11",
+    "sandra de sá|trem da central": "2026-12-11",
+    "ryuichi sakamoto|fullmoon": "2026-12-11",
+    "polyrhythmics|yeti, set, go": "2026-12-11",
+    "keiichi oku|night cruise": "2026-12-11",
+    "black midi|the defence": "2026-12-11",
+    "bill summers|come into my life": "2026-12-11",
+    "souleance|wiggle": "2026-12-11",
+    "sonny rollins|isn't she lovely": "2026-12-11",
+    "the sure fire soul ensemble|mother earth": "2026-12-11",
+    "the beatles|back in the u.s.s.r. - remastered 2009": "2026-12-11",
+    "freddie hubbard|suite sioux": "2026-12-11",
+    "gillian hills|nefertiti": "2026-12-11",
+    "eddie harris|look ahere": "2026-12-11",
+    "sade|your love is king": "2026-12-11",
+    "eric reed|wade in the water": "2026-12-11",
+    "sonny criss|easy living": "2026-12-11",
+    "the jones girls|nights over egypt": "2026-12-11",
+    "solange|mad (feat. lil wayne)": "2026-12-11",
+    "the means of production|sun, moon, wind, earth": "2026-12-11",
+    "maysa|friendly pressure": "2026-12-11",
+    "black sugar|all your love": "2026-12-11",
+    "hubert laws|miss thing": "2026-12-11",
+    "miriam makeba|pata pata - stereo version": "2026-12-11",
+    "jazzbois|mellow high": "2026-12-11",
+    "lionel loueke|sleepless night": "2026-12-11",
+    "pharoah sanders|thembi": "2026-12-11",
+    "francy boland ensemble|blues for koebes": "2026-12-11",
+    "tony allen|african man": "2026-12-11",
+    "young-holt unlimited|bumpin' on young street": "2026-12-11",
+    "black country, new road|haldern": "2026-12-11",
+    "joyce moreno|feminina": "2026-12-11",
+    "monomono|plain fighting": "2026-12-11",
+    "karate boogaloo|one hand one bounce": "2026-12-11",
+    "sun ra|horoscope": "2026-12-11",
+    "george benson|this masquerade": "2026-12-11",
+    "ahmed abdul-malik|searchin'": "2026-12-11",
+    "placebo|bolkwush": "2026-12-11",
+    "stan getz & joão gilberto|doralice": "2026-12-11",
+    "toshiyuki honda|loving you slowly": "2026-12-11",
+    "sharon jones & the dap-kings|how do i let a good man down?": "2026-12-11",
+    "jimmy smith|stone cold dead in the market": "2026-12-11",
+    "ray charles|georgia on my mind": "2026-12-11",
+    "jose afonso|não é meu bem": "2026-12-11",
+    "jerry butler|part iii": "2026-12-11",
+    "chicken curry & his pop percussion orchestra|librium": "2026-12-11",
+    "dee dee bridgewater|little b's poem (remastered)": "2026-12-11",
+    "harry connick, jr.|just the way you are": "2026-12-11",
+    "sly & the family stone|family affair": "2026-12-11",
+    "ramin djawadi|paint it, black": "2026-12-11",
+    "gladstone anderson & mudies' all stars|leaving rome": "2026-12-11",
+    "shuggie otis|strawberry letter 23": "2026-12-11",
+    "roberta flack|compared to what": "2026-12-11",
+    "stevie wonder|knocks me off my feet": "2026-12-11",
+    "skeletons|gravel": "2026-12-11",
+    "martial solal|un train vaut mieux que deux tu l'auras": "2026-12-11",
+    "daniel janin & jean claude pierric|saramina": "2026-12-11",
+    "natalie cole|walkin' my baby back home": "2026-12-11",
+    "jack mcduff|he's a real gone guy": "2026-12-11",
+    "sylvia|private performance": "2026-12-11",
+    "don ellis & the don ellis orchestra|alone": "2026-12-11",
+    "stevie wonder|pastime paradise": "2026-12-11",
+    "amy winehouse|you know i'm no good": "2026-12-11",
+    "ana frango elétrico|promessas e previsões": "2026-12-11",
+    "lafayette afro rock band|darkest light (remastered)": "2026-12-11",
+    "casiopea|アウト・ドライヴ": "2026-12-11",
+    "augusto martelli|beryl's tune": "2026-12-11",
+    "ray charles|hallelujah, i love her so": "2026-12-11",
+    "tom waits|emotional weather report": "2026-12-11",
+    "freddie hubbard|lonely soul": "2026-12-11",
+    "quincy jones|oh happy day": "2026-12-11",
+    "barbara pravi|voilà": "2026-12-11",
+    "oscar castro-neves|chora tua tristeza": "2026-12-11",
+    "chick corea|slinky": "2026-12-11",
+    "tony allen|african message": "2026-12-11",
+    "ray charles|a fool for you - 2016 mono remaster": "2026-12-11",
+    "little junior parker|fussin' and fightin' blues": "2026-12-11",
+    "santana|soul sacrifice": "2026-12-11",
+    "sade|war of the hearts": "2026-12-11",
+    "roberta flack|do what you gotta do - 2021 remaster": "2026-12-11",
+    "letta mbulu|rainy day music": "2026-12-11",
+    "arrested development|in the sunshine": "2026-12-11",
+    "stevie wonder|my cherie amour": "2026-12-11",
+    "santana|singing winds, crying beasts": "2026-12-11",
+    "air|playground love (with gordon tracks)": "2026-12-11",
+    "paulinho da viola|pecado capital": "2026-12-11",
+    "ebo taylor|atwer abroba": "2026-12-11",
+    "stevie wonder|saturn": "2026-12-11",
+    "tom misch|i did it for you": "2026-12-11",
+    "sharon jones & the dap-kings|nobody's baby": "2026-12-11",
+    "nouvelle vague|la pluie et le beau temps": "2026-12-11",
+    "keith jarrett|honeysuckle rose": "2026-12-11",
+    "lord kitchener|pan in \"\"a\"\" minor": "2026-12-11",
+    "missy elliott|higher ground (feat. yolanda adams, kim burrell, dorinda clark, karen clark-sheard & mary mary)": "2026-12-11",
+    "björk|joga": "2026-12-11",
+    "santana|black magic woman / gypsy queen": "2026-12-11",
+    "red nichols & his five pennies|battle hymn of the republic": "2026-12-11",
+    "brandee younger|tickled pink": "2026-12-11",
+    "astrud gilberto|misty roses": "2026-12-11",
+    "rosemary clooney|happiness is a thing called joe": "2026-12-11",
+    "jean shepard|a dear john letter": "2026-12-11",
+    "miles davis|right off (feat. steve grossman, john mclaughlin, herbie hancock, michael henderson & billy cobham)": "2026-12-11",
+    "tom jones|fly me to the moon": "2026-12-11",
+    "tom misch|lost in paris": "2026-12-11",
+    "turnstile|mystery": "2026-12-11",
+    "sonny rollins|mother nature's blues": "2026-12-11",
+    "fiona apple|paper bag": "2026-12-11",
+    "ryuichi sakamoto|woman in yellow ii": "2026-12-11",
+    "red garland quintets|on green dolphin street": "2026-12-11",
+    "tito puente|africa habla": "2026-12-11",
+    "david bowie|i can't give everything away": "2026-12-11",
+    "tony allen|go back": "2026-12-11",
+    "red nichols & his five pennies|at the jazz band ball": "2026-12-11",
+    "john coltrane quartet|crescent": "2026-12-11",
+    "annaleigh ashford|the worst pies in london": "2026-12-11",
+    "amy winehouse|love is a losing game": "2026-12-11",
+    "herb alpert & the tijuana brass|spanish flea": "2026-12-11",
+    "amy winehouse|me & mr jones": "2026-12-11",
+    "roberta flack|this could be the start of something": "2026-12-11",
+    "natalie cole|better than anything": "2026-12-11",
+    "joni mitchell|car on a hill": "2026-12-11",
+    "donny hathaway|jealous guy": "2026-12-11",
+    "darren criss|world within my room": "2026-12-11",
+    "marvin gaye|i want you": "2026-12-11",
+    "yussef dayes|turquoise galaxy": "2026-12-11",
+    "charles aznavour|dors": "2026-12-11",
+    "miles davis|out of the blue": "2026-12-11",
+    "brian blade|red river revel": "2026-12-11",
+    "fela kuti|monday morning in lagos": "2026-12-11",
+    "les baxter & 101 strings orchestra|tropicando": "2026-12-11",
+    "david bowie|sue (or in a season of crime)": "2026-12-11",
+    "stephen sondheim|johanna": "2026-12-11",
+    "miles davis|bags' groove - take 1 / rvg remastered 2008": "2026-12-11",
+    "kay kyser & his orchestra|praise the lord and pass the ammunition": "2026-12-11",
+    "gil scott-heron|lady day and john coltrane": "2026-12-11",
+    "yannis & the yaw|walk through fire": "2026-12-11",
+    "tom waits|singapore - 2023 remaster": "2026-12-11",
+    "ryuichi sakamoto|disintegration": "2026-12-11"
   }
 }
