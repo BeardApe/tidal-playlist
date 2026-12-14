@@ -36350,20 +36350,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "616970": {
-      "date": "2026-12-02",
-      "artist": "Eve",
-      "title": "Who's That Girl?",
-      "source": "DoubleJ",
-      "genres": [
-        "j pop",
-        "singer songwriter"
-      ],
-      "isrc": "USIR10110029",
-      "intensiteit": 0.845,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "106823582": {
       "date": "2026-12-02",
       "artist": "Travis",
@@ -76184,17 +76170,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "269119558": {
-      "date": "2026-12-12",
-      "artist": "Schiller",
-      "title": "Don't Go (feat. Kate Havnevik)",
-      "source": "SomaFM-Lush",
-      "genres": [],
-      "isrc": "DEUM71000522",
-      "intensiteit": 0.599,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "29280966": {
       "date": "2026-12-12",
       "artist": "Kid Creole and The Coconuts",
@@ -79878,7 +79853,9 @@
       "artist": "The Aluminum Group",
       "title": "Little Boy",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "USA2N0870643",
       "intensiteit": 0.427,
       "rust": 2,
@@ -81716,17 +81693,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "374010638": {
-      "date": "2026-12-12",
-      "artist": "Felicia Atkinson",
-      "title": "The Healing",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "FR9W12434616",
-      "intensiteit": 0.179,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "171576598": {
       "date": "2026-12-12",
       "artist": "Foals",
@@ -82535,22 +82501,16 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "529636464": {
-      "date": "2026-12-13",
-      "artist": "Black Box Revelation",
-      "title": "Stronger",
-      "source": "StuBru",
-      "genres": [],
-      "isrc": "BECS62600001",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "287711308": {
       "date": "2026-12-13",
       "artist": "SBTRKT feat. Toro y Moi",
       "title": "Days Go By (Radio Edit)",
       "source": "Radioeins",
-      "genres": [],
+      "genres": [
+        "dubstep",
+        "future garage",
+        "post dubstep"
+      ],
       "isrc": "QM4TX2369224",
       "intensiteit": 0.647,
       "rust": 4,
@@ -82565,16 +82525,6 @@
         "rock"
       ],
       "isrc": "NLUM72600867",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "546029382": {
-      "date": "2026-12-13",
-      "artist": "Pegassi",
-      "title": "Ascension",
-      "source": "StuBru",
-      "genres": [],
-      "isrc": "BEH8J2500027",
       "rust": 4,
       "rust_bron": "schatting"
     },
@@ -82593,7 +82543,9 @@
       "artist": "Bazart",
       "title": "Nacht In Amsterdam",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "nederpop"
+      ],
       "isrc": "BEMB82500035",
       "intensiteit": 0.667,
       "rust": 4,
@@ -82687,7 +82639,11 @@
       "artist": "Alex G",
       "title": "Mission",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "2010s",
+        "bedroom pop"
+      ],
       "isrc": "GBCEL2200058",
       "intensiteit": 0.535,
       "rust": 3,
@@ -82698,7 +82654,12 @@
       "artist": "Eels",
       "title": "Everything's Gonna Be Cool This Christmas",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
       "isrc": "USDW19805220",
       "intensiteit": 0.921,
       "rust": 5,
@@ -82888,17 +82849,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "162271238": {
-      "date": "2026-12-13",
-      "artist": "Pothamus",
-      "title": "Varos",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QZNWS2080016",
-      "intensiteit": 0.511,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "238896504": {
       "date": "2026-12-13",
       "artist": "Alela Diane",
@@ -82964,23 +82914,15 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "18057551": {
-      "date": "2026-12-13",
-      "artist": "Clear Horizon",
-      "title": "For Days",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USI4R0402016",
-      "intensiteit": 0.542,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "549459994": {
       "date": "2026-12-13",
       "artist": "Allo Darlin'",
       "title": "Silver Dollars",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "jangle pop",
+        "indie pop"
+      ],
       "isrc": "GBFSU1009103",
       "intensiteit": 0.645,
       "rust": 4,
@@ -83145,7 +83087,9 @@
       "artist": "Indigo Sparke",
       "title": "God Is a Woman's Name",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US5NR2231204",
       "intensiteit": 0.545,
       "rust": 3,
@@ -83209,7 +83153,12 @@
       "artist": "Eels",
       "title": "I Like The Way This Is Going",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
       "isrc": "USDSU1022593",
       "intensiteit": 0.381,
       "rust": 2,
@@ -83429,7 +83378,11 @@
       "artist": "Pearl Jam",
       "title": "Wishlist",
       "source": "RadioParadise-Mellow",
-      "genres": [],
+      "genres": [
+        "grunge",
+        "rock",
+        "post-grunge"
+      ],
       "isrc": "USSM19703247",
       "intensiteit": 0.566,
       "rust": 3,
@@ -83456,7 +83409,9 @@
       "artist": "Tarmac Adam",
       "title": "Walk Tall",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie pop"
+      ],
       "isrc": "AUPKA1500026",
       "rust": 4,
       "rust_bron": "schatting"
@@ -83533,17 +83488,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "61688769": {
-      "date": "2026-12-13",
-      "artist": "Tara Jane O'Neil",
-      "title": "The Poisoned Mine",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA4C0409103",
-      "intensiteit": 0.212,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "380293725": {
       "date": "2026-12-13",
       "artist": "LP Giobbi & Alabama Shakes",
@@ -83563,7 +83507,11 @@
       "artist": "Yann Tiersen & Shannon Wright",
       "title": "Ways to Make You See",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock",
+        "soundtrack",
+        "french"
+      ],
       "isrc": "FR24Q0420008",
       "intensiteit": 0.344,
       "rust": 2,
@@ -83629,17 +83577,6 @@
       "isrc": "GBBAN0600034",
       "intensiteit": 0.498,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "23947078": {
-      "date": "2026-12-13",
-      "artist": "Jens Buchert",
-      "title": "Sweetwood",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "DEZ010400644",
-      "intensiteit": 0.618,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "4461139": {
@@ -83792,7 +83729,10 @@
       "artist": "Red Stars Theory",
       "title": "And Often Off Again",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "post-rock"
+      ],
       "isrc": "USTG30020801",
       "intensiteit": 0.445,
       "rust": 2,
@@ -83818,17 +83758,6 @@
       "isrc": "ISA111306809",
       "intensiteit": 0.405,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "459833632": {
-      "date": "2026-12-13",
-      "artist": "Mikal Cronin",
-      "title": "Feel It All",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "USMRG1970003",
-      "intensiteit": 0.652,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "103319442": {
@@ -83920,7 +83849,10 @@
       "artist": "Great Lake Swimmers",
       "title": "Your Rocky Spine",
       "source": "Deezer~Iron & Wine",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "CAN110700016",
       "intensiteit": 0.412,
       "rust": 2,
@@ -83931,9 +83863,11 @@
       "artist": "Logan Farmer",
       "title": "William",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US78L2223205",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "214196537": {
@@ -83941,7 +83875,10 @@
       "artist": "Great Lake Swimmers",
       "title": "I Am Part Of A Large Family",
       "source": "Deezer~Iron & Wine",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "CAN110700022",
       "intensiteit": 0.518,
       "rust": 3,
@@ -83991,7 +83928,10 @@
       "artist": "Triptone",
       "title": "On your shoulder",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo"
+      ],
       "isrc": "FR6V81764624",
       "intensiteit": 0.53,
       "rust": 3,
@@ -84090,7 +84030,9 @@
       "artist": "Bill Callahan",
       "title": "Naked Souls",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "alt country"
+      ],
       "isrc": "US58L2285906",
       "intensiteit": 0.548,
       "rust": 3,
@@ -84152,7 +84094,10 @@
       "artist": "Great Lake Swimmers",
       "title": "I Became Awake",
       "source": "Deezer~Iron & Wine",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "CAN110700025",
       "intensiteit": 0.2,
       "rust": 1,
@@ -84227,23 +84172,15 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "107160934": {
-      "date": "2026-12-13",
-      "artist": "The Chemical Brothers",
-      "title": "Got To Keep On",
-      "source": "Deezer~Groove Armada",
-      "genres": [],
-      "isrc": "GBUM71807652",
-      "intensiteit": 0.876,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "299584143": {
       "date": "2026-12-13",
       "artist": "Held By Trees",
       "title": "Rain After Sun",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "electroacoustic"
+      ],
       "isrc": "UKTJM2200001",
       "rust": 4,
       "rust_bron": "schatting"
@@ -84291,7 +84228,12 @@
       "artist": "Eels",
       "title": "Souljacker Part I",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
       "isrc": "USDW10110359",
       "intensiteit": 0.641,
       "rust": 4,
@@ -84302,7 +84244,11 @@
       "artist": "Angel Olsen",
       "title": "Through The Fires",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "singer songwriter",
+        "folk rock"
+      ],
       "isrc": "US38Y2142409",
       "intensiteit": 0.488,
       "rust": 3,
@@ -84435,28 +84381,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "245331551": {
-      "date": "2026-12-13",
-      "artist": "State Azure",
-      "title": "Grey Sun",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "GBKPL1829573",
-      "intensiteit": 0.581,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "552192529": {
-      "date": "2026-12-13",
-      "artist": "Rachel Grimes",
-      "title": "Bloodroot",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USTC00975109",
-      "intensiteit": 0.218,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "1411756": {
       "date": "2026-12-13",
       "artist": "Lenny Kravitz",
@@ -84468,17 +84392,6 @@
       "isrc": "USVI29100003",
       "intensiteit": 0.812,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "199470822": {
-      "date": "2026-12-13",
-      "artist": "Alif Tree",
-      "title": "Aurevoir",
-      "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
-      "isrc": "DEM090800187",
-      "intensiteit": 0.586,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "83111076": {
@@ -84560,7 +84473,9 @@
       "artist": "Matt Kivel",
       "title": "Amagansett (feat. Bonnie 'Prince' Billy)",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "QMFMG1558585",
       "intensiteit": 0.315,
       "rust": 2,
@@ -84600,7 +84515,10 @@
       "artist": "Valery Trails",
       "title": "People Who Are Gone",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "power pop",
+        "jangle pop"
+      ],
       "isrc": "AU2PH2200026",
       "rust": 4,
       "rust_bron": "schatting"
@@ -84636,7 +84554,11 @@
       "artist": "Eric Clapton",
       "title": "Tears in Heaven",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "blues",
+        "blues rock",
+        "classic rock"
+      ],
       "isrc": "USRE19100010",
       "intensiteit": 0.385,
       "rust": 2,
@@ -84657,20 +84579,13 @@
       "artist": "Eric Clapton",
       "title": "I Shot The Sheriff",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "blues",
+        "blues rock",
+        "classic rock"
+      ],
       "isrc": "NLF057490008",
       "intensiteit": 0.668,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "224936741": {
-      "date": "2026-12-13",
-      "artist": "Alex Cortiz",
-      "title": "Barista Breaks",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "NLK842200012",
-      "intensiteit": 0.714,
       "rust": 4,
       "rust_bron": "reccobeats"
     },
@@ -84755,16 +84670,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "213764355": {
-      "date": "2026-12-13",
-      "artist": "Signer",
-      "title": "Komputa Ga Bukowarera",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US22N0402708",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "111768474": {
       "date": "2026-12-13",
       "artist": "Smog",
@@ -84781,17 +84686,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "330869907": {
-      "date": "2026-12-13",
-      "artist": "Dakota Suite",
-      "title": "The Lepers Companion",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GXB662300062",
-      "intensiteit": 0.497,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "40433796": {
       "date": "2026-12-13",
       "artist": "Andreya Triana",
@@ -84806,23 +84700,14 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "199468626": {
-      "date": "2026-12-13",
-      "artist": "Alif Tree",
-      "title": "Belle",
-      "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
-      "isrc": "DEM090500190",
-      "intensiteit": 0.808,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "62932764": {
       "date": "2026-12-13",
       "artist": "Thomas Lemmer",
       "title": "The infinite",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge"
+      ],
       "isrc": "DEAS81600049",
       "intensiteit": 0.457,
       "rust": 3,
@@ -84857,17 +84742,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "209402790": {
-      "date": "2026-12-13",
-      "artist": "MJ Lenderman",
-      "title": "Toontown",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "QZAZS2201604",
-      "intensiteit": 0.519,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "81581789": {
       "date": "2026-12-13",
       "artist": "Luke Sital-Singh",
@@ -84886,7 +84760,9 @@
       "artist": "Madita",
       "title": "Has To Be",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "trip hop"
+      ],
       "isrc": "DEN920500160",
       "intensiteit": 0.53,
       "rust": 3,
@@ -84926,17 +84802,6 @@
       "isrc": "GBKPL1941461",
       "intensiteit": 0.72,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "199468631": {
-      "date": "2026-12-13",
-      "artist": "Alif Tree",
-      "title": "I Feel Blue",
-      "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
-      "isrc": "DEM090500188",
-      "intensiteit": 0.506,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "395304": {
@@ -85149,7 +85014,9 @@
       "artist": "Skullcrusher",
       "title": "Window Somewhere",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US38W2241011",
       "intensiteit": 0.347,
       "rust": 2,
@@ -85166,17 +85033,6 @@
       "isrc": "QMDA61876317",
       "intensiteit": 0.466,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "122571119": {
-      "date": "2026-12-13",
-      "artist": "My Morning Jacket",
-      "title": "Gideon",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USATO0500083",
-      "intensiteit": 0.715,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "363642648": {
@@ -85272,17 +85128,6 @@
       "isrc": "GBAAA9710514",
       "intensiteit": 0.315,
       "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "477720002": {
-      "date": "2026-12-13",
-      "artist": "Hidden Orchestra",
-      "title": "Wingbeats",
-      "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
-      "isrc": "GBEUE1600158",
-      "intensiteit": 0.077,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "392623701": {
