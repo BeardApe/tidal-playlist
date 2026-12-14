@@ -59651,19 +59651,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "32145785": {
-      "date": "2026-12-07",
-      "artist": "Anna Calvi",
-      "title": "Strange Weather",
-      "source": "Deezer~Arcade Fire",
-      "genres": [
-        "art rock"
-      ],
-      "isrc": "GBCEL1400228",
-      "intensiteit": 0.44,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "15055981": {
       "date": "2026-12-07",
       "artist": "Ladyhawke",
@@ -83704,7 +83691,12 @@
       "artist": "Julia Jacklin",
       "title": "Cross",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk",
+        "singer songwriter",
+        "indie pop"
+      ],
       "isrc": "US3R42246401",
       "intensiteit": 0.5,
       "rust": 3,
