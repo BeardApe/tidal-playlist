@@ -81312,19 +81312,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "430138067": {
-      "date": "2026-12-12",
-      "artist": "Red Sparowes",
-      "title": "As Each End Looms and Subsides",
-      "source": "Duyster-archief",
-      "genres": [
-        "post-rock"
-      ],
-      "isrc": "USQY51001557",
-      "intensiteit": 0.764,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "143440935": {
       "date": "2026-12-12",
       "artist": "Mayer Hawthorne",
@@ -86673,16 +86660,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "554135860": {
-      "date": "2026-12-15",
-      "artist": "Palace",
-      "title": "Brown Bread",
-      "source": "Vuurland",
-      "genres": [],
-      "isrc": "GXFD32600008",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "547153207": {
       "date": "2026-12-15",
       "artist": "June McDoom",
@@ -86738,9 +86715,14 @@
       "artist": "Sienna Spiro",
       "title": "The End Of The World",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "pop soul",
+        "singer songwriter",
+        "adult contemporary",
+        "alternative pop"
+      ],
       "isrc": "USUG12611684",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "573795884": {
@@ -86828,7 +86810,9 @@
       "artist": "Steve Cobby",
       "title": "Big Wow",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "electronica"
+      ],
       "isrc": "UK6KP1400014",
       "intensiteit": 0.394,
       "rust": 2,
@@ -87216,7 +87200,9 @@
       "artist": "Tom Smith",
       "title": "How Many Times",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504390",
       "rust": 4,
       "rust_bron": "schatting"
@@ -87652,17 +87638,6 @@
       "isrc": "GBCMX0609007",
       "intensiteit": 0.827,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "2364431": {
-      "date": "2026-12-15",
-      "artist": "Thou",
-      "title": "Calling Me",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "BEP010023110",
-      "intensiteit": 0.412,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "144018006": {
@@ -88879,7 +88854,9 @@
       "artist": "Tom Smith",
       "title": "Northern Line",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504395",
       "rust": 4,
       "rust_bron": "schatting"
@@ -89205,7 +89182,9 @@
       "artist": "Tom Smith",
       "title": "Endings Are Breaking My Heart",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504391",
       "rust": 4,
       "rust_bron": "schatting"
@@ -89460,7 +89439,10 @@
       "artist": "Public Service Broadcasting",
       "title": "Valentina",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "post rock"
+      ],
       "isrc": "GBSZF1400172",
       "intensiteit": 0.406,
       "rust": 2,
