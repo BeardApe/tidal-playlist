@@ -2525,7 +2525,7 @@
       ]
     },
     "ben webster|all too soon": {
-      "date": "2026-09-30",
+      "date": "2026-12-16",
       "source": "Album~Music for Loving",
       "artist": "Ben Webster",
       "title": "All Too Soon",
@@ -2728,7 +2728,7 @@
       ]
     },
     "ben webster|there is no greater love": {
-      "date": "2026-09-30",
+      "date": "2026-12-16",
       "source": "Album~Music for Loving",
       "artist": "Ben Webster",
       "title": "There Is No Greater Love",
@@ -3046,7 +3046,7 @@
       ]
     },
     "charlie haden|it's me o lord, standing in the need of prayer": {
-      "date": "2026-09-30",
+      "date": "2026-12-16",
       "source": "Album~Steal Away",
       "artist": "Charlie Haden",
       "title": "It's Me O Lord, Standing In The Need Of Prayer",
@@ -3071,7 +3071,7 @@
       ]
     },
     "paul desmond|el prince": {
-      "date": "2026-09-30",
+      "date": "2026-12-16",
       "source": "Album~Take Ten",
       "artist": "Paul Desmond",
       "title": "El Prince",
@@ -4107,7 +4107,7 @@
       ]
     },
     "zoot sims|you go to my head": {
-      "date": "2026-11-08",
+      "date": "2026-12-16",
       "source": "Album~Waiting Game",
       "artist": "Zoot Sims",
       "title": "You Go To My Head",
@@ -21102,7 +21102,10 @@
       "artist": "King Curtis",
       "title": "Sweet Inspiration",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "soul jazz",
+        "r&b"
+      ]
     },
     "howard wales & jerry garcia|da birg song": {
       "date": "2026-12-16",
@@ -21288,6 +21291,201 @@
       "genres": [
         "chamber music",
         "classical"
+      ]
+    },
+    "sarah vaughan|through the years (1997 remix / remaster)": {
+      "date": "2026-12-16",
+      "source": "Album~After Hours",
+      "artist": "Sarah Vaughan",
+      "title": "Through the Years (1997 Remix / Remaster)",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "frank sinatra|this love of mine": {
+      "date": "2026-12-16",
+      "source": "Album~In the Wee Small Hours",
+      "artist": "Frank Sinatra",
+      "title": "This Love Of Mine",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "sarah vaughan|vanity": {
+      "date": "2026-12-16",
+      "source": "Album~After Hours",
+      "artist": "Sarah Vaughan",
+      "title": "Vanity",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "sarah vaughan|wonder why (1997 remix / remaster)": {
+      "date": "2026-12-16",
+      "source": "Album~After Hours",
+      "artist": "Sarah Vaughan",
+      "title": "Wonder Why (1997 Remix / Remaster)",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "ella fitzgerald|my melancholy baby": {
+      "date": "2026-12-16",
+      "source": "Album~Let No Man Write My Epitaph",
+      "artist": "Ella Fitzgerald",
+      "title": "My Melancholy Baby",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "luiz bonfá|improviso": {
+      "date": "2026-12-16",
+      "source": "Deezer~Astrud Gilberto",
+      "artist": "Luiz Bonfá",
+      "title": "Improviso",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz"
+      ]
+    },
+    "billie holiday|solitude": {
+      "date": "2026-12-16",
+      "source": "Deezer~Billie Holiday",
+      "artist": "Billie Holiday",
+      "title": "Solitude",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ]
+    },
+    "vince guaraldi trio|greensleeves": {
+      "date": "2026-12-16",
+      "source": "KMHD",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Greensleeves",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "sarah vaughan|they can't take that away from me": {
+      "date": "2026-12-16",
+      "source": "Deezer~Billie Holiday",
+      "artist": "Sarah Vaughan",
+      "title": "They Can't Take That Away From Me",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "baden powell|introducao ao poema dos olhos amada": {
+      "date": "2026-12-16",
+      "source": "Deezer~João Gilberto",
+      "artist": "Baden Powell",
+      "title": "Introducao Ao Poema Dos Olhos Amada",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ]
+    },
+    "jackie mclean|greasy": {
+      "date": "2026-12-16",
+      "source": "KMHD",
+      "artist": "Jackie McLean",
+      "title": "Greasy",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "free jazz"
+      ]
+    },
+    "duke pearson|jeannine (take 1)": {
+      "date": "2026-12-16",
+      "source": "KMHD",
+      "artist": "Duke Pearson",
+      "title": "Jeannine (Take 1)",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "sarah vaughan|i've got a crush on you": {
+      "date": "2026-12-16",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sarah Vaughan",
+      "title": "I've Got A Crush On You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "walt dickerson|bacon and eggs": {
+      "date": "2026-12-16",
+      "source": "KMHD",
+      "artist": "Walt Dickerson",
+      "title": "Bacon and Eggs",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "experimental jazz",
+        "jazz"
+      ]
+    },
+    "vince guaraldi trio|my little drum": {
+      "date": "2026-12-16",
+      "source": "KMHD",
+      "artist": "Vince Guaraldi Trio",
+      "title": "My Little Drum",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "louis armstrong|let's do it (let's fall in love)": {
+      "date": "2026-12-16",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Louis Armstrong",
+      "title": "Let's Do It (Let's Fall In Love)",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "swing music",
+        "vocal jazz",
+        "big band"
       ]
     }
   },
@@ -22344,23 +22542,6 @@
       "loudness": -11.409,
       "acousticness": 0.949
     },
-    "3559049": {
-      "date": "2026-11-22",
-      "artist": "Sarah Vaughan",
-      "title": "Deep Purple",
-      "source": "Album~After Hours",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.309,
-      "energy": 0.187,
-      "tempo": 177,
-      "loudness": -14.51,
-      "acousticness": 0.991
-    },
     "73602674": {
       "date": "2026-11-22",
       "artist": "Shirley Horn",
@@ -22689,23 +22870,6 @@
       "tempo": 115,
       "loudness": -23.381,
       "acousticness": 0.912
-    },
-    "3559041": {
-      "date": "2026-11-22",
-      "artist": "Sarah Vaughan",
-      "title": "You Taught Me to Love Again",
-      "source": "Album~After Hours",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.3,
-      "energy": 0.244,
-      "tempo": 95,
-      "loudness": -11.703,
-      "acousticness": 0.987
     },
     "58993639": {
       "date": "2026-11-22",
@@ -24251,23 +24415,6 @@
       "loudness": -21.981,
       "acousticness": 0.938
     },
-    "3559042": {
-      "date": "2026-12-06",
-      "artist": "Sarah Vaughan",
-      "title": "You're Mine, You",
-      "source": "Album~After Hours",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.313,
-      "energy": 0.221,
-      "tempo": 90,
-      "loudness": -9.827,
-      "acousticness": 0.906
-    },
     "158977": {
       "date": "2026-12-06",
       "artist": "Chet Baker",
@@ -25667,24 +25814,6 @@
       "loudness": -15.276,
       "acousticness": 0.957
     },
-    "181542312": {
-      "date": "2026-12-06",
-      "artist": "Stan Getz",
-      "title": "O Grande Amor",
-      "source": "Album~Getz/Gilberto",
-      "kind": "zang",
-      "genres": [
-        "bossa nova",
-        "jazz",
-        "brazilian jazz",
-        "cool jazz"
-      ],
-      "intensiteit": 0.217,
-      "energy": 0.13,
-      "tempo": 130,
-      "loudness": -18.713,
-      "acousticness": 0.952
-    },
     "334026678": {
       "date": "2026-12-06",
       "artist": "Tony Bennett",
@@ -25842,23 +25971,6 @@
       "loudness": -12.988,
       "acousticness": 0.746
     },
-    "3559046": {
-      "date": "2026-12-06",
-      "artist": "Sarah Vaughan",
-      "title": "Thinking of You",
-      "source": "Album~After Hours",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.263,
-      "energy": 0.173,
-      "tempo": 85,
-      "loudness": -10.406,
-      "acousticness": 0.982
-    },
     "1629791": {
       "date": "2026-12-06",
       "artist": "Madeleine Peyroux",
@@ -25941,23 +26053,6 @@
       "tempo": 112,
       "loudness": -16.716,
       "acousticness": 0.955
-    },
-    "3559045": {
-      "date": "2026-12-06",
-      "artist": "Sarah Vaughan",
-      "title": "Black Coffee",
-      "source": "Album~After Hours",
-      "kind": "zang",
-      "genres": [
-        "vocal jazz",
-        "jazz",
-        "jazz ballads"
-      ],
-      "intensiteit": 0.25,
-      "energy": 0.155,
-      "tempo": 94,
-      "loudness": -11.977,
-      "acousticness": 0.973
     },
     "31610726": {
       "date": "2026-12-06",
@@ -39464,19 +39559,6 @@
         "jazz ballads"
       ]
     },
-    "150160726": {
-      "date": "2026-12-11",
-      "artist": "Paul Desmond",
-      "title": "Ill Wind",
-      "source": "Album~Desmond Blue",
-      "kind": "instrumentaal",
-      "genres": [
-        "cool jazz",
-        "jazz",
-        "bossa nova",
-        "jazz ballads"
-      ]
-    },
     "3974255": {
       "date": "2026-12-11",
       "artist": "Pat Metheny",
@@ -47035,7 +47117,10 @@
       "title": "Sweet Inspiration",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "soul jazz",
+        "r&b"
+      ],
       "isrc": "USAT20403799",
       "intensiteit": 0.323,
       "energy": 0.266,
@@ -47366,12 +47451,405 @@
       "acousticness": 0.971,
       "instrumentalness": 0.899,
       "speechiness": 0.0401
+    },
+    "44786490": {
+      "date": "2026-12-16",
+      "artist": "Sarah Vaughan",
+      "title": "Through the Years (1997 Remix / Remaster)",
+      "source": "Album~After Hours",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.107,
+      "energy": 0.0591,
+      "tempo": 90,
+      "loudness": -20.406,
+      "acousticness": 0.976
+    },
+    "4859213": {
+      "date": "2026-12-16",
+      "artist": "Charlie Haden",
+      "title": "It's Me O Lord, Standing In The Need Of Prayer",
+      "source": "Album~Steal Away",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.097,
+      "energy": 0.0772,
+      "tempo": 95,
+      "loudness": -23.279,
+      "acousticness": 0.961
+    },
+    "1577523": {
+      "date": "2026-12-16",
+      "artist": "Frank Sinatra",
+      "title": "This Love Of Mine",
+      "source": "Album~In the Wee Small Hours",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.221,
+      "energy": 0.149,
+      "tempo": 86,
+      "loudness": -15.801,
+      "acousticness": 0.822
+    },
+    "2993566": {
+      "date": "2026-12-16",
+      "artist": "Paul Desmond",
+      "title": "El Prince",
+      "source": "Album~Take Ten",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.323,
+      "energy": 0.303,
+      "tempo": 112,
+      "loudness": -18.88,
+      "acousticness": 0.714
+    },
+    "44786489": {
+      "date": "2026-12-16",
+      "artist": "Sarah Vaughan",
+      "title": "Vanity",
+      "source": "Album~After Hours",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.064,
+      "energy": 0.0222,
+      "tempo": 69,
+      "loudness": -19.957,
+      "acousticness": 0.99
+    },
+    "3686782": {
+      "date": "2026-12-16",
+      "artist": "Ben Webster",
+      "title": "All Too Soon",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "intensiteit": 0.282,
+      "energy": 0.208,
+      "tempo": 87,
+      "loudness": -12.313,
+      "acousticness": 0.87
+    },
+    "44786482": {
+      "date": "2026-12-16",
+      "artist": "Sarah Vaughan",
+      "title": "Wonder Why (1997 Remix / Remaster)",
+      "source": "Album~After Hours",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.134,
+      "energy": 0.0346,
+      "tempo": 116,
+      "loudness": -19.516,
+      "acousticness": 0.987
+    },
+    "3686774": {
+      "date": "2026-12-16",
+      "artist": "Ben Webster",
+      "title": "There Is No Greater Love",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "intensiteit": 0.312,
+      "energy": 0.12,
+      "tempo": 116,
+      "loudness": -13.815,
+      "acousticness": 0.494
+    },
+    "134372459": {
+      "date": "2026-12-16",
+      "artist": "Ella Fitzgerald",
+      "title": "My Melancholy Baby",
+      "source": "Album~Let No Man Write My Epitaph",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "3700179": {
+      "date": "2026-12-16",
+      "artist": "Zoot Sims",
+      "title": "You Go To My Head",
+      "source": "Album~Waiting Game",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.345,
+      "energy": 0.267,
+      "tempo": 131,
+      "loudness": -13.26,
+      "acousticness": 0.966
+    },
+    "1764618": {
+      "date": "2026-12-16",
+      "artist": "Luiz Bonfá",
+      "title": "Improviso",
+      "source": "Deezer~Astrud Gilberto",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz"
+      ],
+      "isrc": "USUM70814466",
+      "intensiteit": 0.179,
+      "energy": 0.205,
+      "tempo": 95,
+      "loudness": -22.251,
+      "acousticness": 0.945,
+      "instrumentalness": 0.917,
+      "speechiness": 0.0319
+    },
+    "108022903": {
+      "date": "2026-12-16",
+      "artist": "Billie Holiday",
+      "title": "Solitude",
+      "source": "Deezer~Billie Holiday",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ],
+      "isrc": "USPR35200072",
+      "intensiteit": 0.288,
+      "energy": 0.176,
+      "tempo": 118,
+      "loudness": -12.144,
+      "acousticness": 0.984,
+      "instrumentalness": 0.00144,
+      "speechiness": 0.0526
+    },
+    "77675127": {
+      "date": "2026-12-16",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Greensleeves",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USC4R1201104",
+      "intensiteit": 0.306,
+      "energy": 0.328,
+      "tempo": 86,
+      "loudness": -15.38,
+      "acousticness": 0.931,
+      "instrumentalness": 0.913,
+      "speechiness": 0.0294
+    },
+    "93436978": {
+      "date": "2026-12-16",
+      "artist": "Sarah Vaughan",
+      "title": "They Can't Take That Away From Me",
+      "source": "Deezer~Billie Holiday",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR35412048",
+      "intensiteit": 0.276,
+      "energy": 0.152,
+      "tempo": 126,
+      "loudness": -14.543,
+      "acousticness": 0.885,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0628
+    },
+    "681866": {
+      "date": "2026-12-16",
+      "artist": "Baden Powell",
+      "title": "Introducao Ao Poema Dos Olhos Amada",
+      "source": "Deezer~João Gilberto",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "isrc": "DEE867300116",
+      "intensiteit": 0.233,
+      "energy": 0.142,
+      "tempo": 125,
+      "loudness": -17.21,
+      "acousticness": 0.95,
+      "instrumentalness": 0.811,
+      "speechiness": 0.0467
+    },
+    "1330402": {
+      "date": "2026-12-16",
+      "artist": "Jackie McLean",
+      "title": "Greasy",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "free jazz"
+      ],
+      "isrc": "USBN28800094",
+      "intensiteit": 0.345,
+      "energy": 0.324,
+      "tempo": 79,
+      "loudness": -14.199,
+      "acousticness": 0.682,
+      "instrumentalness": 0.00108,
+      "speechiness": 0.0606
+    },
+    "5464411": {
+      "date": "2026-12-16",
+      "artist": "Duke Pearson",
+      "title": "Jeannine (Take 1)",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "USBW40684906",
+      "intensiteit": 0.261,
+      "energy": 0.207,
+      "tempo": 120,
+      "loudness": -20.237,
+      "acousticness": 0.748,
+      "instrumentalness": 0.00084,
+      "speechiness": 0.0508
+    },
+    "87732138": {
+      "date": "2026-12-16",
+      "artist": "Sarah Vaughan",
+      "title": "I've Got A Crush On You",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR35770176",
+      "intensiteit": 0.318,
+      "energy": 0.164,
+      "tempo": 165,
+      "loudness": -14.149,
+      "acousticness": 0.869,
+      "instrumentalness": 5.9e-06,
+      "speechiness": 0.0342
+    },
+    "3869093": {
+      "date": "2026-12-16",
+      "artist": "Walt Dickerson",
+      "title": "Bacon and Eggs",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "experimental jazz",
+        "jazz"
+      ],
+      "isrc": "USGR19905075",
+      "intensiteit": 0.276,
+      "energy": 0.185,
+      "tempo": 122,
+      "loudness": -16.003,
+      "acousticness": 0.871,
+      "instrumentalness": 0.0221,
+      "speechiness": 0.0513
+    },
+    "77675118": {
+      "date": "2026-12-16",
+      "artist": "Vince Guaraldi Trio",
+      "title": "My Little Drum",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USC4R1201095",
+      "intensiteit": 0.305,
+      "energy": 0.238,
+      "tempo": 138,
+      "loudness": -18.762,
+      "acousticness": 0.822,
+      "instrumentalness": 0.000473,
+      "speechiness": 0.0499
+    },
+    "86974956": {
+      "date": "2026-12-16",
+      "artist": "Louis Armstrong",
+      "title": "Let's Do It (Let's Fall In Love)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "swing music",
+        "vocal jazz",
+        "big band"
+      ],
+      "isrc": "USPR35700104",
+      "intensiteit": 0.281,
+      "energy": 0.236,
+      "tempo": 57,
+      "loudness": -13.077,
+      "acousticness": 0.79,
+      "instrumentalness": 0.0,
+      "speechiness": 0.149
     }
   },
   "last_run": {
     "date": "2026-12-16",
-    "added": 42,
-    "size": 1042,
+    "added": 21,
+    "size": 1021,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -49293,6 +49771,19 @@
     "bob james|tappan zee": "2026-12-16",
     "ramsey lewis|do i love her": "2026-12-16",
     "cannonball adderley|serenata": "2026-12-16",
-    "khruangbin|right": "2026-12-16"
+    "khruangbin|right": "2026-12-16",
+    "baden powell|canto de pedra preta": "2026-12-16",
+    "gorillaz|the mountain (feat. dennis hopper, ajay prasanna, anoushka shankar, amaan ali bangash & ayaan ali bangash)": "2026-12-16",
+    "air|jeux dangereux": "2026-12-16",
+    "labi siffre|it must be love": "2026-12-16",
+    "carmen mcrae|i'm putting all my eggs in one basket": "2026-12-16",
+    "ramsey lewis trio|egg nog": "2026-12-16",
+    "the soul duo|just a sad xmas": "2026-12-16",
+    "marva josie|he does it better": "2026-12-16",
+    "the meters|wichita lineman": "2026-12-16",
+    "gang starr|step in the arena": "2026-12-16",
+    "laurindo almeida|yesterday": "2026-12-16",
+    "joshua idehen|learn to swim, pt. 2": "2026-12-16",
+    "khruangbin|christmas time is here": "2026-12-16"
   }
 }
