@@ -72962,22 +72962,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "177229572": {
-      "date": "2026-12-09",
-      "artist": "Daniel Johnston",
-      "title": "History of Our Love",
-      "source": "Duyster-archief",
-      "genres": [
-        "lo fi",
-        "singer songwriter",
-        "outsider",
-        "folk"
-      ],
-      "isrc": "USPGQ0800065",
-      "intensiteit": 0.493,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "273876796": {
       "date": "2026-12-09",
       "artist": "UNKLE",
@@ -87965,19 +87949,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "5320848": {
-      "date": "2026-12-15",
-      "artist": "Wesley Willis",
-      "title": "Merry Christmas",
-      "source": "TheCurrent",
-      "genres": [
-        "outsider"
-      ],
-      "isrc": "USOEG9688625",
-      "intensiteit": 0.633,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "442268179": {
       "date": "2026-12-15",
       "artist": "Claire days",
@@ -90483,7 +90454,10 @@
       "artist": "The Fray",
       "title": "How To Save A Life",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "rock",
+        "alternative rock"
+      ],
       "isrc": "USSM10601178",
       "intensiteit": 0.717,
       "rust": 4,
@@ -90502,16 +90476,6 @@
       "intensiteit": 0.942,
       "rust": 5,
       "rust_bron": "reccobeats"
-    },
-    "580289226": {
-      "date": "2026-12-16",
-      "artist": "The Distillers",
-      "title": "Black Daffodils",
-      "source": "BBC6Music",
-      "genres": [],
-      "isrc": "QMRSZ2002306",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "390039545": {
       "date": "2026-12-16",
@@ -90741,21 +90705,12 @@
       "artist": "Bright Eyes",
       "title": "No Lies, Just Love",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US2U60403406",
       "intensiteit": 0.623,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "198983228": {
-      "date": "2026-12-16",
-      "artist": "Jon Hopkins",
-      "title": "Music For Psychedelic Therapy - Excerpt",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCEL2100537",
-      "intensiteit": 0.375,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "369356620": {
@@ -90907,7 +90862,9 @@
       "artist": "Home Video",
       "title": "A Perfect Day Elise (Live)",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "warp"
+      ],
       "isrc": "USBCJ0884405",
       "intensiteit": 0.709,
       "rust": 4,
@@ -90997,7 +90954,9 @@
       "artist": "Uriel",
       "title": "You Who Are",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dembow"
+      ],
       "isrc": "UKDVN1600078",
       "intensiteit": 0.708,
       "rust": 4,
@@ -91008,7 +90967,9 @@
       "artist": "Groovecatcher",
       "title": "What The Croupier Saw",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge"
+      ],
       "isrc": "DEY600500782",
       "intensiteit": 0.84,
       "rust": 5,
@@ -91139,7 +91100,9 @@
       "artist": "Grace Jones",
       "title": "Pull Up To The Bumper",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "art pop"
+      ],
       "isrc": "USIR28100268",
       "intensiteit": 0.828,
       "rust": 5,
@@ -91150,7 +91113,11 @@
       "artist": "La Femme",
       "title": "Venus",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "french indie pop",
+        "french pop",
+        "french house"
+      ],
       "isrc": "FR9W12428486",
       "intensiteit": 0.823,
       "rust": 5,
@@ -91161,9 +91128,11 @@
       "artist": "Bluhm",
       "title": "Diamonds In The Dark",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "dream pop"
+      ],
       "isrc": "QZZ7P2679974",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "36515631": {
@@ -91324,7 +91293,11 @@
       "artist": "Alex G",
       "title": "End Song",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "2010s",
+        "bedroom pop"
+      ],
       "isrc": "USQX92200854",
       "intensiteit": 0.451,
       "rust": 3,
@@ -91351,9 +91324,11 @@
       "artist": "Monroe Mustang",
       "title": "Veronica (Orange)",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "US38Y0510669",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "259311153": {
@@ -91429,7 +91404,12 @@
       "artist": "Helena Deland",
       "title": "Swimmer",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "pop",
+        "folk",
+        "singer songwriter",
+        "indie rock"
+      ],
       "isrc": "CAZ8K2100001",
       "intensiteit": 0.319,
       "rust": 2,
@@ -91624,7 +91604,12 @@
       "artist": "Villagers",
       "title": "The First Day",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "irish",
+        "folk",
+        "singer songwriter",
+        "indie rock"
+      ],
       "isrc": "GBCEL2100044",
       "intensiteit": 0.786,
       "rust": 5,
@@ -91643,17 +91628,6 @@
       "isrc": "USSM18900691",
       "intensiteit": 0.783,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "2273421": {
-      "date": "2026-12-16",
-      "artist": "Solex",
-      "title": "Solex in a Slipshod Style",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USMTD9828703",
-      "intensiteit": 0.527,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "86095342": {
@@ -91775,7 +91749,9 @@
       "artist": "The Wisdom of Harry",
       "title": "Coney Island of Your Mind",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie electronic"
+      ],
       "isrc": "USMTD0041403",
       "intensiteit": 0.817,
       "rust": 5,
@@ -92039,7 +92015,11 @@
       "artist": "Broken Social Scene",
       "title": "Lover's Spit",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "baroque pop",
+        "indie rock",
+        "indie"
+      ],
       "isrc": "CAAA10200111",
       "intensiteit": 0.661,
       "rust": 4,
@@ -92145,7 +92125,11 @@
       "artist": "Codeine",
       "title": "Atmosphere",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "shoegaze",
+        "post-rock"
+      ],
       "isrc": "USCW61220149",
       "intensiteit": 0.472,
       "rust": 3,
@@ -92181,16 +92165,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "378628022": {
-      "date": "2026-12-16",
-      "artist": "Alex Cortiz",
-      "title": "When I See You",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "NLK842400016",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "83861699": {
       "date": "2026-12-16",
       "artist": "Rhye",
@@ -92218,17 +92192,6 @@
       ],
       "isrc": "AUBWB1300005",
       "intensiteit": 0.567,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "98122533": {
-      "date": "2026-12-16",
-      "artist": "Lemongrass",
-      "title": "Feeling",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "DEBG61804294",
-      "intensiteit": 0.562,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -92306,7 +92269,10 @@
       "artist": "Stacks",
       "title": "Above Ground",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "synth pop"
+      ],
       "isrc": "NLX1G2200279",
       "intensiteit": 0.39,
       "rust": 2,
@@ -92358,7 +92324,12 @@
       "artist": "Thievery Corporation",
       "title": "The Heart's a Lonely Hunter",
       "source": "TheCurrent",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo",
+        "acid jazz",
+        "lounge"
+      ],
       "isrc": "USESL0508110",
       "intensiteit": 0.793,
       "rust": 5,
@@ -92473,7 +92444,9 @@
       "artist": "Appliance",
       "title": "Slow Roller",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "rock and indie"
+      ],
       "isrc": "GBAJH0000127",
       "intensiteit": 0.837,
       "rust": 5,
@@ -92617,7 +92590,10 @@
       "artist": "Mice Parade",
       "title": "Into the Freedom World (1)",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "electroacoustic"
+      ],
       "isrc": "USA4S0300135",
       "intensiteit": 0.677,
       "rust": 4,
@@ -92636,17 +92612,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "87223896": {
-      "date": "2026-12-16",
-      "artist": "North Of America",
-      "title": "Extent of the Apse Outstretched",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "DEZ650509536",
-      "intensiteit": 0.705,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "112624896": {
       "date": "2026-12-16",
       "artist": "Tegan and Sara",
@@ -92658,17 +92623,6 @@
       "isrc": "USWB11901665",
       "intensiteit": 0.88,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "89102017": {
-      "date": "2026-12-16",
-      "artist": "Bonnie 'Prince' Billy",
-      "title": "After I Made Love to You",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCEL0100020",
-      "intensiteit": 0.256,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "11021156": {
@@ -92748,7 +92702,10 @@
       "artist": "Chime School",
       "title": "Taking Time To Tell You",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "jangle pop",
+        "power pop"
+      ],
       "isrc": "US4TA2100033",
       "intensiteit": 0.934,
       "rust": 5,
@@ -92781,22 +92738,15 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "523972987": {
-      "date": "2026-12-16",
-      "artist": "Interpol",
-      "title": "Wings On Fire",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "USBQU2600035",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "369566195": {
       "date": "2026-12-16",
       "artist": "Yndling",
       "title": "Easily Confused (feat Atomic Blue)",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "shoegaze"
+      ],
       "isrc": "GX3HH2448127",
       "intensiteit": 0.762,
       "rust": 5,
@@ -92984,7 +92934,9 @@
       "artist": "Falling You",
       "title": "Throw the Stone",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "neoclassical"
+      ],
       "isrc": "USSP62500201",
       "rust": 3,
       "rust_bron": "schatting"
@@ -92994,7 +92946,9 @@
       "artist": "Faye Webster",
       "title": "Suite: Jonny",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US38W2245904",
       "intensiteit": 0.324,
       "rust": 2,
@@ -93085,7 +93039,11 @@
       "artist": "Van Morrison",
       "title": "Caravan (2013 Remaster)",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "folk rock",
+        "rock",
+        "blue eyed soul"
+      ],
       "isrc": "USWB11302506",
       "intensiteit": 0.466,
       "rust": 3,
@@ -93162,7 +93120,9 @@
       "artist": "Timber Timbre",
       "title": "Bad Ritual",
       "source": "Deezer~Cat Power",
-      "genres": [],
+      "genres": [
+        "southern gothic"
+      ],
       "isrc": "CAAA11006101",
       "intensiteit": 0.373,
       "rust": 2,
@@ -93186,7 +93146,9 @@
       "artist": "Regina Spektor",
       "title": "Us",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "anti-folk"
+      ],
       "isrc": "USWB10401857",
       "intensiteit": 0.356,
       "rust": 2,
