@@ -2149,7 +2149,10 @@
     "khun narin|poet wong pt. 1": "2026-05-25",
     "ex:re|new york": "2026-05-25",
     "curió curió|vem pra casa": "2026-05-25",
-    "phosphorescent|revelator": "2026-05-25",
+    "phosphorescent|revelator": {
+      "date": "2026-05-25",
+      "source": "Deezer~Marble Sounds"
+    },
     "maria somerville|garden": "2026-05-25",
     "kevin morby|javelin": "2026-05-25",
     "espers|dead queen": "2026-05-25",
@@ -33123,6 +33126,690 @@
     "this is the kit|misunderstanding": {
       "date": "2026-12-16",
       "source": "Deezer~Laura Marling"
+    },
+    "nichtseattle|sind die lichter angezündet": {
+      "date": "2026-12-16",
+      "source": "Radioeins"
+    },
+    "donkey kid|goldmine": {
+      "date": "2026-12-16",
+      "source": "Radioeins"
+    },
+    "interpol|iron city": {
+      "date": "2026-12-16",
+      "source": "Radioeins"
+    },
+    "oy|le jour sans peur arrive": {
+      "date": "2026-12-16",
+      "source": "Radioeins"
+    },
+    "saru|ponyhead": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "bluetech|unidentified flying octopus": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "hinds|stranger (ft. grian chatten)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "the mountain goats|armies of the lord": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "handsome furs|sing! captain": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "fascinating earthbound objects|ultrachill": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "orange black|(we've lost) gravity": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "phosphorescent|these rocks": {
+      "date": "2026-12-16",
+      "source": "Deezer~Marble Sounds"
+    },
+    "the avett brothers|february seven": {
+      "date": "2026-12-16",
+      "source": "RadioParadise-Mellow"
+    },
+    "phosphorescent|south (of america)": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "asgeir|afterglow": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bon Iver"
+    },
+    "hilary woods|endgames": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "london grammar|may the best (church mix)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "missy higgins|steer": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "jackie shane|comin' down": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "josé gonzález|cycling trivialities": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bon Iver"
+    },
+    "this is the kit|this is what you did": {
+      "date": "2026-12-16",
+      "source": "Deezer~Aldous Harding"
+    },
+    "gurrumul|galiku (flag)": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "happy landing|machines": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "efterklang|collecting shields": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "m83|lower your eyelids to die with the sun": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "the moody blues|voices in the sky": {
+      "date": "2026-12-16",
+      "source": "RadioParadise-Mellow"
+    },
+    "adèle|hello": {
+      "date": "2026-12-16",
+      "source": "KCRW-Eclectic24"
+    },
+    "the chemical brothers|block rockin' beats": {
+      "date": "2026-12-16",
+      "source": "Deezer~Groove Armada"
+    },
+    "the zephyrs|a friend": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "sigur rós|untitled viii": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "mount eerie|let's get out of the romance": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "lettie|my name is": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "john guilt|by any other name": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "lunar vacation|tom": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "spiller|groovejet (if this ain’t love) (not without friends remix)": {
+      "date": "2026-12-16",
+      "source": "Deezer~Moloko"
+    },
+    "jordan rakei|borderline": {
+      "date": "2026-12-16",
+      "source": "Deezer~Lianne La Havas"
+    },
+    "the mountain goats|love love love": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "guided by voices|all of this will go": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "camera obscura|big love": {
+      "date": "2026-12-16",
+      "source": "Deezer~Belle and Sebastian"
+    },
+    "bruiser and bicycle|waterfight": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "nana mouskouri|but not for me": {
+      "date": "2026-12-16",
+      "source": "KCRW-Eclectic24"
+    },
+    "welder & seed|sirens": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "phosphorescent|wolves": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "lykke li|get some": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "gravenhurst|saints": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "leche|con tu suspiro": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "tarentel|steede bonnet": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "thurston|the shape is in a trance": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "ratatat|el pico": {
+      "date": "2026-12-16",
+      "source": "KCRW-Eclectic24"
+    },
+    "the milk carton kids|milk carton kid": {
+      "date": "2026-12-16",
+      "source": "Deezer~Iron & Wine"
+    },
+    "jamie xx|i know there's gonna be (good times) (dre skull remix)": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
+    },
+    "transient|taming content": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "the milk carton kids|the first noel": {
+      "date": "2026-12-16",
+      "source": "Deezer~Iron & Wine"
+    },
+    "shaking hand|the shining": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "low|no comprende": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "jeff buckley|grace": {
+      "date": "2026-12-16",
+      "source": "Deezer~Mazzy Star"
+    },
+    "john coltrane|theme for ernie": {
+      "date": "2026-12-16",
+      "source": "RadioParadise-Mellow"
+    },
+    "eels|my beloved monster": {
+      "date": "2026-12-16",
+      "source": "Deezer~Beth Orton"
+    },
+    "eric clapton|white christmas": {
+      "date": "2026-12-16",
+      "source": "Deezer~Fleetwood Mac"
+    },
+    "sofi tukker|purple hat": {
+      "date": "2026-12-16",
+      "source": "Deezer~Parov Stelar"
+    },
+    "ibibio sound machine & village cuts|anyone like you": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "charlotte gainsbourg|deadly valentine": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "flying horseman|ticket": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "songs of green pheasant|boats": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "orleya|i'm waiting for love": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "jens buchert|marvel": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "asgeir|part of me": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bon Iver"
+    },
+    "smooth genestar|basement business": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "nancy elizabeth|battle and victory": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "the chemical brothers|hey boy hey girl": {
+      "date": "2026-12-16",
+      "source": "Deezer~Groove Armada"
+    },
+    "angel olsen|go home": {
+      "date": "2026-12-16",
+      "source": "Deezer~Perfume Genius"
+    },
+    "beth orton|moon": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "bill withers|who is he (and what is he to you?)": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "siem reap|oliver kahn": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "parov stelar trio|the fireface": {
+      "date": "2026-12-16",
+      "source": "Deezer~Parov Stelar"
+    },
+    "jamie xx|obvs": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
+    },
+    "nightmares on wax|les nuits": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
+    },
+    "medications|occupied": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "jeff buckley|everybody here wants you": {
+      "date": "2026-12-16",
+      "source": "Deezer~Mazzy Star"
+    },
+    "leon bridges|coming home": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "woodkid|i love you (pharrell williams remix)": {
+      "date": "2026-12-16",
+      "source": "KCRW-Eclectic24"
+    },
+    "sebadoh|soul and fire": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "the dandy warhols|the last high": {
+      "date": "2026-12-16",
+      "source": "Deezer~Arcade Fire"
+    },
+    "shallowater|sadie": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "donovan woods|trompsingel (another life)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "sohn|the wheel": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "sun kil moon|oh my mother": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "grandaddy|the group who couldn't say": {
+      "date": "2026-12-16",
+      "source": "Deezer~Belle and Sebastian"
+    },
+    "biig piig|don't turn around": {
+      "date": "2026-12-16",
+      "source": "KCRW-Eclectic24"
+    },
+    "eels|i like birds": {
+      "date": "2026-12-16",
+      "source": "Deezer~Beth Orton"
+    },
+    "sofi tukker|sun came up": {
+      "date": "2026-12-16",
+      "source": "Deezer~Parov Stelar"
+    },
+    "vargo|the moment (long chorus mix)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "thermals, the|i might need for you to kill": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "telepopmusik|close": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "grandaddy|now it's on": {
+      "date": "2026-12-16",
+      "source": "Deezer~Belle and Sebastian"
+    },
+    "grandaddy|nonphenomenal lineage": {
+      "date": "2026-12-16",
+      "source": "Deezer~Belle and Sebastian"
+    },
+    "decoder ring|somersault": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "nightmares on wax|flip ya lid": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
+    },
+    "jump, little children|words of wisdom": {
+      "date": "2026-12-16",
+      "source": "RadioParadise-Mellow"
+    },
+    "elliott smith|easy way out": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "ady suleiman|my love (interlude)": {
+      "date": "2026-12-16",
+      "source": "Deezer~Lianne La Havas"
+    },
+    "pascal pinon|somewhere": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "edward sharpe and the magnetic zeros|home": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "archers of loaf|web in front": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "rufus wainwright|going to a town": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "home video|dialogue box": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "yardsss|foma": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "nick mulvey|imogen": {
+      "date": "2026-12-16",
+      "source": "Deezer~Jose Gonzalez"
+    },
+    "nick mulvey|mecca": {
+      "date": "2026-12-16",
+      "source": "RadioParadise-Mellow"
+    },
+    "valgeir sigurðsson|kin": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "jeff buckley|i know it's over": {
+      "date": "2026-12-16",
+      "source": "Deezer~Mazzy Star"
+    },
+    "deary|seabird (radio edit)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "feist|fire in the water": {
+      "date": "2026-12-16",
+      "source": "Deezer~Cat Power"
+    },
+    "eels|fresh feeling": {
+      "date": "2026-12-16",
+      "source": "Deezer~Beth Orton"
+    },
+    "big thief|double infinity": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "the bird and the bee|carol of the bells": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "charles bradley|every day is christmas (when i'm lovin' you)": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "lucius|old tape [ft. adam granduciel]": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "american football|no soul to save": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "celeste lear|the emotional body": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "phosphorescent|christmas down under": {
+      "date": "2026-12-16",
+      "source": "Deezer~Marble Sounds"
+    },
+    "okkervil river|a hand to take hold of the scene": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "sounds from the ground|craigie point": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "little dragon|twice": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "ingrid michaelson|white christmas feat. christina perri": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "simon le grec|i'm still waiting (radio edit)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "laura mvula|phenomenal woman": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "loving|on my way to you": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "blue tofu|a battle between": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "teen creeps|automatically": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "janelle monáe|q.u.e.e.n. {ft. erykah badu}": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "iron & wine + ben bridwell|more than this": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "ibeyi|deathless": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "yo la tengo|tom courtenay": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "sufjan stevens|size too small": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "golden daze|lynard bassman": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "future islands|light house": {
+      "date": "2026-12-16",
+      "source": "Deezer~Arcade Fire"
+    },
+    "toro y moi|cd-r (unerthed)": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "camera obscura|the sweetest thing": {
+      "date": "2026-12-16",
+      "source": "Deezer~Belle and Sebastian"
+    },
+    "bright eyes|dyslexic palindrome (feat. hurray for the riff raff)": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "the summer of mars|the comfort of your love": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "this is the kit|moonshine freeze": {
+      "date": "2026-12-16",
+      "source": "Deezer~Aldous Harding"
+    },
+    "future islands|cotton flower": {
+      "date": "2026-12-16",
+      "source": "Deezer~Arcade Fire"
+    },
+    "windmill|fluorescent lights": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "cat power|cross bones style": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "elbow|grounds for divorce": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "uphill racer|falling to the earth": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "james vincent mcmorrow|me and my friends": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "laura marling|all my rage": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "rufus wainwright|california": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "ben howard|small things": {
+      "date": "2026-12-16",
+      "source": "Deezer~James Vincent McMorrow"
+    },
+    "jordan rakei|monsters": {
+      "date": "2026-12-16",
+      "source": "Deezer~Lianne La Havas"
+    },
+    "the chemical brothers|go": {
+      "date": "2026-12-16",
+      "source": "Deezer~Groove Armada"
+    },
+    "andrew bird|three white horses": {
+      "date": "2026-12-16",
+      "source": "Deezer~Jose Gonzalez"
+    },
+    "meg washington|shangri-la": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "viq|fearless": {
+      "date": "2026-12-16",
+      "source": "SomaFM-GrooveSalad"
+    },
+    "everything but the girl|nothing left to lose (radio edit)": {
+      "date": "2026-12-16",
+      "source": "SomaFM-Lush"
+    },
+    "broadcast|tears in the typing pool": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "lewis & clarke|before it breaks you": {
+      "date": "2026-12-16",
+      "source": "Duyster-archief"
+    },
+    "goldfrapp|number 1": {
+      "date": "2026-12-16",
+      "source": "Deezer~Air"
+    },
+    "first aid kit|out of my head": {
+      "date": "2026-12-16",
+      "source": "TheCurrent"
+    },
+    "sneaky sound system|pictures": {
+      "date": "2026-12-16",
+      "source": "DoubleJ"
+    },
+    "parov stelar trio|the invisible girl": {
+      "date": "2026-12-16",
+      "source": "Deezer~Parov Stelar"
+    },
+    "vampire weekend|classical": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "minor poet|museum district": {
+      "date": "2026-12-16",
+      "source": "SomaFM-IndiePop"
+    },
+    "axel flóvent|chaos": {
+      "date": "2026-12-16",
+      "source": "Deezer~Novo Amor"
+    },
+    "dodie|four tequilas down": {
+      "date": "2026-12-16",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "julien baker|even": {
+      "date": "2026-12-16",
+      "source": "Deezer~Lucy Dacus"
+    },
+    "nightmares on wax|passion": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
+    },
+    "axel flóvent|lighthouse": {
+      "date": "2026-12-16",
+      "source": "Deezer~Novo Amor"
+    },
+    "romare|walking in the rain": {
+      "date": "2026-12-16",
+      "source": "Deezer~Bonobo"
     }
   },
   "playlist_log": {
@@ -91084,17 +91771,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "1335142": {
-      "date": "2026-12-16",
-      "artist": "Blondie",
-      "title": "Heart Of Glass (Single Version / Remastered)",
-      "source": "Deezer~David Bowie",
-      "genres": [],
-      "isrc": "USCH39800018",
-      "intensiteit": 0.749,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "35712031": {
       "date": "2026-12-16",
       "artist": "Grace Jones",
@@ -91153,7 +91829,9 @@
       "artist": "Billie Marten",
       "title": "Blue Sea, Red Sea",
       "source": "Deezer~S. Carey",
-      "genres": [],
+      "genres": [
+        "folk"
+      ],
       "isrc": "GBARL1801606",
       "intensiteit": 0.483,
       "rust": 3,
@@ -91772,21 +92450,13 @@
       "artist": "Kathryn Joseph",
       "title": "For You Who Are The Wronged",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "indie folk"
+      ],
       "isrc": "GBGDZ2100014",
       "intensiteit": 0.226,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "2471567": {
-      "date": "2026-12-16",
-      "artist": "Blondie",
-      "title": "Rapture",
-      "source": "Deezer~David Bowie",
-      "genres": [],
-      "isrc": "USCH38700028",
-      "intensiteit": 0.612,
-      "rust": 4,
       "rust_bron": "reccobeats"
     },
     "2634590": {
@@ -92452,17 +93122,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "6436854": {
-      "date": "2026-12-16",
-      "artist": "Blondie",
-      "title": "The Tide Is High (Edit)",
-      "source": "Deezer~Grace Jones",
-      "genres": [],
-      "isrc": "USCA28000082",
-      "intensiteit": 0.728,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "120434695": {
       "date": "2026-12-16",
       "artist": "Sharon Jones and The Dap-Kings",
@@ -92644,7 +93303,9 @@
       "artist": "SYML",
       "title": "Believer",
       "source": "Deezer~Novo Amor",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "CAN112200522",
       "intensiteit": 0.506,
       "rust": 3,
@@ -92888,7 +93549,9 @@
       "artist": "SYML",
       "title": "Symmetry",
       "source": "Deezer~Novo Amor",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "CAN111900350",
       "intensiteit": 0.47,
       "rust": 3,
@@ -93193,6 +93856,2146 @@
       ],
       "isrc": "UST841504401",
       "intensiteit": 0.378,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "583921568": {
+      "date": "2026-12-16",
+      "artist": "Nichtseattle",
+      "title": "Sind die Lichter angezündet",
+      "source": "Radioeins",
+      "genres": [],
+      "isrc": "DEEH62600272",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "556531117": {
+      "date": "2026-12-16",
+      "artist": "Donkey Kid",
+      "title": "Goldmine",
+      "source": "Radioeins",
+      "genres": [],
+      "isrc": "QT6HV2678255",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "523972984": {
+      "date": "2026-12-16",
+      "artist": "Interpol",
+      "title": "Iron City",
+      "source": "Radioeins",
+      "genres": [],
+      "isrc": "USBQU2600033",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "577737527": {
+      "date": "2026-12-16",
+      "artist": "OY",
+      "title": "Le Jour Sans Peur Arrive",
+      "source": "Radioeins",
+      "genres": [
+        "keyboards",
+        "switzerland",
+        "sampling",
+        "ghana"
+      ],
+      "isrc": "DEM092600124",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "377727684": {
+      "date": "2026-12-16",
+      "artist": "Saru",
+      "title": "Ponyhead",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "USX9P0958677",
+      "intensiteit": 0.812,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "574129235": {
+      "date": "2026-12-16",
+      "artist": "Bluetech",
+      "title": "Unidentified Flying Octopus",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "USWW31000020",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "385026365": {
+      "date": "2026-12-16",
+      "artist": "Hinds",
+      "title": "Stranger (Ft. Grian Chatten)",
+      "source": "SomaFM-IndiePop",
+      "genres": [
+        "indie rock"
+      ],
+      "isrc": "GBJET2400006",
+      "intensiteit": 0.804,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "454885827": {
+      "date": "2026-12-16",
+      "artist": "The Mountain Goats",
+      "title": "Armies of the Lord",
+      "source": "Duyster-archief",
+      "genres": [
+        "rock",
+        "folk rock",
+        "lo fi",
+        "4ad"
+      ],
+      "isrc": "QT5GB2500009",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "485314": {
+      "date": "2026-12-16",
+      "artist": "Handsome Furs",
+      "title": "Sing! Captain",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USSUB0773306",
+      "intensiteit": 0.692,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "126991790": {
+      "date": "2026-12-16",
+      "artist": "Fascinating Earthbound Objects",
+      "title": "Ultrachill",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "QZFYW2001009",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "528413325": {
+      "date": "2026-12-16",
+      "artist": "Orange Black",
+      "title": "(We've Lost) Gravity",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "BEE152102811",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "94724262": {
+      "date": "2026-12-16",
+      "artist": "Phosphorescent",
+      "title": "These Rocks",
+      "source": "Deezer~Marble Sounds",
+      "genres": [],
+      "isrc": "USJ5G1811308",
+      "intensiteit": 0.491,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "16876132": {
+      "date": "2026-12-16",
+      "artist": "The Avett Brothers",
+      "title": "February Seven",
+      "source": "RadioParadise-Mellow",
+      "genres": [],
+      "isrc": "USUM71207841",
+      "intensiteit": 0.663,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "102277367": {
+      "date": "2026-12-16",
+      "artist": "Phosphorescent",
+      "title": "South (of America)",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USMS50510827",
+      "intensiteit": 0.224,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "341261540": {
+      "date": "2026-12-16",
+      "artist": "Asgeir",
+      "title": "Afterglow",
+      "source": "Deezer~Bon Iver",
+      "genres": [
+        "singer songwriter"
+      ],
+      "isrc": "GBBTF1600297",
+      "intensiteit": 0.446,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "448892489": {
+      "date": "2026-12-16",
+      "artist": "Hilary Woods",
+      "title": "Endgames",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "US5NR2537403",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "74606202": {
+      "date": "2026-12-16",
+      "artist": "London Grammar",
+      "title": "May the Best (Church Mix)",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "GBCEN1700125",
+      "intensiteit": 0.627,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "241720874": {
+      "date": "2026-12-16",
+      "artist": "Missy Higgins",
+      "title": "Steer",
+      "source": "DoubleJ",
+      "genres": [
+        "pop",
+        "acoustic"
+      ],
+      "isrc": "AUEL00700022",
+      "intensiteit": 0.759,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "321671498": {
+      "date": "2026-12-16",
+      "artist": "Jackie Shane",
+      "title": "Comin' Down",
+      "source": "TheCurrent",
+      "genres": [
+        "soul",
+        "r&b"
+      ],
+      "isrc": "USUM72010753",
+      "intensiteit": 0.802,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "120401092": {
+      "date": "2026-12-16",
+      "artist": "José González",
+      "title": "Cycling Trivialities",
+      "source": "Deezer~Bon Iver",
+      "genres": [],
+      "isrc": "SEYTP1000207",
+      "intensiteit": 0.312,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "157089235": {
+      "date": "2026-12-16",
+      "artist": "This Is The Kit",
+      "title": "This Is What You Did",
+      "source": "Deezer~Aldous Harding",
+      "genres": [],
+      "isrc": "GBCVZ2000094",
+      "intensiteit": 0.721,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "160531906": {
+      "date": "2026-12-16",
+      "artist": "Gurrumul",
+      "title": "Galiku (Flag)",
+      "source": "DoubleJ",
+      "genres": [
+        "indigenous roots",
+        "australian indigenous",
+        "folk"
+      ],
+      "isrc": "AUSFO1801094",
+      "intensiteit": 0.556,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "524384085": {
+      "date": "2026-12-16",
+      "artist": "Happy Landing",
+      "title": "Machines",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "QT5BF2500003",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "144025514": {
+      "date": "2026-12-16",
+      "artist": "Efterklang",
+      "title": "Collecting Shields",
+      "source": "Duyster-archief",
+      "genres": [
+        "rock and indie",
+        "post rock",
+        "alternative rock",
+        "danois"
+      ],
+      "isrc": "GBCKB0400705",
+      "intensiteit": 0.47,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "89415186": {
+      "date": "2026-12-16",
+      "artist": "M83",
+      "title": "Lower Your Eyelids to Die With the Sun",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "FR86W0400215",
+      "intensiteit": 0.554,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "1832567": {
+      "date": "2026-12-16",
+      "artist": "The Moody Blues",
+      "title": "Voices In The Sky",
+      "source": "RadioParadise-Mellow",
+      "genres": [
+        "progressive rock"
+      ],
+      "isrc": "GBA176800080",
+      "intensiteit": 0.424,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "62300893": {
+      "date": "2026-12-16",
+      "artist": "Adèle",
+      "title": "Hello",
+      "source": "KCRW-Eclectic24",
+      "genres": [
+        "pop",
+        "soul"
+      ],
+      "isrc": "GBBKS1500214",
+      "intensiteit": 0.537,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "1477460": {
+      "date": "2026-12-16",
+      "artist": "The Chemical Brothers",
+      "title": "Block Rockin' Beats",
+      "source": "Deezer~Groove Armada",
+      "genres": [],
+      "isrc": "GBAAA9700048",
+      "intensiteit": 0.936,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "424090626": {
+      "date": "2026-12-16",
+      "artist": "The Zephyrs",
+      "title": "A Friend",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "ES7120510045",
+      "intensiteit": 0.58,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "101997564": {
+      "date": "2026-12-16",
+      "artist": "Sigur Rós",
+      "title": "Untitled VIII",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBKEE1400379",
+      "intensiteit": 0.267,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "18064421": {
+      "date": "2026-12-16",
+      "artist": "Mount Eerie",
+      "title": "Let's Get Out of the Romance",
+      "source": "Duyster-archief",
+      "genres": [
+        "indie rock",
+        "indie folk"
+      ],
+      "isrc": "USI4R0508556",
+      "intensiteit": 0.241,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "21181805": {
+      "date": "2026-12-16",
+      "artist": "Lettie",
+      "title": "My Name Is",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "GBBT20800002",
+      "intensiteit": 0.547,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "10276239": {
+      "date": "2026-12-16",
+      "artist": "John Guilt",
+      "title": "By Any Other Name",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USYS50700011",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "361216246": {
+      "date": "2026-12-16",
+      "artist": "Lunar Vacation",
+      "title": "Tom",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "QZEPW1907103",
+      "intensiteit": 0.771,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "514204404": {
+      "date": "2026-12-16",
+      "artist": "Spiller",
+      "title": "Groovejet (If This Ain’t Love) (not without friends Remix)",
+      "source": "Deezer~Moloko",
+      "genres": [
+        "house"
+      ],
+      "isrc": "GBCPZ2625215",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "131945016": {
+      "date": "2026-12-16",
+      "artist": "Jordan Rakei",
+      "title": "Borderline",
+      "source": "Deezer~Lianne La Havas",
+      "genres": [
+        "reggae",
+        "soul",
+        "r&b",
+        "r&b/soul"
+      ],
+      "isrc": "GBCFB2000077",
+      "intensiteit": 0.631,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "2207265": {
+      "date": "2026-12-16",
+      "artist": "The Mountain Goats",
+      "title": "Love Love Love",
+      "source": "Duyster-archief",
+      "genres": [
+        "rock",
+        "folk rock",
+        "lo fi",
+        "4ad"
+      ],
+      "isrc": "GBAFL0400080",
+      "intensiteit": 0.296,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "351960127": {
+      "date": "2026-12-16",
+      "artist": "Guided By Voices",
+      "title": "All Of This Will Go",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "USNUM2412103",
+      "intensiteit": 0.522,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "459863863": {
+      "date": "2026-12-16",
+      "artist": "Camera Obscura",
+      "title": "Big Love",
+      "source": "Deezer~Belle and Sebastian",
+      "genres": [],
+      "isrc": "USMRG2483903",
+      "intensiteit": 0.652,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "450892877": {
+      "date": "2026-12-16",
+      "artist": "Bruiser and Bicycle",
+      "title": "Waterfight",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "QZWFP2535248",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "3771988": {
+      "date": "2026-12-16",
+      "artist": "Nana Mouskouri",
+      "title": "But Not for Me",
+      "source": "KCRW-Eclectic24",
+      "genres": [
+        "greek"
+      ],
+      "isrc": "FRZ036204190",
+      "intensiteit": 0.375,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "11270987": {
+      "date": "2026-12-16",
+      "artist": "Welder & Seed",
+      "title": "Sirens",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "USBOW0800004",
+      "intensiteit": 0.597,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "25053561": {
+      "date": "2026-12-16",
+      "artist": "Phosphorescent",
+      "title": "Wolves",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USJ5G0730503",
+      "intensiteit": 0.382,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "7861393": {
+      "date": "2026-12-16",
+      "artist": "Lykke Li",
+      "title": "Get Some",
+      "source": "DoubleJ",
+      "genres": [
+        "indie pop",
+        "dream pop",
+        "art pop",
+        "pop"
+      ],
+      "isrc": "USAT21101918",
+      "rust": 3,
+      "rust_bron": "schatting"
+    },
+    "16025313": {
+      "date": "2026-12-16",
+      "artist": "Gravenhurst",
+      "title": "Saints",
+      "source": "Duyster-archief",
+      "genres": [
+        "post rock",
+        "uk",
+        "warp",
+        "british"
+      ],
+      "isrc": "GBBPW0700058",
+      "intensiteit": 0.474,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "234892581": {
+      "date": "2026-12-16",
+      "artist": "Leche",
+      "title": "Con Tu Suspiro",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "ES5279100208",
+      "intensiteit": 0.656,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "19324156": {
+      "date": "2026-12-16",
+      "artist": "Tarentel",
+      "title": "Steede Bonnet",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USY6C0702301",
+      "intensiteit": 0.407,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "2668363": {
+      "date": "2026-12-16",
+      "artist": "Thurston",
+      "title": "The Shape Is In A Trance",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USUG10701345",
+      "intensiteit": 0.836,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "2213225": {
+      "date": "2026-12-16",
+      "artist": "Ratatat",
+      "title": "El Pico",
+      "source": "KCRW-Eclectic24",
+      "genres": [
+        "electronic",
+        "instrumental",
+        "indietronica"
+      ],
+      "isrc": "GBBKS0300135",
+      "intensiteit": 0.69,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "146858770": {
+      "date": "2026-12-16",
+      "artist": "The Milk Carton Kids",
+      "title": "Milk Carton Kid",
+      "source": "Deezer~Iron & Wine",
+      "genres": [
+        "folk",
+        "americana"
+      ],
+      "isrc": "TCAAZ1110487",
+      "intensiteit": 0.142,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "45713908": {
+      "date": "2026-12-16",
+      "artist": "Jamie xx",
+      "title": "I Know There's Gonna Be (Good Times) (Dre Skull Remix)",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "electronic",
+        "house",
+        "future garage",
+        "uk bass"
+      ],
+      "isrc": "UK7MC1500009",
+      "intensiteit": 0.636,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "113478390": {
+      "date": "2026-12-16",
+      "artist": "Transient",
+      "title": "Taming Content",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "QZFZ31915290",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "394775002": {
+      "date": "2026-12-16",
+      "artist": "The Milk Carton Kids",
+      "title": "The First Noel",
+      "source": "Deezer~Iron & Wine",
+      "genres": [
+        "folk",
+        "americana"
+      ],
+      "isrc": "QMDA72409567",
+      "intensiteit": 0.142,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "512663453": {
+      "date": "2026-12-16",
+      "artist": "Shaking Hand",
+      "title": "The Shining",
+      "source": "Duyster-archief",
+      "genres": [
+        "post rock",
+        "indie rock"
+      ],
+      "isrc": "GBJGV2600111",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "492338372": {
+      "date": "2026-12-16",
+      "artist": "Low",
+      "title": "No Comprende",
+      "source": "Duyster-archief",
+      "genres": [
+        "slowcore",
+        "indie rock"
+      ],
+      "isrc": "USSUB1514402",
+      "intensiteit": 0.445,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "52159023": {
+      "date": "2026-12-16",
+      "artist": "Jeff Buckley",
+      "title": "Grace",
+      "source": "Deezer~Mazzy Star",
+      "genres": [],
+      "isrc": "USSM19400912",
+      "intensiteit": 0.748,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "106434751": {
+      "date": "2026-12-16",
+      "artist": "John Coltrane",
+      "title": "Theme For Ernie",
+      "source": "RadioParadise-Mellow",
+      "genres": [],
+      "isrc": "USC4R1604495",
+      "intensiteit": 0.235,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "269088431": {
+      "date": "2026-12-16",
+      "artist": "Eels",
+      "title": "My Beloved Monster",
+      "source": "Deezer~Beth Orton",
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
+      "isrc": "USDW19600106",
+      "intensiteit": 0.424,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "96175723": {
+      "date": "2026-12-16",
+      "artist": "Eric Clapton",
+      "title": "White Christmas",
+      "source": "Deezer~Fleetwood Mac",
+      "genres": [
+        "blues",
+        "blues rock",
+        "rock"
+      ],
+      "isrc": "USSFR1824700",
+      "intensiteit": 0.706,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "115514799": {
+      "date": "2026-12-16",
+      "artist": "Sofi Tukker",
+      "title": "Purple Hat",
+      "source": "Deezer~Parov Stelar",
+      "genres": [
+        "electronic"
+      ],
+      "isrc": "QM37X1900018",
+      "intensiteit": 0.715,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "458243194": {
+      "date": "2026-12-16",
+      "artist": "Ibibio Sound Machine & Village Cuts",
+      "title": "Anyone Like You",
+      "source": "DoubleJ",
+      "genres": [
+        "disco"
+      ],
+      "isrc": "USMRG2588501",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "81210900": {
+      "date": "2026-12-16",
+      "artist": "Charlotte Gainsbourg",
+      "title": "Deadly Valentine",
+      "source": "DoubleJ",
+      "genres": [
+        "french"
+      ],
+      "isrc": "FR6P11701900",
+      "intensiteit": 0.657,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "457017566": {
+      "date": "2026-12-16",
+      "artist": "Flying Horseman",
+      "title": "Ticket",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "BEN582500152",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "129349811": {
+      "date": "2026-12-16",
+      "artist": "Songs of Green Pheasant",
+      "title": "Boats",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBDCA0700912",
+      "intensiteit": 0.464,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "32358881": {
+      "date": "2026-12-16",
+      "artist": "Orleya",
+      "title": "I'm Waiting For Love",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "ARF410400084",
+      "intensiteit": 0.596,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "169557130": {
+      "date": "2026-12-16",
+      "artist": "Jens Buchert",
+      "title": "Marvel",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [
+        "chillout"
+      ],
+      "isrc": "DEZ010403002",
+      "intensiteit": 0.739,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "330339535": {
+      "date": "2026-12-16",
+      "artist": "Asgeir",
+      "title": "Part of Me",
+      "source": "Deezer~Bon Iver",
+      "genres": [
+        "singer songwriter"
+      ],
+      "isrc": "GBBTF2300213",
+      "intensiteit": 0.318,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "238893309": {
+      "date": "2026-12-16",
+      "artist": "Smooth Genestar",
+      "title": "Basement Business",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "QZMEM2274047",
+      "intensiteit": 0.586,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "110712279": {
+      "date": "2026-12-16",
+      "artist": "Nancy Elizabeth",
+      "title": "Battle And Victory",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBCKB0700513",
+      "intensiteit": 0.357,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "130883": {
+      "date": "2026-12-16",
+      "artist": "The Chemical Brothers",
+      "title": "Hey Boy Hey Girl",
+      "source": "Deezer~Groove Armada",
+      "genres": [],
+      "isrc": "GBAAA9900303",
+      "intensiteit": 0.914,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "219191746": {
+      "date": "2026-12-16",
+      "artist": "Angel Olsen",
+      "title": "Go Home",
+      "source": "Deezer~Perfume Genius",
+      "genres": [
+        "indie rock",
+        "singer songwriter",
+        "folk rock"
+      ],
+      "isrc": "US38Y2142408",
+      "intensiteit": 0.589,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "121046366": {
+      "date": "2026-12-16",
+      "artist": "Beth Orton",
+      "title": "Moon",
+      "source": "DoubleJ",
+      "genres": [
+        "folktronica",
+        "folk rock",
+        "trip hop",
+        "electronic"
+      ],
+      "isrc": "USEP41542012",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "45105663": {
+      "date": "2026-12-16",
+      "artist": "Bill Withers",
+      "title": "Who Is He (And What Is He To You?)",
+      "source": "DoubleJ",
+      "genres": [
+        "soul"
+      ],
+      "isrc": "USSM10000371",
+      "intensiteit": 0.468,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "455067063": {
+      "date": "2026-12-16",
+      "artist": "Siem Reap",
+      "title": "Oliver Kahn",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "TCAJZ2505741",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "477344253": {
+      "date": "2026-12-16",
+      "artist": "Parov Stelar Trio",
+      "title": "The Fireface",
+      "source": "Deezer~Parov Stelar",
+      "genres": [],
+      "isrc": "ATE611300002",
+      "intensiteit": 0.814,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "45713903": {
+      "date": "2026-12-16",
+      "artist": "Jamie xx",
+      "title": "Obvs",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "electronic",
+        "house",
+        "future garage",
+        "uk bass"
+      ],
+      "isrc": "UK7MC1500004",
+      "intensiteit": 0.369,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "30855304": {
+      "date": "2026-12-16",
+      "artist": "Nightmares on Wax",
+      "title": "Les Nuits",
+      "source": "Deezer~Bonobo",
+      "genres": [],
+      "isrc": "GBBPW9900021",
+      "intensiteit": 0.492,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "79574221": {
+      "date": "2026-12-16",
+      "artist": "Medications",
+      "title": "Occupied",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "US35U0514910",
+      "intensiteit": 0.338,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "115620523": {
+      "date": "2026-12-16",
+      "artist": "Jeff Buckley",
+      "title": "Everybody Here Wants You",
+      "source": "Deezer~Mazzy Star",
+      "genres": [],
+      "isrc": "USSM19703796",
+      "intensiteit": 0.524,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "56687478": {
+      "date": "2026-12-16",
+      "artist": "LEON BRIDGES",
+      "title": "COMING HOME",
+      "source": "DoubleJ",
+      "genres": [
+        "soul",
+        "r&b"
+      ],
+      "isrc": "USQX91500057",
+      "intensiteit": 0.574,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "34835727": {
+      "date": "2026-12-16",
+      "artist": "Woodkid",
+      "title": "I Love You (Pharrell Williams Remix)",
+      "source": "KCRW-Eclectic24",
+      "genres": [
+        "chamber pop",
+        "french",
+        "folk"
+      ],
+      "isrc": "FR4DI1300120",
+      "intensiteit": 0.739,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "1301355": {
+      "date": "2026-12-16",
+      "artist": "Sebadoh",
+      "title": "Soul and Fire",
+      "source": "Duyster-archief",
+      "genres": [
+        "indie rock",
+        "slacker rock"
+      ],
+      "isrc": "USSUB0310244",
+      "intensiteit": 0.679,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "275151421": {
+      "date": "2026-12-16",
+      "artist": "The Dandy Warhols",
+      "title": "The Last High",
+      "source": "Deezer~Arcade Fire",
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "pop rock"
+      ],
+      "isrc": "USCA20300218",
+      "intensiteit": 0.867,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "574437454": {
+      "date": "2026-12-16",
+      "artist": "Shallowater",
+      "title": "Sadie",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "TCAJW2595875",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "345688660": {
+      "date": "2026-12-16",
+      "artist": "Donovan Woods",
+      "title": "Trompsingel (Another Life)",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "CAX1M2310008",
+      "intensiteit": 0.686,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "27557246": {
+      "date": "2026-12-16",
+      "artist": "SOHN",
+      "title": "The Wheel",
+      "source": "DoubleJ",
+      "genres": [
+        "electronic",
+        "singer songwriter",
+        "indie pop"
+      ],
+      "isrc": "GBAFL1400005",
+      "intensiteit": 0.622,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "496426832": {
+      "date": "2026-12-16",
+      "artist": "Sun Kil Moon",
+      "title": "Oh My Mother",
+      "source": "Duyster-archief",
+      "genres": [
+        "folk rock",
+        "contemporary folk"
+      ],
+      "isrc": "QT65Y2603737",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "3714515": {
+      "date": "2026-12-16",
+      "artist": "Grandaddy",
+      "title": "The Group Who Couldn't Say",
+      "source": "Deezer~Belle and Sebastian",
+      "genres": [],
+      "isrc": "USVT10300033",
+      "intensiteit": 0.668,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "229527887": {
+      "date": "2026-12-16",
+      "artist": "Biig Piig",
+      "title": "Don't Turn Around",
+      "source": "KCRW-Eclectic24",
+      "genres": [
+        "neo soul",
+        "indie pop",
+        "r&b",
+        "2020s"
+      ],
+      "isrc": "GBARL2000688",
+      "intensiteit": 0.755,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "269026950": {
+      "date": "2026-12-16",
+      "artist": "Eels",
+      "title": "I Like Birds",
+      "source": "Deezer~Beth Orton",
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
+      "isrc": "USDW10021638",
+      "intensiteit": 0.737,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "218043933": {
+      "date": "2026-12-16",
+      "artist": "Sofi Tukker",
+      "title": "Sun Came Up",
+      "source": "Deezer~Parov Stelar",
+      "genres": [
+        "electronic"
+      ],
+      "isrc": "QM37X2100005",
+      "intensiteit": 0.7,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "164489681": {
+      "date": "2026-12-16",
+      "artist": "Vargo",
+      "title": "The Moment (Long Chorus Mix)",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "DEW260300010",
+      "intensiteit": 0.694,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "34983648": {
+      "date": "2026-12-16",
+      "artist": "Thermals, The",
+      "title": "I Might Need For You To Kill",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "USSUB0670302",
+      "intensiteit": 0.932,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "86975525": {
+      "date": "2026-12-16",
+      "artist": "Telepopmusik",
+      "title": "Close",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "FR06S0400300",
+      "intensiteit": 0.662,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "3714512": {
+      "date": "2026-12-16",
+      "artist": "Grandaddy",
+      "title": "Now It's On",
+      "source": "Deezer~Belle and Sebastian",
+      "genres": [],
+      "isrc": "USVT10300030",
+      "intensiteit": 0.711,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "3718867": {
+      "date": "2026-12-16",
+      "artist": "Grandaddy",
+      "title": "Nonphenomenal Lineage",
+      "source": "Deezer~Belle and Sebastian",
+      "genres": [],
+      "isrc": "GBAEN9700054",
+      "intensiteit": 0.472,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "213398126": {
+      "date": "2026-12-16",
+      "artist": "Decoder Ring",
+      "title": "Somersault",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "AUIM10400002",
+      "intensiteit": 0.487,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "16025935": {
+      "date": "2026-12-16",
+      "artist": "Nightmares on Wax",
+      "title": "Flip Ya Lid",
+      "source": "Deezer~Bonobo",
+      "genres": [],
+      "isrc": "GBBPW0500161",
+      "intensiteit": 0.565,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "10214624": {
+      "date": "2026-12-16",
+      "artist": "Jump, Little Children",
+      "title": "Words of Wisdom",
+      "source": "RadioParadise-Mellow",
+      "genres": [
+        "progressive rock",
+        "british",
+        "neoprog"
+      ],
+      "isrc": "US3F20110048",
+      "intensiteit": 0.682,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "2528089": {
+      "date": "2026-12-16",
+      "artist": "Elliott Smith",
+      "title": "Easy Way Out",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "USDW10021702",
+      "intensiteit": 0.425,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "92817048": {
+      "date": "2026-12-16",
+      "artist": "Ady Suleiman",
+      "title": "My Love (Interlude)",
+      "source": "Deezer~Lianne La Havas",
+      "genres": [],
+      "isrc": "GBGLW1700234",
+      "intensiteit": 0.318,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "18736103": {
+      "date": "2026-12-16",
+      "artist": "Pascal Pinon",
+      "title": "Somewhere",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "DEX261212103",
+      "intensiteit": 0.343,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "378055874": {
+      "date": "2026-12-16",
+      "artist": "Edward Sharpe and The Magnetic Zeros",
+      "title": "Home",
+      "source": "TheCurrent",
+      "genres": [
+        "indie folk",
+        "neo psychedelia"
+      ],
+      "isrc": "USVR90954206",
+      "intensiteit": 0.69,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "459850391": {
+      "date": "2026-12-16",
+      "artist": "Archers Of Loaf",
+      "title": "Web In Front",
+      "source": "SomaFM-IndiePop",
+      "genres": [
+        "indie rock"
+      ],
+      "isrc": "USMRG1141501",
+      "intensiteit": 0.876,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "34968661": {
+      "date": "2026-12-16",
+      "artist": "Rufus Wainwright",
+      "title": "Going To A Town",
+      "source": "TheCurrent",
+      "genres": [
+        "alternative rock",
+        "folk",
+        "american",
+        "canadian"
+      ],
+      "isrc": "USUM70725561",
+      "intensiteit": 0.541,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "161912169": {
+      "date": "2026-12-16",
+      "artist": "Home Video",
+      "title": "Dialogue Box",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USBCJ0681004",
+      "intensiteit": 0.714,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "264882778": {
+      "date": "2026-12-16",
+      "artist": "Yardsss",
+      "title": "Foma",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "QM4TX1613480",
+      "intensiteit": 0.661,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "79155459": {
+      "date": "2026-12-16",
+      "artist": "Nick Mulvey",
+      "title": "Imogen",
+      "source": "Deezer~Jose Gonzalez",
+      "genres": [],
+      "isrc": "GBUM71701767",
+      "intensiteit": 0.546,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "232034067": {
+      "date": "2026-12-16",
+      "artist": "Nick Mulvey",
+      "title": "Mecca",
+      "source": "RadioParadise-Mellow",
+      "genres": [],
+      "isrc": "GBUM72108694",
+      "intensiteit": 0.376,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "482673078": {
+      "date": "2026-12-16",
+      "artist": "Valgeir Sigurðsson",
+      "title": "Kin",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "ISW210700109",
+      "intensiteit": 0.405,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "115621714": {
+      "date": "2026-12-16",
+      "artist": "Jeff Buckley",
+      "title": "I Know It's Over",
+      "source": "Deezer~Mazzy Star",
+      "genres": [],
+      "isrc": "USSM11508362",
+      "intensiteit": 0.291,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "481285292": {
+      "date": "2026-12-16",
+      "artist": "Deary",
+      "title": "Seabird (Radio Edit)",
+      "source": "SomaFM-IndiePop",
+      "genres": [
+        "shoegaze",
+        "dream pop"
+      ],
+      "isrc": "GBBRP2501585",
+      "rust": 3,
+      "rust_bron": "schatting"
+    },
+    "17780427": {
+      "date": "2026-12-16",
+      "artist": "Feist",
+      "title": "Fire In The Water",
+      "source": "Deezer~Cat Power",
+      "genres": [
+        "indie pop",
+        "folk"
+      ],
+      "isrc": "USAT21206046",
+      "intensiteit": 0.539,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "268999275": {
+      "date": "2026-12-16",
+      "artist": "Eels",
+      "title": "Fresh Feeling",
+      "source": "Deezer~Beth Orton",
+      "genres": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "indie folk"
+      ],
+      "isrc": "USDW10110357",
+      "intensiteit": 0.744,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "454086309": {
+      "date": "2026-12-16",
+      "artist": "Big Thief",
+      "title": "Double Infinity",
+      "source": "Duyster-archief",
+      "genres": [
+        "indie rock"
+      ],
+      "isrc": "GBAFL2500304",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "1217696": {
+      "date": "2026-12-16",
+      "artist": "The Bird and The Bee",
+      "title": "Carol Of The Bells",
+      "source": "TheCurrent",
+      "genres": [
+        "indietronica",
+        "indie pop",
+        "dream pop"
+      ],
+      "isrc": "USBN20700737",
+      "intensiteit": 0.586,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "120434246": {
+      "date": "2026-12-16",
+      "artist": "Charles Bradley",
+      "title": "Every Day Is Christmas (When I'm Lovin' You)",
+      "source": "TheCurrent",
+      "genres": [
+        "soul",
+        "funk"
+      ],
+      "isrc": "USA371138399",
+      "intensiteit": 0.592,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "380914345": {
+      "date": "2026-12-16",
+      "artist": "Lucius",
+      "title": "Old Tape [Ft. Adam Granduciel]",
+      "source": "DoubleJ",
+      "genres": [
+        "indie pop"
+      ],
+      "isrc": "USC4R2445988",
+      "intensiteit": 0.942,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "487367627": {
+      "date": "2026-12-16",
+      "artist": "American Football",
+      "title": "No Soul to Save",
+      "source": "Duyster-archief",
+      "genres": [
+        "emo",
+        "indie rock",
+        "midwest emo"
+      ],
+      "isrc": "US3R42651510",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "46271506": {
+      "date": "2026-12-16",
+      "artist": "Celeste Lear",
+      "title": "The Emotional Body",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [],
+      "isrc": "QMPZB1250014",
+      "intensiteit": 0.668,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "94724260": {
+      "date": "2026-12-16",
+      "artist": "Phosphorescent",
+      "title": "Christmas Down Under",
+      "source": "Deezer~Marble Sounds",
+      "genres": [],
+      "isrc": "USJ5G1811306",
+      "intensiteit": 0.592,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "27066389": {
+      "date": "2026-12-16",
+      "artist": "Okkervil River",
+      "title": "A Hand To Take Hold Of The Scene",
+      "source": "Duyster-archief",
+      "genres": [
+        "indie rock"
+      ],
+      "isrc": "US38Y0711003",
+      "intensiteit": 0.874,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "21104927": {
+      "date": "2026-12-16",
+      "artist": "Sounds From The Ground",
+      "title": "Craigie Point",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [
+        "downtempo",
+        "trip hop"
+      ],
+      "isrc": "GBFLG1300287",
+      "intensiteit": 0.387,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "29698467": {
+      "date": "2026-12-16",
+      "artist": "Little Dragon",
+      "title": "Twice",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBEWK0700033",
+      "intensiteit": 0.364,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "94296303": {
+      "date": "2026-12-16",
+      "artist": "Ingrid Michaelson",
+      "title": "White Christmas feat. Christina Perri",
+      "source": "TheCurrent",
+      "genres": [
+        "pop"
+      ],
+      "isrc": "USVT32000001",
+      "intensiteit": 0.435,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "17925043": {
+      "date": "2026-12-16",
+      "artist": "Simon Le Grec",
+      "title": "I'm Still Waiting (Radio Edit)",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [
+        "lounge"
+      ],
+      "isrc": "DEBL61273611",
+      "intensiteit": 0.605,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "59194625": {
+      "date": "2026-12-16",
+      "artist": "Laura Mvula",
+      "title": "Phenomenal Woman",
+      "source": "DoubleJ",
+      "genres": [
+        "singer",
+        "composer",
+        "r&b"
+      ],
+      "isrc": "GBARL1600135",
+      "intensiteit": 0.785,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "333696354": {
+      "date": "2026-12-16",
+      "artist": "LOVING",
+      "title": "On My Way to You",
+      "source": "Duyster-archief",
+      "genres": [
+        "folk",
+        "indie rock",
+        "psychedelic pop"
+      ],
+      "isrc": "US5ED2304695",
+      "intensiteit": 0.624,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "97119608": {
+      "date": "2026-12-16",
+      "artist": "Blue Tofu",
+      "title": "A Battle Between",
+      "source": "SomaFM-Lush",
+      "genres": [],
+      "isrc": "US75M0522001",
+      "intensiteit": 0.342,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "457379302": {
+      "date": "2026-12-16",
+      "artist": "Teen Creeps",
+      "title": "Automatically",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "BEP012580008",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "22113122": {
+      "date": "2026-12-16",
+      "artist": "Janelle Monáe",
+      "title": "Q.U.E.E.N. {Ft. Erykah Badu}",
+      "source": "DoubleJ",
+      "genres": [
+        "funk",
+        "soul",
+        "pop",
+        "contemporary r&b"
+      ],
+      "isrc": "USBB41300014",
+      "intensiteit": 0.6,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "450783282": {
+      "date": "2026-12-16",
+      "artist": "Iron & Wine + Ben Bridwell",
+      "title": "More Than This",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "TCAJX2523070",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "78897994": {
+      "date": "2026-12-16",
+      "artist": "Ibeyi",
+      "title": "Deathless",
+      "source": "DoubleJ",
+      "genres": [
+        "soul",
+        "contemporary r&b"
+      ],
+      "isrc": "GBBKS1700240",
+      "intensiteit": 0.766,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "2273160": {
+      "date": "2026-12-16",
+      "artist": "Yo La Tengo",
+      "title": "Tom Courtenay",
+      "source": "Duyster-archief",
+      "genres": [
+        "indie rock",
+        "dream pop",
+        "noise pop"
+      ],
+      "isrc": "USMTD9513204",
+      "intensiteit": 0.644,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "19336129": {
+      "date": "2026-12-16",
+      "artist": "Sufjan Stevens",
+      "title": "Size Too Small",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USG4M0451307",
+      "intensiteit": 0.292,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "121049108": {
+      "date": "2026-12-16",
+      "artist": "Golden Daze",
+      "title": "Lynard Bassman",
+      "source": "SomaFM-IndiePop",
+      "genres": [],
+      "isrc": "USEP41851016",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "26810495": {
+      "date": "2026-12-16",
+      "artist": "Future Islands",
+      "title": "Light House",
+      "source": "Deezer~Arcade Fire",
+      "genres": [],
+      "isrc": "GBAFL1300212",
+      "intensiteit": 0.867,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "450131609": {
+      "date": "2026-12-16",
+      "artist": "Toro Y Moi",
+      "title": "CD-R (Unerthed)",
+      "source": "Duyster-archief",
+      "genres": [
+        "chillwave",
+        "electronic"
+      ],
+      "isrc": "USJ5G2537502",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "2428722": {
+      "date": "2026-12-16",
+      "artist": "Camera Obscura",
+      "title": "The Sweetest Thing",
+      "source": "Deezer~Belle and Sebastian",
+      "genres": [],
+      "isrc": "GBZLK0900002",
+      "intensiteit": 0.86,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "451405559": {
+      "date": "2026-12-16",
+      "artist": "Bright Eyes",
+      "title": "Dyslexic Palindrome (feat. Hurray for the Riff Raff)",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USJ5G2538506",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "66498213": {
+      "date": "2026-12-16",
+      "artist": "The Summer of Mars",
+      "title": "The Comfort of Your Love",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBJCP0500043",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "75411560": {
+      "date": "2026-12-16",
+      "artist": "This Is The Kit",
+      "title": "Moonshine Freeze",
+      "source": "Deezer~Aldous Harding",
+      "genres": [],
+      "isrc": "GBCVZ1700038",
+      "intensiteit": 0.609,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "520333698": {
+      "date": "2026-12-16",
+      "artist": "Future Islands",
+      "title": "Cotton Flower",
+      "source": "Deezer~Arcade Fire",
+      "genres": [],
+      "isrc": "GBAFL2500713",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "212338226": {
+      "date": "2026-12-16",
+      "artist": "Windmill",
+      "title": "Fluorescent Lights",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBJGV0700226",
+      "intensiteit": 0.564,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "49793720": {
+      "date": "2026-12-16",
+      "artist": "Cat Power",
+      "title": "Cross Bones Style",
+      "source": "DoubleJ",
+      "genres": [
+        "folk",
+        "indie rock",
+        "indie folk",
+        "art pop"
+      ],
+      "isrc": "USMTD9828610",
+      "intensiteit": 0.59,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "13181400": {
+      "date": "2026-12-16",
+      "artist": "Elbow",
+      "title": "Grounds For Divorce",
+      "source": "DoubleJ",
+      "genres": [],
+      "isrc": "GBUM70710042",
+      "intensiteit": 0.734,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "86509505": {
+      "date": "2026-12-16",
+      "artist": "Uphill Racer",
+      "title": "Falling To The Earth",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "DEZ650817287",
+      "intensiteit": 0.487,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "90301523": {
+      "date": "2026-12-16",
+      "artist": "James Vincent McMorrow",
+      "title": "Me And My Friends",
+      "source": "DoubleJ",
+      "genres": [
+        "indie pop"
+      ],
+      "isrc": "IEDNV1800001",
+      "intensiteit": 0.675,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "23303918": {
+      "date": "2026-12-16",
+      "artist": "Laura Marling",
+      "title": "All My Rage",
+      "source": "DoubleJ",
+      "genres": [
+        "folk",
+        "indie folk",
+        "british"
+      ],
+      "isrc": "GBAAA1100156",
+      "intensiteit": 0.531,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "572468": {
+      "date": "2026-12-16",
+      "artist": "Rufus Wainwright",
+      "title": "California",
+      "source": "DoubleJ",
+      "genres": [
+        "alternative rock",
+        "folk",
+        "american",
+        "canadian"
+      ],
+      "isrc": "USDW10110096",
+      "intensiteit": 0.712,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "101125269": {
+      "date": "2026-12-16",
+      "artist": "Ben Howard",
+      "title": "Small Things",
+      "source": "Deezer~James Vincent McMorrow",
+      "genres": [
+        "folk",
+        "indie rock",
+        "indie folk"
+      ],
+      "isrc": "GBUM71404102",
+      "intensiteit": 0.593,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "508701535": {
+      "date": "2026-12-16",
+      "artist": "Jordan Rakei",
+      "title": "Monsters",
+      "source": "Deezer~Lianne La Havas",
+      "genres": [
+        "reggae",
+        "soul",
+        "r&b",
+        "r&b/soul"
+      ],
+      "isrc": "GBUM72600969",
+      "rust": 4,
+      "rust_bron": "schatting"
+    },
+    "48442321": {
+      "date": "2026-12-16",
+      "artist": "The Chemical Brothers",
+      "title": "Go",
+      "source": "Deezer~Groove Armada",
+      "genres": [],
+      "isrc": "GBUM71502365",
+      "intensiteit": 0.904,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "393989404": {
+      "date": "2026-12-16",
+      "artist": "Andrew Bird",
+      "title": "Three White Horses",
+      "source": "Deezer~Jose Gonzalez",
+      "genres": [
+        "indie folk",
+        "indie rock",
+        "folk rock"
+      ],
+      "isrc": "USQE91200240",
+      "intensiteit": 0.516,
+      "rust": 3,
+      "rust_bron": "reccobeats"
+    },
+    "418581384": {
+      "date": "2026-12-16",
+      "artist": "Meg Washington",
+      "title": "Shangri-La",
+      "source": "DoubleJ",
+      "genres": [
+        "indie pop",
+        "alternative pop"
+      ],
+      "isrc": "US38Y2508605",
+      "intensiteit": 0.627,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "230853491": {
+      "date": "2026-12-16",
+      "artist": "VIQ",
+      "title": "Fearless",
+      "source": "SomaFM-GrooveSalad",
+      "genres": [
+        "chillwave",
+        "chillsynth"
+      ],
+      "isrc": "QZFZ32077107",
+      "intensiteit": 0.365,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "289135676": {
+      "date": "2026-12-16",
+      "artist": "Everything But The Girl",
+      "title": "Nothing Left To Lose (Radio Edit)",
+      "source": "SomaFM-Lush",
+      "genres": [
+        "electronic",
+        "dance",
+        "jazz pop",
+        "sophisti pop"
+      ],
+      "isrc": "GBFYT2200029",
+      "intensiteit": 0.676,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "16025507": {
+      "date": "2026-12-16",
+      "artist": "Broadcast",
+      "title": "Tears in the Typing Pool",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "GBBPW0500075",
+      "intensiteit": 0.273,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "86957839": {
+      "date": "2026-12-16",
+      "artist": "Lewis & Clarke",
+      "title": "Before It Breaks You",
+      "source": "Duyster-archief",
+      "genres": [],
+      "isrc": "USA2P1438247",
+      "intensiteit": 0.365,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "492766340": {
+      "date": "2026-12-16",
+      "artist": "Goldfrapp",
+      "title": "Number 1",
+      "source": "Deezer~Air",
+      "genres": [],
+      "isrc": "GBAJH0500965",
+      "intensiteit": 0.628,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "257616511": {
+      "date": "2026-12-16",
+      "artist": "First Aid Kit",
+      "title": "Out of My Head",
+      "source": "TheCurrent",
+      "genres": [
+        "indie folk"
+      ],
+      "isrc": "USSM12206964",
+      "intensiteit": 0.819,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "144601084": {
+      "date": "2026-12-16",
+      "artist": "Sneaky Sound System",
+      "title": "Pictures",
+      "source": "DoubleJ",
+      "genres": [
+        "house",
+        "dance",
+        "australian",
+        "electronic"
+      ],
+      "isrc": "AUQK00600017",
+      "intensiteit": 0.91,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "477344250": {
+      "date": "2026-12-16",
+      "artist": "Parov Stelar Trio",
+      "title": "The Invisible Girl",
+      "source": "Deezer~Parov Stelar",
+      "genres": [],
+      "isrc": "ATE611300001",
+      "intensiteit": 0.782,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "354739041": {
+      "date": "2026-12-16",
+      "artist": "Vampire Weekend",
+      "title": "Classical",
+      "source": "SomaFM-IndiePop",
+      "genres": [
+        "indie rock",
+        "indie pop"
+      ],
+      "isrc": "USSM12400078",
+      "intensiteit": 0.813,
+      "rust": 5,
+      "rust_bron": "reccobeats"
+    },
+    "108084788": {
+      "date": "2026-12-16",
+      "artist": "Minor Poet",
+      "title": "Museum District",
+      "source": "SomaFM-IndiePop",
+      "genres": [
+        "indie rock",
+        "indie pop"
+      ],
+      "isrc": "USSUB1928003",
+      "intensiteit": 0.697,
+      "rust": 4,
+      "rust_bron": "reccobeats"
+    },
+    "218592963": {
+      "date": "2026-12-16",
+      "artist": "Axel Flóvent",
+      "title": "Chaos",
+      "source": "Deezer~Novo Amor",
+      "genres": [
+        "alternative rock",
+        "indie rock"
+      ],
+      "isrc": "CAN112100365",
+      "intensiteit": 0.367,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "157950960": {
+      "date": "2026-12-16",
+      "artist": "dodie",
+      "title": "Four Tequilas Down",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [
+        "pop",
+        "singer songwriter",
+        "indie pop",
+        "bedroom pop"
+      ],
+      "isrc": "QMBZ92061361",
+      "intensiteit": 0.153,
+      "rust": 1,
+      "rust_bron": "reccobeats"
+    },
+    "80070402": {
+      "date": "2026-12-16",
+      "artist": "Julien Baker",
+      "title": "Even",
+      "source": "Deezer~Lucy Dacus",
+      "genres": [],
+      "isrc": "USMTD1709996",
+      "intensiteit": 0.414,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "16025933": {
+      "date": "2026-12-16",
+      "artist": "Nightmares on Wax",
+      "title": "Passion",
+      "source": "Deezer~Bonobo",
+      "genres": [],
+      "isrc": "GBBPW0500159",
+      "intensiteit": 0.417,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "73125475": {
+      "date": "2026-12-16",
+      "artist": "Axel Flóvent",
+      "title": "Lighthouse",
+      "source": "Deezer~Novo Amor",
+      "genres": [
+        "alternative rock",
+        "indie rock"
+      ],
+      "isrc": "NLP761700005",
+      "intensiteit": 0.366,
+      "rust": 2,
+      "rust_bron": "reccobeats"
+    },
+    "236176707": {
+      "date": "2026-12-16",
+      "artist": "Romare",
+      "title": "Walking In The Rain",
+      "source": "Deezer~Bonobo",
+      "genres": [
+        "downtempo",
+        "house",
+        "left field house",
+        "club/dance"
+      ],
+      "isrc": "GB45A2202753",
+      "intensiteit": 0.383,
       "rust": 2,
       "rust_bron": "reccobeats"
     }
