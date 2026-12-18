@@ -135,6 +135,7 @@ eve
 marcelo zarvos
 wesley willis
 harry belafonte
+tom waits
 
 
 [nummers]
@@ -200,3 +201,4 @@ marcelo zarvos | the suit | 35127278 | Spotify-lijst Jazz Hands
 red sparowes | as each end looms and subsides | 430138067 | Duyster-archief
 wesley willis | merry christmas | 5320848 | TheCurrent
 harry belafonte | merci bon dieu | 57724231 | Spotify-lijst Jazz Hands
+tom waits | rain dogs (2023 remaster) | 303883685 | Spotify-lijst Jazz Hands
