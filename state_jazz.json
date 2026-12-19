@@ -315,8 +315,11 @@
       ]
     },
     "astrud gilberto|o morro (não tem vez)": {
-      "date": "2026-08-30",
-      "source": "Seed~Astrud Gilberto",
+      "date": "2026-12-19",
+      "source": "Album~The Astrud Gilberto Album",
+      "artist": "Astrud Gilberto",
+      "title": "O Morro (Não Tem Vez)",
+      "kind": "zang",
       "genres": [
         "bossa nova",
         "brazilian jazz",
@@ -739,8 +742,11 @@
       ]
     },
     "melody gardot|baby i'm a fool": {
-      "date": "2026-09-06",
-      "source": "Tag~vocal jazz",
+      "date": "2026-12-19",
+      "source": "Album~My One and Only Thrill",
+      "artist": "Melody Gardot",
+      "title": "Baby I'm A Fool",
+      "kind": "zang",
       "genres": [
         "vocal jazz",
         "french jazz",
@@ -2712,7 +2718,7 @@
       ]
     },
     "paul desmond|glad to be unhappy": {
-      "date": "2026-09-30",
+      "date": "2026-12-19",
       "source": "Album~Glad to Be Unhappy",
       "artist": "Paul Desmond",
       "title": "Glad to Be Unhappy",
@@ -2954,7 +2960,7 @@
       ]
     },
     "charlie haden|no te empenes mas (don't try anymore)": {
-      "date": "2026-09-30",
+      "date": "2026-12-19",
       "source": "Album~Nocturne",
       "artist": "Charlie Haden",
       "title": "No Te Empenes Mas (Don't Try Anymore)",
@@ -4746,7 +4752,7 @@
       ]
     },
     "pat metheny|first song": {
-      "date": "2026-11-15",
+      "date": "2026-12-19",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "First Song",
@@ -4793,7 +4799,7 @@
       ]
     },
     "pat metheny|he's gone away": {
-      "date": "2026-11-15",
+      "date": "2026-12-19",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "He's Gone Away",
@@ -4891,7 +4897,7 @@
       ]
     },
     "pat metheny|the moon song": {
-      "date": "2026-11-15",
+      "date": "2026-12-19",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "The Moon Song",
@@ -15544,7 +15550,9 @@
       "artist": "Shintaro Quintet",
       "title": "Don't Forget Me",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "jazz"
+      ]
     },
     "oscar peterson|volare": {
       "date": "2026-12-10",
@@ -22064,7 +22072,12 @@
       "artist": "Antônio Carlos Jobim",
       "title": "Look To The Sky",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "mpb",
+        "latin jazz"
+      ]
     },
     "sarah vaughan|embraceable you": {
       "date": "2026-12-18",
@@ -22115,7 +22128,9 @@
       "artist": "Cannonball Adderley Quintet",
       "title": "Capricorn (Live From The Troubadour, Los Angeles, CA/1972)",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "jazz"
+      ]
     },
     "joao gilberto|aguas de marco": {
       "date": "2026-12-18",
@@ -22200,7 +22215,9 @@
       "artist": "Momo Wandel Soumah",
       "title": "M'mu Akolon",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "jazz"
+      ]
     },
     "byard lancaster|last summer": {
       "date": "2026-12-18",
@@ -22397,6 +22414,451 @@
       "genres": [
         "jazz",
         "vocal jazz"
+      ]
+    },
+    "frank sinatra|can't we be friends?": {
+      "date": "2026-12-19",
+      "source": "Album~In the Wee Small Hours",
+      "artist": "Frank Sinatra",
+      "title": "Can't We Be Friends?",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "billie holiday|i'll be around": {
+      "date": "2026-12-19",
+      "source": "Album~Lady in Satin",
+      "artist": "Billie Holiday",
+      "title": "I'll Be Around",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ]
+    },
+    "randy weston|babe's blues": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Randy Weston",
+      "title": "Babe's Blues",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "gnawa",
+        "free jazz",
+        "jazz"
+      ]
+    },
+    "harold budd|the kiss": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Harold Budd",
+      "title": "The Kiss",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient",
+        "minimalism"
+      ]
+    },
+    "michael white|the blessing song": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Michael White",
+      "title": "The Blessing Song",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "experimental jazz"
+      ]
+    },
+    "nara leão|as curvas da estrada de santos": {
+      "date": "2026-12-19",
+      "source": "Deezer~João Gilberto",
+      "artist": "Nara Leão",
+      "title": "As Curvas Da Estrada De Santos",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "mpb",
+        "brazilian jazz"
+      ]
+    },
+    "sun ra|your guest is as good as mine": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Sun Ra",
+      "title": "Your Guest Is As Good As Mine",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "experimental jazz",
+        "jazz",
+        "avant-garde"
+      ]
+    },
+    "joão gilberto|pra que discutir com madame? (live)": {
+      "date": "2026-12-19",
+      "source": "Deezer~João Gilberto",
+      "artist": "João Gilberto",
+      "title": "Pra Que Discutir Com Madame? (Live)",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ]
+    },
+    "james tatum|rite of peace": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "James Tatum",
+      "title": "Rite of Peace",
+      "kind": "zang",
+      "genres": [
+        "christian jazz",
+        "free jazz"
+      ]
+    },
+    "sarah vaughan|in love in vain": {
+      "date": "2026-12-19",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sarah Vaughan",
+      "title": "In Love In Vain",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "cootie williams|echoes of harlem": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Cootie Williams",
+      "title": "Echoes Of Harlem",
+      "kind": "instrumentaal",
+      "genres": [
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "bola sete|bettina": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Bola Sete",
+      "title": "Bettina",
+      "kind": "instrumentaal",
+      "genres": [
+        "brazilian jazz",
+        "bossa nova"
+      ]
+    },
+    "labi siffre|love song for someone": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Labi Siffre",
+      "title": "Love Song for Someone",
+      "kind": "zang",
+      "genres": [
+        "uk",
+        "soul"
+      ]
+    },
+    "george duke|fools": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "George Duke",
+      "title": "Fools",
+      "kind": "zang",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "smooth jazz",
+        "funk"
+      ]
+    },
+    "beverly glenn-copeland|old melody": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Beverly Glenn-Copeland",
+      "title": "Old Melody",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz house"
+      ]
+    },
+    "freddie hubbard|portrait of jenny": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Freddie Hubbard",
+      "title": "Portrait of Jenny",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "roberta flack|feel like makin' love": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Roberta Flack",
+      "title": "Feel Like Makin' Love",
+      "kind": "instrumentaal",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ]
+    },
+    "phil ranelin|vibes from the tribe": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Phil Ranelin",
+      "title": "Vibes from the Tribe",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "jazz funk",
+        "jazz",
+        "soul jazz"
+      ]
+    },
+    "allen toussaint|american tune": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Allen Toussaint",
+      "title": "American Tune",
+      "kind": "zang",
+      "genres": [
+        "cajun"
+      ]
+    },
+    "eartha kitt|santa baby": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Eartha Kitt",
+      "title": "Santa Baby",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ]
+    },
+    "allen toussaint|blue drag": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Allen Toussaint",
+      "title": "Blue Drag",
+      "kind": "instrumentaal",
+      "genres": [
+        "cajun"
+      ]
+    },
+    "the three sounds|stompin' at the savoy": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "The Three Sounds",
+      "title": "Stompin' at the Savoy",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "vocal jazz",
+        "soul jazz"
+      ]
+    },
+    "ben webster & sweets edison|how long has this been going on": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Ben Webster & Sweets Edison",
+      "title": "How Long Has This Been Going On",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "billy taylor|solace": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Billy Taylor",
+      "title": "Solace",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "archie whitewater|seacoast": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Archie Whitewater",
+      "title": "Seacoast",
+      "kind": "zang",
+      "genres": []
+    },
+    "wallace roney|why should there be stars?": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Wallace Roney",
+      "title": "Why Should There Be Stars?",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "tuts washington|honky tonk": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Tuts Washington",
+      "title": "Honky Tonk",
+      "kind": "instrumentaal",
+      "genres": [
+        "boogie-woogie",
+        "classic blues",
+        "blues"
+      ]
+    },
+    "yusef lateef|you're somewhere thinking of me": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Yusef Lateef",
+      "title": "You're Somewhere Thinking of Me",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ]
+    },
+    "andrew hill|illusion": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Andrew Hill",
+      "title": "Illusion",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "experimental jazz"
+      ]
+    },
+    "brian eno|silver morning": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Brian Eno",
+      "title": "Silver Morning",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient",
+        "krautrock",
+        "art rock",
+        "minimalism"
+      ]
+    },
+    "fats domino|i want to walk you home": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Fats Domino",
+      "title": "I Want To Walk You Home",
+      "kind": "zang",
+      "genres": [
+        "rock and roll",
+        "doo-wop",
+        "rockabilly",
+        "boogie-woogie"
+      ]
+    },
+    "stan getz|summertime": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Stan Getz",
+      "title": "Summertime",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ]
+    },
+    "the clayton brothers|because of you": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "The Clayton Brothers",
+      "title": "Because Of You",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "ella fitzgerald|but not for me": {
+      "date": "2026-12-19",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ella Fitzgerald",
+      "title": "But Not For Me",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "bobby hutcherson|now": {
+      "date": "2026-12-19",
+      "source": "KMHD",
+      "artist": "Bobby Hutcherson",
+      "title": "Now",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "free jazz",
+        "jazz funk"
+      ]
+    },
+    "sarah vaughan|lazy afternoon": {
+      "date": "2026-12-19",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sarah Vaughan",
+      "title": "Lazy Afternoon",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "sarah vaughan|star eyes": {
+      "date": "2026-12-19",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sarah Vaughan",
+      "title": "Star Eyes",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "sarah vaughan|polka dots and moonbeams": {
+      "date": "2026-12-19",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Sarah Vaughan",
+      "title": "Polka Dots And Moonbeams",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
       ]
     }
   },
@@ -38365,7 +38827,9 @@
       "title": "Don't Forget Me",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "JPS800750002",
       "intensiteit": 0.334,
       "energy": 0.228,
@@ -49795,7 +50259,12 @@
       "title": "Look To The Sky",
       "source": "Deezer~Astrud Gilberto",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "mpb",
+        "latin jazz"
+      ],
       "isrc": "USWWW0128917",
       "intensiteit": 0.179,
       "energy": 0.114,
@@ -49886,7 +50355,9 @@
       "title": "Capricorn (Live From The Troubadour, Los Angeles, CA/1972)",
       "source": "KMHD",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "USBN20800138",
       "intensiteit": 0.317,
       "energy": 0.28,
@@ -50035,7 +50506,9 @@
       "title": "M'mu Akolon",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "FRY399100317",
       "intensiteit": 0.298,
       "energy": 0.297,
@@ -50377,12 +50850,894 @@
       "acousticness": 0.974,
       "instrumentalness": 0.000274,
       "speechiness": 0.0379
+    },
+    "1577514": {
+      "date": "2026-12-19",
+      "artist": "Frank Sinatra",
+      "title": "Can't We Be Friends?",
+      "source": "Album~In the Wee Small Hours",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.156,
+      "energy": 0.0492,
+      "tempo": 99,
+      "loudness": -17.105,
+      "acousticness": 0.907
+    },
+    "3970990": {
+      "date": "2026-12-19",
+      "artist": "Charlie Haden",
+      "title": "No Te Empenes Mas (Don't Try Anymore)",
+      "source": "Album~Nocturne",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.18,
+      "energy": 0.148,
+      "tempo": 82,
+      "loudness": -17.185,
+      "acousticness": 0.962
+    },
+    "43878970": {
+      "date": "2026-12-19",
+      "artist": "Billie Holiday",
+      "title": "I'll Be Around",
+      "source": "Album~Lady in Satin",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ],
+      "intensiteit": 0.212,
+      "energy": 0.196,
+      "tempo": 73,
+      "loudness": -16.692,
+      "acousticness": 0.884
+    },
+    "72760": {
+      "date": "2026-12-19",
+      "artist": "Paul Desmond",
+      "title": "Glad to Be Unhappy",
+      "source": "Album~Glad to Be Unhappy",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.084,
+      "energy": 0.071,
+      "tempo": 78,
+      "loudness": -21.666,
+      "acousticness": 0.987
+    },
+    "119987713": {
+      "date": "2026-12-19",
+      "artist": "Astrud Gilberto",
+      "title": "O Morro (Não Tem Vez)",
+      "source": "Album~The Astrud Gilberto Album",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "vocal jazz"
+      ],
+      "intensiteit": 0.323,
+      "energy": 0.194,
+      "tempo": 147,
+      "loudness": -15.136,
+      "acousticness": 0.859
+    },
+    "3974257": {
+      "date": "2026-12-19",
+      "artist": "Pat Metheny",
+      "title": "The Moon Song",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.065,
+      "energy": 0.0461,
+      "tempo": 76,
+      "loudness": -22.294,
+      "acousticness": 0.969
+    },
+    "3164751": {
+      "date": "2026-12-19",
+      "artist": "Melody Gardot",
+      "title": "Baby I'm A Fool",
+      "source": "Album~My One and Only Thrill",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.317,
+      "energy": 0.246,
+      "tempo": 112,
+      "loudness": -13.172,
+      "acousticness": 0.93
+    },
+    "3974256": {
+      "date": "2026-12-19",
+      "artist": "Pat Metheny",
+      "title": "He's Gone Away",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.068,
+      "energy": 0.0231,
+      "tempo": 109,
+      "loudness": -24.925,
+      "acousticness": 0.962
+    },
+    "3164756": {
+      "date": "2026-12-19",
+      "artist": "Melody Gardot",
+      "title": "Baby I'm A Fool",
+      "source": "Album~My One and Only Thrill",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.25,
+      "energy": 0.197,
+      "tempo": 109,
+      "loudness": -16.714,
+      "acousticness": 0.936
+    },
+    "3974253": {
+      "date": "2026-12-19",
+      "artist": "Pat Metheny",
+      "title": "First Song",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.051,
+      "energy": 0.0196,
+      "tempo": 97,
+      "loudness": -25.241,
+      "acousticness": 0.957
+    },
+    "98493802": {
+      "date": "2026-12-19",
+      "artist": "Randy Weston",
+      "title": "Babe's Blues",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "gnawa",
+        "free jazz",
+        "jazz"
+      ],
+      "isrc": "USUM71814524",
+      "intensiteit": 0.342,
+      "energy": 0.264,
+      "tempo": 128,
+      "loudness": -14.283,
+      "acousticness": 0.886,
+      "instrumentalness": 0.191,
+      "speechiness": 0.0365
+    },
+    "23799479": {
+      "date": "2026-12-19",
+      "artist": "Harold Budd",
+      "title": "The Kiss",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient",
+        "minimalism"
+      ],
+      "isrc": "USRY20517813",
+      "intensiteit": 0.048,
+      "energy": 0.0587,
+      "tempo": 49,
+      "loudness": -25.948,
+      "acousticness": 0.898,
+      "instrumentalness": 0.964,
+      "speechiness": 0.0436
+    },
+    "109122450": {
+      "date": "2026-12-19",
+      "artist": "Michael White",
+      "title": "The Blessing Song",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "experimental jazz"
+      ],
+      "isrc": "USUM70603212",
+      "intensiteit": 0.329,
+      "energy": 0.351,
+      "tempo": 73,
+      "loudness": -14.815,
+      "acousticness": 0.797,
+      "instrumentalness": 0.457,
+      "speechiness": 0.0856
+    },
+    "165737577": {
+      "date": "2026-12-19",
+      "artist": "Nara Leão",
+      "title": "As Curvas Da Estrada De Santos",
+      "source": "Deezer~João Gilberto",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "mpb",
+        "brazilian jazz"
+      ],
+      "isrc": "BRMCA7800130",
+      "intensiteit": 0.319,
+      "energy": 0.208,
+      "tempo": 202,
+      "loudness": -17.842,
+      "acousticness": 0.777,
+      "instrumentalness": 0.0158,
+      "speechiness": 0.0567
+    },
+    "35413270": {
+      "date": "2026-12-19",
+      "artist": "Sun Ra",
+      "title": "Your Guest Is As Good As Mine",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "experimental jazz",
+        "jazz",
+        "avant-garde"
+      ],
+      "isrc": "USUM71217082",
+      "intensiteit": 0.339,
+      "energy": 0.301,
+      "tempo": 125,
+      "loudness": -19.728,
+      "acousticness": 0.654,
+      "instrumentalness": 0.0692,
+      "speechiness": 0.0449
+    },
+    "3764643": {
+      "date": "2026-12-19",
+      "artist": "João Gilberto",
+      "title": "Pra Que Discutir Com Madame? (Live)",
+      "source": "Deezer~João Gilberto",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "isrc": "QM6MZ2445604",
+      "intensiteit": 0.205,
+      "energy": 0.173,
+      "tempo": 169,
+      "loudness": -25.787,
+      "acousticness": 0.935,
+      "instrumentalness": 0.0104,
+      "speechiness": 0.589
+    },
+    "57998646": {
+      "date": "2026-12-19",
+      "artist": "James Tatum",
+      "title": "Rite of Peace",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "christian jazz",
+        "free jazz"
+      ],
+      "isrc": "GBCTF1001036",
+      "intensiteit": 0.34,
+      "energy": 0.26,
+      "tempo": 126,
+      "loudness": -17.45,
+      "acousticness": 0.657,
+      "instrumentalness": 0.00306,
+      "speechiness": 0.041
+    },
+    "1294126": {
+      "date": "2026-12-19",
+      "artist": "Sarah Vaughan",
+      "title": "In Love In Vain",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USFI88200102",
+      "intensiteit": 0.181,
+      "energy": 0.129,
+      "tempo": 76,
+      "loudness": -18.601,
+      "acousticness": 0.742,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0562
+    },
+    "33959618": {
+      "date": "2026-12-19",
+      "artist": "Cootie Williams",
+      "title": "Echoes Of Harlem",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "isrc": "USSM10407850",
+      "intensiteit": 0.228,
+      "energy": 0.122,
+      "tempo": 127,
+      "loudness": -18.109,
+      "acousticness": 0.858,
+      "instrumentalness": 0.332,
+      "speechiness": 0.0476
+    },
+    "245032342": {
+      "date": "2026-12-19",
+      "artist": "Bola Sete",
+      "title": "Bettina",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "brazilian jazz",
+        "bossa nova"
+      ],
+      "isrc": "USGR10500446",
+      "intensiteit": 0.286,
+      "energy": 0.26,
+      "tempo": 95,
+      "loudness": -17.132,
+      "acousticness": 0.776,
+      "instrumentalness": 0.771,
+      "speechiness": 0.0282
+    },
+    "48865591": {
+      "date": "2026-12-19",
+      "artist": "Labi Siffre",
+      "title": "Love Song for Someone",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "uk",
+        "soul"
+      ],
+      "isrc": "GB01A0600004",
+      "intensiteit": 0.311,
+      "energy": 0.188,
+      "tempo": 139,
+      "loudness": -15.589,
+      "acousticness": 0.822,
+      "instrumentalness": 0.0509,
+      "speechiness": 0.0367
+    },
+    "45241435": {
+      "date": "2026-12-19",
+      "artist": "George Duke",
+      "title": "Fools",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "smooth jazz",
+        "funk"
+      ],
+      "isrc": "DEPI81500297",
+      "intensiteit": 0.333,
+      "energy": 0.162,
+      "tempo": 121,
+      "loudness": -20.018,
+      "acousticness": 0.128,
+      "instrumentalness": 0.0952,
+      "speechiness": 0.0375
+    },
+    "135352742": {
+      "date": "2026-12-19",
+      "artist": "Beverly Glenn-Copeland",
+      "title": "Old Melody",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz house"
+      ],
+      "isrc": "GBKZV2000012",
+      "intensiteit": 0.175,
+      "energy": 0.0818,
+      "tempo": 122,
+      "loudness": -18.632,
+      "acousticness": 0.988,
+      "instrumentalness": 0.851,
+      "speechiness": 0.0367
+    },
+    "3140672": {
+      "date": "2026-12-19",
+      "artist": "Freddie Hubbard",
+      "title": "Portrait of Jenny",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USSM10900693",
+      "intensiteit": 0.202,
+      "energy": 0.0611,
+      "tempo": 134,
+      "loudness": -16.221,
+      "acousticness": 0.995,
+      "instrumentalness": 0.919,
+      "speechiness": 0.0434
+    },
+    "309956": {
+      "date": "2026-12-19",
+      "artist": "Roberta Flack",
+      "title": "Feel Like Makin' Love",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "adult standards",
+        "classic soul"
+      ],
+      "isrc": "USAT20001177",
+      "intensiteit": 0.231,
+      "energy": 0.264,
+      "tempo": 94,
+      "loudness": -21.861,
+      "acousticness": 0.833,
+      "instrumentalness": 0.441,
+      "speechiness": 0.0309
+    },
+    "169085070": {
+      "date": "2026-12-19",
+      "artist": "Phil Ranelin",
+      "title": "Vibes from the Tribe",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "jazz funk",
+        "jazz",
+        "soul jazz"
+      ],
+      "isrc": "USA2P2100222",
+      "intensiteit": 0.332,
+      "energy": 0.281,
+      "tempo": 141,
+      "loudness": -20.109,
+      "acousticness": 0.739,
+      "instrumentalness": 0.864,
+      "speechiness": 0.0388
+    },
+    "61337453": {
+      "date": "2026-12-19",
+      "artist": "Allen Toussaint",
+      "title": "American Tune",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "cajun"
+      ],
+      "isrc": "USNO11600128",
+      "intensiteit": 0.217,
+      "energy": 0.121,
+      "tempo": 80,
+      "loudness": -13.092,
+      "acousticness": 0.877,
+      "instrumentalness": 0.00386,
+      "speechiness": 0.0466
+    },
+    "92697": {
+      "date": "2026-12-19",
+      "artist": "Eartha Kitt",
+      "title": "Santa Baby",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USBB10101085",
+      "intensiteit": 0.296,
+      "energy": 0.226,
+      "tempo": 103,
+      "loudness": -13.195,
+      "acousticness": 0.918,
+      "instrumentalness": 2.19e-05,
+      "speechiness": 0.0451
+    },
+    "2572685": {
+      "date": "2026-12-19",
+      "artist": "Allen Toussaint",
+      "title": "Blue Drag",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cajun"
+      ],
+      "isrc": "USNO10807877",
+      "intensiteit": 0.314,
+      "energy": 0.219,
+      "tempo": 111,
+      "loudness": -14.902,
+      "acousticness": 0.722,
+      "instrumentalness": 0.85,
+      "speechiness": 0.0485
+    },
+    "88455307": {
+      "date": "2026-12-19",
+      "artist": "The Three Sounds",
+      "title": "Stompin' at the Savoy",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "vocal jazz",
+        "soul jazz"
+      ],
+      "isrc": "USBN26100203",
+      "intensiteit": 0.315,
+      "energy": 0.184,
+      "tempo": 121,
+      "loudness": -15.052,
+      "acousticness": 0.664,
+      "instrumentalness": 0.779,
+      "speechiness": 0.0469
+    },
+    "1303423": {
+      "date": "2026-12-19",
+      "artist": "Ben Webster & Sweets Edison",
+      "title": "How Long Has This Been Going On",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USSM19918771",
+      "intensiteit": 0.143,
+      "energy": 0.0367,
+      "tempo": 140,
+      "loudness": -21.63,
+      "acousticness": 0.99,
+      "instrumentalness": 0.31,
+      "speechiness": 0.0515
+    },
+    "93722133": {
+      "date": "2026-12-19",
+      "artist": "Billy Taylor",
+      "title": "Solace",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USSJ10300707",
+      "intensiteit": 0.13,
+      "energy": 0.093,
+      "tempo": 83,
+      "loudness": -19.06,
+      "acousticness": 0.978,
+      "instrumentalness": 0.894,
+      "speechiness": 0.0372
+    },
+    "132822179": {
+      "date": "2026-12-19",
+      "artist": "Archie Whitewater",
+      "title": "Seacoast",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USUM71113530",
+      "intensiteit": 0.332,
+      "energy": 0.356,
+      "tempo": 81,
+      "loudness": -13.869,
+      "acousticness": 0.928,
+      "instrumentalness": 0.0429,
+      "speechiness": 0.0364
+    },
+    "114620842": {
+      "date": "2026-12-19",
+      "artist": "Wallace Roney",
+      "title": "Why Should There Be Stars?",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USHNR1931802",
+      "intensiteit": 0.098,
+      "energy": 0.0302,
+      "tempo": 72,
+      "loudness": -17.712,
+      "acousticness": 0.965,
+      "instrumentalness": 0.957,
+      "speechiness": 0.0412
+    },
+    "56490979": {
+      "date": "2026-12-19",
+      "artist": "Tuts Washington",
+      "title": "Honky Tonk",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "boogie-woogie",
+        "classic blues",
+        "blues"
+      ],
+      "isrc": "USRO28650105",
+      "intensiteit": 0.276,
+      "energy": 0.215,
+      "tempo": 117,
+      "loudness": -15.752,
+      "acousticness": 0.959,
+      "instrumentalness": 0.809,
+      "speechiness": 0.0638
+    },
+    "298810": {
+      "date": "2026-12-19",
+      "artist": "Yusef Lateef",
+      "title": "You're Somewhere Thinking of Me",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ],
+      "isrc": "USAT20201556",
+      "intensiteit": 0.193,
+      "energy": 0.104,
+      "tempo": 127,
+      "loudness": -19.516,
+      "acousticness": 0.939,
+      "instrumentalness": 0.029,
+      "speechiness": 0.0504
+    },
+    "4235207": {
+      "date": "2026-12-19",
+      "artist": "Andrew Hill",
+      "title": "Illusion",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "experimental jazz"
+      ],
+      "isrc": "USBN20500078",
+      "intensiteit": 0.232,
+      "energy": 0.215,
+      "tempo": 83,
+      "loudness": -18.949,
+      "acousticness": 0.749,
+      "instrumentalness": 0.861,
+      "speechiness": 0.0425
+    },
+    "1389248": {
+      "date": "2026-12-19",
+      "artist": "Brian Eno",
+      "title": "Silver Morning",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient",
+        "krautrock",
+        "art rock",
+        "minimalism"
+      ],
+      "isrc": "GBAAA0500099",
+      "intensiteit": 0.202,
+      "energy": 0.237,
+      "tempo": 73,
+      "loudness": -18.522,
+      "acousticness": 0.974,
+      "instrumentalness": 0.879,
+      "speechiness": 0.0357
+    },
+    "155982": {
+      "date": "2026-12-19",
+      "artist": "Fats Domino",
+      "title": "I Want To Walk You Home",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "rock and roll",
+        "doo-wop",
+        "rockabilly",
+        "boogie-woogie"
+      ],
+      "isrc": "USEM38600118",
+      "intensiteit": 0.346,
+      "energy": 0.353,
+      "tempo": 90,
+      "loudness": -14.26,
+      "acousticness": 0.867,
+      "instrumentalness": 0.00793,
+      "speechiness": 0.0418
+    },
+    "4858905": {
+      "date": "2026-12-19",
+      "artist": "Stan Getz",
+      "title": "Summertime",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "isrc": "USPR35512019",
+      "intensiteit": 0.095,
+      "energy": 0.0912,
+      "tempo": 77,
+      "loudness": -21.659,
+      "acousticness": 0.985,
+      "instrumentalness": 0.865,
+      "speechiness": 0.051
+    },
+    "11247740": {
+      "date": "2026-12-19",
+      "artist": "The Clayton Brothers",
+      "title": "Because Of You",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USFBR0610271",
+      "intensiteit": 0.161,
+      "energy": 0.114,
+      "tempo": 110,
+      "loudness": -20.927,
+      "acousticness": 0.952,
+      "instrumentalness": 0.923,
+      "speechiness": 0.0332
+    },
+    "93761210": {
+      "date": "2026-12-19",
+      "artist": "Ella Fitzgerald",
+      "title": "But Not For Me",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ],
+      "isrc": "USPR35905251",
+      "intensiteit": 0.228,
+      "energy": 0.216,
+      "tempo": 80,
+      "loudness": -16.559,
+      "acousticness": 0.92,
+      "instrumentalness": 0.00449,
+      "speechiness": 0.036
+    },
+    "7698346": {
+      "date": "2026-12-19",
+      "artist": "Bobby Hutcherson",
+      "title": "Now",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "free jazz",
+        "jazz funk"
+      ],
+      "isrc": "USBN20400328",
+      "intensiteit": 0.238,
+      "energy": 0.102,
+      "tempo": 152,
+      "loudness": -17.067,
+      "acousticness": 0.985,
+      "instrumentalness": 0.728,
+      "speechiness": 0.0314
+    },
+    "1348704": {
+      "date": "2026-12-19",
+      "artist": "Sarah Vaughan",
+      "title": "Lazy Afternoon",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "GBAYE6400884",
+      "intensiteit": 0.183,
+      "energy": 0.163,
+      "tempo": 78,
+      "loudness": -17.453,
+      "acousticness": 0.945,
+      "instrumentalness": 2.85e-06,
+      "speechiness": 0.0381
+    },
+    "1348705": {
+      "date": "2026-12-19",
+      "artist": "Sarah Vaughan",
+      "title": "Star Eyes",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "GBAYE6300184",
+      "intensiteit": 0.225,
+      "energy": 0.17,
+      "tempo": 113,
+      "loudness": -17.716,
+      "acousticness": 0.966,
+      "instrumentalness": 0.000275,
+      "speechiness": 0.0352
+    },
+    "93436970": {
+      "date": "2026-12-19",
+      "artist": "Sarah Vaughan",
+      "title": "Polka Dots And Moonbeams",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR35400131",
+      "intensiteit": 0.191,
+      "energy": 0.0591,
+      "tempo": 192,
+      "loudness": -19.661,
+      "acousticness": 0.969,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0673
     }
   },
   "last_run": {
-    "date": "2026-12-18",
-    "added": 44,
-    "size": 1044,
+    "date": "2026-12-19",
+    "added": 46,
+    "size": 1046,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -52565,6 +53920,145 @@
     "norman connors|revelation": "2026-12-18",
     "bob james|westchester lady": "2026-12-18",
     "mark de clive-lowe|the offering": "2026-12-18",
-    "sarah vaughan|after hours": "2026-12-18"
+    "sarah vaughan|after hours": "2026-12-18",
+    "soul survivors|expressway to your heart": "2026-12-19",
+    "piotr figiel|dyplomowany galernik": "2026-12-19",
+    "baden powell|introdução / valsa de eurydice": "2026-12-19",
+    "roberto roena y su apollo sound|que se sepa": "2026-12-19",
+    "vince guaraldi|red baron": "2026-12-19",
+    "bobby hutcherson|goin' down south": "2026-12-19",
+    "hugo moolenaar|big man cry": "2026-12-19",
+    "maceo parker|compared to what": "2026-12-19",
+    "harlem underground|ain't no sunshine": "2026-12-19",
+    "butcher brown|frontline": "2026-12-19",
+    "antônio carlos jobim|a felicidade": "2026-12-19",
+    "matt wilde|hello world": "2026-12-19",
+    "professor longhair|crawfish fiesta (remastered)": "2026-12-19",
+    "donny hathaway|valdez in the country": "2026-12-19",
+    "joe tex|loose caboose": "2026-12-19",
+    "hubert laws|guatemala connection": "2026-12-19",
+    "tom scott|spindrift": "2026-12-19",
+    "yasuko agawa|l.a. night": "2026-12-19",
+    "september|i’ve been thinking": "2026-12-19",
+    "the liberators|epicoso": "2026-12-19",
+    "deodato|keep on movin'": "2026-12-19",
+    "sunbirds|kwaeli": "2026-12-19",
+    "gwen mccrae|all this love that i'm givin'": "2026-12-19",
+    "steve kuhn|today i am a man": "2026-12-19",
+    "los guaracheros de oriente|la negra tomasa": "2026-12-19",
+    "the mauskovic dance band|dance place garage": "2026-12-19",
+    "jimmy smith|funky broadway": "2026-12-19",
+    "mike dillon|tabla goodnight": "2026-12-19",
+    "the weather girls|stand up (rob hardt mix)": "2026-12-19",
+    "dennis coffey & the detroit guitar band|getting it on": "2026-12-19",
+    "juliane|blanc e noir (instrumental)": "2026-12-19",
+    "carlos garnett|saxy": "2026-12-19",
+    "joey defrancesco|somewhere in the night": "2026-12-19",
+    "betty roche with the duke ellington orchestra|take the a train": "2026-12-19",
+    "stanton moore|fallin off the floor": "2026-12-19",
+    "aquarium sounds|pulsazioni": "2026-12-19",
+    "francy boland|lillemor": "2026-12-19",
+    "idris muhammad|super bad": "2026-12-19",
+    "dr. lonnie smith|people sure act funny": "2026-12-19",
+    "jean-luc ponty|life cycles": "2026-12-19",
+    "frends|mystery music": "2026-12-19",
+    "daniel villarreal|cali colors": "2026-12-19",
+    "albert king|i'll play the blues for you": "2026-12-19",
+    "cymande|bra": "2026-12-19",
+    "hank crawford|tanya": "2026-12-19",
+    "yusef lateef|snafu": "2026-12-19",
+    "omar khorshid|hernandos hide away": "2026-12-19",
+    "the three degrees|collage": "2026-12-19",
+    "incognito|still a friend of mine": "2026-12-19",
+    "the bongo hop|clouds (futuropelo remix)": "2026-12-19",
+    "george colligan|waiting for solitude": "2026-12-19",
+    "svaneborg kardyb|orbit": "2026-12-19",
+    "weather report|barbary coast": "2026-12-19",
+    "joe and ann|gee baby": "2026-12-19",
+    "julius rodriguez|midnight sun": "2026-12-19",
+    "madlib|road of the lonely ones": "2026-12-19",
+    "the stepkids|the art of forgetting": "2026-12-19",
+    "the crusaders|last call": "2026-12-19",
+    "david sanborn|run for cover": "2026-12-19",
+    "vicky edimo|you": "2026-12-19",
+    "the wiseguys|ooh la la": "2026-12-19",
+    "chaka khan|hello happiness": "2026-12-19",
+    "the breathing effect|uhhhh": "2026-12-19",
+    "david sanborn|concrete boogie": "2026-12-19",
+    "curtis mayfield|the makings of you (live)": "2026-12-19",
+    "kenny burrell|sails of your soul": "2026-12-19",
+    "the sahib shihab quintet|another samba": "2026-12-19",
+    "allen toussaint|cast your fate to the wind": "2026-12-19",
+    "cal tjader|walk on by": "2026-12-19",
+    "nancy sinatra|drummer man": "2026-12-19",
+    "cannonball adderley|74 miles away": "2026-12-19",
+    "banda conmoción|mentira": "2026-12-19",
+    "jaojoby|sitraka zanahary": "2026-12-19",
+    "sunpalace|love train ii": "2026-12-19",
+    "nortec: bostich + fussible|the clap": "2026-12-19",
+    "ronald langestraat|yearning to this music": "2026-12-19",
+    "allmos|say sum thin": "2026-12-19",
+    "wild style|crime cut (instrumental)": "2026-12-19",
+    "the velvetiers|feelin' right saturday night": "2026-12-19",
+    "menahan street band|going the distance": "2026-12-19",
+    "steve monite|things fall apart (disco jam)": "2026-12-19",
+    "keith jarrett|'long as you know you're living yours": "2026-12-19",
+    "mfsb|my mood": "2026-12-19",
+    "breakestra|dark clouds rain soul (dub)": "2026-12-19",
+    "ornette coleman|una muy bonita": "2026-12-19",
+    "mos def (yasiin bey)|love": "2026-12-19",
+    "war|galaxy (edit version)": "2026-12-19",
+    "manfredo fest|braziliana nº 1": "2026-12-19",
+    "art neville|cha dooky-doo": "2026-12-19",
+    "emapea|please chill": "2026-12-19",
+    "frankie ford|sea cruise": "2026-12-19",
+    "roy eldridge and coleman hawkins|sunday": "2026-12-19",
+    "george benson|love ballad": "2026-12-19",
+    "laraaji, kronos quartet|daddy's gonna tell you no lie": "2026-12-19",
+    "billy taylor|that's for sure": "2026-12-19",
+    "mongo santamaria|where we are": "2026-12-19",
+    "aracan|fogata al mar": "2026-12-19",
+    "thundercat|daylight": "2026-12-19",
+    "trish toledo|i'd rather go blind": "2026-12-19",
+    "leon redbone|frosty the snowman": "2026-12-19",
+    "steve khan|some down time": "2026-12-19",
+    "stevie wonder|i love every little thing about you": "2026-12-19",
+    "gabor szabo|mizrab": "2026-12-19",
+    "dorothy ashby|just had to tell somebody": "2026-12-19",
+    "leroy hutson|positive forces": "2026-12-19",
+    "minnie riperton|every time he comes around": "2026-12-19",
+    "agrupacion ilegal los imparciales|cumbia doppler": "2026-12-19",
+    "breakwater|no limit": "2026-12-19",
+    "katsuhisa hattori|futaridake no umi": "2026-12-19",
+    "robert glasper|reckoner": "2026-12-19",
+    "tom scott & the california dreamers|today": "2026-12-19",
+    "the drifters|there goes my baby": "2026-12-19",
+    "wilson das neves|essa moca... ta direrente": "2026-12-19",
+    "wendy rene|after laughter (comes tears)": "2026-12-19",
+    "stanley turrentine|river's invitation": "2026-12-19",
+    "love unlimited|move me no mountain": "2026-12-19",
+    "trio ternura|uma sómbra na estrada": "2026-12-19",
+    "chicha libre|rica chicha": "2026-12-19",
+    "ohmega watts|new digs": "2026-12-19",
+    "grover washington, jr.|let it flow (for dr. j)": "2026-12-19",
+    "ami traoré|tenedo": "2026-12-19",
+    "buster williams|when the sky is clear": "2026-12-19",
+    "horace parlan|up and down": "2026-12-19",
+    "montego joe|bata blues": "2026-12-19",
+    "jazz jamaica all stars|ball of fire": "2026-12-19",
+    "cruzloma|turu uku": "2026-12-19",
+    "curtis mayfield|give me your love (love song)": "2026-12-19",
+    "mfsb|t.s.o.p. (the sound of philadelphia) [feat. the three degrees]": "2026-12-19",
+    "space cats|your eyes are sad": "2026-12-19",
+    "james cotton|blues is good for you": "2026-12-19",
+    "oofoe|spread this luv": "2026-12-19",
+    "ronnie laws|let's keep it together": "2026-12-19",
+    "brian green|impressions in f major": "2026-12-19",
+    "weather report|mysterious traveller": "2026-12-19",
+    "roberta flack|early ev'ry midnight": "2026-12-19",
+    "george duke|my soul": "2026-12-19",
+    "josé james|save your love for me": "2026-12-19",
+    "j.m. tim & foty|i love yaounde": "2026-12-19",
+    "sarah vaughan|how high the moon": "2026-12-19"
   }
 }
