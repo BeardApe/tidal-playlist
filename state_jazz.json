@@ -592,8 +592,11 @@
       ]
     },
     "astrud gilberto|dindi": {
-      "date": "2026-09-06",
-      "source": "LastFM~Stan Getz",
+      "date": "2026-12-20",
+      "source": "Album~The Astrud Gilberto Album",
+      "artist": "Astrud Gilberto",
+      "title": "Dindi",
+      "kind": "zang",
       "genres": [
         "bossa nova",
         "brazilian jazz",
@@ -640,8 +643,11 @@
       ]
     },
     "joão gilberto|tin tin por tin tin": {
-      "date": "2026-09-06",
-      "source": "Seed~João Gilberto",
+      "date": "2026-12-20",
+      "source": "Album~Amoroso",
+      "artist": "João Gilberto",
+      "title": "Tin Tin Por Tin Tin",
+      "kind": "zang",
       "genres": [
         "bossa nova",
         "brazilian jazz",
@@ -862,8 +868,11 @@
       ]
     },
     "melody gardot|sweet memory": {
-      "date": "2026-09-13",
-      "source": "Seed~Melody Gardot",
+      "date": "2026-12-20",
+      "source": "Album~Worrisome Heart",
+      "artist": "Melody Gardot",
+      "title": "Sweet Memory",
+      "kind": "zang",
       "genres": [
         "vocal jazz",
         "french jazz",
@@ -980,8 +989,11 @@
       ]
     },
     "julie london|cry me a river": {
-      "date": "2026-09-13",
-      "source": "Seed~Julie London",
+      "date": "2026-12-20",
+      "source": "Album~Julie Is Her Name",
+      "artist": "Julie London",
+      "title": "Cry Me A River",
+      "kind": "zang",
       "genres": [
         "vocal jazz",
         "jazz",
@@ -3436,7 +3448,7 @@
       ]
     },
     "charlie haden|we shall overcome": {
-      "date": "2026-09-30",
+      "date": "2026-12-20",
       "source": "Album~Steal Away",
       "artist": "Charlie Haden",
       "title": "We Shall Overcome",
@@ -4021,7 +4033,7 @@
       ]
     },
     "paul desmond|the night has a thousand eyes": {
-      "date": "2026-11-08",
+      "date": "2026-12-20",
       "source": "Album~Bossa Antigua",
       "artist": "Paul Desmond",
       "title": "The Night Has a Thousand Eyes",
@@ -4343,7 +4355,7 @@
       ]
     },
     "ben webster|chelsea bridge": {
-      "date": "2026-11-15",
+      "date": "2026-12-20",
       "source": "Album~Music for Loving",
       "artist": "Ben Webster",
       "title": "Chelsea Bridge",
@@ -4351,8 +4363,7 @@
       "genres": [
         "jazz",
         "jazz ballads",
-        "cool jazz",
-        "bebop"
+        "cool jazz"
       ]
     },
     "sarah vaughan|my reverie": {
@@ -4776,7 +4787,7 @@
       ]
     },
     "stan getz|stars fell on alabama": {
-      "date": "2026-11-15",
+      "date": "2026-12-20",
       "source": "Album~Stan Getz Plays",
       "artist": "Stan Getz",
       "title": "Stars Fell On Alabama",
@@ -4846,7 +4857,7 @@
       ]
     },
     "ben webster|in the wee small hours of the morning": {
-      "date": "2026-11-15",
+      "date": "2026-12-20",
       "source": "Album~Ben Webster Meets Oscar Peterson",
       "artist": "Ben Webster",
       "title": "In The Wee Small Hours Of The Morning",
@@ -4854,8 +4865,7 @@
       "genres": [
         "jazz",
         "jazz ballads",
-        "cool jazz",
-        "bebop"
+        "cool jazz"
       ]
     },
     "stacey kent|isn't it a pity?": {
@@ -22859,6 +22869,404 @@
         "vocal jazz",
         "jazz",
         "jazz ballads"
+      ]
+    },
+    "frank sinatra|baby, won't you please come home": {
+      "date": "2026-12-20",
+      "source": "Album~Where Are You",
+      "artist": "Frank Sinatra",
+      "title": "Baby, Won't You Please Come Home",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "kenny burrell|silent night": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Kenny Burrell",
+      "title": "Silent Night",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "gerry mulligan|capricious": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Gerry Mulligan",
+      "title": "Capricious",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "art farmer quartet|my little suede shoes": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Art Farmer Quartet",
+      "title": "My Little Suede Shoes",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "shelly manne|exodus": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Shelly Manne",
+      "title": "Exodus",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "hard bop",
+        "bebop",
+        "jazz"
+      ]
+    },
+    "sonny rollins|to a wild rose (live at the museum of modern art, new york, 1965)": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Sonny Rollins",
+      "title": "To A Wild Rose (Live At The Museum Of Modern Art, New York, 1965)",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "lou rawls|christmas will really be christmas": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Lou Rawls",
+      "title": "Christmas Will Really Be Christmas",
+      "kind": "zang",
+      "genres": [
+        "philly soul",
+        "classic soul",
+        "soul blues"
+      ]
+    },
+    "françoise hardy|chanson d'o": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Françoise Hardy",
+      "title": "Chanson d'O",
+      "kind": "zang",
+      "genres": [
+        "chanson",
+        "french pop",
+        "variété française",
+        "french jazz"
+      ]
+    },
+    "jaco pastorius|okonkole y trompa": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Jaco Pastorius",
+      "title": "Okonkole y Trompa",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz funk",
+        "jazz"
+      ]
+    },
+    "shirley horn|travelin' light": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Shirley Horn",
+      "title": "Travelin' Light",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "abbey lincoln|\"brother, where are you?\"": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Abbey Lincoln",
+      "title": "\"Brother, Where Are You?\"",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "booker t. & the mgs|silver bells": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Booker T. & The MGs",
+      "title": "Silver Bells",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "riz ortolani|il ricordo di serena": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Riz Ortolani",
+      "title": "Il Ricordo Di Serena",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "harold budd and brian eno|above chiangmai": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Harold Budd and Brian Eno",
+      "title": "Above Chiangmai",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "herb alpert & the tijuana brass|the bell that couldn't jingle": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Herb Alpert & The Tijuana Brass",
+      "title": "The Bell That Couldn't Jingle",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "easy listening",
+        "exotica"
+      ]
+    },
+    "ella fitzgerald|i've got a crush on you": {
+      "date": "2026-12-20",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Ella Fitzgerald",
+      "title": "I've Got A Crush On You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "ray charles & milt jackson|deed i do": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Ray Charles & Milt Jackson",
+      "title": "Deed I Do",
+      "kind": "zang",
+      "genres": []
+    },
+    "oscar peterson|blue moon": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Oscar Peterson",
+      "title": "Blue Moon",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "syrinx|hollywood dream trip": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Syrinx",
+      "title": "Hollywood Dream Trip",
+      "kind": "instrumentaal",
+      "genres": [
+        "krautrock"
+      ]
+    },
+    "bobby timmons|winter wonderland": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Bobby Timmons",
+      "title": "Winter Wonderland",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ]
+    },
+    "billie holiday|it had to be you": {
+      "date": "2026-12-20",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Billie Holiday",
+      "title": "It Had To Be You",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ]
+    },
+    "george shearing|snowfall cha-cha": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "George Shearing",
+      "title": "Snowfall Cha-Cha",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "vocal jazz"
+      ]
+    },
+    "claudine longet|a felicidade": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Claudine Longet",
+      "title": "A Felicidade",
+      "kind": "instrumentaal",
+      "genres": [
+        "baroque pop",
+        "french pop"
+      ]
+    },
+    "eddie harris|indonesia": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Eddie Harris",
+      "title": "Indonesia",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop",
+        "jazz"
+      ]
+    },
+    "joe henderson|recordame (remember me)": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Joe Henderson",
+      "title": "Recordame (Remember Me)",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "jazz ballads",
+        "bebop"
+      ]
+    },
+    "stanley turrentine|what the world needs now is love": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Stanley Turrentine",
+      "title": "What the World Needs Now Is Love",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ]
+    },
+    "booker t. & the mg's|white christmas": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Booker T. & The MG's",
+      "title": "White Christmas",
+      "kind": "instrumentaal",
+      "genres": [
+        "funk",
+        "soul",
+        "r&b",
+        "rhythm & blues"
+      ]
+    },
+    "stan getz & joão gilberto|corcovado (quiet nights of quiet stars)": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Stan Getz & João Gilberto",
+      "title": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "art pepper|\"softly, as in a morning sunrise\"": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Art Pepper",
+      "title": "\"Softly, As In A Morning Sunrise\"",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "the dudley moore trio|amalgam": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "The Dudley Moore Trio",
+      "title": "Amalgam",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "art farmer|tonk": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Art Farmer",
+      "title": "Tonk",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "junior mance|harlem lullaby": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Junior Mance",
+      "title": "Harlem Lullaby",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "booker t. & the m.g.'s|we wish you a merry christmas": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Booker T. & The M.G.'s",
+      "title": "We Wish You a Merry Christmas",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "modern jazz quartet|bluesology": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Modern Jazz Quartet",
+      "title": "Bluesology",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "vince guaraldi trio|christmas time is here": {
+      "date": "2026-12-20",
+      "source": "KMHD",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Christmas Time is Here",
+      "kind": "zang",
+      "genres": [
+        "christmas"
       ]
     }
   },
@@ -51732,12 +52140,845 @@
       "acousticness": 0.969,
       "instrumentalness": 0.0,
       "speechiness": 0.0673
+    },
+    "1398923": {
+      "date": "2026-12-20",
+      "artist": "Frank Sinatra",
+      "title": "Baby, Won't You Please Come Home",
+      "source": "Album~Where Are You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.206,
+      "energy": 0.12,
+      "tempo": 87,
+      "loudness": -14.432,
+      "acousticness": 0.915
+    },
+    "4859223": {
+      "date": "2026-12-20",
+      "artist": "Charlie Haden",
+      "title": "We Shall Overcome",
+      "source": "Album~Steal Away",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.092,
+      "energy": 0.0689,
+      "tempo": 106,
+      "loudness": -26.46,
+      "acousticness": 0.939
+    },
+    "4977306": {
+      "date": "2026-12-20",
+      "artist": "João Gilberto",
+      "title": "Tin Tin Por Tin Tin",
+      "source": "Album~Amoroso",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "intensiteit": 0.311,
+      "energy": 0.333,
+      "tempo": 88,
+      "loudness": -17.569,
+      "acousticness": 0.791
+    },
+    "2987952": {
+      "date": "2026-12-20",
+      "artist": "Paul Desmond",
+      "title": "The Night Has a Thousand Eyes",
+      "source": "Album~Bossa Antigua",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.233,
+      "energy": 0.238,
+      "tempo": 89,
+      "loudness": -17.855,
+      "acousticness": 0.953
+    },
+    "119987715": {
+      "date": "2026-12-20",
+      "artist": "Astrud Gilberto",
+      "title": "Dindi",
+      "source": "Album~The Astrud Gilberto Album",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "vocal jazz"
+      ],
+      "intensiteit": 0.279,
+      "energy": 0.133,
+      "tempo": 169,
+      "loudness": -16.862,
+      "acousticness": 0.838
+    },
+    "3686772": {
+      "date": "2026-12-20",
+      "artist": "Ben Webster",
+      "title": "Chelsea Bridge",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz"
+      ],
+      "intensiteit": 0.327,
+      "energy": 0.245,
+      "tempo": 86,
+      "loudness": -10.555,
+      "acousticness": 0.817
+    },
+    "11169942": {
+      "date": "2026-12-20",
+      "artist": "Julie London",
+      "title": "Cry Me A River",
+      "source": "Album~Julie Is Her Name",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "adult standards"
+      ],
+      "intensiteit": 0.206,
+      "energy": 0.0688,
+      "tempo": 120,
+      "loudness": -14.927,
+      "acousticness": 0.964
+    },
+    "77611558": {
+      "date": "2026-12-20",
+      "artist": "Ben Webster",
+      "title": "In The Wee Small Hours Of The Morning",
+      "source": "Album~Ben Webster Meets Oscar Peterson",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz"
+      ],
+      "intensiteit": 0.127,
+      "energy": 0.0277,
+      "tempo": 174,
+      "loudness": -24.259,
+      "acousticness": 0.968
+    },
+    "1657193": {
+      "date": "2026-12-20",
+      "artist": "Melody Gardot",
+      "title": "Sweet Memory",
+      "source": "Album~Worrisome Heart",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.259,
+      "energy": 0.156,
+      "tempo": 108,
+      "loudness": -13.19,
+      "acousticness": 0.954
+    },
+    "35712673": {
+      "date": "2026-12-20",
+      "artist": "Stan Getz",
+      "title": "Stars Fell On Alabama",
+      "source": "Album~Stan Getz Plays",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.176,
+      "energy": 0.114,
+      "tempo": 113,
+      "loudness": -19.066,
+      "acousticness": 0.995
+    },
+    "4016699": {
+      "date": "2026-12-20",
+      "artist": "Kenny Burrell",
+      "title": "Silent Night",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USMC16647728",
+      "intensiteit": 0.19,
+      "energy": 0.167,
+      "tempo": 72,
+      "loudness": -15.619,
+      "acousticness": 0.987,
+      "instrumentalness": 0.913,
+      "speechiness": 0.0331
+    },
+    "1309412": {
+      "date": "2026-12-20",
+      "artist": "Gerry Mulligan",
+      "title": "Capricious",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USSM10012688",
+      "intensiteit": 0.324,
+      "energy": 0.353,
+      "tempo": 82,
+      "loudness": -16.064,
+      "acousticness": 0.83,
+      "instrumentalness": 0.895,
+      "speechiness": 0.0536
+    },
+    "389401": {
+      "date": "2026-12-20",
+      "artist": "Art Farmer Quartet",
+      "title": "My Little Suede Shoes",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USAT20505400",
+      "intensiteit": 0.277,
+      "energy": 0.26,
+      "tempo": 123,
+      "loudness": -19.743,
+      "acousticness": 0.9,
+      "instrumentalness": 0.795,
+      "speechiness": 0.362
+    },
+    "397006060": {
+      "date": "2026-12-20",
+      "artist": "Shelly Manne",
+      "title": "Exodus",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "hard bop",
+        "bebop",
+        "jazz"
+      ],
+      "isrc": "USFI86300594",
+      "intensiteit": 0.33,
+      "energy": 0.324,
+      "tempo": 110,
+      "loudness": -18.922,
+      "acousticness": 0.728,
+      "instrumentalness": 0.49,
+      "speechiness": 0.0325
+    },
+    "110769058": {
+      "date": "2026-12-20",
+      "artist": "Sonny Rollins",
+      "title": "To A Wild Rose (Live At The Museum Of Modern Art, New York, 1965)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USUM71109631",
+      "intensiteit": 0.347,
+      "energy": 0.366,
+      "tempo": 77,
+      "loudness": -15.511,
+      "acousticness": 0.72,
+      "instrumentalness": 0.182,
+      "speechiness": 0.0331
+    },
+    "245035438": {
+      "date": "2026-12-20",
+      "artist": "Lou Rawls",
+      "title": "Christmas Will Really Be Christmas",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "philly soul",
+        "classic soul",
+        "soul blues"
+      ],
+      "isrc": "USCA29000246",
+      "intensiteit": 0.253,
+      "energy": 0.197,
+      "tempo": 84,
+      "loudness": -16.984,
+      "acousticness": 0.684,
+      "instrumentalness": 1.43e-06,
+      "speechiness": 0.0285
+    },
+    "567276029": {
+      "date": "2026-12-20",
+      "artist": "Françoise Hardy",
+      "title": "Chanson d'O",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "chanson",
+        "french pop",
+        "variété française",
+        "french jazz"
+      ],
+      "isrc": "FR65X7100004",
+      "intensiteit": 0.233,
+      "energy": 0.166,
+      "tempo": 95,
+      "loudness": -15.366,
+      "acousticness": 0.91,
+      "instrumentalness": 0.00218,
+      "speechiness": 0.0346
+    },
+    "75191782": {
+      "date": "2026-12-20",
+      "artist": "Jaco Pastorius",
+      "title": "Okonkole y Trompa",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz funk",
+        "jazz"
+      ],
+      "isrc": "USSM19910106",
+      "intensiteit": 0.302,
+      "energy": 0.425,
+      "tempo": 108,
+      "loudness": -23.896,
+      "acousticness": 0.936,
+      "instrumentalness": 0.953,
+      "speechiness": 0.0399
+    },
+    "25739495": {
+      "date": "2026-12-20",
+      "artist": "Shirley Horn",
+      "title": "Travelin' Light",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USGR10110686",
+      "intensiteit": 0.12,
+      "energy": 0.116,
+      "tempo": 49,
+      "loudness": -19.896,
+      "acousticness": 0.963,
+      "instrumentalness": 0.000889,
+      "speechiness": 0.0359
+    },
+    "1281823": {
+      "date": "2026-12-20",
+      "artist": "Abbey Lincoln",
+      "title": "\"Brother, Where Are You?\"",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USFI85900106",
+      "intensiteit": 0.236,
+      "energy": 0.0858,
+      "tempo": 130,
+      "loudness": -14.164,
+      "acousticness": 0.965,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0377
+    },
+    "216323": {
+      "date": "2026-12-20",
+      "artist": "Booker T. & The MGs",
+      "title": "Silver Bells",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USAT20107512",
+      "intensiteit": 0.334,
+      "energy": 0.189,
+      "tempo": 120,
+      "loudness": -21.131,
+      "acousticness": 0.138,
+      "instrumentalness": 0.58,
+      "speechiness": 0.0546
+    },
+    "76122967": {
+      "date": "2026-12-20",
+      "artist": "Riz Ortolani",
+      "title": "Il Ricordo Di Serena",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "ITF730903031",
+      "intensiteit": 0.287,
+      "energy": 0.345,
+      "tempo": 98,
+      "loudness": -19.79,
+      "acousticness": 0.93,
+      "instrumentalness": 0.958,
+      "speechiness": 0.0846
+    },
+    "1403585": {
+      "date": "2026-12-20",
+      "artist": "Harold Budd and Brian Eno",
+      "title": "Above Chiangmai",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "GBAAA0400433",
+      "intensiteit": 0.08,
+      "energy": 0.00371,
+      "tempo": 132,
+      "loudness": -34.16,
+      "acousticness": 0.996,
+      "instrumentalness": 0.907,
+      "speechiness": 0.0494
+    },
+    "153415855": {
+      "date": "2026-12-20",
+      "artist": "Herb Alpert & The Tijuana Brass",
+      "title": "The Bell That Couldn't Jingle",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "adult standards",
+        "easy listening",
+        "exotica"
+      ],
+      "isrc": "QM4221500052",
+      "intensiteit": 0.262,
+      "energy": 0.25,
+      "tempo": 87,
+      "loudness": -16.344,
+      "acousticness": 0.891,
+      "instrumentalness": 0.00442,
+      "speechiness": 0.0611
+    },
+    "71670641": {
+      "date": "2026-12-20",
+      "artist": "Ella Fitzgerald",
+      "title": "I've Got A Crush On You",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ],
+      "isrc": "USMC15076826",
+      "intensiteit": 0.17,
+      "energy": 0.106,
+      "tempo": 67,
+      "loudness": -14.086,
+      "acousticness": 0.986,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0422
+    },
+    "3115724": {
+      "date": "2026-12-20",
+      "artist": "Ray Charles & Milt Jackson",
+      "title": "Deed I Do",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USAT20105575",
+      "intensiteit": 0.087,
+      "energy": 0.081,
+      "tempo": 70,
+      "loudness": -24.635,
+      "acousticness": 0.743,
+      "instrumentalness": 0.029,
+      "speechiness": 0.0474
+    },
+    "82222374": {
+      "date": "2026-12-20",
+      "artist": "Oscar Peterson",
+      "title": "Blue Moon",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USUM70504813",
+      "intensiteit": 0.121,
+      "energy": 0.13,
+      "tempo": 74,
+      "loudness": -20.687,
+      "acousticness": 0.992,
+      "instrumentalness": 0.937,
+      "speechiness": 0.0433
+    },
+    "65117035": {
+      "date": "2026-12-20",
+      "artist": "Syrinx",
+      "title": "Hollywood Dream Trip",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "krautrock"
+      ],
+      "isrc": "US6PQ1500086",
+      "intensiteit": 0.346,
+      "energy": 0.268,
+      "tempo": 119,
+      "loudness": -11.728,
+      "acousticness": 0.966,
+      "instrumentalness": 0.91,
+      "speechiness": 0.035
+    },
+    "77646947": {
+      "date": "2026-12-20",
+      "artist": "Bobby Timmons",
+      "title": "Winter Wonderland",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ],
+      "isrc": "USC4R1504144",
+      "intensiteit": 0.3,
+      "energy": 0.213,
+      "tempo": 136,
+      "loudness": -17.498,
+      "acousticness": 0.833,
+      "instrumentalness": 0.0125,
+      "speechiness": 0.0379
+    },
+    "122089588": {
+      "date": "2026-12-20",
+      "artist": "Billie Holiday",
+      "title": "It Had To Be You",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ],
+      "isrc": "USPR35500125",
+      "intensiteit": 0.173,
+      "energy": 0.0766,
+      "tempo": 70,
+      "loudness": -16.286,
+      "acousticness": 0.708,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0392
+    },
+    "2976318": {
+      "date": "2026-12-20",
+      "artist": "George Shearing",
+      "title": "Snowfall Cha-Cha",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "vocal jazz"
+      ],
+      "isrc": "USCA29700116",
+      "intensiteit": 0.141,
+      "energy": 0.126,
+      "tempo": 84,
+      "loudness": -20.634,
+      "acousticness": 0.933,
+      "instrumentalness": 0.939,
+      "speechiness": 0.0286
+    },
+    "94034239": {
+      "date": "2026-12-20",
+      "artist": "Claudine Longet",
+      "title": "A Felicidade",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "baroque pop",
+        "french pop"
+      ],
+      "isrc": "USUM70500618",
+      "intensiteit": 0.203,
+      "energy": 0.153,
+      "tempo": 109,
+      "loudness": -18.923,
+      "acousticness": 0.938,
+      "instrumentalness": 0.407,
+      "speechiness": 0.0342
+    },
+    "129716008": {
+      "date": "2026-12-20",
+      "artist": "Eddie Harris",
+      "title": "Indonesia",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop",
+        "jazz"
+      ],
+      "isrc": "QM4TW2060285",
+      "intensiteit": 0.312,
+      "energy": 0.196,
+      "tempo": 122,
+      "loudness": -14.527,
+      "acousticness": 0.771,
+      "instrumentalness": 0.57,
+      "speechiness": 0.04
+    },
+    "3868740": {
+      "date": "2026-12-20",
+      "artist": "Joe Henderson",
+      "title": "Recordame (Remember Me)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "jazz ballads",
+        "bebop"
+      ],
+      "isrc": "USBN28500096",
+      "intensiteit": 0.344,
+      "energy": 0.306,
+      "tempo": 118,
+      "loudness": -20.7,
+      "acousticness": 0.513,
+      "instrumentalness": 0.344,
+      "speechiness": 0.0401
+    },
+    "1468121": {
+      "date": "2026-12-20",
+      "artist": "Stanley Turrentine",
+      "title": "What the World Needs Now Is Love",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USBN29200061",
+      "intensiteit": 0.328,
+      "energy": 0.246,
+      "tempo": 99,
+      "loudness": -10.878,
+      "acousticness": 0.896,
+      "instrumentalness": 0.0942,
+      "speechiness": 0.033
+    },
+    "216321": {
+      "date": "2026-12-20",
+      "artist": "Booker T. & The MG's",
+      "title": "White Christmas",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "funk",
+        "soul",
+        "r&b",
+        "rhythm & blues"
+      ],
+      "isrc": "USAT20402986",
+      "intensiteit": 0.299,
+      "energy": 0.235,
+      "tempo": 109,
+      "loudness": -21.746,
+      "acousticness": 0.41,
+      "instrumentalness": 0.903,
+      "speechiness": 0.0366
+    },
+    "121091858": {
+      "date": "2026-12-20",
+      "artist": "Stan Getz & João Gilberto",
+      "title": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USPR36307074",
+      "intensiteit": 0.228,
+      "energy": 0.132,
+      "tempo": 127,
+      "loudness": -17.856,
+      "acousticness": 0.916,
+      "instrumentalness": 0.00106,
+      "speechiness": 0.0478
+    },
+    "165423377": {
+      "date": "2026-12-20",
+      "artist": "Art Pepper",
+      "title": "\"Softly, As In A Morning Sunrise\"",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USFI86000873",
+      "intensiteit": 0.339,
+      "energy": 0.213,
+      "tempo": 116,
+      "loudness": -17.109,
+      "acousticness": 0.433,
+      "instrumentalness": 0.00174,
+      "speechiness": 0.0599
+    },
+    "184840094": {
+      "date": "2026-12-20",
+      "artist": "The Dudley Moore Trio",
+      "title": "Amalgam",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "GBKTV0405368",
+      "intensiteit": 0.174,
+      "energy": 0.16,
+      "tempo": 131,
+      "loudness": -25.69,
+      "acousticness": 0.937,
+      "instrumentalness": 0.944,
+      "speechiness": 0.044
+    },
+    "35656972": {
+      "date": "2026-12-20",
+      "artist": "Art Farmer",
+      "title": "Tonk",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USMC16147595",
+      "intensiteit": 0.31,
+      "energy": 0.292,
+      "tempo": 105,
+      "loudness": -14.901,
+      "acousticness": 0.962,
+      "instrumentalness": 0.81,
+      "speechiness": 0.0423
+    },
+    "2523937": {
+      "date": "2026-12-20",
+      "artist": "Junior Mance",
+      "title": "Harlem Lullaby",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USAT20504078",
+      "intensiteit": 0.119,
+      "energy": 0.113,
+      "tempo": 78,
+      "loudness": -21.742,
+      "acousticness": 0.905,
+      "instrumentalness": 0.857,
+      "speechiness": 0.0517
+    },
+    "216329": {
+      "date": "2026-12-20",
+      "artist": "Booker T. & The M.G.'s",
+      "title": "We Wish You a Merry Christmas",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USAT20402992",
+      "intensiteit": 0.291,
+      "energy": 0.214,
+      "tempo": 133,
+      "loudness": -22.608,
+      "acousticness": 0.533,
+      "instrumentalness": 0.914,
+      "speechiness": 0.0518
+    },
+    "298944": {
+      "date": "2026-12-20",
+      "artist": "Modern Jazz Quartet",
+      "title": "Bluesology",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USAT20105732",
+      "intensiteit": 0.232,
+      "energy": 0.215,
+      "tempo": 92,
+      "loudness": -18.581,
+      "acousticness": 0.852,
+      "instrumentalness": 0.545,
+      "speechiness": 0.0514
+    },
+    "1285416": {
+      "date": "2026-12-20",
+      "artist": "Vince Guaraldi Trio",
+      "title": "Christmas Time is Here",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "christmas"
+      ],
+      "isrc": "USFI86600065",
+      "intensiteit": 0.113,
+      "energy": 0.122,
+      "tempo": 75,
+      "loudness": -21.34,
+      "acousticness": 0.984,
+      "instrumentalness": 4.37e-05,
+      "speechiness": 0.0319
     }
   },
   "last_run": {
-    "date": "2026-12-19",
-    "added": 46,
-    "size": 1046,
+    "date": "2026-12-20",
+    "added": 44,
+    "size": 1044,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -54059,6 +55300,151 @@
     "george duke|my soul": "2026-12-19",
     "josé james|save your love for me": "2026-12-19",
     "j.m. tim & foty|i love yaounde": "2026-12-19",
-    "sarah vaughan|how high the moon": "2026-12-19"
+    "sarah vaughan|how high the moon": "2026-12-19",
+    "chocolate milk|action speaks louder than words": "2026-12-20",
+    "hank mobley|the feelin's good": "2026-12-20",
+    "sonny rollins|tune up": "2026-12-20",
+    "dj harrison|santa claus is coming to town": "2026-12-20",
+    "gladiators|bongo version": "2026-12-20",
+    "ernest ranglin|everybody's talking": "2026-12-20",
+    "the soulful strings|dance of the sugarplum fairy": "2026-12-20",
+    "duke ellington|the swinger's jump": "2026-12-20",
+    "del jones' postive vibes|brother where are you?": "2026-12-20",
+    "elvin jones|the juggler": "2026-12-20",
+    "sophye soliveau|initiation ii - wonder why (radio edit)": "2026-12-20",
+    "ella fitzgerald & louis armstrong|i get a kick out of you": "2026-12-20",
+    "billy paul|on a clear day": "2026-12-20",
+    "johnny hammond|shifting gears": "2026-12-20",
+    "ramsey lewis|little liza jane": "2026-12-20",
+    "john handy|didn't i tell you": "2026-12-20",
+    "freddie hubbard|first light": "2026-12-20",
+    "ralfi pagan|pelao": "2026-12-20",
+    "alan hawkshaw|delivery date": "2026-12-20",
+    "lalo schifrin|two petals, a flower and a young girl": "2026-12-20",
+    "al jarreau|my favorite things": "2026-12-20",
+    "eldee young|just for kicks": "2026-12-20",
+    "bobby hutcherson|'til then": "2026-12-20",
+    "charles mingus|things ain't what they used to be": "2026-12-20",
+    "harlem river drive|idle hands": "2026-12-20",
+    "randy crawford|look who's lonely now": "2026-12-20",
+    "airto fogo|right on bird": "2026-12-20",
+    "cleo sol|in your own home": "2026-12-20",
+    "chocolate milk|tin man": "2026-12-20",
+    "the mighty two|earthquake (satisfaction version)": "2026-12-20",
+    "apple|love melody in e minor": "2026-12-20",
+    "kokoroko|three piece suit (feat. azekel)": "2026-12-20",
+    "ralfi pagan|rat race": "2026-12-20",
+    "hermeto pascoal|hermeto": "2026-12-20",
+    "weldon irvine|sister sanctified": "2026-12-20",
+    "ramsey lewis trio|\"rudolph, the red nosed reindeer\"": "2026-12-20",
+    "sharon jones & the dap-kings|just another christmas song (this time i'll sing along)": "2026-12-20",
+    "terrace martin & ogi|not sharing": "2026-12-20",
+    "samboa|ze bede": "2026-12-20",
+    "o.t. sykes|stone crush on you": "2026-12-20",
+    "veronique sanson|alia souza": "2026-12-20",
+    "francis lai|un homme et une femme": "2026-12-20",
+    "rose graham|black christmas": "2026-12-20",
+    "electric jungle|funky funky christmas": "2026-12-20",
+    "betty davis|shoo-b-doop and cop him": "2026-12-20",
+    "dj harrison|merry christmas to you (and you)": "2026-12-20",
+    "roland kirk|and i love her": "2026-12-20",
+    "ramsey lewis trio|christmas blues": "2026-12-20",
+    "d'angelo|feel like makin' love": "2026-12-20",
+    "mauricio einhorn & baden powell|consolação": "2026-12-20",
+    "kenny burrell|my favorite things": "2026-12-20",
+    "sarah vaughan|teach me tonight": "2026-12-20",
+    "wee|trying to tell you how i feel": "2026-12-20",
+    "ike & tina turner|merry christmas baby": "2026-12-20",
+    "brigitte bardot|maria ninguen": "2026-12-20",
+    "stevie wonder|i believe (when i fall in love it will be forever)": "2026-12-20",
+    "solomon burke|presents for christmas": "2026-12-20",
+    "bobby hutcherson|verse": "2026-12-20",
+    "astrud gilberto|take it easy my brother charlie": "2026-12-20",
+    "michel fugain & le big bazar|fais comme l'oiseau": "2026-12-20",
+    "joe henderson|bwaata": "2026-12-20",
+    "tom hooker|talk with your body": "2026-12-20",
+    "bob marley & the wailers|ravers version": "2026-12-20",
+    "the kandinsky effect|this one is for you": "2026-12-20",
+    "latimore|put pride aside": "2026-12-20",
+    "barry harris|ah-leu-cha": "2026-12-20",
+    "stan getz|litha": "2026-12-20",
+    "isabelle aubret|casa forte": "2026-12-20",
+    "hampton hawes|up blues": "2026-12-20",
+    "conscious minds|brainwash": "2026-12-20",
+    "duke pearson|sleigh ride": "2026-12-20",
+    "horace andy|rockers almighty dub": "2026-12-20",
+    "pierre barouh|samba saravah": "2026-12-20",
+    "naná vasconcelos|tiro crusado": "2026-12-20",
+    "the poets of rhythm|santa's got a bag of soul": "2026-12-20",
+    "marvin gaye|i want to come home for christmas": "2026-12-20",
+    "tina brooks|true blue": "2026-12-20",
+    "sade|love is stronger than pride": "2026-12-20",
+    "king curtis|promenade": "2026-12-20",
+    "john scofield|its a big army": "2026-12-20",
+    "ramsey lewis trio|the sound of christmas": "2026-12-20",
+    "les masqués|il faut tenir": "2026-12-20",
+    "preston love|chili mac": "2026-12-20",
+    "teca & ricardo|ligado": "2026-12-20",
+    "james brown|santa claus go straight to the ghetto": "2026-12-20",
+    "hipnotic|are you lonely?": "2026-12-20",
+    "gene harris|jeannine": "2026-12-20",
+    "jimmy mcgriff|back on the track": "2026-12-20",
+    "david t. walker|the windows of the world": "2026-12-20",
+    "piero piccioni|l'alba dell'uomo (lounge tribale n.3)": "2026-12-20",
+    "kevin moore|speak your mind": "2026-12-20",
+    "tommy mccook|rock away": "2026-12-20",
+    "baby washington|white christmas": "2026-12-20",
+    "joe gibbs & the professionals|six foot six (burial dub)": "2026-12-20",
+    "joão donato|a rã": "2026-12-20",
+    "detroit junior|christmas day": "2026-12-20",
+    "doug carn|moon child": "2026-12-20",
+    "isaac hayes|what does it take": "2026-12-20",
+    "les mccann|love for sale": "2026-12-20",
+    "cal tjader|guachi guara": "2026-12-20",
+    "jackson 5|i saw mommy kissing santa claus": "2026-12-20",
+    "shirley scott|soul sauce": "2026-12-20",
+    "general lee|pleasure": "2026-12-20",
+    "okonski|dusk": "2026-12-20",
+    "george benson|give me the night": "2026-12-20",
+    "bing crosby & the andrews sisters|mele kalikimaka": "2026-12-20",
+    "stanley turrentine|wahoo (aka stanley's blues)": "2026-12-20",
+    "gloria lasso|la chanson d'orphée": "2026-12-20",
+    "white chimney|funky santa claus": "2026-12-20",
+    "cortex|l'enfant samba": "2026-12-20",
+    "binky griptite|stone soul christmas": "2026-12-20",
+    "jimmy forrest|laura": "2026-12-20",
+    "charles brown|please come home for christmas": "2026-12-20",
+    "duke pearson|santa claus is coming to town": "2026-12-20",
+    "avishai cohen|smash": "2026-12-20",
+    "allen toussaint|country john": "2026-12-20",
+    "malo|suavecito": "2026-12-20",
+    "ray anthony|christmas trumpets / we wish you a merry christmas": "2026-12-20",
+    "ron everett|glitter of the city (song by tahira)": "2026-12-20",
+    "pierre barouh & dominique barouh|la nuit des masques": "2026-12-20",
+    "bob seger & the last heard|sock it to me santa": "2026-12-20",
+    "madura|livin' in america": "2026-12-20",
+    "dexter gordon|have yourself a merry little christmas": "2026-12-20",
+    "joe farrell|katherine": "2026-12-20",
+    "sharon jones & the dap-kings|just another christmas song": "2026-12-20",
+    "new birth brass band|santa's second line": "2026-12-20",
+    "freddie king|i hear jingle bells": "2026-12-20",
+    "guido & maurizio de angelis|casa di moda": "2026-12-20",
+    "sacha distel|l'incendie à rio": "2026-12-20",
+    "bola sete|the girl from lodi": "2026-12-20",
+    "b.b. king|christmas celebration": "2026-12-20",
+    "james brown|christmas is love": "2026-12-20",
+    "solange|borderline (an ode to self care) f/q-tip": "2026-12-20",
+    "sundown|spaced outta place pt. 2": "2026-12-20",
+    "jahari massamba unit|all things...": "2026-12-20",
+    "the 3 pieces|backed up against the wall": "2026-12-20",
+    "quinteto ternura|baby": "2026-12-20",
+    "horace silver|doodlin'": "2026-12-20",
+    "lou donaldson|turtle walk": "2026-12-20",
+    "dizzy gillespie|unicorn": "2026-12-20",
+    "gregory isaacs|tam tam": "2026-12-20",
+    "shawn lee's ping pong orchestra|deck the halls": "2026-12-20",
+    "donny hathaway|this christmas": "2026-12-20",
+    "the beginning of the end|gee whiz, it's christmas": "2026-12-20",
+    "clarinha|lemenja": "2026-12-20"
   }
 }
