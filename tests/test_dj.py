@@ -117,6 +117,40 @@ class DJGedrag(unittest.TestCase):
         self.tik("paused", "pj")
         self.assertEqual(self.uit(), [])
 
+    def test_pauze_wordt_idle_geen_herstart(self):
+        """21-12-2026 10:22: pauze (paused), ~30 s later meldt Music Assistant idle. Tot 0.4.7
+        startte de DJ dan na 15 s een nieuw nummer. Nu blijft het stil tot iemand op play drukt."""
+        for d in (self.d, self.maak(dj.NACHTRADIO)):
+            self.w.acties.clear()
+            d.vorige_staat = "playing"
+            for _ in range(3):
+                self.tik("paused", "pj", d=d)
+            for _ in range(30):                      # 5 minuten idle
+                self.tik("idle", d=d)
+            self.assertEqual(d.vervangen, [])
+            self.assertEqual(self.uit(), [])
+            self.assertEqual(self.w.schakelaar, "on")
+            self.tik("playing", "pj", d=d)           # play: gewoon verder, wachtrij niet vervangen
+            self.tik("playing", d=d)
+            self.assertNotIn("replace", d.vervangen)
+            self.assertEqual(self.uit(), [])
+
+    def test_pauze_met_lege_wachtrij_geen_herstart(self):
+        """Pauze op het laatste nummer: ook dan niets herstarten."""
+        d = self.maak(dj.NACHTRADIO, items=4, index=3)
+        d.zet_klaar = lambda enqueue="add": d.vervangen.append(enqueue) or False
+        self.tik("paused", "pj", d=d)
+        for _ in range(10):
+            self.tik("idle", d=d)
+        self.assertNotIn("replace", d.vervangen)
+
+    def test_idle_met_volle_wachtrij_na_herstart_app_geen_herstart(self):
+        """De app herstart terwijl de speler stilstaat (vorige staat onbekend): niets starten."""
+        self.d.vorige_staat = None
+        for _ in range(10):
+            self.tik("idle")
+        self.assertNotIn("replace", self.d.vervangen)
+
     def test_pauze_als_idle_daarna_play_dj_komt_terug(self):
         """Music Assistant meldt pauze als idle: DJ gaat uit. Druk je daarna play, dan komt hij terug
         zonder de wachtrij te vervangen (8-12-2026 16:09 pauze, 16:30 play, 16:53 stil)."""

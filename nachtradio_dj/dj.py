@@ -294,6 +294,7 @@ class DJ:
         self.storing_sinds = None   # sinds wanneer de speler off/unavailable is
         self.herstarts = []         # tijdstippen waarop de DJ een lege wachtrij herstartte
         self.stil_sinds = None      # sinds wanneer de speler idle staat
+        self.gepauzeerd = False     # 0.4.8: speler gepauzeerd door iemand; niets herstarten tot play
         self.stop_persoon = False   # de vermoede stop kwam van een persoon
         self.gestopt_om = None      # wanneer de DJ uitging door een stop: hervat iemand daarna zijn muziek, dan komt hij terug
         self.vorige_staat = None    # staat van de speler bij de vorige controle
@@ -566,6 +567,7 @@ class DJ:
             self.ingepland.clear()
             self.plan = []
             self.vreemd_sinds = None
+            self.gepauzeerd = False
             self.log("DJ aangezet")
             if self.andere and (state(self.andere) or {}).get("state") == "on":
                 # Maar één DJ tegelijk op de speler
@@ -610,6 +612,21 @@ class DJ:
         staat = sp.get("state")
         vorige, self.vorige_staat = self.vorige_staat, staat
 
+        # 0.4.8: pauze blijft pauze. Music Assistant meldt eerst 'paused' en ~30 s later 'idle'.
+        # Tot 0.4.7 zag de DJ die 'idle' na een pauze als een storing en startte hij na 15 s een
+        # nieuw nummer (21-12-2026 10:22 en 10:27). Nu wacht de DJ tot iemand op play drukt.
+        if staat == "paused":
+            self.gepauzeerd = True
+        elif staat == "playing":
+            self.gepauzeerd = False
+        if getattr(self, "gepauzeerd", False) and staat in ("paused", "idle"):
+            if vorige != staat:
+                self.log("gepauzeerd, ik wacht tot iemand op play drukt")
+            self.stop_vermoed = None
+            self.stil_sinds = None
+            self.sensor("gepauzeerd")
+            return
+
         # Bewuste stop of glitch? (0.4.3) De DJ houdt altijd nummers klaar. Stopt de muziek terwijl er
         # nog nummers in de wachtrij staan, of gaf een persoon de opdracht, dan is het bewust: DJ uit.
         # Een glitch laat de wachtrij leeglopen of herstelt zich binnen enkele seconden.
@@ -645,12 +662,13 @@ class DJ:
                 self.sensor(staat)
                 return
 
-        if staat == "idle":
+        if staat == "idle" and resterend == 0:
             # Stilgevallen met lege wachtrij (bv. snel twee keer "volgende"): na 15 seconden zelf herstarten.
+            # Alleen bij een echt lege wachtrij (0.4.8): staan er nog nummers klaar, dan stopte iemand bewust.
             self.stil_sinds = self.stil_sinds or time.time()
         else:
             self.stil_sinds = None
-        if staat == "idle" and time.time() - self.stil_sinds > 15:
+        if staat == "idle" and self.stil_sinds and time.time() - self.stil_sinds > 15:
             self.stil_sinds = None
             # Twee herstarts kort na elkaar zonder resultaat: dan pas opgeven.
             if self.herstarts and time.time() - self.herstarts[-1] < 300 and len(self.herstarts) >= 2:
