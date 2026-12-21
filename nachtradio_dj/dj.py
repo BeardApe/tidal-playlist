@@ -296,7 +296,10 @@ class DJ:
         self.stil_sinds = None      # sinds wanneer de speler idle staat
         self.gepauzeerd = False     # 0.4.8: speler gepauzeerd door iemand; niets herstarten tot play
         self.stop_persoon = False   # de vermoede stop kwam van een persoon
-        self.gestopt_om = None      # wanneer de DJ uitging door een stop: hervat iemand daarna zijn muziek, dan komt hij terug
+        # wanneer de DJ uitging door een stop: hervat iemand daarna zijn muziek, dan komt hij terug.
+        # 0.4.9: bewaard op schijf, zodat een update of herstart van de app het niet wist (21-12-2026 11:24).
+        self.gestopt_om = self.h.get("gestopt_om")
+        self.opgestart = False      # 0.4.9: eerste controle na de start van de app
         self.vorige_staat = None    # staat van de speler bij de vorige controle
         self.stop_vermoed = None    # stilval met volle wachtrij, wacht op bevestiging
         self.vreemd_sinds = None    # sinds wanneer er iets speelt dat niet van de DJ is
@@ -505,9 +508,32 @@ class DJ:
         except Exception as e:
             self.log(f"shuffle uitzetten lukt niet: {fout_tekst(e)}")
 
+    def onthoud_stop(self, tijd):
+        self.gestopt_om = tijd
+        self.h["gestopt_om"] = tijd
+        try:
+            bewaar_historiek(self.h, self.profiel["historiek"])
+        except Exception as e:
+            self.log(f"stop bewaren lukt niet: {fout_tekst(e)}")
+
+    def van_mij(self, q, t):
+        """0.4.9: Music Assistant toont soms een ander nummer van dezelfde artiest dan wat de DJ
+        klaarzette (21-12-2026 18:00: 'Gold In The Air Of Summer' uit de bibliotheek in plaats van
+        'Into the Ring of Fire' van Kings of Convenience). Dat is geen vreemde muziek zolang de
+        artiest van de DJ is of het volgende nummer in de wachtrij van de DJ is."""
+        artiest = eerste_artiest(t.get("artist") or "")
+        if artiest and any(eerste_artiest(e.get("artist") or "") == artiest for e in self.eigen.values()):
+            return True
+        volgend = q.get("next_item") or {}
+        if volgend:
+            n = self.herken(volgend)
+            if not n.get("vreemd"):
+                return True
+        return False
+
     def zet_uit(self, reden, hervatbaar=True):
         self.log(f"DJ gaat uit: {reden}")
-        self.gestopt_om = time.time() if hervatbaar else None
+        self.onthoud_stop(time.time() if hervatbaar else None)
         try:
             actie("input_boolean", "turn_off", {"entity_id": self.schakelaar})
         except Exception as e:
@@ -547,6 +573,7 @@ class DJ:
         grens = time.time() - 7200
         self.ingepland = {k: v for k, v in self.ingepland.items() if v > grens}
 
+        eerste, self.opgestart = not self.opgestart, True   # alleen de allereerste controle na de start
         s = state(self.schakelaar)
         if s is None:
             self.sensor("schakelaar ontbreekt")
@@ -559,6 +586,12 @@ class DJ:
             self.sensor("uit")
             return
 
+        if not self.aan_vorige and eerste and (state(self.speler) or {}).get("state") == "playing":
+            # 0.4.9: de app herstartte (update) terwijl de DJ aan stond en er muziek speelt:
+            # gewoon verder vullen, niet de wachtrij vervangen en het lopende nummer afbreken.
+            self.aan_vorige = True
+            self.vorige_staat = "playing"
+            self.log("app herstart terwijl de muziek speelt, ik vul gewoon verder")
         if not self.aan_vorige:
             # Net aangezet: wachtrij vervangen en meteen beginnen.
             self.aan_vorige = True
@@ -597,11 +630,12 @@ class DJ:
         if q.get("shuffle_enabled"):
             self.shuffle_uit()
         t = self.registreer(q)
-        if t and t.get("vreemd") and sp.get("state") == "playing":
+        if t and t.get("vreemd") and sp.get("state") == "playing" and not self.van_mij(q, t):
             # Er speelt iets dat niet uit Nachtradio komt. Even geduld (overgang), daarna uit.
             self.vreemd_sinds = self.vreemd_sinds or time.time()
             if time.time() - self.vreemd_sinds > 60:
-                self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})", hervatbaar=False)
+                # 0.4.9: hervatbaar, zodat de DJ terugkomt als zijn eigen nummer weer speelt
+                self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})")
                 self.sensor("uit")
             return
         self.vreemd_sinds = None
@@ -615,11 +649,13 @@ class DJ:
         # 0.4.8: pauze blijft pauze. Music Assistant meldt eerst 'paused' en ~30 s later 'idle'.
         # Tot 0.4.7 zag de DJ die 'idle' na een pauze als een storing en startte hij na 15 s een
         # nieuw nummer (21-12-2026 10:22 en 10:27). Nu wacht de DJ tot iemand op play drukt.
-        if staat == "paused":
+        # 0.4.9: Music Assistant meldt ook een opgebruikte wachtrij als 'paused' (21-12-2026 11:43 en
+        # 18:11). Een pauze is het alleen als er nog nummers klaarstaan; anders is het een lege wachtrij.
+        if staat == "paused" and resterend > 0:
             self.gepauzeerd = True
         elif staat == "playing":
             self.gepauzeerd = False
-        if getattr(self, "gepauzeerd", False) and staat in ("paused", "idle"):
+        if self.gepauzeerd and staat in ("paused", "idle"):
             if vorige != staat:
                 self.log("gepauzeerd, ik wacht tot iemand op play drukt")
             self.stop_vermoed = None
@@ -662,13 +698,13 @@ class DJ:
                 self.sensor(staat)
                 return
 
-        if staat == "idle" and resterend == 0:
+        if staat in ("idle", "paused") and resterend == 0:
             # Stilgevallen met lege wachtrij (bv. snel twee keer "volgende"): na 15 seconden zelf herstarten.
             # Alleen bij een echt lege wachtrij (0.4.8): staan er nog nummers klaar, dan stopte iemand bewust.
             self.stil_sinds = self.stil_sinds or time.time()
         else:
             self.stil_sinds = None
-        if staat == "idle" and self.stil_sinds and time.time() - self.stil_sinds > 15:
+        if staat in ("idle", "paused") and self.stil_sinds and time.time() - self.stil_sinds > 15:
             self.stil_sinds = None
             # Twee herstarts kort na elkaar zonder resultaat: dan pas opgeven.
             if self.herstarts and time.time() - self.herstarts[-1] < 300 and len(self.herstarts) >= 2:
@@ -700,19 +736,23 @@ class DJ:
         if not self.gestopt_om:
             return False
         if time.time() - self.gestopt_om > HERVAT_UREN * 3600:
-            self.gestopt_om = None
+            self.onthoud_stop(None)
             return False
         if (state(self.speler) or {}).get("state") != "playing":
             return False
         if self.andere and (state(self.andere) or {}).get("state") == "on":
-            self.gestopt_om = None   # de andere DJ speelt nu
+            self.onthoud_stop(None)   # de andere DJ speelt nu
             return False
-        t = self.registreer(self.wachtrij())
-        if not t or t.get("vreemd"):
-            self.gestopt_om = None   # er speelt iets anders: niet terugkomen
+        q = self.wachtrij()
+        t = self.registreer(q)
+        if not t:
+            return False
+        if t.get("vreemd") and not self.van_mij(q, t):
+            # 0.4.9: niet meteen opgeven (het kan een tussennummer van Music Assistant zijn);
+            # de DJ komt alleen terug als zijn eigen nummer weer speelt, en hooguit HERVAT_UREN lang.
             return False
         self.log(f"muziek hervat met mijn nummer ({t['artist']} - {t['title']}), DJ weer aan")
-        self.gestopt_om = None
+        self.onthoud_stop(None)
         self.aan_vorige = True       # geen 'net aangezet': wachtrij niet vervangen
         self.vorige_staat = "playing"
         self.stop_vermoed = None

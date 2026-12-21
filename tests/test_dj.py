@@ -24,7 +24,8 @@ class Wereld:
 class DJGedrag(unittest.TestCase):
     def setUp(self):
         self.w = w = Wereld()
-        self._oud = (dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool)
+        self._oud = (dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool, dj.bewaar_historiek)
+        self.bewaard = {}
         w.andere = "off"
 
         def state(e):
@@ -41,12 +42,13 @@ class DJGedrag(unittest.TestCase):
         dj.time.time = lambda: w.nu
         dj.laad_historiek = lambda *a, **k: {}
         dj.laad_pool = lambda *a, **k: [1]
+        dj.bewaar_historiek = lambda h, pad=None: self.bewaard.update({pad: dict(h)})
         for profiel in (dj.NACHTRADIO, dj.JAZZ):
             pass
         self.d = self.maak(dj.JAZZ)
 
     def tearDown(self):
-        dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool = self._oud
+        (dj.state, dj.actie, dj.time.time, dj.laad_historiek, dj.laad_pool, dj.bewaar_historiek) = self._oud
 
     def maak(self, profiel, items=10, index=3):
         d = dj.DJ({"speler": "media_player.x", "schakelaar": "input_boolean.test_dj"}, profiel,
@@ -135,14 +137,68 @@ class DJGedrag(unittest.TestCase):
             self.assertNotIn("replace", d.vervangen)
             self.assertEqual(self.uit(), [])
 
-    def test_pauze_met_lege_wachtrij_geen_herstart(self):
-        """Pauze op het laatste nummer: ook dan niets herstarten."""
-        d = self.maak(dj.NACHTRADIO, items=4, index=3)
+    def test_opgebruikte_wachtrij_als_paused_herstart(self):
+        """21-12-2026 11:43 en 18:11: Music Assistant meldt een opgebruikte wachtrij als 'paused'.
+        Met de DJ aan is dat geen pauze: na 15 s begint hij opnieuw."""
+        d = self.maak(dj.NACHTRADIO, items=8, index=7)
         d.zet_klaar = lambda enqueue="add": d.vervangen.append(enqueue) or False
-        self.tik("paused", "pj", d=d)
-        for _ in range(10):
-            self.tik("idle", d=d)
+        for _ in range(4):
+            self.tik("paused", d=d)
+        self.assertIn("replace", d.vervangen)
+        self.assertEqual(self.uit(), [])
+
+    def test_ander_nummer_zelfde_artiest_dj_blijft_aan(self):
+        """21-12-2026 18:00: de DJ zette 'Into the Ring of Fire' klaar, Music Assistant speelde
+        'Gold In The Air Of Summer' (Kings Of Convenience, uit de bibliotheek). DJ bleef niet aan."""
+        self.d.eigen = {"270386434": {"key": "kings of convenience|into the ring of fire",
+                                      "artist": "Kings of Convenience", "title": "Into the Ring of Fire"}}
+        self.huidig_nummer = {"key": "kings of convenience|gold in the air of summer",
+                              "artist": "Kings Of Convenience", "title": "Gold In The Air Of Summer", "vreemd": True}
+        for _ in range(12):
+            self.tik("playing")
+        self.assertEqual(self.uit(), [])
+
+    def test_iets_anders_dan_eigen_nummer_dj_komt_terug(self):
+        """Gaat de DJ uit door een vreemd nummer, dan komt hij terug zodra zijn eigen nummer speelt."""
+        self.huidig_nummer = {"key": "x|y", "artist": "X", "title": "Y", "vreemd": True}
+        for _ in range(8):
+            self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "off")
+        self.huidig_nummer = {"key": "a|b", "artist": "A", "title": "B"}
+        self.tik("playing")
+        self.assertEqual(self.w.schakelaar, "on")
+
+    def test_stop_onthouden_na_herstart_app(self):
+        """21-12-2026: DJ uit om 10:30, update om 10:40 wiste dat, play om 11:24 en om 11:43 stil."""
+        for _ in range(3):
+            self.tik("idle", "pj")
+        self.assertEqual(self.w.schakelaar, "off")
+        opgeslagen = dict(self.bewaard[dj.JAZZ["historiek"]])
+        self.assertTrue(opgeslagen.get("gestopt_om"))
+        dj.laad_historiek = lambda *a, **k: dict(opgeslagen)
+        nieuw = self.maak(dj.JAZZ)
+        nieuw.aan_vorige, nieuw.vorige_staat = False, None
+        self.w.nu += 2400
+        self.tik("playing", d=nieuw)
+        self.assertEqual(self.w.schakelaar, "on")
+        self.assertNotIn("replace", nieuw.vervangen)
+
+    def test_app_herstart_tijdens_spelen_breekt_nummer_niet_af(self):
+        d = self.maak(dj.NACHTRADIO)
+        d.aan_vorige, d.vorige_staat = False, None
+        self.tik("playing", d=d)
+        self.tik("playing", d=d)
         self.assertNotIn("replace", d.vervangen)
+
+    def test_indie_aanzetten_terwijl_jazz_speelt_vervangt_wachtrij(self):
+        """Wie later de DJ aanzet terwijl er al muziek speelt (bv. jazz om 10u), krijgt een nieuwe wachtrij."""
+        d = self.maak(dj.NACHTRADIO)
+        self.w.schakelaar = "off"
+        d.aan_vorige = False
+        self.tik("playing", d=d)
+        self.w.schakelaar = "on"
+        self.tik("playing", d=d)
+        self.assertIn("replace", d.vervangen)
 
     def test_idle_met_volle_wachtrij_na_herstart_app_geen_herstart(self):
         """De app herstart terwijl de speler stilstaat (vorige staat onbekend): niets starten."""
