@@ -1,31 +1,904 @@
 [Blokkades] 65 genres, 50 artiesten en 62 nummers geblokkeerd
 
 ==================================================
-  Playlist update — 2026-12-23 08:24
+  Playlist update — 2026-12-23 13:00
 ==================================================
 
 [Tidal] Ingelogd ✓
 
 [Tidal] Geen tracks ouder dan 30 dagen
 [Spotify] Token verkregen ✓
-  [Purge] My Morning Jacket — How Do You Know
-  [Purge] Fujiya & Miyagi — Electro Karaoke
-  [Purge] aMute — Oh! Le Zeppelin
-  [Purge] Devendra Banhart — Für Hildegard von Bingen
-  [Purge] Softwaver — Early Riser
-  [Purge] Califone — Spiders House
-  [Purge] Sounds from the Ground — Faraway Star
-  [Purge] Devendra Banhart — Carmensita
-  [Purge] State Azure — Time Drift
-  [Purge] Lambchop — Flick
-  [Purge] Northcape — Mackerel Sky
-  [Purge] Boy Harsher — Tough Luck (When You Don’t Call)
-[Purge] 12 ongewenste tracks verwijderd
+[Purge] Geen ongewenste tracks gevonden
+  [Spotify] Fout 401 voor Radio1-Top30
+[Spotify] Radio1-Top30: 0 gekozen uit 0
+  [Spotify] Fout 401 voor Radio1-Wonderland
+[Spotify] Radio1-Wonderland: 0 gekozen uit 0
+  [Spotify] Fout 401 voor NPR-AllSongsConsidered
+[Spotify] NPR-AllSongsConsidered: 0 gekozen uit 0
+  [Spotify] Fout 401 voor GuyGarvey-FinestHour
+[Spotify] GuyGarvey-FinestHour: 0 gekozen uit 0
+  [Spotify] Fout 401 voor LateJunction-Official
+[Spotify] LateJunction-Official: 0 gekozen uit 0
+  [Spotify] Fout 401 voor LaurenLaverne-JustAdded
+[Spotify] LaurenLaverne-JustAdded: 0 gekozen uit 0
+  [Spotify] Fout 401 voor WFUV-NYSlice2026
+[Spotify] WFUV-NYSlice2026: 0 gekozen uit 0
+  [Spotify] Fout 401 voor KCRW-MorningBecomesEclectic
+[Spotify] KCRW-MorningBecomesEclectic: 0 gekozen uit 0
+  [Spotify] Fout 401 voor WXPN-BestNewMusic
+[Spotify] WXPN-BestNewMusic: 0 gekozen uit 0
+  [Spotify] Fout 401 voor GillesPeterson-Saturdays
+[Spotify] GillesPeterson-Saturdays: 0 gekozen uit 0
+[Deezer] 119 ontdekkingen
+[Duyster] uitzending 21-12-2026: 32 nummers
+[Vox] uitzending 12-12-2026: 0 nummers
+[RadioParadise-Mellow] 4 keer gespeeld, 4 nieuw voor jou, 4 gekozen
+[SomaFM-Lush] 18 keer gespeeld, 14 nieuw voor jou, 14 gekozen
+[SomaFM-GrooveSalad] 17 keer gespeeld, 15 nieuw voor jou, 15 gekozen
+[SomaFM-IndiePop] 17 keer gespeeld, 14 nieuw voor jou, 14 gekozen
+[KCRW-Eclectic24] 100 keer gespeeld, 73 nieuw voor jou, 73 gekozen
+[BBC6Music] 29 keer gespeeld, 2 nieuw voor jou, 2 gekozen
+[DoubleJ] 300 keer gespeeld, 160 nieuw voor jou, 160 gekozen
+[TheCurrent] 717 keer gespeeld, 314 nieuw voor jou, 314 gekozen
+[StuBru] 3 keer gespeeld, 1 nieuw voor jou, 1 gekozen
+[Radioeins] 2 keer gespeeld, 2 nieuw voor jou, 2 gekozen
+  [Web] 3FM pagina 12 mislukt: HTTPSConnectionPool(host='www.npo3fm.nl', port=443): Read timed out. (read timeout=30)
+[NPO3FM] 2 keer gespeeld, 1 nieuw voor jou, 1 gekozen
+  [Duyster-archief] uitzending 548 (17-11-2013): 24 nummers
+  [Duyster-archief] uitzending 246 (30-10-2005): 24 nummers
+  [Duyster-archief] uitzending 602 (22-03-2015): 23 nummers
+  [Duyster-archief] uitzending 516 (09-12-2012): 27 nummers
+[Duyster-archief] 98 keer gespeeld, 77 nieuw voor jou, 77 gekozen
+[Radio] 703 nog niet bekende nummers van Duyster en Vuurland
+[Zacht] 47 extra ontdekkingen via Aldous Harding, Jose Gonzalez, Mazzy Star, Morcheeba, Bon Iver, Moses Sumney, Absynthe Minded, The Cinematic Orchestra
+  [Genre] geblokkeerd (Deezer~Beth Orton): Lambchop (alternative country, country, chamber pop)
+  [Genre] geblokkeerd (Deezer~Beth Orton): Lambchop (alternative country, country, chamber pop)
+  [Genre] geblokkeerd (Deezer~Beth Orton): Lambchop (alternative country, country, chamber pop)
+  [Genre] geblokkeerd (Duyster): Xtc (new wave, post punk, psychedelic pop)
+  [Genre] geblokkeerd (SomaFM-GrooveSalad): Alex Cortiz (downbeat, ambient dub)
+  [Genre] geblokkeerd (SomaFM-GrooveSalad): Spunkshine (electronic, hip hop, breakbeat)
+  [Genre] geblokkeerd (SomaFM-GrooveSalad): Tycho (downtempo, idm, chillwave)
+  [Genre] geblokkeerd (SomaFM-IndiePop): Afternoon Bike Ride (downtempo, instrumental, hip hop)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Sweatson Klank, Kondi Band (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Gary Jules (rock, rock and indie)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Eels (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Andy Shauf (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Claptone (electronic, dance, house)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Ten Fé (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Justice (electro house, electro, french electro)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Ernest Ranglin (reggae, rocksteady, session)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Sparklmami (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Nouvelle Vague (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): MGMT (indie rock, psychedelic pop, indie pop)
+  [Genre] geblokkeerd (KCRW-Eclectic24): The Femcels (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Fat Dog (dance punk, ebm, new rave)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Harmony Index (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): omm.. (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Sylvie (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Burna Boy (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Amber Mark (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Cindy Lee (lo fi, experimental rock, noise pop)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Bulgarian Cartrader (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Jun Miyake (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Boy Harsher (electronic, ebm, drone)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Roshâni (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Djo (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Charlotte Adigery (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Payfone (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Dexter Story (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Chico Buarque Ennio Morricone (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Metisse/Terminalhead (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Anderson Paak (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): no suits (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Elton John (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Yukimi (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Silvana Estrada (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Cowboy Malfoy (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Pete Yorn (rock)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Andre Peersiany (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): @ (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Golf Trip (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Marsh (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Art Blakey (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Alex Nicol (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Evann McIntosh (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Duke Ellington (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Fontaines D.C. (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Dawes (folk rock, indie folk, indie rock)
+  [Genre] geblokkeerd (KCRW-Eclectic24): M.I.A. Afrikan Boy (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): The Marías (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Mondo Cozmo (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Hannes Bruniic (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): The Avalanches (plunderphonics, hip hop, electronic)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Wife Support (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Mexican Institute of Sound (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Tinsley Ellis (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Augustana (rock, indie rock, roots rock)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Dexter Story (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Boy Harsher (electronic, ebm, drone)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Matthew Herbert (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Tom Waits (folk, experimental, blues rock)
+  [Genre] geblokkeerd (KCRW-Eclectic24): BODEGA (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): High Highs (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): RIO KOSTA (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): C+C=Maxigross (geen genre-info)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Thao (indie rock, classic pop and rock)
+  [Genre] geblokkeerd (KCRW-Eclectic24): Cardi B. (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): RONA. (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Camille (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): iiO (trance, house)
+  [Genre] geblokkeerd (DoubleJ): Sigur Rós (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): NOFX (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Cat Empire (jazz, ska, reggae)
+  [Genre] geblokkeerd (DoubleJ): Butthole Surfers (psychedelic rock, noise rock, alternative rock)
+  [Genre] geblokkeerd (DoubleJ): Gabriella Cohen (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Baby Rose (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Fine (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Best Coast (indie rock, indie pop, dream pop)
+  [Genre] geblokkeerd (DoubleJ): Boy Harsher (electronic, ebm, drone)
+  [Genre] geblokkeerd (DoubleJ): Little Birdy (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Sophie Ellis-Bextor (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Foo Fighters (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Holy Holy (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): DOBBY (hip hop)
+  [Genre] geblokkeerd (DoubleJ): Bomfunk MC's (hip hop, breakbeat)
+  [Genre] geblokkeerd (DoubleJ): Gotye (rock, pop, indie rock)
+  [Genre] geblokkeerd (DoubleJ): Sleater-Kinney (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Audioslave (alternative rock, hard rock, post grunge)
+  [Genre] geblokkeerd (DoubleJ): Grace Woodroofe (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Mo'Ju (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Chase & Status x Stormzy (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): M.I.A. (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Mountain Goats (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Baauer (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Def FX (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Room 5 (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Death Cab For Cutie (indie rock, indie pop)
+  [Genre] geblokkeerd (DoubleJ): Eliza Hull (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Butterfingers (rock, grunge, malaysia)
+  [Genre] geblokkeerd (DoubleJ): Queens Of The Stone Age (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Goldie (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Temper Trap (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Hozier (soul, blues, indie rock)
+  [Genre] geblokkeerd (DoubleJ): The Peep Tempel (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Dan Sultan (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Kelis (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Church (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Alexisonfire (post hardcore)
+  [Genre] geblokkeerd (DoubleJ): Basement Jaxx (electronic, dance, house)
+  [Genre] geblokkeerd (DoubleJ): Party Dozen (noise rock)
+  [Genre] geblokkeerd (DoubleJ): Jamiroquai (acid jazz, funk)
+  [Genre] geblokkeerd (DoubleJ): Altin Gün (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Chasing Ghosts (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Big Audio Dynamite (rock, electronic, alternative rock)
+  [Genre] geblokkeerd (DoubleJ): Big Thief (indie rock)
+  [Genre] geblokkeerd (DoubleJ): Gerling (alternative rock, australian, electronica)
+  [Genre] geblokkeerd (DoubleJ): Keanu Nelson (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Snoh Aalegra (soul, alternative r&b)
+  [Genre] geblokkeerd (DoubleJ): jayteehazard (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Killers (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Boy & Bear (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Kings Of Leon (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Stardust (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Jamie Hutchings (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Audreys (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Gorillaz (electronic, alternative rock, trip hop)
+  [Genre] geblokkeerd (DoubleJ): Mumford & Sons (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Sampa The Great (hip hop)
+  [Genre] geblokkeerd (DoubleJ): The John Steel Singers (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Stereolab (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): My Chemical Romance (pop punk, alternative rock, emo)
+  [Genre] geblokkeerd (DoubleJ): Snoop Dogg (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Cosmo's Midnight (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Tori Amos (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Los Bitchos (indie, psychedelic rock, indie pop)
+  [Genre] geblokkeerd (DoubleJ): Stella Donnelly (indie rock, singer songwriter)
+  [Genre] geblokkeerd (DoubleJ): Velvet Bloom (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Oasis (britpop, alternative rock)
+  [Genre] geblokkeerd (DoubleJ): Lily Allen (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Roger Sanchez (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Party Dozen (noise rock)
+  [Genre] geblokkeerd (DoubleJ): The Beths (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): C.O.F.F.I.N (punk, skate punk, australia)
+  [Genre] geblokkeerd (DoubleJ): Jeff Buckley (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Busta Rhymes & J Dilla (hip hop)
+  [Genre] geblokkeerd (DoubleJ): The Supermen Lovers (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Georgia Maq (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Onyx (hip hop, east coast hip hop, hardcore hip hop)
+  [Genre] geblokkeerd (DoubleJ): Hot Chip (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Wu-Tang Clan & Mathematics (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Lemons (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Interrupters (punk rock, ska punk)
+  [Genre] geblokkeerd (DoubleJ): Norwood (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Tierra Whack (hip hop)
+  [Genre] geblokkeerd (DoubleJ): Ane Brun (rock, norway, art pop)
+  [Genre] geblokkeerd (DoubleJ): Lambrini Girls (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Damian "Jr. Gong" Marley (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Paul Mac (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Prodigy (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Lupe Fiasco (hip hop, conscious hip hop)
+  [Genre] geblokkeerd (DoubleJ): Diafrix (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Abstrakts (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Donny Benét (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): James Blake (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Meanies (punk)
+  [Genre] geblokkeerd (DoubleJ): Momma (alternative rock, indie rock)
+  [Genre] geblokkeerd (DoubleJ): The Smashing Pumpkins (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Liv Cartledge (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Clouds (techno, hard dance, acid techno)
+  [Genre] geblokkeerd (DoubleJ): Sarah Blasko (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): C.O.F.F.I.N (punk, skate punk, australia)
+  [Genre] geblokkeerd (DoubleJ): Coolio (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Gang Of Youths (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Journey (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Ainslie Wills (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Ricky Albeck (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): The Hives (garage punk, garage rock, indie rock)
+  [Genre] geblokkeerd (DoubleJ): The Detroit Cobras (garage rock, rock and indie)
+  [Genre] geblokkeerd (DoubleJ): Hilltop Hoods (hip hop)
+  [Genre] geblokkeerd (DoubleJ): Norwood (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Katy J Pearson (indie pop, indie folk, singer songwriter)
+  [Genre] geblokkeerd (DoubleJ): Orbital (electronic, techno, ambient techno)
+  [Genre] geblokkeerd (DoubleJ): Eddy Current Suppression Ring (indie rock, garage rock)
+  [Genre] geblokkeerd (DoubleJ): Aphex Twin (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Tierra Whack (hip hop)
+  [Genre] geblokkeerd (DoubleJ): The Herd (psychedelic rock, psychedelic pop)
+  [Genre] geblokkeerd (DoubleJ): BADBADNOTGOOD (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Third Eye Blind (alternative rock, power pop, pop rock)
+  [Genre] geblokkeerd (DoubleJ): Minor Gold (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Candice Lorrae (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): GRUB (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Archie Roach (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Fontaines D.C. (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Arctic Monkeys (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Fontaines D.C. (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Flying Lotus (hip hop, experimental hip hop, instrumental hip hop)
+  [Genre] geblokkeerd (DoubleJ): Planet Funk (electronic rock, alternative dance, house)
+  [Genre] geblokkeerd (DoubleJ): Los Bitchos (indie, psychedelic rock, indie pop)
+  [Genre] geblokkeerd (DoubleJ): Urthboy (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Laura Mvula (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): Robyn (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): RY X (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): TEED (geen genre-info)
+  [Genre] geblokkeerd (DoubleJ): King Missile (art rock)
+  [Genre] geblokkeerd (DoubleJ): The Grates (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Tuxedo (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Linda Lindas (riot grrrl, punk, power pop)
+  [Genre] geblokkeerd (TheCurrent): The Killers (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Tori Amos (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Lord Huron (indie rock, indie folk)
+  [Genre] geblokkeerd (TheCurrent): Slade (glam rock, hard rock)
+  [Genre] geblokkeerd (TheCurrent): The Apples In Stereo (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Mojo Nixon and The Toadliquors (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): SUSTO (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Radiohead (alternative rock, art rock)
+  [Genre] geblokkeerd (TheCurrent): Rilo Kiley (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Cowboy Junkies (folk, contemporary folk, alternative country)
+  [Genre] geblokkeerd (TheCurrent): Florence and the Machine (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Brigitte Calls Me Baby (post punk, new wave, jangle pop)
+  [Genre] geblokkeerd (TheCurrent): Night Moves (indie rock, indie pop)
+  [Genre] geblokkeerd (TheCurrent): The Belair Lip Bombs (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Aubory Bugg (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Mitski (indie rock, rock, singer songwriter)
+  [Genre] geblokkeerd (TheCurrent): Bully (post grunge, indie rock, rock)
+  [Genre] geblokkeerd (TheCurrent): The Pretenders (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Jack White (alternative rock, rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): Minutemen (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Jackson 5 (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Low (slowcore, indie rock)
+  [Genre] geblokkeerd (TheCurrent): Pete Townshend (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Siouxsie and The Banshees (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Royal Guardsmen (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Ween (experimental rock, alternative rock, art rock)
+  [Genre] geblokkeerd (TheCurrent): Jimi Hendrix (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Guided By Voices (indie rock, american, lo fi)
+  [Genre] geblokkeerd (TheCurrent): Dead Kennedys (hardcore punk, punk, punk rock)
+  [Genre] geblokkeerd (TheCurrent): Elastica (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Cold War Kids (indie rock, blues rock, rock)
+  [Genre] geblokkeerd (TheCurrent): Turnstile (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Richard Hell and The Voidoids (punk, punk rock)
+  [Genre] geblokkeerd (TheCurrent): Beck (alternative rock, folk rock)
+  [Genre] geblokkeerd (TheCurrent): Trailer Trash (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Erykah Badu and The Alchemist (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Nirvana (grunge)
+  [Genre] geblokkeerd (TheCurrent): Phantogram (electropop, indie pop, ambient pop)
+  [Genre] geblokkeerd (TheCurrent): Wyclef Jean (hip hop)
+  [Genre] geblokkeerd (TheCurrent): Conor Oberst (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Doves (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): R.E.M. (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Kashus Culpepper (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Atmosphere (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Guided By Voices (indie rock, american, lo fi)
+  [Genre] geblokkeerd (TheCurrent): Beach Weather (rock and roll)
+  [Genre] geblokkeerd (TheCurrent): My Morning Jacket (alternative rock, indie rock, psychedelic rock)
+  [Genre] geblokkeerd (TheCurrent): Alanis Morissette (alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Irma Thomas (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Charo (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Black Joe Lewis and The Honeybears (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Bartees Strange (rock, british, singer songwriter)
+  [Genre] geblokkeerd (TheCurrent): Yard Act (indie rock, post punk)
+  [Genre] geblokkeerd (TheCurrent): Phoenix (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Social Distortion (punk, cowpunk, pigfuck)
+  [Genre] geblokkeerd (TheCurrent): Geese (indie rock, art punk)
+  [Genre] geblokkeerd (TheCurrent): Lupe Fiasco (hip hop, conscious hip hop)
+  [Genre] geblokkeerd (TheCurrent): Jack White (alternative rock, rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): Robert Glasper (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Middle Kids (indie rock)
+  [Genre] geblokkeerd (TheCurrent): Middle Kids (indie rock)
+  [Genre] geblokkeerd (TheCurrent): The Fratellis (indie rock, rock)
+  [Genre] geblokkeerd (TheCurrent): The Police (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Run DMC (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Frank Turner (folk punk, folk)
+  [Genre] geblokkeerd (TheCurrent): Orchestre Poly-Rythmo (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Michigander (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Polyphonic Spree (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Mk.gee (neo psychedelia, dream pop, indietronica)
+  [Genre] geblokkeerd (TheCurrent): Cage The Elephant (alternative rock, indie rock, garage rock)
+  [Genre] geblokkeerd (TheCurrent): TALK (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Isaac Hayes (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Jack White (alternative rock, rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): Motion City Soundtrack (punk, pop punk, rock and indie)
+  [Genre] geblokkeerd (TheCurrent): Phantogram (electropop, indie pop, ambient pop)
+  [Genre] geblokkeerd (TheCurrent): The Offspring (punk rock)
+  [Genre] geblokkeerd (TheCurrent): Electric Jingle (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Wreckless Strangers (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Cure (post punk, new wave, gothic rock)
+  [Genre] geblokkeerd (TheCurrent): Sonic Youth (alternative rock, noise rock, experimental rock)
+  [Genre] geblokkeerd (TheCurrent): Frank Ocean (contemporary r&b, pop, r&b)
+  [Genre] geblokkeerd (TheCurrent): Leonard Cohen and U2 (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Bad Plus (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): KELS (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Vince Staples (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Spoon (indie rock, alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Hermanos Gutierrez (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Spoon (indie rock, alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Alvvays (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Patsy Cline (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Silversun Pickups (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Ramones (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Kendrick Lamar (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Go Go's (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): papa mbye (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Olivia Rodrigo (pop, pop rock, pop punk)
+  [Genre] geblokkeerd (TheCurrent): beabadoobee (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): J. Roddy Walston and The Business (hard rock, southern rock, rock and roll)
+  [Genre] geblokkeerd (TheCurrent): Parquet Courts (indie rock, post punk, post punk revival)
+  [Genre] geblokkeerd (TheCurrent): Morphine (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Kendrick Lamar (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Caroline Smith (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Emma Ogier (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Stephen Malkmus and The Jicks (alternative rock, rock and indie)
+  [Genre] geblokkeerd (TheCurrent): Joan Jett and the Blackhearts (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Jason Isbell And The 400 Unit (country)
+  [Genre] geblokkeerd (TheCurrent): Husker Du (alternative rock, hardcore punk)
+  [Genre] geblokkeerd (TheCurrent): Sahn (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Mountain Goats (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Beatles (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Stephen Wilson Jr. (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Arrested Development (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Killers (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Roots (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Clash (punk rock)
+  [Genre] geblokkeerd (TheCurrent): mary in the junkyard (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Calexico (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Built To Spill (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Gorillaz (electronic, alternative rock, trip hop)
+  [Genre] geblokkeerd (TheCurrent): The Soviettes (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Anna Graves (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The XX (indie pop, alternative dance, indietronica)
+  [Genre] geblokkeerd (TheCurrent): X (punk rock)
+  [Genre] geblokkeerd (TheCurrent): The Black Keys (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Avalanches (plunderphonics, hip hop, electronic)
+  [Genre] geblokkeerd (TheCurrent): Glen Campbell (country)
+  [Genre] geblokkeerd (TheCurrent): Bjork (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Soul Asylum (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Snow Patrol (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Decemberists (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Alt-J (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Haute and Freddy (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Willie Nelson (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Jamie xx (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Wire (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Wet Leg (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Elvis Costello (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Beck (alternative rock, folk rock)
+  [Genre] geblokkeerd (TheCurrent): Janis Joplin (psychedelic rock, blues rock, rock)
+  [Genre] geblokkeerd (TheCurrent): OK Go (alternative rock, indie rock, united states)
+  [Genre] geblokkeerd (TheCurrent): The Pretenders (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Yeasayer (indie rock)
+  [Genre] geblokkeerd (TheCurrent): The Last Dinner Party (indie rock, glam rock, baroque pop)
+  [Genre] geblokkeerd (TheCurrent): Harry J Allstars (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Beths (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Cher (pop, rock)
+  [Genre] geblokkeerd (TheCurrent): Fiona Apple (rock, art pop, piano rock)
+  [Genre] geblokkeerd (TheCurrent): The Hopefuls (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Raveonettes (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Old 97's (power pop, country rock, alternative country)
+  [Genre] geblokkeerd (TheCurrent): Chaz Kangas (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The New Standards (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Doechii and SZA (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Rolling Stones (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Death Cab for Cutie (indie rock, indie pop)
+  [Genre] geblokkeerd (TheCurrent): Imogen Heap (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Cure (post punk, new wave, gothic rock)
+  [Genre] geblokkeerd (TheCurrent): Grant Hart (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Hippo Campus (indie pop, indie rock, dream pop)
+  [Genre] geblokkeerd (TheCurrent): The Black Keys (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Tommy Lefroy (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Brigitte Calls Me Baby (post punk, new wave, jangle pop)
+  [Genre] geblokkeerd (TheCurrent): Fontaines D.C (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Brittany Howard (alternative rock, indie rock, americana)
+  [Genre] geblokkeerd (TheCurrent): Pearl Jam (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Cactus Blossoms (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Echo and the Bunnymen (post punk, alternative rock, neo psychedelia)
+  [Genre] geblokkeerd (TheCurrent): Brandi Carlile (country, singer songwriter, folk rock)
+  [Genre] geblokkeerd (TheCurrent): Indigo Girls (folk rock, folk, singer/songwriter)
+  [Genre] geblokkeerd (TheCurrent): Yeah Yeah Yeahs (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Meaghan Smith (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Rolling Stones (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Squeeze (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Dennis Lloyd (pop, reggae)
+  [Genre] geblokkeerd (TheCurrent): Marah (rock and indie)
+  [Genre] geblokkeerd (TheCurrent): Nirvana (grunge)
+  [Genre] geblokkeerd (TheCurrent): St. Paul and the Broken Bones (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Bartees Strange (rock, british, singer songwriter)
+  [Genre] geblokkeerd (TheCurrent): Vampire Weekend (indie rock, indie pop)
+  [Genre] geblokkeerd (TheCurrent): Lucinda Williams (country, folk)
+  [Genre] geblokkeerd (TheCurrent): Fishbone (ska, funk rock)
+  [Genre] geblokkeerd (TheCurrent): Weezer (alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Albert King (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Wilco (alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Big Star (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Michael Kiwanuka (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Durry (indie rock)
+  [Genre] geblokkeerd (TheCurrent): Hole (alternative rock, grunge)
+  [Genre] geblokkeerd (TheCurrent): Car Seat Headrest (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Florence and the Machine (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Green Day (punk rock, pop punk)
+  [Genre] geblokkeerd (TheCurrent): Yard Act (indie rock, post punk)
+  [Genre] geblokkeerd (TheCurrent): My Morning Jacket (alternative rock, indie rock, psychedelic rock)
+  [Genre] geblokkeerd (TheCurrent): Megasound (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Kindred Valley (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Elvis Presley (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Michigander (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Bootsy Collins (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Bad Bad Hats (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Parliament (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Tyler The Creator (hip hop, horrorcore, hardcore hip hop)
+  [Genre] geblokkeerd (TheCurrent): HAIM (rock, pop, indie rock)
+  [Genre] geblokkeerd (TheCurrent): The Replacements (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Suicide Commandos (christian hardcore)
+  [Genre] geblokkeerd (TheCurrent): Betty Everett (soul, classic pop and rock, 2008 universal fire victim)
+  [Genre] geblokkeerd (TheCurrent): Beck (alternative rock, folk rock)
+  [Genre] geblokkeerd (TheCurrent): Queen Latifah (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): JD McPherson (rockabilly, rhythm and blues, rock and roll)
+  [Genre] geblokkeerd (TheCurrent): Big Star (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Low Cut Connie (rock and roll)
+  [Genre] geblokkeerd (TheCurrent): Badfinger (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Beastie Boys (hip hop, rap rock)
+  [Genre] geblokkeerd (TheCurrent): Big Red Machine (post rock, experimental, indie pop)
+  [Genre] geblokkeerd (TheCurrent): Jack White (alternative rock, rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): Wolfmother (hard rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): My New Band Believe (art rock)
+  [Genre] geblokkeerd (TheCurrent): The Revivalists (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Aretha Franklin (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Bad Plus (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Tragically Hip (rock, canadian, folk rock)
+  [Genre] geblokkeerd (TheCurrent): Twisted Teens (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Kacey Musgraves (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Suburbs (punk rock, new wave)
+  [Genre] geblokkeerd (TheCurrent): Caroline Polachek (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Muse (alternative rock, rock)
+  [Genre] geblokkeerd (TheCurrent): Jamiroquai (acid jazz, funk)
+  [Genre] geblokkeerd (TheCurrent): Billy Bragg (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Animals (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Michigander (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Sasami (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Delta Spirit (indie rock, americana)
+  [Genre] geblokkeerd (TheCurrent): The Hives (garage punk, garage rock, indie rock)
+  [Genre] geblokkeerd (TheCurrent): The Beths (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Porch Light (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Stevie Wonder (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Queen and David Bowie (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Soul Asylum (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Superchunk (rock, indie rock)
+  [Genre] geblokkeerd (TheCurrent): Talking Heads (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Television (post punk, art punk, art rock)
+  [Genre] geblokkeerd (TheCurrent): Passion Pit (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Rod Stewart (rock, blues rock)
+  [Genre] geblokkeerd (TheCurrent): Chuck Berry (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Toots and the Maytals (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Vampire Weekend (indie rock, indie pop)
+  [Genre] geblokkeerd (TheCurrent): The Staves and yMusic (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Chance The Rapper (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Gorillaz (electronic, alternative rock, trip hop)
+  [Genre] geblokkeerd (TheCurrent): Wanda Jackson (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Dessa (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Beach Boys (surf rock, pop)
+  [Genre] geblokkeerd (TheCurrent): Jean Dawson (indie rock, experimental pop, alternative hip hop)
+  [Genre] geblokkeerd (TheCurrent): ASAP Rocky (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Loretta Lynn (country, honky tonk)
+  [Genre] geblokkeerd (TheCurrent): Trip Shakespeare (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Ecca Vandal (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Pixies (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): LAAMAR (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The 4 Seasons (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Ben Kweller (rock, singer songwriter, indie rock)
+  [Genre] geblokkeerd (TheCurrent): Sugar (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Jimmy Eat World (alternative rock, emo, pop punk)
+  [Genre] geblokkeerd (TheCurrent): Alvin and the Chipmunks (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Jam (new wave, mod revival, power pop)
+  [Genre] geblokkeerd (TheCurrent): Cheap Trick (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Anna Graves (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): My Morning Jacket (alternative rock, indie rock, psychedelic rock)
+  [Genre] geblokkeerd (TheCurrent): The Smashing Pumpkins (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Midnight Oil (rock, alternative rock, australian)
+  [Genre] geblokkeerd (TheCurrent): The Dickies (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Red Hot Chili Peppers (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Garbage (alternative rock)
+  [Genre] geblokkeerd (TheCurrent): Prince and the Revolution (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Michigander (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Yardbirds (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): The Beatles (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Nirvana (grunge)
+  [Genre] geblokkeerd (TheCurrent): Turnstile (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Florence and the Machine (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Elvis Costello (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): JD McPherson (rockabilly, rhythm and blues, rock and roll)
+  [Genre] geblokkeerd (TheCurrent): The Beatles (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Minus 5 (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Social Distortion (punk, cowpunk, pigfuck)
+  [Genre] geblokkeerd (TheCurrent): David Byrne (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): sombr (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Zach Bryan (country)
+  [Genre] geblokkeerd (TheCurrent): Aimee Mann (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Bad Bad Hats (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Ramones (geen genre-info)
+  [Genre] geblokkeerd (TheCurrent): Dr. John (psychedelic rock, funk, new orleans r&b)
+  [Genre] geblokkeerd (Duyster-archief): Bonnie 'Prince' Billy (folk, alt country, singer songwriter)
+  [Genre] geblokkeerd (Duyster-archief): Lambchop (alternative country, country, chamber pop)
+  [Genre] geblokkeerd (Duyster-archief): Inventions (ambient, post rock)
+  [Genre] geblokkeerd (Duyster-archief): Múm (post rock, electronic, indietronica)
+  [Genre] geblokkeerd (Duyster-archief): Baths (electronic, glitch, futurepop)
+  [Genre] geblokkeerd (Duyster-archief): Julia Holter (art pop, electronic, ambient)
+  [Genre] geblokkeerd (Deezer~Aldous Harding): Lambchop (alternative country, country, chamber pop)
+  [Genre] geblokkeerd (Deezer~Aldous Harding): Lambchop (alternative country, country, chamber pop)
+[Artiest] 22 tracks van geblokkeerde artiesten overgeslagen
+
+Totaal kandidaten na filtering: 335
 Huidig in playlist: 5678
 
-[Rust] 0 nummers gemeten via ReccoBeats, 1003 geschat uit bron en genres
-[Rust] Verdeling: niveau 1: 453, niveau 2: 874, niveau 3: 1280, niveau 4: 1919, niveau 5: 1152
-[State] Opgeslagen: 10378 geziene tracks, 5678 in playlist_log
+  ✓ [Duyster] Portland — Love Together
+  ✓ [Duyster] Nelly Furtado — Turn Off The Light
+  ✓ [Duyster] The Beautiful South — Dumb
+  ✓ [Duyster] Jan Verstraeten — Wolfman
+  ✓ [Duyster] GabrielsFt.Say She She — Break It
+  ✓ [Duyster] Tamikrest — Imanin
+  ✓ [Duyster] The Beach Boys — Heroes and villains
+  ✓ [Duyster] George Thorogood And The Destroyers — Move it on over
+  ✓ [Duyster] Shirley And Lee — Let the good times roll
+  ✓ [Duyster] Raymond Van Het Groenewoud — Verlaten gebouw
+  ✓ [Duyster] Alanis Morissette — Thank U
+  ✓ [Duyster] Little Simz — I Love You, I Hate You
+  ✗ [Duyster] Joss Stone — Super duper love (Are you digging on me) (niet gevonden op Tidal)
+  ✓ [Duyster] Obongjayar — Give Me More
+  ✓ [Duyster] The Source — You Got The Love
+  – [Duyster] JusticeFt.Tame Impala, Sza, King Gizzard & The Lizard Wizard — Flower In A Hurricane (andere versie staat er al of stond er al)
+  ✓ [Duyster] Doe Maar — Pa
+  ✓ [Duyster] Jay-Z — 99 Problems
+  ✓ [Duyster] Bram Vermeulen — Samen
+  ✓ [Duyster] World Party — Is it like today?
+  ✓ [Duyster] Hannelore Bedert — Hart van mij
+  ✓ [Duyster] Bob Dylan — Mozambique
+  ✓ [Duyster] Paolo Conte — Dragon
+  ✓ [Duyster] Joost Belinfante — Het Donker van de Nacht
+  ✓ [Radioeins] Hot Chip — Random Violence (Radio Edit)
+  ✓ [BBC6Music] Slate — Lantern
+  ✓ [BBC6Music] Jonah Yano — The Door
+  ✓ [StuBru] Joost — Europapa
+  – [NPO3FM] Micha — In The Dark (Themalied 3Fm Serious Request 2026) (andere versie staat er al of stond er al)
+  ✗ [Radioeins] Sassy 009 feat. Blood Orange — Tell Me (Jam City Remix) (Edit) (niet gevonden op Tidal)
+  ✓ [Deezer~Sade] Simply Red — Sunrise
+  ✓ [SomaFM-IndiePop] Alicia Clara — I Let My Plant Die
+  – [Deezer~James Vincent McMorrow] Benjamin Francis Leftwich — Shine (Kygo Remix) (andere versie staat er al of stond er al)
+  ✓ [TheCurrent] Lucius — Turn It Around
+  ✓ [Deezer~Feist] Beirut — Arctic Forest
+  ✓ [Duyster-archief] In Tall Buildings — I'll Be Up Soon
+  ✓ [Duyster-archief] Ansatz Der Maschine — The Last Fire
+  ✓ [Deezer~Lamb] Goldfrapp — Paper Bag
+  ✗ [Duyster-archief] Annelies Monseré — I Might Never See (niet gevonden op Tidal)
+  ✓ [SomaFM-IndiePop] Mates Of State — Sway
+  ✓ [Duyster-archief] Grandaddy — He's Simple, He's Dumb, He's the Pilot
+  ✗ [Duyster-archief] Sumie — Never Wanted To Be (niet gevonden op Tidal)
+  ✓ [SomaFM-Lush] Jorane — Pour Ton Souire
+  – [Deezer~The Cardigans] Starsailor — Silence Is Easy (al toegevoegd op 2026-12-13)
+  ✓ [TheCurrent] Billie Eilish — All The Good Girls Go To Hell
+  ✓ [Deezer~Moloko] Róisín Murphy — Ruby Blue
+  ✓ [TheCurrent] Etta James — At Last
+  ✗ [SomaFM-Lush] Soulstice — Where We're You (niet gevonden op Tidal)
+  ✓ [Duyster-archief] Sufjan Stevens — Justice Delivers Its Death
+  – [Deezer~London Grammar] Moby — Natural Blues (al toegevoegd op 2026-12-08)
+  ✓ [DoubleJ] Marie Davidson — Work It
+  ✓ [Deezer~Sade] Simply Red — Stars
+  – [Deezer~Volcano Choir] Fleet Foxes — Helplessness Blues (al toegevoegd op 2026-10-09)
+  ✓ [Deezer~Arcade Fire] The Dandy Warhols — Kiss Off
+  ✓ [Duyster-archief] Will Samson — Cathedrals
+  ✓ [SomaFM-IndiePop] Beths — Metal
+  ✓ [TheCurrent] David Bowie — Fashion
+  ✓ [Duyster-archief] At the Close of Every Day — 40 years
+  ✓ [Duyster-archief] At the Close of Every Day — September Grass
+  ✓ [Deezer~Camera Obscura] Angel Olsen — Give It Up
+  ✓ [Deezer~Absynthe Minded] Mud Flow — Five Against Six
+  ✓ [Duyster-archief] Will Samson — Painting a Horizon
+  ✓ [Duyster-archief] Glen Hansard — Farewell Transmission
+  ✓ [SomaFM-IndiePop] Wolf Parade — Dear Sons And Daughters Of Hungry Ghosts
+  ✓ [Duyster-archief] Constantines — Shine a Light
+  ✓ [Deezer~Sade] George Michael — Cowboys and Angels (2010 Remastered Version)
+  ✓ [Deezer~Sade] George Michael — Don't Let the Sun Go Down on Me
+  – [Deezer~Novo Amor] Vancouver Sleep Clinic — Someone To Stay (andere versie staat er al of stond er al)
+  – [Deezer~Cigarettes After Sex] Mitski — Pink in the Night (al toegevoegd op 2026-12-08)
+  ✓ [Duyster-archief] Seam — Sometimes I Forget
+  ✓ [DoubleJ] Ou Est Le Swimming Pool — Dance The Way I Feel
+  – [Deezer~James Vincent McMorrow] Benjamin Francis Leftwich — Stole You Away (al toegevoegd op 2026-12-06)
+  ✓ [Deezer~Feist] Beirut — Santa Fe
+  – [Deezer~Sufjan Stevens] Elliott Smith — Somebody That I Used To Know (al toegevoegd op 2026-04-06)
+  – [Deezer~Parov Stelar] Sofi Tukker — Purple Hat (al toegevoegd op 2026-12-16)
+  ✓ [Deezer~Lamb] Elsiane — Slowbirth
+  ✓ [SomaFM-Lush] Hector Zazou & Barbara Eramo & Stefano Saletti — I Feel Love
+  ✓ [DoubleJ] Aloe Blacc — I Need A Dollar
+  ✓ [KCRW-Eclectic24] Pearl & The Oysters — Sous la lune mandarine
+  ✓ [Duyster-archief] At the Close of Every Day — Oude man
+  ✓ [SomaFM-GrooveSalad] Smooth Genestar — Void City Arrival
+  ✓ [SomaFM-GrooveSalad] Klangstein — One
+  – [Deezer~London Grammar] Moby — Porcelain (al toegevoegd op 2026-06-15)
+  ✓ [Deezer~Moloko] Basement Jaxx — where's my head at _
+  ✓ [DoubleJ] Damien Rice — Cannonball
+  ✓ [SomaFM-IndiePop] Backhouse — Reflections
+  ✓ [SomaFM-Lush] Vok — Hiding (Marconi Union Remix)
+  ✓ [Deezer~Everything But The Girl] Bryan Ferry — Love Is the Drug
+  ✓ [Duyster-archief] Tortoise — Djed
+  ✓ [TheCurrent] Prince — Sometimes It Snows In April
+  ✓ [Deezer~Everything But The Girl] Bryan Ferry — Loop De Li
+  ✓ [Duyster-archief] Stumbleine — Fade Into You (feat. Steffaloo)
+  ✓ [TheCurrent] She and Him — Christmas Day
+  ✓ [Deezer~Parov Stelar] Jabberwocky — Fog
+  – [Deezer~Moloko] Róisín Murphy — Simulation (Mano Le Tough Remix) (al toegevoegd op 2026-12-22)
+  – [Deezer~Volcano Choir] Iron & Wine — Time After Time (al toegevoegd op 2026-12-04)
+  ✓ [Duyster-archief] Four Tet — You Could Ruin My Day
+  ✓ [Deezer~Novo Amor] Vancouver Sleep Clinic — Middle Of Nowhere
+  ✓ [Deezer~Texas] The Corrs — What Can I Do (MTV Unplugged Version)
+  ✓ [Deezer~Texas] Simple Minds — Don't You (Forget About Me)
+  ✓ [Duyster-archief] Drekka — Something for Jhonn
+  ✓ [Deezer~Sade] Simply Red — Holding Back The Years
+  ✓ [Duyster-archief] Nat Baldwin — Lake Erie
+  ✓ [SomaFM-GrooveSalad] Quantic — Fresh Rhythm
+  ✓ [Deezer~Feist] Beirut — Guyamas Sonora
+  ✓ [SomaFM-IndiePop] Orwells, The — Who Needs You
+  ✓ [Duyster-archief] Youth Lagoon — Dropla
+  – [Deezer~Sufjan Stevens] Fleet Foxes — If You Need To, Keep Time on Me (al toegevoegd op 2026-12-09)
+  ✓ [DoubleJ] Ben Lee — Something Borrowed, Something Blue
+  ✗ [Duyster-archief] Vollmar — Feels Good Hurts (niet gevonden op Tidal)
+  – [Deezer~Lamb] Goldfrapp — Strict Machine (al toegevoegd op 2026-06-08)
+  ✓ [Deezer~Parov Stelar] Sofi Tukker — Barthelona
+  ✓ [DoubleJ] Meg Washington — My Heart Is A Wheel
+  ✓ [Duyster-archief] Teho Teardo & Blixa Bargeld — Alone with the Moon
+  ✓ [SomaFM-Lush] Lonesome Animals — Soft Light
+  ✓ [Deezer~Parov Stelar] Jabberwocky — La Yara
+  – [Deezer~Beth Orton] Fink — Warm Shadow (al toegevoegd op 2026-12-07)
+  ✓ [DoubleJ] Jens Lekman — The Opposite Of Hallelujah
+  ✓ [Duyster-archief] Great Lake Swimmers — Where in the World Are You
+  – [Deezer~Feist] This Is The Kit — Safety Valve (al toegevoegd op 2026-11-10)
+  – [Deezer~Sufjan Stevens] Fleet Foxes — Ragged Wood (al toegevoegd op 2026-08-24)
+  ✓ [DoubleJ] Bentley Rhythm Ace — Bentley's Gonna Sort You Out!
+  ✓ [KCRW-Eclectic24] Poolside — Take Me Home
+  – [Deezer~London Grammar] Moby — Extreme Ways (al toegevoegd op 2026-12-05)
+  – [Deezer~Cigarettes After Sex] Sleeping After Pills — Cuddle (al toegevoegd op 2026-12-06)
+  ✓ [Deezer~James Vincent McMorrow] Matt Corby — Bricks
+  ✓ [Deezer~Beth Orton] Fink — What Would You Call Yourself
+  – [Deezer~Arcade Fire] Anna Calvi — Ain't No Grave (al toegevoegd op 2026-12-07)
+  – [Duyster-archief] Belle and Sebastian — The State I Am In (andere versie staat er al of stond er al)
+  ✗ [SomaFM-GrooveSalad] Electric Skychurch — Silver Froth (niet gevonden op Tidal)
+  ✓ [Deezer~Absynthe Minded] Mud Flow — Chemicals
+  – [Deezer~Grace Jones] Blondie — The Tide Is High (Edit) (al toegevoegd op 2026-12-16)
+  ✓ [Deezer~The Cardigans] Starsailor — Keep Us Together
+  – [Deezer~The Cardigans] Starsailor — Poor Misguided Fool (al toegevoegd op 2026-12-06)
+  ✓ [Duyster-archief] South San Gabriel — I Am Six Pounds of Dynamite
+  ✓ [SomaFM-IndiePop] ...And You Will Know Us By The Trail Of Dead — Relative Ways
+  ✓ [Duyster-archief] At the Close of Every Day — All Things End in Water
+  ✓ [Duyster-archief] D.D Dumbo — Tropical Oceans
+  ✓ [SomaFM-IndiePop] Radiation City — Butter
+  ✓ [Duyster-archief] Flako — Twelve Oclock Shadow
+  ✓ [Duyster-archief] Sebadoh — Vampire
+  ✓ [SomaFM-GrooveSalad] Sine — Lazy Sunday
+  ✓ [SomaFM-GrooveSalad] Lemongrass — Sunrise On Fujiyama
+  ✓ [Deezer~Everything But The Girl] Pet Shop Boys — Domino dancing (2023 Remaster)
+  ✓ [RadioParadise-Mellow] Neko Case — The Next Time You Say Forever
+  ✓ [Deezer~Feist] This Is The Kit — Show Me So
+  – [Deezer~Camera Obscura] Yo La Tengo — Let's Save Tony Orlando's House (al toegevoegd op 2026-12-06)
+  ✓ [Deezer~Absynthe Minded] School Is Cool — Black Dog Panting
+  – [Duyster-archief] Belle and Sebastian — The Model (staat al in playlist)
+  – [Deezer~Rhye] Chet Faker — No Diggity (al toegevoegd op 2026-12-02)
+  ✓ [SomaFM-GrooveSalad] Nacho Sotomayor — In Music
+  ✓ [TheCurrent] The Blue Nile — Tinseltown in the Rain
+  ✓ [Deezer~Arcade Fire] Anna Calvi — Wish
+  ✓ [Deezer~Novo Amor] Vancouver Sleep Clinic — Love You Like I Do
+  ✓ [KCRW-Eclectic24] Supertaste — Chemistry (feat. Darianna Everett)
+  ✓ [SomaFM-IndiePop] New Pornographers — Last And Beautiful
+  ✗ [SomaFM-Lush] Reno — Thinking About The Good Times (niet gevonden op Tidal)
+  ✓ [Duyster-archief] Drekka — Possibilities
+  – [Deezer~Novo Amor] Tom Rosenthal — It's Ok (al toegevoegd op 2026-12-08)
+  – [Deezer~Rhye] Chet Faker — Low (al toegevoegd op 2026-12-08)
+  ✓ [SomaFM-GrooveSalad] Tosca — Naschkatze
+  ✓ [TheCurrent] Sharon Jones and The Dap-Kings — Ain't No Chimneys In The Projects
+  ✓ [Deezer~Lamb] Elsiane — Unstable
+  ✓ [Deezer~James Vincent McMorrow] Matt Corby — Resolution
+  ✗ [SomaFM-GrooveSalad] Leggo Beast — Oxymoron (niet gevonden op Tidal)
+  – [KCRW-Eclectic24] Phoebe Snow — Harpo’s Blues (andere versie staat er al of stond er al)
+  ✗ [Duyster-archief] Annelies Monseré — You Were On My Side (niet gevonden op Tidal)
+  ✓ [Duyster-archief] Danger Mouse & Sparklehorse — Revenge (feat. The Flaming Lips)
+  ✓ [TheCurrent] Corinne Bailey Rae — New York Transit Queen
+  ✓ [Duyster-archief] Kings of Convenience — The Weight of My Words
+  ✓ [Deezer~James Vincent McMorrow] Matt Corby — Sooth Lady Wine
+  ✓ [Deezer~Lamb] Elsiane — Ecclesia
+  ✓ [TheCurrent] Janet Jackson — What Have You Done for Me Lately
+  ✓ [Duyster-archief] Pinback — Diminished
+  ✓ [Duyster-archief] Eraas — Initiation
+  ✓ [Deezer~Parov Stelar] Jabberwocky — G-SPEC
+  ✓ [Duyster-archief] Califone — Moonbath.Brainsalt.A.Holy.Fool
+  ✓ [Deezer~Beth Orton] Fink — Pilgrim
+  – [Deezer~Camera Obscura] Angel Olsen — Some things Cosmic (al toegevoegd op 2026-08-31)
+  ✓ [Deezer~Novo Amor] Tom Rosenthal — Go Solo
+  ✓ [RadioParadise-Mellow] The Beatles — Things We Said Today
+  ✗ [SomaFM-Lush] Artemis — Auralei (niet gevonden op Tidal)
+  ✓ [Deezer~Cigarettes After Sex] Mitski — Francis Forever
+  – [Deezer~Novo Amor] Tom Rosenthal — Keep Me Warm (al toegevoegd op 2026-12-09)
+  ✓ [KCRW-Eclectic24] galdive — Gravity
+  ✗ [Duyster-archief] Ormonde — Beach (niet gevonden op Tidal)
+  ✓ [SomaFM-Lush] Govinda — Can't Forget The Day
+  ✓ [TheCurrent] Remi Wolf — I Won't Cry
+  ✓ [Deezer~Texas] The Corrs — Runaway
+  ✓ [Deezer~Grace Jones] Prince — The Beautiful Ones
+  ✓ [Duyster-archief] Dustin O'Halloran — A Great Divide
+  ✓ [TheCurrent] The Miracles — O Holy Night
+  ✓ [DoubleJ] Jessie Ware — No Consequences
+  ✓ [SomaFM-Lush] micatone — run
+  ✓ [SomaFM-IndiePop] Frontperson — Reach Out
+  – [Deezer~Arcade Fire] The Dandy Warhols — Get Off (al toegevoegd op 2026-12-12)
+  ✓ [Deezer~Rhye] Benny Sings — Sunny Afternoon
+  ✗ [Duyster-archief] Will Samson — Interview (niet gevonden op Tidal)
+  ✓ [Deezer~Rhye] Benny Sings — Pyjamas (feat. Remi Wolf)
+  – [Deezer~Lamb] Goldfrapp — Ride a White Horse (al toegevoegd op 2026-12-12)
+  ✓ [SomaFM-GrooveSalad] Thomas Lemmer — Faith
+  ✓ [Duyster-archief] Mad About Mountains — Don't Be Angry
+  ✓ [KCRW-Eclectic24] Kurt Elling — Samurai Cowboy
+  ✓ [Duyster-archief] Azita — It's Understanding
+  ✓ [Duyster-archief] At the Close of Every Day — Bang
+  – [Deezer~Moloko] Basement Jaxx — Where's Your Head At (Radio Edit) (al toegevoegd op 2026-12-06)
+  ✓ [Duyster-archief] Blackie & The Oohoos — Sad & Blue
+  ✓ [Deezer~Sade] George Michael — One More Try (Remastered)
+  ✓ [Duyster-archief] Scott Matthew — Darklands
+  ✓ [Duyster-archief] At the Close of Every Day — De zee en Ko
+  ✗ [Duyster-archief] Annelies Monseré — We'll Dance (niet gevonden op Tidal)
+  ✓ [Duyster-archief] My Bloody Valentine — Sometimes
+  – [Deezer~Everything But The Girl] Pet Shop Boys — West End Girls (2018 Remaster) (andere versie staat er al of stond er al)
+  ✓ [Duyster-archief] Troy von Balthazar — Viva
+  ✓ [Duyster-archief] At the Close of Every Day — Hallways
+  ✓ [DoubleJ] Daphni — Waiting So Long [Ft. Caribou]
+  ✓ [Duyster-archief] Statue — I Got Your Raumschiff
+  ✓ [Duyster-archief] Darkstar — Timeaway
+  – [Deezer~Sufjan Stevens] Elliott Smith — Needle in the Hay (al toegevoegd op 2026-04-20)
+  ✓ [Duyster-archief] Borko — Born To Be Free
+  ✓ [DoubleJ] Beth Gibbons — Burden Of Life
+  ✗ [Duyster-archief] Astronaute — Lioness (niet gevonden op Tidal)
+  – [Deezer~Rhye] Chet Faker — Gold (al toegevoegd op 2026-12-08)
+  ✗ [Duyster-archief] At the Close of Every Day — Interview (niet gevonden op Tidal)
+  ✓ [Duyster-archief] At the Close of Every Day — Maria Tales
+  ✓ [TheCurrent] Black Pumas — Ice Cream (Pay Phone)
+  – [Deezer~Sufjan Stevens] Elliott Smith — Son Of Sam (al toegevoegd op 2026-10-06)
+  ✓ [Deezer~Texas] Simple Minds — Alive And Kicking
+  ✓ [RadioParadise-Mellow] Feist — Caught A Long Wind
+  ✓ [Deezer~Absynthe Minded] Mud Flow — The Sense of Me / Chemicals
+  ✓ [DoubleJ] George Michael — Flawless (Go to the City)
+  – [Deezer~Grace Jones] Blondie — One Way Or Another (al toegevoegd op 2026-12-12)
+  ✓ [Deezer~Parov Stelar] Sofi Tukker — TSUNAMI
+  ✓ [Deezer~Moloko] Róisín Murphy — Tell Everybody
+  ✓ [SomaFM-IndiePop] Lanterns On The Lake — You Soon Learn
+  ✓ [SomaFM-IndiePop] Black Belt Eagle Scout — Don't Give Up (Radio Edit)
+  – [Deezer~Arcade Fire] Anna Calvi — Is This All There Is? (al toegevoegd op 2026-03-30)
+  – [Deezer~James Vincent McMorrow] Benjamin Francis Leftwich — Last Smoke Before The Snowstorm (al toegevoegd op 2026-11-10)
+  – [Deezer~Grace Jones] Blondie — Rapture (al toegevoegd op 2026-12-16)
+  – [Deezer~Grace Jones] Prince — When Doves Cry (al toegevoegd op 2026-12-13)
+  ✗ [Duyster-archief] Patrick van 4AD — Interview (niet gevonden op Tidal)
+  ✓ [Deezer~Cigarettes After Sex] Mitski — Love Me More
+  ✗ [Duyster-archief] Drekka + Vollmar + Annelies Monseré — Interview (niet gevonden op Tidal)
+  ✓ [SomaFM-GrooveSalad] Sounds From The Ground — As The Day Goes By (Featuring Tanya Tagaq Gillis)
+  ✓ [KCRW-Eclectic24] The Hundred in the Hands — Young Aren't Young
+  ✓ [DoubleJ] Etienne De Crecy — Prix Choc
+  – [Deezer~Grace Jones] Prince — I Would Die 4 U (al toegevoegd op 2026-12-13)
+  ✓ [SomaFM-Lush] Eivor — Falling Free
+  ✓ [Deezer~Absynthe Minded] School Is Cool — The World Is Gonna End Tonight
+  – [Deezer~Cigarettes After Sex] Sleeping After Pills — Dreaming On (al toegevoegd op 2026-12-06)
+  ✓ [TheCurrent] Margaret Glaspy — No Matter Who
+  ✓ [DoubleJ] Melody's Echo Chamber — I Follow You
+  ✓ [Duyster-archief] The Evens — I Do Myself
+  ✓ [Duyster-archief] Bony King — Sad Rosanne
+  ✓ [SomaFM-Lush] Morcheeba — Never An Easy Way
+  ✓ [DoubleJ] Kate Miller-Heidke — Caught In The Crowd
+  ✓ [SomaFM-Lush] Billie Eilish — WILDFLOWER
+  – [TheCurrent] Prince — The Most Beautiful Girl in the World (staat al in playlist)
+  ✓ [Duyster-archief] Amatorski — Wild Birds
+  ✓ [Deezer~Everything But The Girl] Pet Shop Boys — Go West (2003 Remaster)
+  – [Deezer~Volcano Choir] Iron & Wine — Autumn Town Leaves (al toegevoegd op 2026-12-04)
+  ✓ [Deezer~Absynthe Minded] School Is Cool — Trophy Wall
+  ✓ [TheCurrent] Jon Batiste — Fur Elise - Batiste
+  ✓ [DoubleJ] Propellerheads — Crash!
+  ✓ [DoubleJ] Meg Washington — Holy Moses
+  – [Deezer~Arcade Fire] The Dandy Warhols — Bohemian Like You (al toegevoegd op 2026-09-28)
+  – [Deezer~Volcano Choir] Iron & Wine — Such Great Heights (al toegevoegd op 2026-09-07)
+  – [Deezer~Sufjan Stevens] Fleet Foxes — Blue Ridge Mountains (al toegevoegd op 2026-08-24)
+  ✓ [TheCurrent] Alessia Cara — Here
+  ✓ [DoubleJ] The Bamboos — Keep Me in Mind
+  ✓ [TheCurrent] The Supremes — Love Is Here and Now You're Gone
+  ✓ [KCRW-Eclectic24] Nubya Garcia — Before Us: In Demerara & Caura
+  ✓ [Deezer~Texas] Simple Minds — Someone Somewhere (In Summertime)
+  – [Deezer~Feist] This Is The Kit — Earthquake (al toegevoegd op 2026-03-16)
+  ✓ [SomaFM-Lush] Gemma Hayes — At Constant Speed
+  ✓ [Duyster-archief] Chris Cohen — Monad
+  ✓ [SomaFM-Lush] Maelzel — Believe
+  ✓ [Deezer~Everything But The Girl] Bryan Ferry — Let's Stick Together
+  – [Deezer~Camera Obscura] Yo La Tengo — Nowhere Near (al toegevoegd op 2026-12-02)
+  ✓ [TheCurrent] Remi Wolf — Soup
+  ✓ [SomaFM-IndiePop] Teleman — Cactus
+  ✓ [Deezer~Volcano Choir] Fleet Foxes — Meadowlarks
+  ✗ [Duyster-archief] Idaho — Bass Crawl (niet gevonden op Tidal)
+  ✓ [Duyster-archief] At the Close of Every Day — Under the Milky Way
+  ✓ [Deezer~Texas] The Corrs — Brid Og Ni Mhaille
+  – [Deezer~Volcano Choir] Fleet Foxes — Ragged Wood (al toegevoegd op 2026-08-24)
+  ✓ [Deezer~Rhye] Benny Sings — Miracles
+  ✓ [RadioParadise-Mellow] Santana — Bella
+  ✓ [SomaFM-GrooveSalad] Jens Buchert — Aquanaut
+  ✓ [DoubleJ] Friendly Fires — Skeleton Boy
+  ✓ [TheCurrent] Daft Punk — Get Lucky
+  – [Deezer~Camera Obscura] Angel Olsen — Spring (al toegevoegd op 2026-12-06)
+  ✓ [Duyster-archief] Bony King — Wisely and Slow
+  ✓ [Duyster-archief] Arborist — Twisted Arrow
+  – [Deezer~Camera Obscura] Yo La Tengo — Eight Candles (al toegevoegd op 2026-12-09)
+  ✓ [DoubleJ] Edward Sharpe & The Magnetic Zeros — 40 Day Dream
+  ✓ [DoubleJ] Sudan Archives — Dead
+  – [Deezer~Moloko] Basement Jaxx — Do Your Thing (al toegevoegd op 2026-12-06)
+  ✓ [Zacht] [Deezer~Bon Iver] Angelo De Augustine — You Needed Love, I Needed You (rust 1)
+  ✓ [Zacht] [Deezer~The Cinematic Orchestra] Peter Broderick — Words of Love (rust 1)
+  ✓ [Zacht] [Deezer~Jose Gonzalez] Damien Jurado — Ohio (rust 1)
+  ✓ [Zacht] [Deezer~Jose Gonzalez] Fink — We Watch The Stars (Berlin Session) (rust 1)
+  ✓ [Zacht] [Deezer~Moses Sumney] Okay Kaya — Pearl Gurl (rust 2)
+  ✓ [Zacht] [Deezer~The Cinematic Orchestra] Peter Broderick — Floating / Sinking (rust 1)
+  ✓ [Zacht] [Deezer~Bon Iver] Perfume Genius — Fool (rust 2)
+  ✓ [Zacht] [Deezer~Bon Iver] Billie Marten — Mice (rust 2)
+[Zacht] 37 gezocht, 34 gemeten, 8 zachte nummers extra
 
-Alleen opkuis, klaar! 08:55:02
+[Tidal] 229 tracks toegevoegd ✓
+
+[Rust] 192 nummers gemeten via ReccoBeats, 1032 geschat uit bron en genres
+[Rust] Verdeling: niveau 1: 474, niveau 2: 898, niveau 3: 1328, niveau 4: 1996, niveau 5: 1211
+  [Purge] stevig gemeten, genre onbekend: JOOST
+  [Purge] Teleman — Cactus
+  [Purge] Califone — moonbath.brainsalt.a.holy.fool
+  [Purge] Vancouver Sleep Clinic — Love You Like I Do
+  [Purge] Lemongrass — Sunrise On Fujiyama
+  [Purge] ...And You Will Know Us By The Trail Of Dead — Relative Ways (EP)
+  [Purge] Vancouver Sleep Clinic — Middle Of Nowhere
+  [Purge] Will Samson — Painting A Horizon
+  [Purge] Will Samson — Cathedrals
+  [Purge] JOOST — Europapa
+  [Purge] Slate — Lantern
+  [Purge] Hot Chip — Random Violence
+  [Purge] JAŸ-Z — 99 Problems
+  [Purge] Doe Maar — Pa
+  [Purge] Obongjayar — Give Me More
+  [Purge] Little Simz — I Love You, I Hate You
+  [Purge] Gabriels — Break It
+[Purge] 16 ongewenste tracks verwijderd
+[State] Opgeslagen: 10609 geziene tracks, 5891 in playlist_log
+
+Klaar! 16:36:33
 
