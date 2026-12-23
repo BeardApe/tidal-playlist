@@ -110401,7 +110401,12 @@
       "artist": "Elton John",
       "title": "Don't Go Breaking My Heart",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "pop",
+        "pop rock",
+        "rock",
+        "piano rock"
+      ],
       "isrc": "GBALX7600007",
       "intensiteit": 0.83,
       "rust": 5,
@@ -112165,7 +112170,12 @@
       "artist": "Elton John",
       "title": "I'm Still Standing",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "pop",
+        "pop rock",
+        "rock",
+        "piano rock"
+      ],
       "isrc": "GBALX8300190",
       "intensiteit": 0.856,
       "rust": 5,
@@ -112323,7 +112333,12 @@
       "artist": "Elton John",
       "title": "First Episode At Hienton",
       "source": "RadioParadise-Mellow",
-      "genres": [],
+      "genres": [
+        "pop",
+        "pop rock",
+        "rock",
+        "piano rock"
+      ],
       "isrc": "GBAMB9500076",
       "intensiteit": 0.266,
       "rust": 1,
@@ -112386,7 +112401,12 @@
       "artist": "Elton John",
       "title": "Crocodile Rock",
       "source": "Deezer~Fleetwood Mac",
-      "genres": [],
+      "genres": [
+        "pop",
+        "pop rock",
+        "rock",
+        "piano rock"
+      ],
       "isrc": "GBAMB7200001",
       "intensiteit": 0.838,
       "rust": 5,
@@ -112495,7 +112515,10 @@
       "artist": "Bright Eyes",
       "title": "When the President Talks to God",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "indie rock"
+      ],
       "isrc": "US2U60507701",
       "intensiteit": 0.348,
       "rust": 2,
@@ -113139,16 +113162,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "542114037": {
-      "date": "2026-12-22",
-      "artist": "Boy Harsher",
-      "title": "Tough Luck (When You Don’t Call)",
-      "source": "BBC6Music",
-      "genres": [],
-      "isrc": "USAT22604521",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "9837325": {
       "date": "2026-12-22",
       "artist": "Piano Magic",
@@ -113162,23 +113175,16 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "44729427": {
-      "date": "2026-12-22",
-      "artist": "Northcape",
-      "title": "Mackerel Sky",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "TCABN1338666",
-      "intensiteit": 0.437,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "94726525": {
       "date": "2026-12-22",
       "artist": "The Bony King of Nowhere",
       "title": "Every Road",
       "source": "Deezer~Marble Sounds",
-      "genres": [],
+      "genres": [
+        "belgium",
+        "indie folk",
+        "singer songwriter belgium"
+      ],
       "isrc": "BEN581800448",
       "intensiteit": 0.773,
       "rust": 5,
@@ -113300,7 +113306,10 @@
       "artist": "Lilium",
       "title": "Sorry",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "southern gothic"
+      ],
       "isrc": "DEE350353070",
       "intensiteit": 0.373,
       "rust": 2,
@@ -113311,7 +113320,11 @@
       "artist": "Phoebe Bridgers",
       "title": "Have Yourself A Merry Little Christmas",
       "source": "TheCurrent",
-      "genres": [],
+      "genres": [
+        "singer songwriter",
+        "indie rock",
+        "indie folk"
+      ],
       "isrc": "USJ5G1716201",
       "intensiteit": 0.276,
       "rust": 1,
@@ -113322,7 +113335,11 @@
       "artist": "Belle and Sebastian",
       "title": "My Wandering Days Are Over",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie pop",
+        "twee pop",
+        "chamber pop"
+      ],
       "isrc": "GBCAX9901608",
       "intensiteit": 0.619,
       "rust": 4,
@@ -113370,7 +113387,10 @@
       "artist": "Sun Kil Moon",
       "title": "Space Travel Is Boring",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "southern gothic"
+      ],
       "isrc": "USA2B0567824",
       "intensiteit": 0.568,
       "rust": 3,
@@ -113436,17 +113456,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "334911207": {
-      "date": "2026-12-22",
-      "artist": "Lambchop",
-      "title": "Flick",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "DED620119006",
-      "intensiteit": 0.364,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "212338171": {
       "date": "2026-12-22",
       "artist": "Speedy Ortiz",
@@ -113460,22 +113469,14 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "427409078": {
-      "date": "2026-12-22",
-      "artist": "State Azure",
-      "title": "Time Invariant",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "QZK6J2589943",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "3407555": {
       "date": "2026-12-22",
       "artist": "M. Ward",
       "title": "Sentimental Blues",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "USVG20500341",
       "intensiteit": 0.821,
       "rust": 5,
@@ -113500,7 +113501,12 @@
       "artist": "Laura Marling",
       "title": "False Hope",
       "source": "TheCurrent",
-      "genres": [],
+      "genres": [
+        "singer-songwriter",
+        "southern gothic",
+        "folk",
+        "indie folk"
+      ],
       "isrc": "GBUM71406562",
       "intensiteit": 0.786,
       "rust": 5,
@@ -113559,17 +113565,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "418780262": {
-      "date": "2026-12-22",
-      "artist": "Devendra Banhart",
-      "title": "Carmensita",
-      "source": "Deezer~Kings of Convenience",
-      "genres": [],
-      "isrc": "GBBKS0700325",
-      "intensiteit": 0.646,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "72920048": {
       "date": "2026-12-22",
       "artist": "Celeste Lear",
@@ -113595,23 +113590,14 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "174885463": {
-      "date": "2026-12-22",
-      "artist": "Sounds From The Ground",
-      "title": "Faraway Star",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "GBFLG2100415",
-      "intensiteit": 0.672,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "73634174": {
       "date": "2026-12-22",
       "artist": "Aldous Harding",
       "title": "Imagining My Man",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "ambient folk"
+      ],
       "isrc": "GBAFL1700057",
       "intensiteit": 0.251,
       "rust": 1,
@@ -113635,7 +113621,9 @@
       "artist": "Tom Smith",
       "title": "Leave",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504396",
       "rust": 4,
       "rust_bron": "schatting"
@@ -113700,7 +113688,10 @@
       "artist": "Elephant Micah",
       "title": "Monarch Gardeners",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "US78L1512406",
       "intensiteit": 0.299,
       "rust": 1,
@@ -113796,7 +113787,9 @@
       "artist": "Tom Smith",
       "title": "Saturday",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504397",
       "rust": 4,
       "rust_bron": "schatting"
@@ -113819,7 +113812,9 @@
       "artist": "Joan as Police Woman",
       "title": "Real Life",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "singer songwriter"
+      ],
       "isrc": "USF690601001",
       "intensiteit": 0.231,
       "rust": 1,
@@ -113838,17 +113833,6 @@
       ],
       "isrc": "QZK6P2543460",
       "intensiteit": 0.559,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "279506720": {
-      "date": "2026-12-22",
-      "artist": "Califone",
-      "title": "Spider's House",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USTJ20616302",
-      "intensiteit": 0.562,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -113984,7 +113968,10 @@
       "artist": "Groove Armada",
       "title": "Your Song",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "big beat",
+        "trip hop"
+      ],
       "isrc": "GBAHK9900069",
       "intensiteit": 0.797,
       "rust": 5,
@@ -114154,7 +114141,10 @@
       "artist": "Jets To Brazil",
       "title": "Sweet Avenue",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "emo",
+        "midwest emo"
+      ],
       "isrc": "USA6M0403811",
       "intensiteit": 0.55,
       "rust": 3,
@@ -114200,7 +114190,9 @@
       "artist": "Elliott Smith",
       "title": "Sweet Adeline",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "singer-songwriter"
+      ],
       "isrc": "USDW19804812",
       "intensiteit": 0.427,
       "rust": 2,
@@ -114278,7 +114270,9 @@
       "artist": "Saint DX",
       "title": "I Don't Care",
       "source": "Deezer~Rhye",
-      "genres": [],
+      "genres": [
+        "french indie pop"
+      ],
       "isrc": "FR6P12300880",
       "intensiteit": 0.881,
       "rust": 5,
@@ -114289,7 +114283,11 @@
       "artist": "Fleece",
       "title": "Come Waste Your Time",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "neo psychedelia",
+        "lgbtq"
+      ],
       "isrc": "CAALQ2500006",
       "rust": 4,
       "rust_bron": "schatting"
@@ -114299,7 +114297,9 @@
       "artist": "Utah Carol",
       "title": "Airplanes",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "americana"
+      ],
       "isrc": "USDFL0500021",
       "rust": 4,
       "rust_bron": "schatting"
@@ -114334,7 +114334,9 @@
       "artist": "Pinback",
       "title": "Victorious D",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "USY6C1728606",
       "intensiteit": 0.812,
       "rust": 5,
@@ -114354,17 +114356,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "21175777": {
-      "date": "2026-12-22",
-      "artist": "Softwaver",
-      "title": "Early Riser",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "DEAS81300030",
-      "intensiteit": 0.773,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "39671962": {
       "date": "2026-12-22",
       "artist": "Róisín Murphy",
@@ -114377,17 +114368,6 @@
       "isrc": "DECY61200032",
       "intensiteit": 0.754,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "19090981": {
-      "date": "2026-12-22",
-      "artist": "Devendra Banhart",
-      "title": "Für Hildegard von Bingen",
-      "source": "Deezer~Kings of Convenience",
-      "genres": [],
-      "isrc": "USNO11200493",
-      "intensiteit": 0.467,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "543579569": {
@@ -114467,7 +114447,10 @@
       "artist": "Migala",
       "title": "Instrucciones para dar cuerda a un reloj",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "slowcore"
+      ],
       "isrc": "ES7120310157",
       "intensiteit": 0.436,
       "rust": 2,
@@ -114531,7 +114514,9 @@
       "artist": "Smooth Genestar",
       "title": "Microcosmos at the chill universe",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "downtempo"
+      ],
       "isrc": "QZNWT2294937",
       "intensiteit": 0.773,
       "rust": 5,
@@ -114610,7 +114595,9 @@
       "artist": "Tom Smith",
       "title": "Life Is For Living",
       "source": "Deezer~Dressed Like Boys",
-      "genres": [],
+      "genres": [
+        "filk"
+      ],
       "isrc": "GBENL2504392",
       "rust": 4,
       "rust_bron": "schatting"
@@ -114631,7 +114618,9 @@
       "artist": "Saint DX",
       "title": "No Love (feat. Clara Nowhere & Joseph Schiano di Lombo)",
       "source": "Deezer~Rhye",
-      "genres": [],
+      "genres": [
+        "french indie pop"
+      ],
       "isrc": "FR6P12001120",
       "intensiteit": 0.514,
       "rust": 3,
@@ -114749,17 +114738,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "87974349": {
-      "date": "2026-12-22",
-      "artist": "aMute",
-      "title": "Oh! Le zeppelin",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "BEC281800289",
-      "intensiteit": 0.683,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "509918835": {
       "date": "2026-12-22",
       "artist": "Josh Pyke",
@@ -114818,7 +114796,9 @@
       "artist": "Thomas Lemmer",
       "title": "Left behind",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge"
+      ],
       "isrc": "DEAS81600055",
       "intensiteit": 0.451,
       "rust": 3,
@@ -114871,7 +114851,10 @@
       "artist": "Stina Nordenstam",
       "title": "Parliament Square",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "art pop"
+      ],
       "isrc": "SEBPA0400037",
       "intensiteit": 0.494,
       "rust": 3,
@@ -114882,7 +114865,11 @@
       "artist": "Belle and Sebastian",
       "title": "Black and White Unite",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie pop",
+        "twee pop",
+        "chamber pop"
+      ],
       "isrc": "GBCAX0203505",
       "intensiteit": 0.552,
       "rust": 3,
@@ -114937,7 +114924,10 @@
       "artist": "Merge Of Equals",
       "title": "Montgolfier",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge",
+        "downtempo"
+      ],
       "isrc": "DEAS80900262",
       "intensiteit": 0.562,
       "rust": 3,
@@ -114954,17 +114944,6 @@
       ],
       "isrc": "US2S71314008",
       "intensiteit": 0.727,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "6228699": {
-      "date": "2026-12-22",
-      "artist": "Fujiya & Miyagi",
-      "title": "Electro Karaoke",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBRSN0700013",
-      "intensiteit": 0.605,
       "rust": 4,
       "rust_bron": "reccobeats"
     },
@@ -115067,7 +115046,9 @@
       "artist": "Skinshape",
       "title": "It's About Time",
       "source": "Deezer~Khruangbin",
-      "genres": [],
+      "genres": [
+        "psychedelic"
+      ],
       "isrc": "GBLVL1900446",
       "intensiteit": 0.532,
       "rust": 3,
@@ -115164,7 +115145,9 @@
       "artist": "Kiwi Jr.",
       "title": "New Jade Rabbit [Fcc Warning]",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "jangle pop"
+      ],
       "isrc": "USK112632105",
       "rust": 4,
       "rust_bron": "schatting"
@@ -115198,17 +115181,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "121122296": {
-      "date": "2026-12-22",
-      "artist": "My Morning Jacket",
-      "title": "How Do You Know",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA6M0407102",
-      "intensiteit": 0.602,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "422438658": {
       "date": "2026-12-22",
       "artist": "Chris Brokaw",
@@ -115225,7 +115197,10 @@
       "artist": "Chime School",
       "title": "Wait Your Turn",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "jangle pop",
+        "power pop"
+      ],
       "isrc": "US4TA2100032",
       "intensiteit": 0.847,
       "rust": 5,
