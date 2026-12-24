@@ -102944,7 +102944,9 @@
       "artist": "Spokes",
       "title": "Forever The Bridge",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock"
+      ],
       "isrc": "GBCFB1002813",
       "intensiteit": 0.591,
       "rust": 3,
@@ -118515,17 +118517,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "4134604": {
-      "date": "2026-12-23",
-      "artist": "Danger Mouse & Sparklehorse",
-      "title": "Revenge (feat. The Flaming Lips)",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBAYE1000380",
-      "intensiteit": 0.666,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "297397745": {
       "date": "2026-12-23",
       "artist": "Corinne Bailey Rae",
@@ -120071,7 +120062,11 @@
       "artist": "Eivor",
       "title": "True Love",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "celtic",
+        "neofolk",
+        "medieval"
+      ],
       "isrc": "FR6V81615713",
       "intensiteit": 0.773,
       "rust": 5,
@@ -120402,17 +120397,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "24220257": {
-      "date": "2026-12-24",
-      "artist": "Die Nachtstunde",
-      "title": "Im Fernblau",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "FR9W11302626",
-      "intensiteit": 0.349,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "240485": {
       "date": "2026-12-24",
       "artist": "Morcheeba",
@@ -120579,7 +120563,10 @@
       "artist": "Cocteau Twins",
       "title": "Ice Pulse",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "shoegaze"
+      ],
       "isrc": "GBF089400003",
       "intensiteit": 0.698,
       "rust": 4,
@@ -120639,16 +120626,6 @@
       "intensiteit": 0.856,
       "rust": 5,
       "rust_bron": "reccobeats"
-    },
-    "105191909": {
-      "date": "2026-12-24",
-      "artist": "OstinatO",
-      "title": "Annotation",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USDBY1900433",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "6846664": {
       "date": "2026-12-24",
@@ -120819,17 +120796,6 @@
       "isrc": "NOPRR0401030",
       "intensiteit": 0.541,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "226296573": {
-      "date": "2026-12-24",
-      "artist": "Peter Broderick",
-      "title": "Take Me Back",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBBRP1446302",
-      "intensiteit": 0.269,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "241720872": {
@@ -121257,9 +121223,11 @@
       "artist": "Birch Book",
       "title": "How the Hours...",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "neofolk"
+      ],
       "isrc": "USCGJ0587222",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "3188311": {
@@ -121298,7 +121266,9 @@
       "artist": "Kazyak",
       "title": "Quicksand",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie pop"
+      ],
       "isrc": "USTVZ1600004",
       "intensiteit": 0.479,
       "rust": 3,
@@ -121344,17 +121314,6 @@
       "isrc": "GBUM70703093",
       "intensiteit": 0.611,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "146573503": {
-      "date": "2026-12-24",
-      "artist": "Sports",
-      "title": "The Washing Machine",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "QMFD41300190",
-      "intensiteit": 0.948,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "353550457": {
@@ -121688,17 +121647,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "4569830": {
-      "date": "2026-12-24",
-      "artist": "Twin Shadow",
-      "title": "Tyrant Destroyed",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBAFL1000227",
-      "intensiteit": 0.694,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "240479": {
       "date": "2026-12-24",
       "artist": "Morcheeba",
@@ -121729,7 +121677,10 @@
       "artist": "Au Revoir Simone",
       "title": "Stay Golden",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "synth pop"
+      ],
       "isrc": "GBGEY0500060",
       "intensiteit": 0.32,
       "rust": 2,
@@ -121983,17 +121934,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "291506124": {
-      "date": "2026-12-24",
-      "artist": "Tommy Stinson's Cowboys In The",
-      "title": "Dream",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "USDBY2300027",
-      "intensiteit": 0.587,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "482984676": {
       "date": "2026-12-24",
       "artist": "Weval",
@@ -122056,17 +121996,6 @@
       "isrc": "USY282668473",
       "rust": 3,
       "rust_bron": "schatting"
-    },
-    "121931922": {
-      "date": "2026-12-24",
-      "artist": "The Black Heart Rebellion",
-      "title": "Circe",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "BEAA91300003",
-      "intensiteit": 0.522,
-      "rust": 3,
-      "rust_bron": "reccobeats"
     },
     "465193240": {
       "date": "2026-12-24",
@@ -122448,7 +122377,10 @@
       "artist": "Fossil Collective",
       "title": "Monument",
       "source": "Deezer~Isbells",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk rock"
+      ],
       "isrc": "GBK3W1000175",
       "intensiteit": 0.366,
       "rust": 2,
@@ -122472,7 +122404,10 @@
       "artist": "Fossil Collective",
       "title": "The Water",
       "source": "Deezer~Isbells",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk rock"
+      ],
       "isrc": "GBK3W1000229",
       "intensiteit": 0.417,
       "rust": 2,
