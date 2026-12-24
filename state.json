@@ -110331,19 +110331,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "368736944": {
-      "date": "2026-12-20",
-      "artist": "Steve Cobby",
-      "title": "Fresh Blue Agave",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [
-        "electronica"
-      ],
-      "isrc": "UK6KP1400021",
-      "intensiteit": 0.352,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "354332250": {
       "date": "2026-12-20",
       "artist": "The Letter E",
@@ -117609,7 +117596,9 @@
       "artist": "Mud Flow",
       "title": "Five Against Six",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E0302200",
       "intensiteit": 0.75,
       "rust": 5,
@@ -118246,7 +118235,9 @@
       "artist": "Mud Flow",
       "title": "Chemicals",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E0302130",
       "intensiteit": 0.717,
       "rust": 4,
@@ -119109,7 +119100,9 @@
       "artist": "Mud Flow",
       "title": "The Sense of Me / Chemicals",
       "source": "Deezer~Absynthe Minded",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "BE27E2000430",
       "intensiteit": 0.663,
       "rust": 4,
@@ -119971,7 +119964,9 @@
       "artist": "Chet Faker",
       "title": "1998",
       "source": "Deezer~Rhye",
-      "genres": [],
+      "genres": [
+        "soul"
+      ],
       "isrc": "AUFF81300511",
       "intensiteit": 0.465,
       "rust": 3,
@@ -120416,7 +120411,9 @@
       "artist": "Joseph Arthur",
       "title": "Speed of Light",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "GBCPA9900369",
       "intensiteit": 0.446,
       "rust": 2,
@@ -120688,7 +120685,12 @@
       "artist": "Black Belt Eagle Scout",
       "title": "Fantasy",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "singer songwriter",
+        "indie rock",
+        "indie pop",
+        "dream pop"
+      ],
       "isrc": "US2U62641201",
       "rust": 4,
       "rust_bron": "schatting"
@@ -120698,7 +120700,9 @@
       "artist": "Joseph Arthur",
       "title": "Stumble And Pain",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "GBFTG0500013",
       "intensiteit": 0.897,
       "rust": 5,
@@ -122323,7 +122327,9 @@
       "artist": "Joseph Arthur",
       "title": "Honey and the Moon",
       "source": "Deezer~Beth Orton",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "GBCPA0200631",
       "intensiteit": 0.49,
       "rust": 3,
