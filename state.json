@@ -94129,19 +94129,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "89181820": {
-      "date": "2026-12-15",
-      "artist": "Hana Hegerová",
-      "title": "Surabaya Johnny",
-      "source": "CerysMatthews",
-      "genres": [
-        "czech"
-      ],
-      "isrc": "CZA167300100",
-      "intensiteit": 0.323,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "497966725": {
       "date": "2026-12-15",
       "artist": "Jjerome87",
@@ -122902,7 +122889,9 @@
       "artist": "Coldplay",
       "title": "Christmas Lights",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "GBAYE1001401",
       "intensiteit": 0.593,
       "rust": 3,
@@ -122913,7 +122902,9 @@
       "artist": "Chris Rea",
       "title": "Driving Home For Christmas",
       "source": "StuBru",
-      "genres": [],
+      "genres": [
+        "christmas"
+      ],
       "isrc": "GBAHS9904091",
       "intensiteit": 0.724,
       "rust": 4,
@@ -123062,7 +123053,9 @@
       "artist": "Cascadeur",
       "title": "La promesse (Deep Pianos)",
       "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
+      "genres": [
+        "french indie pop"
+      ],
       "isrc": "FR9W12145620",
       "intensiteit": 0.166,
       "rust": 1,
@@ -123087,9 +123080,11 @@
       "artist": "Sea Lemon",
       "title": "Silver",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "dream pop"
+      ],
       "isrc": "QMFME2487272",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "18239492": {
@@ -123184,17 +123179,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "111519348": {
-      "date": "2026-12-25",
-      "artist": "Bosque Brown",
-      "title": "Oh River",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA2B0935811",
-      "intensiteit": 0.484,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "271200": {
       "date": "2026-12-25",
       "artist": "Fleetwood Mac",
@@ -123242,7 +123226,9 @@
       "artist": "Smooth Genestar",
       "title": "Jazz, Hop and the rest of that family",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "downtempo"
+      ],
       "isrc": "QZMEM2274048",
       "intensiteit": 0.318,
       "rust": 2,
@@ -123318,7 +123304,9 @@
       "artist": "Boyscott",
       "title": "Moose Head",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "surf rock"
+      ],
       "isrc": "USEZ62428304",
       "intensiteit": 0.794,
       "rust": 5,
@@ -123373,7 +123361,10 @@
       "artist": "Andrew Bird",
       "title": "Fake Palindromes",
       "source": "Deezer~Sufjan Stevens",
-      "genres": [],
+      "genres": [
+        "baroque pop",
+        "indie folk"
+      ],
       "isrc": "USRB40500016",
       "intensiteit": 0.735,
       "rust": 4,
@@ -123501,23 +123492,14 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "53866111": {
-      "date": "2026-12-25",
-      "artist": "Fieldhead",
-      "title": "Document One",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBYSU0900035",
-      "intensiteit": 0.594,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "123376421": {
       "date": "2026-12-25",
       "artist": "Okay Kaya",
       "title": "Overstimulated",
       "source": "Deezer~Moses Sumney",
-      "genres": [],
+      "genres": [
+        "art pop"
+      ],
       "isrc": "US38Y1935204",
       "intensiteit": 0.421,
       "rust": 2,
@@ -123580,7 +123562,11 @@
       "artist": "Ben Sollee & Daniel Martin Moore",
       "title": "Sweet Marie",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "newgrass",
+        "bluegrass"
+      ],
       "isrc": "USSUB0985510",
       "intensiteit": 0.198,
       "rust": 1,
@@ -123630,7 +123616,9 @@
       "artist": "The Unwinding Hours",
       "title": "Knut",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock"
+      ],
       "isrc": "GBCGR1021001",
       "intensiteit": 0.663,
       "rust": 4,
@@ -123650,23 +123638,14 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "362127046": {
-      "date": "2026-12-25",
-      "artist": "Cursive",
-      "title": "Up And Away",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "QMCE72427502",
-      "intensiteit": 0.646,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "69653629": {
       "date": "2026-12-25",
       "artist": "Inlets",
       "title": "Bright Orange Air",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "baroque pop"
+      ],
       "isrc": "USTCD1054963",
       "intensiteit": 0.501,
       "rust": 3,
@@ -123677,7 +123656,10 @@
       "artist": "Sister Sledge",
       "title": "He's the Greatest Dancer (Edit Version)",
       "source": "Deezer~Grace Jones",
-      "genres": [],
+      "genres": [
+        "disco",
+        "philly soul"
+      ],
       "isrc": "USATL0200126",
       "intensiteit": 0.836,
       "rust": 5,
@@ -123767,7 +123749,9 @@
       "artist": "Hospitality",
       "title": "Sunship",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie pop"
+      ],
       "isrc": "USMRG1447109",
       "intensiteit": 0.356,
       "rust": 2,
@@ -123789,7 +123773,12 @@
       "artist": "Bonobo",
       "title": "Kerala",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo",
+        "nu jazz",
+        "electronic"
+      ],
       "isrc": "GBCFB1604707",
       "intensiteit": 0.776,
       "rust": 5,
@@ -123954,7 +123943,10 @@
       "artist": "Trespassers William",
       "title": "Lie in the Sound",
       "source": "RadioParadise-Mellow",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "dream pop"
+      ],
       "isrc": "GBBRP0356002",
       "intensiteit": 0.531,
       "rust": 3,
@@ -124039,17 +124031,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "333025464": {
-      "date": "2026-12-25",
-      "artist": "BIG|BRAVE",
-      "title": "Moonset",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USTJ22460708",
-      "intensiteit": 0.526,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "39718817": {
       "date": "2026-12-25",
       "artist": "Gaz Coombes",
@@ -124125,7 +124106,9 @@
       "artist": "Looney Jetman",
       "title": "The Island (Edit)",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "synthwave"
+      ],
       "isrc": "USJ3V1195215",
       "rust": 4,
       "rust_bron": "schatting"
@@ -124162,7 +124145,11 @@
       "artist": "The Goalie's Anxiety At The Penalty Kick",
       "title": "Hole Underneath the Surface of the Swimming Pool",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "lo-fi indie",
+        "midwest emo"
+      ],
       "isrc": "QMQRB2400011",
       "intensiteit": 0.806,
       "rust": 5,
@@ -124425,7 +124412,9 @@
       "artist": "Regina Spektor",
       "title": "My Dear Acquaintance (A Happy New Year) (Live)",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "anti-folk"
+      ],
       "isrc": "USWB10705208",
       "intensiteit": 0.195,
       "rust": 1,
@@ -124450,7 +124439,12 @@
       "artist": "Nitin Sawhney",
       "title": "October Daze",
       "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "downtempo",
+        "soundtrack",
+        "drum and bass"
+      ],
       "isrc": "GBCEJ0800169",
       "intensiteit": 0.776,
       "rust": 5,
@@ -124474,7 +124468,10 @@
       "artist": "Alphawezen",
       "title": "Speed of Light (Soehngen Remix).",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo"
+      ],
       "isrc": "DEAZ30800477",
       "intensiteit": 0.586,
       "rust": 3,
@@ -124485,21 +124482,15 @@
       "artist": "Nitin Sawhney",
       "title": "Fires",
       "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "downtempo",
+        "soundtrack",
+        "drum and bass"
+      ],
       "isrc": "UKCHH1500001",
       "intensiteit": 0.633,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "23908011": {
-      "date": "2026-12-25",
-      "artist": "Tara Jane O'Neil",
-      "title": "Glow Now",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USNCB1318405",
-      "intensiteit": 0.182,
-      "rust": 1,
       "rust_bron": "reccobeats"
     },
     "292191017": {
@@ -124507,7 +124498,9 @@
       "artist": "Emily King",
       "title": "This Year",
       "source": "Deezer~Lianne La Havas",
-      "genres": [],
+      "genres": [
+        "pop soul"
+      ],
       "isrc": "USATO2200618",
       "rust": 4,
       "rust_bron": "schatting"
@@ -124601,7 +124594,9 @@
       "artist": "Thomas Lemmer",
       "title": "Cycle of Life (2020 Version)",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge"
+      ],
       "isrc": "DEAS82000050",
       "intensiteit": 0.657,
       "rust": 4,
@@ -124653,7 +124648,9 @@
       "artist": "Braids",
       "title": "Trophies For Paradox",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "chillwave"
+      ],
       "isrc": "CA21O1600003",
       "intensiteit": 0.55,
       "rust": 3,
@@ -124701,28 +124698,24 @@
       "artist": "Andrew Bird",
       "title": "Don The Struggle",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "baroque pop",
+        "indie folk"
+      ],
       "isrc": "USC4R1802575",
       "intensiteit": 0.589,
       "rust": 3,
       "rust_bron": "reccobeats"
-    },
-    "550124828": {
-      "date": "2026-12-25",
-      "artist": "Olivia Tremor Control",
-      "title": "Timewaster",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "USY252605948",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "7862801": {
       "date": "2026-12-25",
       "artist": "Merge Of Equals",
       "title": "Atesch (Radio Edit)",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "lounge",
+        "downtempo"
+      ],
       "isrc": "DEAF71114511",
       "intensiteit": 0.553,
       "rust": 3,
@@ -124764,28 +124757,24 @@
       "artist": "Zero 7",
       "title": "If I Can't Have You",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo"
+      ],
       "isrc": "GBAHS0600020",
       "intensiteit": 0.712,
       "rust": 4,
       "rust_bron": "reccobeats"
-    },
-    "427791859": {
-      "date": "2026-12-25",
-      "artist": "Softcult",
-      "title": "Pill To Swallow",
-      "source": "SomaFM-IndiePop",
-      "genres": [],
-      "isrc": "UKMD42500001",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "3718777": {
       "date": "2026-12-25",
       "artist": "Grandaddy",
       "title": "Miner at the Dial-a-View",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "lo fi"
+      ],
       "isrc": "USVT10000024",
       "intensiteit": 0.606,
       "rust": 4,
@@ -124796,7 +124785,11 @@
       "artist": "JoyeR",
       "title": "777",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "shoegaze",
+        "lo-fi indie"
+      ],
       "isrc": "GBCSG2300094",
       "intensiteit": 0.518,
       "rust": 3,
@@ -124845,16 +124838,6 @@
       "intensiteit": 0.437,
       "rust": 2,
       "rust_bron": "reccobeats"
-    },
-    "93535075": {
-      "date": "2026-12-25",
-      "artist": "Dawn McCarthy & Bonnie 'Prince' Billy",
-      "title": "My Little Yellow Bird",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCEL1200555",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "121133007": {
       "date": "2026-12-25",
@@ -124906,7 +124889,9 @@
       "artist": "Okay Kaya",
       "title": "Believe",
       "source": "Deezer~Moses Sumney",
-      "genres": [],
+      "genres": [
+        "art pop"
+      ],
       "isrc": "US38Y1935101",
       "intensiteit": 0.243,
       "rust": 1,
@@ -124917,7 +124902,9 @@
       "artist": "Beth Orton",
       "title": "River",
       "source": "TheCurrent",
-      "genres": [],
+      "genres": [
+        "singer-songwriter"
+      ],
       "isrc": "USEP41115003",
       "intensiteit": 0.482,
       "rust": 3,
@@ -124928,7 +124915,9 @@
       "artist": "Cascadeur",
       "title": "Les temps perdus (Version piano solo)",
       "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
+      "genres": [
+        "french indie pop"
+      ],
       "isrc": "FR9W12631516",
       "rust": 4,
       "rust_bron": "schatting"
@@ -124938,7 +124927,10 @@
       "artist": "Andrew Bird",
       "title": "Skating",
       "source": "Deezer~Sufjan Stevens",
-      "genres": [],
+      "genres": [
+        "baroque pop",
+        "indie folk"
+      ],
       "isrc": "USC4R1902885",
       "intensiteit": 0.569,
       "rust": 3,
@@ -124976,7 +124968,9 @@
       "artist": "Boxer Rebellion",
       "title": "Organ Song",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GB4BB1000050",
       "intensiteit": 0.867,
       "rust": 5,
@@ -125011,7 +125005,10 @@
       "artist": "Thom Yorke",
       "title": "Knife Edge",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "alternative rock"
+      ],
       "isrc": "GBBKS2400003",
       "intensiteit": 0.192,
       "rust": 1,
@@ -125051,17 +125048,6 @@
       "isrc": "US58L1042403",
       "intensiteit": 0.214,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "100564850": {
-      "date": "2026-12-25",
-      "artist": "Sounds From The Ground",
-      "title": "Anniesland",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "GBFLG1800370",
-      "intensiteit": 0.494,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "573398819": {
@@ -125152,7 +125138,11 @@
       "artist": "Belle & Sebastian",
       "title": "The Blues Are Still Blue",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie pop",
+        "twee pop",
+        "chamber pop"
+      ],
       "isrc": "GBCVZ0501391",
       "intensiteit": 0.835,
       "rust": 5,
@@ -125206,7 +125196,9 @@
       "artist": "The National",
       "title": "The System Only Dreams in Total Darkness",
       "source": "Deezer~Elbow",
-      "genres": [],
+      "genres": [
+        "indie rock"
+      ],
       "isrc": "GBAFL1700209",
       "intensiteit": 0.861,
       "rust": 5,
@@ -125263,17 +125255,6 @@
       ],
       "isrc": "US2U61014707",
       "intensiteit": 0.572,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "94629176": {
-      "date": "2026-12-25",
-      "artist": "Alex Cortiz",
-      "title": "Elle Vient",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "NLK841800021",
-      "intensiteit": 0.46,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -125436,17 +125417,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "342305725": {
-      "date": "2026-12-25",
-      "artist": "Earth Flower",
-      "title": "Nature's Piano",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "TCAHS2364982",
-      "intensiteit": 0.467,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "120434693": {
       "date": "2026-12-25",
       "artist": "Sharon Jones and The Dap-Kings",
@@ -125465,7 +125435,9 @@
       "artist": "Damien Jurado",
       "title": "Metallic Cloud",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "US38W1429504",
       "intensiteit": 0.674,
       "rust": 4,
@@ -125558,7 +125530,12 @@
       "artist": "M83",
       "title": "Skin of the Night",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dream pop",
+        "electronic",
+        "shoegaze",
+        "synth pop"
+      ],
       "isrc": "GBSLQ0700003",
       "intensiteit": 0.775,
       "rust": 5,
@@ -125582,7 +125559,9 @@
       "artist": "Cascadeur",
       "title": "Young (Old Pianos)",
       "source": "Deezer~The Cinematic Orchestra",
-      "genres": [],
+      "genres": [
+        "french indie pop"
+      ],
       "isrc": "FR9W12145623",
       "intensiteit": 0.207,
       "rust": 1,
@@ -125626,17 +125605,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "501702644": {
-      "date": "2026-12-25",
-      "artist": "Pantha Du Prince",
-      "title": "The Splendour",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBCVZ0902724",
-      "intensiteit": 0.539,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "498110285": {
       "date": "2026-12-25",
       "artist": "Laura Marling",
@@ -125657,7 +125625,10 @@
       "artist": "Sister Sledge",
       "title": "We Are Family (Single Version)",
       "source": "Deezer~Grace Jones",
-      "genres": [],
+      "genres": [
+        "disco",
+        "philly soul"
+      ],
       "isrc": "USAT20201186",
       "intensiteit": 0.743,
       "rust": 4,
@@ -125794,7 +125765,10 @@
       "artist": "Bon Iver",
       "title": "The Wolves (Act I and II)",
       "source": "Deezer~Ben Howard",
-      "genres": [],
+      "genres": [
+        "indie folk",
+        "folk"
+      ],
       "isrc": "US38Y0811504",
       "intensiteit": 0.27,
       "rust": 1,
