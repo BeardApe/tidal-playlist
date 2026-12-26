@@ -123036,7 +123036,10 @@
       "artist": "Slow Pulp",
       "title": "Young World",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "bedroom pop"
+      ],
       "isrc": "SE5VF1903243",
       "intensiteit": 0.626,
       "rust": 4,
@@ -123267,7 +123270,12 @@
       "artist": "Elbow",
       "title": "Neat Little Rows",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative rock",
+        "british",
+        "dream pop"
+      ],
       "isrc": "GBUM71031297",
       "intensiteit": 0.762,
       "rust": 5,
