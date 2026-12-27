@@ -47857,19 +47857,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "545175910": {
-      "date": "2026-12-02",
-      "artist": "Mohammad Nouri",
-      "title": "Jane Maryam",
-      "source": "CerysMatthews",
-      "genres": [
-        "persian pop"
-      ],
-      "isrc": "USBMF9622491",
-      "intensiteit": 0.391,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "81067461": {
       "date": "2026-12-02",
       "artist": "Dennis Coffey & The Detroit Guitar Band",
@@ -124180,7 +124167,10 @@
       "artist": "Kristin Hersh",
       "title": "Dandelion",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "4ad",
+        "classic pop and rock"
+      ],
       "isrc": "GBCKK2364903",
       "intensiteit": 0.239,
       "rust": 1,
@@ -126226,7 +126216,9 @@
       "artist": "Frans Kalf",
       "title": "Mooie Dag",
       "source": "Vox",
-      "genres": [],
+      "genres": [
+        "nederpop"
+      ],
       "isrc": "BEKE52600029",
       "rust": 4,
       "rust_bron": "schatting"
@@ -126310,7 +126302,10 @@
       "artist": "Gregor Samsa",
       "title": "Abutting, Dismantling",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "slowcore"
+      ],
       "isrc": "QT3TB2643773",
       "rust": 4,
       "rust_bron": "schatting"
@@ -126361,7 +126356,10 @@
       "artist": "Wet Leg",
       "title": "Convincing (Clean)",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "indie"
+      ],
       "isrc": "GBCEL2100564",
       "intensiteit": 0.853,
       "rust": 5,
@@ -126473,7 +126471,9 @@
       "artist": "Vargo",
       "title": "Silence",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "lounge"
+      ],
       "isrc": "DEW260300020",
       "intensiteit": 0.582,
       "rust": 3,
@@ -126569,7 +126569,10 @@
       "artist": "Bobby & Blumm",
       "title": "B to B",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "lo-fi indie"
+      ],
       "isrc": "DEX260808104",
       "intensiteit": 0.254,
       "rust": 1,
@@ -126667,7 +126670,10 @@
       "artist": "The American Analog Set",
       "title": "The Kindness of Strangers",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "post-rock"
+      ],
       "isrc": "USTS40111452",
       "intensiteit": 0.603,
       "rust": 4,
@@ -126729,7 +126735,9 @@
       "artist": "Lovespirals",
       "title": "Smile",
       "source": "SomaFM-Lush",
-      "genres": [],
+      "genres": [
+        "dream pop"
+      ],
       "isrc": "USBAQ2200001",
       "rust": 3,
       "rust_bron": "schatting"
@@ -126739,7 +126747,10 @@
       "artist": "Trespassers William",
       "title": "I Don't Mind",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore",
+        "dream pop"
+      ],
       "isrc": "CAN110600693",
       "intensiteit": 0.615,
       "rust": 4,
@@ -126811,17 +126822,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "4471002": {
-      "date": "2026-12-26",
-      "artist": "Baby Mammoth",
-      "title": "Mysterious Muses",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "GBKKM0600183",
-      "intensiteit": 0.544,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "423891915": {
       "date": "2026-12-26",
       "artist": "Cut Copy",
@@ -126850,22 +126850,16 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "29023727": {
-      "date": "2026-12-26",
-      "artist": "Worldwide Groove Corporation",
-      "title": "Besame Mucho (Monodeluxe Remix)",
-      "source": "SomaFM-Lush",
-      "genres": [],
-      "isrc": "USL4Q0867645",
-      "rust": 3,
-      "rust_bron": "schatting"
-    },
     "459841291": {
       "date": "2026-12-26",
       "artist": "Superchunk",
       "title": "What Do You Look Forward To?",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "power pop",
+        "indie rock",
+        "alternative rock"
+      ],
       "isrc": "USMRG0302147",
       "intensiteit": 0.746,
       "rust": 4,
@@ -126925,7 +126919,12 @@
       "artist": "Múm",
       "title": "Scratched Bicycle/Smell Memory",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "electronic",
+        "indietronica",
+        "icelandic"
+      ],
       "isrc": "GBDCA0600693",
       "intensiteit": 0.714,
       "rust": 4,
@@ -127073,7 +127072,9 @@
       "artist": "Basement Jaxx",
       "title": "Good Luck",
       "source": "Deezer~Groove Armada",
-      "genres": [],
+      "genres": [
+        "big beat"
+      ],
       "isrc": "GBBKS0300096",
       "intensiteit": 0.973,
       "rust": 5,
@@ -127090,17 +127091,6 @@
       "isrc": "DEZ750500069",
       "intensiteit": 0.274,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "30493495": {
-      "date": "2026-12-26",
-      "artist": "Kick Bong",
-      "title": "Let Me Dream",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "USI4R1016826",
-      "intensiteit": 0.584,
-      "rust": 3,
       "rust_bron": "reccobeats"
     },
     "164887129": {
@@ -127121,20 +127111,12 @@
       "artist": "Pullman",
       "title": "Felucca",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post-rock",
+        "slowcore"
+      ],
       "isrc": "USTJ20309010",
       "intensiteit": 0.471,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "49954342": {
-      "date": "2026-12-26",
-      "artist": "Boxhead Ensemble",
-      "title": "From This Point Onward",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA370681156",
-      "intensiteit": 0.515,
       "rust": 3,
       "rust_bron": "reccobeats"
     },
@@ -127330,9 +127312,11 @@
       "artist": "100 Pets",
       "title": "Three Friends",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "DEZ650509572",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "32805214": {
@@ -127685,17 +127669,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "1654433": {
-      "date": "2026-12-26",
-      "artist": "Sera Cahoone",
-      "title": "Baker Lake",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USSUB0775902",
-      "intensiteit": 0.557,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "245085258": {
       "date": "2026-12-26",
       "artist": "Todd Terje",
@@ -127782,17 +127755,6 @@
       "rust": 3,
       "rust_bron": "schatting"
     },
-    "128686704": {
-      "date": "2026-12-26",
-      "artist": "Park Avenue Music",
-      "title": "Cutter (Aus Remix)",
-      "source": "SomaFM-Lush",
-      "genres": [],
-      "isrc": "JPB641200308",
-      "intensiteit": 0.687,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "145365821": {
       "date": "2026-12-26",
       "artist": "The Radio Dept.",
@@ -127846,17 +127808,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "329085443": {
-      "date": "2026-12-26",
-      "artist": "B. Fleischmann",
-      "title": "Pass By",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "DEX260304103",
-      "intensiteit": 0.71,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "334913593": {
       "date": "2026-12-26",
       "artist": "Caribou",
@@ -127877,7 +127828,9 @@
       "artist": "Boduf Songs",
       "title": "27th Raven's Head (Darkness Showing Through the Head of the Raven)",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "slowcore"
+      ],
       "isrc": "USI4R0603639",
       "intensiteit": 0.166,
       "rust": 1,
@@ -127914,9 +127867,11 @@
       "artist": "Smooth Genestar",
       "title": "Chords and this and that",
       "source": "SomaFM-GrooveSalad",
-      "genres": [],
+      "genres": [
+        "downtempo"
+      ],
       "isrc": "QT6G52517382",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "178377395": {
@@ -127977,7 +127932,9 @@
       "artist": "Luluc",
       "title": "Star",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "USSUB1409010",
       "intensiteit": 0.222,
       "rust": 1,
@@ -128056,20 +128013,11 @@
       "artist": "Nick Mulvey",
       "title": "Cucurucu",
       "source": "Deezer~Ben Howard",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "GBUM71308747",
       "intensiteit": 0.663,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "199583814": {
-      "date": "2026-12-26",
-      "artist": "Beanfield",
-      "title": "Planetary Deadlock",
-      "source": "SomaFM-GrooveSalad",
-      "genres": [],
-      "isrc": "DEM099900056",
-      "intensiteit": 0.653,
       "rust": 4,
       "rust_bron": "reccobeats"
     },
@@ -128115,7 +128063,9 @@
       "artist": "Uphill Racer",
       "title": "Break the Bone Start the Show",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "german indie"
+      ],
       "isrc": "DEZ650817238",
       "rust": 4,
       "rust_bron": "schatting"
@@ -128384,17 +128334,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "2209167": {
-      "date": "2026-12-26",
-      "artist": "The Breeders",
-      "title": "Night of Joy",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "GBAFL0700215",
-      "intensiteit": 0.22,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "162019136": {
       "date": "2026-12-26",
       "artist": "Jamie Cullum",
@@ -128478,7 +128417,9 @@
       "artist": "Promise and The Monster",
       "title": "The Delusioned and Insane",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "anti-folk"
+      ],
       "isrc": "SEVVX0700202",
       "intensiteit": 0.297,
       "rust": 1,
@@ -128564,17 +128505,6 @@
       ],
       "isrc": "CAN111700076",
       "intensiteit": 0.393,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
-    "19328287": {
-      "date": "2026-12-26",
-      "artist": "Half-Handed Cloud",
-      "title": "Who Brought These Up?",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US64G0906819",
-      "intensiteit": 0.349,
       "rust": 2,
       "rust_bron": "reccobeats"
     },
