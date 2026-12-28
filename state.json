@@ -108156,19 +108156,6 @@
       "rust": 5,
       "rust_bron": "reccobeats"
     },
-    "2155522": {
-      "date": "2026-12-18",
-      "artist": "The Wombats",
-      "title": "Is This Christmas",
-      "source": "TheCurrent",
-      "genres": [
-        "indie pop"
-      ],
-      "isrc": "GBFTG0800023",
-      "intensiteit": 0.937,
-      "rust": 5,
-      "rust_bron": "reccobeats"
-    },
     "148707381": {
       "date": "2026-12-18",
       "artist": "Mercury Rev",
@@ -132806,7 +132793,12 @@
       "artist": "The Antlers",
       "title": "I Don't Want Love",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "rock",
+        "indie",
+        "dream pop"
+      ],
       "isrc": "GBKZV1125650",
       "intensiteit": 0.568,
       "rust": 3,
@@ -133370,17 +133362,6 @@
       "rust": 3,
       "rust_bron": "reccobeats"
     },
-    "26994906": {
-      "date": "2026-12-28",
-      "artist": "Johnny Cash & June Carter Cash",
-      "title": "Baby Ride Easy",
-      "source": "CerysMatthews",
-      "genres": [],
-      "isrc": "USSM11306814",
-      "intensiteit": 0.701,
-      "rust": 4,
-      "rust_bron": "reccobeats"
-    },
     "491494743": {
       "date": "2026-12-28",
       "artist": "Jesca Hoop",
@@ -133405,16 +133386,6 @@
       "intensiteit": 0.666,
       "rust": 4,
       "rust_bron": "reccobeats"
-    },
-    "519790893": {
-      "date": "2026-12-28",
-      "artist": "Ibrahim Maalouf",
-      "title": "LAS TROMPETAS DE NAEL",
-      "source": "CerysMatthews",
-      "genres": [],
-      "isrc": "FRP8H2600390",
-      "rust": 4,
-      "rust_bron": "schatting"
     },
     "33054544": {
       "date": "2026-12-28",
@@ -133450,7 +133421,9 @@
       "artist": "Smashing Pumpkins",
       "title": "Bullet With Butterfly Wings",
       "source": "Vuurland",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "USVI21200897",
       "intensiteit": 0.769,
       "rust": 5,
@@ -133612,7 +133585,9 @@
       "artist": "Ella Fitzgerald",
       "title": "The Man I Love",
       "source": "CerysMatthews",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "USPR35905255",
       "intensiteit": 0.194,
       "rust": 1,
@@ -133627,17 +133602,6 @@
       "isrc": "GBMEF2502722",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "26484980": {
-      "date": "2026-12-28",
-      "artist": "Johnny Cash",
-      "title": "Jackson",
-      "source": "CerysMatthews",
-      "genres": [],
-      "isrc": "USSM11201904",
-      "intensiteit": 0.653,
-      "rust": 4,
-      "rust_bron": "reccobeats"
     },
     "489006065": {
       "date": "2026-12-28",
@@ -133654,7 +133618,9 @@
       "artist": "Mamas Gun & Brian Jackson",
       "title": "Dig!",
       "source": "CerysMatthews",
-      "genres": [],
+      "genres": [
+        "soul"
+      ],
       "isrc": "GB3ZD2600010",
       "rust": 4,
       "rust_bron": "schatting"
@@ -133690,7 +133656,9 @@
       "artist": "The Doobie Brothers",
       "title": "Long Train Runnin'",
       "source": "CerysMatthews",
-      "genres": [],
+      "genres": [
+        "rock"
+      ],
       "isrc": "USWB19900751",
       "intensiteit": 0.874,
       "rust": 5,
@@ -133721,17 +133689,6 @@
       "isrc": "GBCQV1714817",
       "intensiteit": 0.665,
       "rust": 4,
-      "rust_bron": "reccobeats"
-    },
-    "16876780": {
-      "date": "2026-12-28",
-      "artist": "Channel Zero",
-      "title": "Suck my energy",
-      "source": "Vuurland",
-      "genres": [],
-      "isrc": "BEP010490233",
-      "intensiteit": 0.851,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "269088429": {
@@ -133776,16 +133733,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "494129224": {
-      "date": "2026-12-28",
-      "artist": "The Claypool Lennon Delirium",
-      "title": "WAP (What a Predicament)",
-      "source": "CerysMatthews",
-      "genres": [],
-      "isrc": "USATO2500486",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
     "576452277": {
       "date": "2026-12-28",
       "artist": "DikkeFt.Mathieu Terryn",
@@ -133828,16 +133775,6 @@
       "source": "BBC6Music",
       "genres": [],
       "isrc": "USUG12610039",
-      "rust": 4,
-      "rust_bron": "schatting"
-    },
-    "569439566": {
-      "date": "2026-12-28",
-      "artist": "Facta & K-Lone",
-      "title": "Miniskrrrt",
-      "source": "BBC6Music",
-      "genres": [],
-      "isrc": "DEG932605076",
       "rust": 4,
       "rust_bron": "schatting"
     },
@@ -133885,17 +133822,6 @@
       "rust": 4,
       "rust_bron": "schatting"
     },
-    "157343428": {
-      "date": "2026-12-28",
-      "artist": "Alias ft. Markus Acher",
-      "title": "Unseen Sights",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA2Y0400236",
-      "intensiteit": 0.564,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
     "183153725": {
       "date": "2026-12-28",
       "artist": "Charlotte Day Wilson",
@@ -133939,7 +133865,10 @@
       "artist": "Leith Ross",
       "title": "I Will",
       "source": "Deezer~Adrianne Lenker",
-      "genres": [],
+      "genres": [
+        "indie",
+        "queer"
+      ],
       "isrc": "USUM72506764",
       "rust": 4,
       "rust_bron": "schatting"
@@ -134023,7 +133952,10 @@
       "artist": "Nightmares on Wax",
       "title": "Da Feelin",
       "source": "Deezer~Bonobo",
-      "genres": [],
+      "genres": [
+        "downtempo",
+        "trip hop"
+      ],
       "isrc": "GBBPW0800049",
       "intensiteit": 0.61,
       "rust": 4,
@@ -134122,7 +134054,10 @@
       "artist": "Groove Armada",
       "title": "Serve Chilled",
       "source": "KCRW-Eclectic24",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "big beat"
+      ],
       "isrc": "GBAHK9900064",
       "intensiteit": 0.779,
       "rust": 5,
@@ -134172,7 +134107,12 @@
       "artist": "Suzanne Vega",
       "title": "Night Vision",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "pop",
+        "folk",
+        "singer songwriter",
+        "art pop"
+      ],
       "isrc": "USAM18790005",
       "intensiteit": 0.215,
       "rust": 1,
@@ -134194,7 +134134,9 @@
       "artist": "Afghan Whigs",
       "title": "Let Me Lie to You",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "alternative rock"
+      ],
       "isrc": "USSUB0310135",
       "intensiteit": 0.819,
       "rust": 5,
@@ -134269,7 +134211,10 @@
       "artist": "Do Make Say Think",
       "title": "Auberge le mouton noir",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "instrumental"
+      ],
       "isrc": "CACQ20702503",
       "intensiteit": 0.77,
       "rust": 5,
@@ -134315,7 +134260,10 @@
       "artist": "Télépopmusik",
       "title": "Yesterday Was A Lie",
       "source": "Deezer~Lamb",
-      "genres": [],
+      "genres": [
+        "downtempo",
+        "electronic"
+      ],
       "isrc": "FR06S0100720",
       "intensiteit": 0.215,
       "rust": 1,
@@ -134381,17 +134329,6 @@
       "isrc": "GBAAA9900668",
       "intensiteit": 0.463,
       "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "37551792": {
-      "date": "2026-12-28",
-      "artist": "Songs: Ohia",
-      "title": "Blue Factory Flame",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US38W0210117",
-      "intensiteit": 0.41,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "225546848": {
@@ -134603,7 +134540,11 @@
       "artist": "Sonna",
       "title": "Frone Taj",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "instrumental",
+        "rock and indie"
+      ],
       "isrc": "USY6C0705301",
       "intensiteit": 0.759,
       "rust": 5,
@@ -134779,7 +134720,10 @@
       "artist": "Balmorhea",
       "title": "Steerage and the Lamp",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "instrumental"
+      ],
       "isrc": "US78L1010006",
       "intensiteit": 0.208,
       "rust": 1,
@@ -134811,7 +134755,9 @@
       "artist": "Pulseprogramming",
       "title": "Stylophone Purrs and Mannerist Blossoms",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "dance and electronica"
+      ],
       "isrc": "USI4R0400457",
       "intensiteit": 0.498,
       "rust": 3,
@@ -134822,7 +134768,11 @@
       "artist": "The American Analog Set",
       "title": "You Own Me",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "post rock",
+        "indie rock",
+        "slowcore"
+      ],
       "isrc": "USTS40311466",
       "intensiteit": 0.43,
       "rust": 2,
@@ -134953,28 +134903,6 @@
       "isrc": "GBCFB2400724",
       "intensiteit": 0.891,
       "rust": 5,
-      "rust_bron": "reccobeats"
-    },
-    "3330853": {
-      "date": "2026-12-28",
-      "artist": "The Album Leaf",
-      "title": "Blank Pages",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USSUB0980502",
-      "intensiteit": 0.547,
-      "rust": 3,
-      "rust_bron": "reccobeats"
-    },
-    "37551794": {
-      "date": "2026-12-28",
-      "artist": "Songs: Ohia",
-      "title": "Blue Chicago Moon",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "US38W0210119",
-      "intensiteit": 0.419,
-      "rust": 2,
       "rust_bron": "reccobeats"
     },
     "33902995": {
@@ -135111,7 +135039,12 @@
       "artist": "Hooverphonic",
       "title": "No More Sweet Music",
       "source": "Deezer~Lamb",
-      "genres": [],
+      "genres": [
+        "trip hop",
+        "downtempo",
+        "pop",
+        "dream pop"
+      ],
       "isrc": "BEU010500007",
       "intensiteit": 0.828,
       "rust": 5,
@@ -135277,7 +135210,10 @@
       "artist": "Leith Ross",
       "title": "To Me",
       "source": "Deezer~Adrianne Lenker",
-      "genres": [],
+      "genres": [
+        "indie",
+        "queer"
+      ],
       "isrc": "USUM72302968",
       "intensiteit": 0.161,
       "rust": 1,
@@ -135315,7 +135251,10 @@
       "artist": "Spoon",
       "title": "On The Radio",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "indie rock",
+        "alternative rock"
+      ],
       "isrc": "USMTD2100359",
       "intensiteit": 0.909,
       "rust": 5,
@@ -135374,7 +135313,10 @@
       "artist": "Groove Armada",
       "title": "Easy",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "electronic",
+        "big beat"
+      ],
       "isrc": "GBAHK0200156",
       "intensiteit": 0.799,
       "rust": 5,
@@ -135490,7 +135432,12 @@
       "artist": "Suzanne Vega",
       "title": "Solitude Standing",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "pop",
+        "folk",
+        "singer songwriter",
+        "art pop"
+      ],
       "isrc": "USAM18790006",
       "intensiteit": 0.654,
       "rust": 4,
@@ -135609,7 +135556,9 @@
       "artist": "Bettie Serveert",
       "title": "Captain of Maybe",
       "source": "Duyster-archief",
-      "genres": [],
+      "genres": [
+        "4ad"
+      ],
       "isrc": "NLD770200015",
       "intensiteit": 0.432,
       "rust": 2,
@@ -135662,7 +135611,10 @@
       "artist": "Télépopmusik",
       "title": "Genetic World",
       "source": "Deezer~Lamb",
-      "genres": [],
+      "genres": [
+        "downtempo",
+        "electronic"
+      ],
       "isrc": "FR06S0100650",
       "intensiteit": 0.722,
       "rust": 4,
@@ -135684,7 +135636,12 @@
       "artist": "Suzanne Vega",
       "title": "Soap And Water",
       "source": "Deezer~Rufus Wainwright",
-      "genres": [],
+      "genres": [
+        "pop",
+        "folk",
+        "singer songwriter",
+        "art pop"
+      ],
       "isrc": "USAM10110396",
       "intensiteit": 0.603,
       "rust": 4,
@@ -135997,17 +135954,6 @@
       "rust": 4,
       "rust_bron": "reccobeats"
     },
-    "20126251": {
-      "date": "2026-12-28",
-      "artist": "The Angels of Light",
-      "title": "The Family God",
-      "source": "Duyster-archief",
-      "genres": [],
-      "isrc": "USA3T0400085",
-      "intensiteit": 0.353,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "360102229": {
       "date": "2026-12-28",
       "artist": "Storm Henshaw",
@@ -136077,9 +136023,12 @@
       "artist": "Nightmares on Wax",
       "title": "You Wish (Abbey Road Fuzz Gospel Version)",
       "source": "Deezer~Bonobo",
-      "genres": [],
+      "genres": [
+        "downtempo",
+        "trip hop"
+      ],
       "isrc": "GBBPW2602924",
-      "rust": 4,
+      "rust": 3,
       "rust_bron": "schatting"
     },
     "93164139": {
@@ -136149,7 +136098,9 @@
       "artist": "Matthew and the Atlas",
       "title": "Graveyard Parade (Acoustic Version)",
       "source": "Deezer~Isbells",
-      "genres": [],
+      "genres": [
+        "alternative folk"
+      ],
       "isrc": "GB6TW1600081",
       "intensiteit": 0.356,
       "rust": 2,
@@ -136171,7 +136122,11 @@
       "artist": "Emily King",
       "title": "Being Human (Single Version)",
       "source": "Deezer~Lianne La Havas",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "soul",
+        "rhythm and blues"
+      ],
       "isrc": "USNLR2000393",
       "intensiteit": 0.36,
       "rust": 2,
