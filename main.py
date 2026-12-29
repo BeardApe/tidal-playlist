@@ -109,10 +109,12 @@ SOURCE_BLOCKED_GENRES["Radioeins"] = _STUBRU
 GENRE_REQUIRED_SOURCES = STRICT_SOURCES
 # Nieuwe muziek heeft vaak nog geen genre. Bij StuBru en BBC 6 Music mag zo'n nummer
 # binnen, maar meet ReccoBeats het als stevig (rust 5), dan gaat het er meteen weer uit.
-ONBEKEND_GENRE_MET_METING = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins"}
+_ACTUEEL = {"DeAfrekening", "Graadmeter", "Spotify~All New Indie", "Spotify~Indie Pop"}   # zelfde regels als StuBru
+SOURCE_BLOCKED_GENRES.update({b: _STUBRU for b in _ACTUEEL})
+ONBEKEND_GENRE_MET_METING = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins"} | _ACTUEEL
 # Trendlijsten: de nieuwe muziek die alternatieve zenders nu draaien. Komen na de programma's,
 # maar voor de andere zenders, zodat de nieuwe hits niet achter de limiet van 60 vallen.
-TREND_SOURCES = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins"}
+TREND_SOURCES = {"StuBru", "BBC6Music", "NPO3FM", "Radioeins", "Radio1-Top30"} | _ACTUEEL
 
 RECENCY_FILTER_PLAYLISTS = set()
 
@@ -166,13 +168,20 @@ SPOTIFY_PLAYLISTS = [
     ("2udv9AERTo3Um2WIPZpwBi", "KCRW-MorningBecomesEclectic"),
     ("3hg5HCEvit4oqMDuBuHh4C", "WXPN-BestNewMusic"),
     ("3VTPnIL7NTNOFgpoOu23c7", "GillesPeterson-Saturdays"),
+    ("3x5cph0HOhJXp7ZGd0nCDx", "Graadmeter"),          # Pinguin Radio, wekelijkse indielijst (PJ, 29 december 2026)
 ]
+# Lijsten van Spotify zelf: de API geeft die niet vrij, de openbare insluitpagina wel (PJ, 29 december 2026)
+SPOTIFY_REDACTIE = [
+    ("37i9dQZF1DXdbXrPNafg9d", "Spotify~All New Indie"),
+    ("37i9dQZF1DWWEcRhUVtL8n", "Spotify~Indie Pop"),
+]
+AFREKENING_URL = "https://www.hitnoteringen.be/hitlijsten/studio-brussel-de-afrekening"
 
 # PJ, 29 december 2026: alle bestaande nummers van Vuurland en van de lijsten moeten erin, ook wat er
 # vroeger al in stond en na 30 dagen wegging. Nummers van deze lijsten mogen dus terugkomen en blijven
 # staan zolang ze op de lijst staan (veld "op_lijst" in playlist_log = laatste dag dat we ze daar zagen).
 GENRE_OPNIEUW_DAGEN = 14
-LIJST_BRONNEN = {naam for _, naam in SPOTIFY_PLAYLISTS}
+LIJST_BRONNEN = {naam for _, naam in SPOTIFY_PLAYLISTS + SPOTIFY_REDACTIE} | {"DeAfrekening"}
 OP_LIJST_DAGEN = 4   # een lijst mag enkele dagen onbereikbaar zijn zonder dat de nummers wegvallen
 # Oude uitzendingen van Vuurland, eenmalig opgehaald via relisten.be. Per run een deel, tot alles binnen is.
 VUURLAND_ARCHIEF = Path("vuurland_archief.json")
@@ -472,6 +481,65 @@ def _tekst(el) -> str:
     """Tekst van een relisten-element. Met spatie tussen de deelnemers: zonder die spatie werd het
     "JusticeFt.Tame Impala" en vond Tidal het nummer niet, of kwam het dubbel binnen."""
     return re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+
+
+def lees_embed(html: str) -> list[tuple[str, str]]:
+    """Artiest (alleen de eerste) en titel uit de insluitpagina van een Spotify-lijst."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    lijst = json.loads(m.group(1))["props"]["pageProps"]["state"]["data"]["entity"]["trackList"]
+    return [(re.split(r",\s", x["subtitle"].replace("\xa0", " "))[0].strip(), x["title"].strip())
+            for x in lijst if x.get("title") and x.get("subtitle")]
+
+
+def nieuwste_afrekening(html: str) -> str | None:
+    """Recentste editie (JJJJ-WW) op de overzichtspagina. Rond Nieuwjaar is er een pauze: dan blijft de laatste gelden."""
+    edities = re.findall(r"/hitlijsten/studio-brussel-de-afrekening/(\d{4}-\d{2})(?!\d)", html)
+    return max(edities) if edities else None
+
+
+def lees_afrekening(html: str) -> list[tuple[str, str]]:
+    uit = {}
+    for c in BeautifulSoup(html, "html.parser").select(".chartentry"):
+        a, t = c.select_one(".artiest"), c.select_one(".titel")
+        if a and t:
+            uit[(_tekst(a), _tekst(t))] = 1
+    return list(uit)
+
+
+def get_actuele_lijsten() -> list[dict]:
+    """De Afrekening en de Spotify-lijsten die niet via de API gaan. Mislukt er een, dan gaat de rest door."""
+    def haal(url):
+        r = requests.get(url, headers=BROWSER_UA, timeout=30)
+        r.raise_for_status()
+        return r.text
+
+    def afrekening():
+        editie = nieuwste_afrekening(haal(AFREKENING_URL))
+        print(f"  [DeAfrekening] editie {editie}")
+        return lees_afrekening(haal(f"{AFREKENING_URL}/{editie}"))
+
+    bronnen = [("DeAfrekening", afrekening)] + [
+        (naam, lambda pid=pid: lees_embed(haal(f"https://open.spotify.com/embed/playlist/{pid}")))
+        for pid, naam in SPOTIFY_REDACTIE]
+    result = []
+    for naam, fn in bronnen:
+        try:
+            paren = fn()
+        except Exception as e:
+            print(f"[{naam}] Fout: {e}")
+            continue
+        print(f"[{naam}] {len(paren)} nummers op de lijst")
+        result += [{"artist": a, "artist_id": "", "title": t, "source": naam, "terug": True} for a, t in paren]
+    return result
+
+
+def mag_terug(seen_entry, vandaag: date | None = None) -> bool:
+    """Een nummer van een lijst mag terugkomen als het na 30 dagen uitrouleerde. Ging het er vroeger uit,
+    dan werd het verwijderd (verkeerde versie, te stevig gemeten): niet elke dag opnieuw toevoegen."""
+    if not seen_entry:
+        return True
+    d = seen_entry.get("date") if isinstance(seen_entry, dict) else seen_entry
+    return (d or "") < ((vandaag or datetime.now().date()) - timedelta(days=MAX_AGE_DAYS)).isoformat()
 
 
 def fetch_html(url: str) -> BeautifulSoup | None:
@@ -1209,8 +1277,9 @@ def main():
     radio = [r for r in radio if normalize_key(r["artist"], r["title"]) not in seen]
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
+    actueel = get_actuele_lijsten()
     archief = get_vuurland_archief(state)
-    lastfm_candidates += archief
+    lastfm_candidates += archief + actueel
     lastfm_candidates += get_zachte_ontdekkingen(playlist_log, seen)
 
     # Genres bepalen per kandidaat: Spotify eerst, MusicBrainz-tags als fallback
@@ -1288,7 +1357,7 @@ def main():
     uit_archief = [c for c in candidates if c["source"] == "Vuurland-archief"]
     candidates  = uit_archief + [c for c in candidates if c["source"] != "Vuurland-archief"]
     archief_erbij = 0
-    print(f"[Lijsten] {markeer_op_lijst(spotify_candidates, playlist_log, today)} nummers in de playlist staan nu op een lijst")
+    print(f"[Lijsten] {markeer_op_lijst(spotify_candidates + actueel, playlist_log, today)} nummers in de playlist staan nu op een lijst")
     for n, candidate in enumerate(candidates):
         if len(added) - archief_erbij >= MAX_NEW_PER_RUN:
             print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
@@ -1304,7 +1373,7 @@ def main():
             continue   # staat er al
 
         seen_entry = seen.get(key)
-        if seen_entry and not terug:
+        if seen_entry and not (terug and mag_terug(seen_entry)):
             if isinstance(seen_entry, str):
                 # Heel oude entries: bewaar oorspronkelijke datum, vul bron aan
                 seen[key] = {"date": seen_entry, "source": source}

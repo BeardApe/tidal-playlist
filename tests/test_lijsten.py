@@ -69,10 +69,27 @@ class Lijsten(unittest.TestCase):
         self.assertEqual(len(deel), main.ARCHIEF_PER_RUN)
         self.assertEqual(main.get_vuurland_archief({"vuurland_archief_positie": 99999}), [])
 
+    def test_mag_terug(self):
+        self.assertTrue(main.mag_terug(None))
+        self.assertTrue(main.mag_terug({"date": dag(45)}))
+        self.assertTrue(main.mag_terug(dag(45)))
+        self.assertFalse(main.mag_terug({"date": dag(3)}))
+
+    def test_afrekening_en_embed_lezen(self):
+        ov = '<a href="/hitlijsten/studio-brussel-de-afrekening/2026-50">x</a><a href="/hitlijsten/studio-brussel-de-afrekening/2027-02">x</a>'
+        self.assertEqual(main.nieuwste_afrekening(ov), "2027-02")
+        rij = '<div class="chartentry"><span class="artiest">Wet Leg</span><span class="titel">mangetout</span></div>'
+        self.assertEqual(main.lees_afrekening(rij * 2), [("Wet Leg", "mangetout")])
+        data = {"props": {"pageProps": {"state": {"data": {"entity": {"trackList": [
+            {"title": "South On 35", "subtitle": "Waxahatchee,\xa0Kevin Morby"}]}}}}}}
+        html = f'<script id="__NEXT_DATA__" type="application/json">{json.dumps(data)}</script>'
+        self.assertEqual(main.lees_embed(html), [("Waxahatchee", "South On 35")])
+
     def test_hele_run(self):
         """main() met alles nagemaakt: wat mag terugkomen, wat niet, en geen dubbels."""
         lijst = main.SPOTIFY_PLAYLISTS[0][1]
-        state = {"seen": {"oud|lijstnummer": {"date": "2026-10-01", "source": lijst},
+        state = {"seen": {"oud|lijstnummer": {"date": dag(70), "source": lijst},
+                          "weg|verwijderd": {"date": dag(3), "source": "DeAfrekening"},
                           "oud|radionummer": {"date": "2026-10-01", "source": "StuBru"}},
                  "playlist_log": {"1": {"date": dag(50), "artist": "Staat", "title": "Erin", "source": "StuBru",
                                         "genres": ["indie"], "op_lijst": dag(1), "rust": 4}},
@@ -91,6 +108,7 @@ class Lijsten(unittest.TestCase):
                    get_lastfm_discoveries=lambda **x: [], get_program_tracks=lambda s: [],
                    get_bbc_show_tracks=lambda s: [], get_zachte_ontdekkingen=lambda *a: [],
                    get_station_tracks=lambda s: [k("Oud", "Radionummer", "StuBru"), k("Nieuw", "Radio", "StuBru")],
+                   get_actuele_lijsten=lambda: [k("Weg", "Verwijderd", "DeAfrekening", terug=True)],
                    get_vuurland_archief=lambda s: [k("Vuur", "Land", "Vuurland-archief", terug=True)],
                    fetch_artist_genres=lambda *a: {}, resolve_genres=lambda *a: ["indie"],
                    lookup_genres_by_name=lambda *a: [], search_tidal_track=zoek)
