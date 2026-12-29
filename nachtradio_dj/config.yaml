@@ -1,5 +1,5 @@
 name: Nachtradio DJ
-version: "0.4.9"
+version: "0.5.0"
 slug: nachtradio_dj
 description: Kiest zelf elk volgend Nachtradio- of Ochtendjazz-nummer, op uur en rust, zonder herhaling.
 url: https://github.com/BeardApe/tidal-playlist/tree/main/nachtradio_dj
@@ -25,6 +25,7 @@ options:
   jazz_schakelaar: input_boolean.jazz_dj
   jazz_rust_dagen: 5
   jazz_zelfde_artiest_uren: 1
+  slot: input_boolean.eigen_muziek
 schema:
   speler: str
   schakelaar: str
@@ -40,3 +41,4 @@ schema:
   jazz_schakelaar: "str?"
   jazz_rust_dagen: "int(0,30)?"
   jazz_zelfde_artiest_uren: "int(0,24)?"
+  slot: "str?"

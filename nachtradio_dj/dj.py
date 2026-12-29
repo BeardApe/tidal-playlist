@@ -9,6 +9,8 @@ Werking, in het kort:
   pas na een paar uur terug. Wat het langst niet speelde, krijgt voorrang.
 - Speelt er iets anders op de speler (tv, radio, een album), dan zet de DJ
   zichzelf uit en blijft hij eraf.
+- Koos iemand zelf muziek (input_boolean.eigen_muziek aan), dan speelt de DJ niets
+  tot iemand hem zelf weer aanzet of Home Assistant het slot opent.
 - Eigen sensor: sensor.nachtradio_dj (status, blok, laatste keuzes).
 """
 import json
@@ -53,6 +55,9 @@ STOP_BEVESTIG = 2 * TICK - 1   # zo lang moet de speler stil blijven voor de DJ 
 # Niet korter zetten: tests/test_dj.py bewaakt dit.
 VOORUIT = 3          # zoveel nummers houdt de DJ klaar na het huidige
 VERVERS_POOL = 600   # state.json elke 10 minuten opnieuw ophalen
+VREEMD_NA = 25       # zo lang moet er eigen muziek van iemand spelen voor de DJ het slot dichtdoet (0.5.0)
+SLOT = "input_boolean.eigen_muziek"   # aan = iemand koos zelf muziek: de DJ blijft eraf (0.5.0)
+EIGEN_SCRIPTS = ("script.party_mode", "script.ochtend_bulletin")   # die spelen zelf iets op de speakers, dat is geen eigen muziek
 PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
 DUUR = 4             # geschatte minuten per nummer, om te weten in welk blok een gepland nummer valt
 NIEUW_DAGEN = 7      # een nummer is "nieuw" als de run het de laatste 7 dagen toevoegde
@@ -280,6 +285,7 @@ class DJ:
         self.andere = andere        # schakelaar van de andere DJ: die gaat uit als deze aangaat
         self.speler = opt["speler"]
         self.schakelaar = opt["schakelaar"]
+        self.slot = opt.get("slot") or SLOT
         self.tz = None
         self.pool, self.pool_tijd = [], 0
         self.h = laad_historiek(profiel["historiek"])
@@ -424,7 +430,34 @@ class DJ:
             self.log(f"ook op naam lukt het niet: {t['artist']} - {t['title']} ({fout_tekst(e)})")
             return False
 
+    # --- eigen muziek (0.5.0)
+    def slot_dicht(self):
+        """Koos iemand zelf muziek? Bestaat de helper niet, dan telt dat als open."""
+        return (state(self.slot) or {}).get("state") == "on"
+
+    def zet_slot(self, dicht):
+        try:
+            actie("input_boolean", "turn_on" if dicht else "turn_off", {"entity_id": self.slot})
+        except Exception as e:
+            self.log(f"slot eigen muziek zetten lukt niet: {fout_tekst(e)}")
+
+    @staticmethod
+    def andere_app(sp):
+        """Speelt de speler muziek buiten Music Assistant om (Tidal- of Sonos-app)? Tv en platenspeler niet."""
+        app = str((sp.get("attributes") or {}).get("app_id") or "").lower()
+        return sp.get("state") == "playing" and app not in ("", "music_assistant", "tv", "line_in", "line-in")
+
+    def eigen_muziek(self, reden):
+        """Iemand speelt zelf iets: slot dicht en de DJ uit. Hij komt niet vanzelf terug."""
+        self.vreemd_sinds = None
+        self.zet_slot(True)
+        self.zet_uit(f"iemand speelt eigen muziek ({reden})", hervatbaar=False)
+        self.sensor("uit")
+
     def zet_klaar(self, enqueue="add"):
+        if self.slot_dicht():
+            self.log("eigen muziek van iemand, ik zet niets klaar")
+            return False
         for _ in range(5):
             self.vul_plan()
             if not self.plan:
@@ -521,15 +554,17 @@ class DJ:
         klaarzette (21-12-2026 18:00: 'Gold In The Air Of Summer' uit de bibliotheek in plaats van
         'Into the Ring of Fire' van Kings of Convenience). Dat is geen vreemde muziek zolang de
         artiest van de DJ is of het volgende nummer in de wachtrij van de DJ is."""
-        artiest = eerste_artiest(t.get("artist") or "")
-        if artiest and any(eerste_artiest(e.get("artist") or "") == artiest for e in self.eigen.values()):
-            return True
+        # 0.5.0: is er een volgend nummer, dan beslist dat. Alleen de artiest vergelijken hield een
+        # eigen playlist met een artiest die de DJ ook speelt voor muziek van de DJ.
         volgend = q.get("next_item") or {}
         if volgend:
             n = self.herken(volgend)
-            if not n.get("vreemd"):
-                return True
-        return False
+            return not n.get("vreemd") or self.eigen_artiest(n)
+        return self.eigen_artiest(t)
+
+    def eigen_artiest(self, t):
+        artiest = eerste_artiest(t.get("artist") or "")
+        return bool(artiest) and any(eerste_artiest(e.get("artist") or "") == artiest for e in self.eigen.values())
 
     def zet_uit(self, reden, hervatbaar=True):
         self.log(f"DJ gaat uit: {reden}")
@@ -586,6 +621,16 @@ class DJ:
             self.sensor("uit")
             return
 
+        if self.slot_dicht():
+            persoon = (s.get("context") or {}).get("user_id")
+            if persoon and not self.aan_vorige and not eerste:
+                self.log("iemand zet de DJ zelf aan, slot eigen muziek open")
+                self.zet_slot(False)
+            else:
+                self.zet_uit("er is eigen muziek gekozen, ik blijf eraf", hervatbaar=False)
+                self.sensor("uit")
+                return
+
         if not self.aan_vorige and eerste and (state(self.speler) or {}).get("state") == "playing":
             # 0.4.9: de app herstartte (update) terwijl de DJ aan stond en er muziek speelt:
             # gewoon verder vullen, niet de wachtrij vervangen en het lopende nummer afbreken.
@@ -626,19 +671,34 @@ class DJ:
             return
         self.storing_sinds = None
 
+        # 0.5.0: Tidal- of Sonos-app rechtstreeks. Dit moet voor wachtrij() komen: Music Assistant
+        # geeft dan een fout, en daardoor bleef de DJ op 28-12-2026 gewoon aan staan.
+        if self.andere_app(sp):
+            if any((state(e) or {}).get("state") == "on" for e in EIGEN_SCRIPTS):
+                self.vreemd_sinds = None
+                return
+            self.vreemd_sinds = self.vreemd_sinds or time.time()
+            if time.time() - self.vreemd_sinds >= VREEMD_NA:
+                self.eigen_muziek(str((sp.get("attributes") or {}).get("app_id")))
+            return
+
         q = self.wachtrij()
-        if q.get("shuffle_enabled"):
-            self.shuffle_uit()
         t = self.registreer(q)
         if t and t.get("vreemd") and sp.get("state") == "playing" and not self.van_mij(q, t):
             # Er speelt iets dat niet uit Nachtradio komt. Even geduld (overgang), daarna uit.
             self.vreemd_sinds = self.vreemd_sinds or time.time()
+            if q.get("next_item") and time.time() - self.vreemd_sinds >= VREEMD_NA:
+                # 0.5.0: ook het volgende nummer is niet van de DJ: iemand koos een eigen playlist.
+                self.eigen_muziek(f"{t['artist']} - {t['title']}")
+                return
             if time.time() - self.vreemd_sinds > 60:
                 # 0.4.9: hervatbaar, zodat de DJ terugkomt als zijn eigen nummer weer speelt
                 self.zet_uit(f"er speelt iets anders ({t['artist']} - {t['title']})")
                 self.sensor("uit")
             return
         self.vreemd_sinds = None
+        if q.get("shuffle_enabled"):
+            self.shuffle_uit()      # pas hier (0.5.0): de shuffle van een eigen playlist blijft staan
 
         items = int(q.get("items") or 0)
         idx = q.get("current_index")
@@ -734,6 +794,9 @@ class DJ:
         leeg en viel het huis stil (8-12-2026 16:53).
         """
         if not self.gestopt_om:
+            return False
+        if self.slot_dicht():
+            self.onthoud_stop(None)   # 0.5.0: na eigen muziek komt de DJ nooit vanzelf terug
             return False
         if time.time() - self.gestopt_om > HERVAT_UREN * 3600:
             self.onthoud_stop(None)

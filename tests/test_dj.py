@@ -19,6 +19,9 @@ class Wereld:
         self.schakelaar = "on"
         self.acties = []
         self.nu = 1000.0
+        self.slot = "off"
+        self.script = "off"
+        self.schakelaar_user = None
 
 
 class DJGedrag(unittest.TestCase):
@@ -31,12 +34,18 @@ class DJGedrag(unittest.TestCase):
         def state(e):
             if e == "input_boolean.andere_dj":
                 return {"state": w.andere}
-            return {"state": w.schakelaar} if e.startswith("input_boolean") else w.speler
+            if e.startswith("script."):
+                return {"state": w.script}
+            if e == dj.SLOT:
+                return {"state": w.slot}
+            return {"state": w.schakelaar, "context": {"user_id": w.schakelaar_user}} if e.startswith("input_boolean") else w.speler
 
         def actie(d, s, data, antwoord=False):
             w.acties.append((d, s, data.get("entity_id")))
             if d == "input_boolean" and data.get("entity_id") == "input_boolean.test_dj":
                 w.schakelaar = "on" if s == "turn_on" else "off"
+            if d == "input_boolean" and data.get("entity_id") == dj.SLOT:
+                w.slot = "on" if s == "turn_on" else "off"
             return {}
         dj.state, dj.actie = state, actie
         dj.time.time = lambda: w.nu
@@ -261,6 +270,86 @@ class DJGedrag(unittest.TestCase):
         self.assertEqual(list(h["artiest"]), ["b"])
         h["gespeeld"]["c|z"] = "2026-12-09T01:00:00+01:00"     # later opnieuw: niet nog eens wissen
         self.assertEqual(dj.vergeet_vensters(h, v), [])
+
+    # --- 0.5.0: eigen muziek wordt nooit overgenomen
+    def tidal(self, d, keer=1):
+        def geen_rij():
+            raise RuntimeError("HTTP 500: The player is not playing from a Music Assistant queue")
+        d.wachtrij = geen_rij
+        self.w.speler = {"state": "playing", "context": {}, "attributes": {"app_id": "TIDAL"}}
+        for _ in range(keer):
+            d.stap()
+            self.w.nu += dj.TICK
+
+    def test_tidal_app_zet_dj_uit_en_slot_dicht(self):
+        """28-12-2026: eigen Tidal-muziek, get_queue gaf HTTP 500 en de Jazz DJ bleef aan."""
+        self.tidal(self.d, 4)
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("off", "on"))
+        self.assertEqual(self.d.vervangen, [])
+
+    def test_party_mode_is_geen_eigen_muziek(self):
+        self.w.script = "on"
+        self.tidal(self.d, 6)
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("on", "off"))
+
+    def test_regel_zet_dj_aan_tijdens_eigen_muziek(self):
+        """28-12-2026 10:00: een automation zette Indie aan over de eigen muziek. Nu weigert de DJ."""
+        d = self.maak(dj.NACHTRADIO)
+        self.w.slot, self.w.schakelaar = "on", "off"
+        self.tidal(d, 2)
+        self.w.schakelaar = "on"
+        self.tidal(d, 2)
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("off", "on"))
+        self.assertEqual(d.vervangen, [])
+
+    def test_persoon_zet_dj_aan_tijdens_eigen_muziek(self):
+        d = self.maak(dj.NACHTRADIO)
+        self.w.slot, self.w.schakelaar = "on", "off"
+        self.tidal(d, 2)
+        self.w.schakelaar, self.w.schakelaar_user = "on", "pj"
+        self.tidal(d)
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("on", "off"))
+        self.assertIn("replace", d.vervangen)
+
+    def test_eigen_muziek_afgelopen_of_pauze_blijft_stil(self):
+        for staat in ("paused", "idle"):
+            self.w.slot, self.w.schakelaar = "on", "on"
+            for _ in range(30):
+                self.tik(staat)
+            self.assertEqual(self.d.vervangen, [])
+            self.assertEqual(self.w.schakelaar, "off")
+
+    def test_eigen_playlist_in_music_assistant_met_dezelfde_artiest(self):
+        """Eigen playlist via Music Assistant, met een artiest die de DJ ook klaarzette."""
+        self.d.eigen = {"1": {"key": "a|z", "artist": "A", "title": "Z"}}
+        self.huidig_nummer = {"key": "a|q", "artist": "A", "title": "Q", "vreemd": True}
+        self.d.wachtrij = lambda: {"items": 2, "current_index": 0, "next_item": {"name": "x"}}
+        self.d.herken = lambda i: {"key": "x|y", "artist": "X", "title": "Y", "vreemd": True}
+        for _ in range(4):
+            self.tik("playing")
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("off", "on"))
+        self.assertEqual(self.d.vervangen, [])
+
+    def test_dj_nummer_in_eigen_playlist_brengt_dj_niet_terug(self):
+        self.w.slot, self.w.schakelaar = "on", "off"
+        self.d.aan_vorige, self.d.gestopt_om = False, self.w.nu
+        for _ in range(5):
+            self.tik("playing")
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("off", "on"))
+
+    def test_app_herstart_tijdens_eigen_muziek(self):
+        d = self.maak(dj.NACHTRADIO)
+        d.aan_vorige, d.vorige_staat = False, None
+        self.w.slot, self.w.schakelaar_user = "on", "pj"
+        self.tidal(d, 3)
+        self.assertEqual((self.w.schakelaar, self.w.slot), ("off", "on"))
+        self.assertEqual(d.vervangen, [])
+
+    def test_zet_klaar_doet_niets_met_slot_dicht(self):
+        d = dj.DJ({"speler": "media_player.x", "schakelaar": "input_boolean.test_dj"}, dj.NACHTRADIO)
+        self.w.slot = "on"
+        self.assertFalse(d.zet_klaar("replace"))
+        self.assertEqual(self.w.acties, [])
 
     def test_bevestiging_niet_korter_dan_twee_controles(self):
         self.assertGreaterEqual(dj.STOP_BEVESTIG, 2 * dj.TICK - 1)
