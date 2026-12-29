@@ -74,6 +74,17 @@ class Lijsten(unittest.TestCase):
         tweede = main.get_vuurland_archief(state, {"1": {"artist": eerste[0]["artist"], "title": eerste[0]["title"]}}, {})
         self.assertFalse({k(c) for c in eerste} & {k(c) for c in tweede})
 
+    def test_spotify_token_vernieuwt(self):
+        from unittest import mock
+        antwoord = mock.Mock(json=lambda: {"access_token": "nieuw"})
+        with mock.patch.object(main.requests, "post", return_value=antwoord) as post, \
+                mock.patch.dict(main._spotify, {"token": "oud", "sinds": main.time.time() - 600}):
+            self.assertEqual(main.spotify_headers("x"), {"Authorization": "Bearer oud"})
+            main._spotify["sinds"] -= 3600
+            self.assertEqual(main.spotify_headers("x"), {"Authorization": "Bearer nieuw"})
+            self.assertEqual(main.spotify_headers("x"), {"Authorization": "Bearer nieuw"})
+            self.assertEqual(post.call_count, 1)
+
     def test_mag_terug(self):
         self.assertTrue(main.mag_terug(None))
         self.assertTrue(main.mag_terug({"date": dag(45)}))

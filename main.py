@@ -10,6 +10,7 @@ import unicodedata
 import json
 import random
 import re
+import time
 import requests
 from urllib.parse import urlparse, parse_qs, unquote_plus
 import html as html_lib
@@ -333,12 +334,28 @@ def get_spotify_token() -> str:
         timeout=10,
     )
     resp.raise_for_status()
-    return resp.json()["access_token"]
+    _spotify.update(token=resp.json()["access_token"], sinds=time.time())
+    return _spotify["token"]
+
+
+# Een Spotify-token is 1 uur geldig, een run duurt soms langer. Op 29-12-2026 was het al verlopen na de purge:
+# alle Spotify-lijsten (ook Vox Top 30 en Graadmeter) gaven fout 401 en werden stil overgeslagen.
+_spotify = {"token": "", "sinds": 0.0}
+
+
+def spotify_headers(token: str) -> dict:
+    """Koppen voor de Spotify-API, met een vers token als het huidige ouder is dan 50 minuten."""
+    if _spotify["token"] and time.time() - _spotify["sinds"] > 50 * 60:
+        try:
+            get_spotify_token()
+        except Exception as e:
+            print(f"  [Spotify] Token vernieuwen mislukt: {e}")
+    return {"Authorization": f"Bearer {_spotify['token'] or token}"}
 
 
 def fetch_artist_genres(token: str, artist_ids: list[str]) -> dict[str, list[str]]:
     genres = {}
-    headers = {"Authorization": f"Bearer {token}"}
+    headers = spotify_headers(token)
     for i in range(0, len(artist_ids), 50):
         batch = artist_ids[i:i+50]
         resp = requests.get(
@@ -359,7 +376,7 @@ def lookup_genres_by_name(token: str, artist_name: str) -> list[str]:
     try:
         resp = requests.get(
             "https://api.spotify.com/v1/search",
-            headers={"Authorization": f"Bearer {token}"},
+            headers=spotify_headers(token),
             params={"q": artist_name, "type": "artist", "limit": 1},
             timeout=10,
         )
@@ -428,7 +445,7 @@ def get_spotify_playlist_tracks(
     tracks = []
     newest = ""
     url = f"https://api.spotify.com/v1/playlists/{playlist_id}/tracks"
-    headers = {"Authorization": f"Bearer {token}"}
+    headers = spotify_headers(token)
     params = {"limit": 100, "fields": "items(added_at,track(name,artists(name,id))),next"}
 
     while url:
