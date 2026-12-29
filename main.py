@@ -131,6 +131,11 @@ PROGRAM_LOOKBACK_DAYS = 14
 BBC_SHOWS = [
     ("CerysMatthews", "Cerys Matthews", 6),   # zondagochtend
 ]
+# Rond Kerstmis vervangt Studio Brussel Vuurland door eindejaarsprogramma's (20-12-2026: Scooter, Rammstein).
+def geen_uitzending(name: str, d: date) -> bool:
+    return name == "Vuurland" and ((d.month == 12 and d.day >= 18) or (d.month == 1 and d.day <= 5))
+
+
 BBC6_SCHEDULE = "https://www.bbc.co.uk/schedules/p00fzl65/{d:%Y/%m/%d}"
 BRUSSELS = ZoneInfo("Europe/Brussels")
 # Internationale zenders die 24/7 draaien: per run een willekeurige greep uit wat recent speelde
@@ -162,6 +167,16 @@ SPOTIFY_PLAYLISTS = [
     ("3hg5HCEvit4oqMDuBuHh4C", "WXPN-BestNewMusic"),
     ("3VTPnIL7NTNOFgpoOu23c7", "GillesPeterson-Saturdays"),
 ]
+
+# PJ, 29 december 2026: alle bestaande nummers van Vuurland en van de lijsten moeten erin, ook wat er
+# vroeger al in stond en na 30 dagen wegging. Nummers van deze lijsten mogen dus terugkomen en blijven
+# staan zolang ze op de lijst staan (veld "op_lijst" in playlist_log = laatste dag dat we ze daar zagen).
+GENRE_OPNIEUW_DAGEN = 14
+LIJST_BRONNEN = {naam for _, naam in SPOTIFY_PLAYLISTS}
+OP_LIJST_DAGEN = 4   # een lijst mag enkele dagen onbereikbaar zijn zonder dat de nummers wegvallen
+# Oude uitzendingen van Vuurland, eenmalig opgehaald via relisten.be. Per run een deel, tot alles binnen is.
+VUURLAND_ARCHIEF = Path("vuurland_archief.json")
+ARCHIEF_PER_RUN  = 400
 
 SEED_FILE = Path("startartiesten.txt")
 
@@ -222,6 +237,7 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
     try:
         tracks = list(session.playlist(playlist_id).tracks_paginated())
         genre_cache = {}
+        grens_zoeken = (datetime.now() - timedelta(days=GENRE_OPNIEUW_DAGEN)).strftime("%Y-%m-%d")
         genre_cache_tags = {}
         to_remove = []
         titel_fout = []
@@ -235,11 +251,16 @@ def purge_unwanted(session: tidalapi.Session, playlist_id: str, playlist_log: di
             artist_name = track.artist.name.strip().lower()
 
             # Genres eenmalig opzoeken als ze nog niet zijn opgeslagen
-            if "genres" not in entry or not entry.get("genres"):
+            # Niets gevonden: pas na GENRE_OPNIEUW_DAGEN opnieuw zoeken. Elke run alles opnieuw opzoeken
+            # duurde meer dan een uur, ook bij "Nooit meer".
+            if not entry.get("genres") and (entry.get("genres_gezocht") or "") < grens_zoeken:
                 if artist_name not in genre_cache:
                     spotify_g = lookup_genres_by_name(token, track.artist.name)[:4] if token else []
                     genre_cache[artist_name] = resolve_genres(spotify_g, track.artist.name, genre_cache_tags)[:4]
                 entry["genres"] = genre_cache[artist_name]
+                if not entry["genres"]:
+                    # Gespreid, zodat niet alles op dezelfde dag opnieuw moet
+                    entry["genres_gezocht"] = (datetime.now() - timedelta(days=random.randint(0, 5))).strftime("%Y-%m-%d")
 
             genres = entry.get("genres", [])
             src    = entry.get("source", "")
@@ -422,6 +443,7 @@ def get_spotify_playlist_tracks(
                 "artist_id": track["artists"][0].get("id", ""),
                 "title":     track["name"],
                 "source":    source_name,
+                "terug":     True,
             })
         url = data.get("next")
         params = {}
@@ -446,6 +468,12 @@ def get_all_spotify_tracks(token: str) -> list[dict]:
     return all_tracks
 
 
+def _tekst(el) -> str:
+    """Tekst van een relisten-element. Met spatie tussen de deelnemers: zonder die spatie werd het
+    "JusticeFt.Tame Impala" en vond Tidal het nummer niet, of kwam het dubbel binnen."""
+    return re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
+
+
 def fetch_html(url: str) -> BeautifulSoup | None:
     try:
         r = requests.get(url, headers=BROWSER_UA, timeout=30)
@@ -465,7 +493,7 @@ def get_program_tracks(state: dict) -> list[dict]:
         done_dates = set(done.get(name, []))
         for back in range(PROGRAM_LOOKBACK_DAYS, -1, -1):
             d = now.date() - timedelta(days=back)
-            if d.weekday() != weekday or d.isoformat() in done_dates:
+            if d.weekday() != weekday or d.isoformat() in done_dates or geen_uitzending(name, d):
                 continue
             end_dt = datetime(d.year, d.month, d.day, tzinfo=BRUSSELS) + timedelta(hours=end, minutes=30)
             if end_dt > now:
@@ -486,14 +514,45 @@ def get_program_tracks(state: dict) -> list[dict]:
                     continue
                 if played.date() != d or not (start <= played.hour < end):
                     continue
-                result.append({"artist": a_el.get_text(strip=True), "artist_id": "",
-                               "title": n_el.get_text(strip=True), "source": name})
+                result.append({"artist": _tekst(a_el), "artist_id": "",
+                               "title": _tekst(n_el), "source": name})
                 n += 1
             print(f"[{name}] uitzending {d:%d-%m-%Y}: {n} nummers")
             if n:
                 done_dates.add(d.isoformat())
         done[name] = sorted(done_dates)[-20:]
     return result
+
+
+def get_vuurland_archief(state: dict) -> list[dict]:
+    """Volgende deel van het Vuurland-archief. De positie wordt pas na het toevoegen opgeslagen."""
+    if not VUURLAND_ARCHIEF.exists():
+        return []
+    alles = json.loads(VUURLAND_ARCHIEF.read_text(encoding="utf-8"))
+    begin = state.get("vuurland_archief_positie", 0)
+    deel = alles[begin:begin + ARCHIEF_PER_RUN]
+    if deel:
+        print(f"[Vuurland-archief] nummers {begin + 1} tot {begin + len(deel)} van {len(alles)}")
+    return [{"artist": a, "artist_id": "", "title": t, "source": "Vuurland-archief", "terug": True}
+            for a, t in deel]
+
+
+def op_lijst_recent(entry, vandaag: date | None = None) -> bool:
+    """Staat dit nummer nu nog op een van de lijsten? Dan rouleert het niet uit."""
+    gezien = entry.get("op_lijst") if isinstance(entry, dict) else None
+    grens = (vandaag or datetime.now().date()) - timedelta(days=OP_LIJST_DAGEN)
+    return bool(gezien) and gezien >= grens.isoformat()
+
+
+def markeer_op_lijst(candidates: list[dict], playlist_log: dict, today: str) -> int:
+    """Zet de datum van vandaag bij elk nummer uit de playlist dat nu op een lijst staat."""
+    lijst = {kern_key(c["artist"], c["title"]) for c in candidates if c["source"] in LIJST_BRONNEN}
+    n = 0
+    for e in playlist_log.values():
+        if isinstance(e, dict) and kern_key(e.get("artist", ""), e.get("title", "")) in lijst:
+            e["op_lijst"] = today
+            n += 1
+    return n
 
 
 def bbc_aflevering_tracks(url: str) -> list[tuple[str, str]]:
@@ -645,7 +704,7 @@ def station_stubru() -> list[tuple[str, str]]:
         n_el = li.select_one('[itemprop="name"]')
         if not (a_el and n_el):
             continue
-        a, t = a_el.get_text(strip=True), n_el.get_text(strip=True)
+        a, t = _tekst(a_el), _tekst(n_el)
         k = normalize_key(a, t)
         tel[k] = tel.get(k, 0) + 1
         naam[k] = (a, t)
@@ -905,12 +964,14 @@ def remove_old_tracks(session: tidalapi.Session, playlist_id: str, playlist_log:
         weg = set()
         for i in range(len(tidal_ids)):
             zacht, datum = info(i)
+            if op_lijst_recent(playlist_log.get(tidal_ids[i])):
+                continue
             if datum < (cutoff_zacht if zacht else cutoff):
                 weg.add(i)
         teveel = len(tidal_ids) - len(weg) - MAX_PLAYLIST
         if teveel > 0:
             rest = sorted((i for i in range(len(tidal_ids)) if i not in weg),
-                          key=lambda i: (info(i)[0], info(i)[1]))
+                          key=lambda i: (op_lijst_recent(playlist_log.get(tidal_ids[i])),) + info(i))
             weg.update(rest[:teveel])
             print(f"[Tidal] boven de grens van {MAX_PLAYLIST}: {teveel} extra oudste nummers eruit")
 
@@ -1148,6 +1209,8 @@ def main():
     radio = [r for r in radio if normalize_key(r["artist"], r["title"]) not in seen]
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
+    archief = get_vuurland_archief(state)
+    lastfm_candidates += archief
     lastfm_candidates += get_zachte_ontdekkingen(playlist_log, seen)
 
     # Genres bepalen per kandidaat: Spotify eerst, MusicBrainz-tags als fallback
@@ -1204,7 +1267,8 @@ def main():
         print(f"[Artiest] {before - len(candidates)} tracks van geblokkeerde artiesten overgeslagen")
 
     random.shuffle(candidates)
-    candidates.sort(key=lambda c: (c["source"] not in PRIORITY_SOURCES, c["source"] not in TREND_SOURCES))
+    candidates.sort(key=lambda c: (c["source"] not in PRIORITY_SOURCES, c["source"] not in TREND_SOURCES,
+                                   c["source"] not in LIJST_BRONNEN))
     print(f"\nTotaal kandidaten na filtering: {len(candidates)}")
 
     existing_tidal_ids = get_existing_tidal_ids(session, TIDAL_PLAYLIST_ID)
@@ -1218,8 +1282,15 @@ def main():
     # Geen dubbels: ook geen andere versie (remix, live, remaster) van iets dat al ooit binnenkwam
     kernen = {kern_key(*k.split("|", 1)) for k in seen if "|" in k}
     kernen |= {kern_key(e.get("artist", ""), e.get("title", "")) for e in playlist_log.values() if isinstance(e, dict)}
+    # Nummers van de lijsten en van het Vuurland-archief mogen terugkomen: alleen kijken naar wat er nu in staat
+    kernen_nu = {kern_key(e.get("artist", ""), e.get("title", "")) for e in playlist_log.values() if isinstance(e, dict)}
+    # Het archief telt niet mee voor de grens van 300 en heeft zijn eigen deel per run
+    uit_archief = [c for c in candidates if c["source"] == "Vuurland-archief"]
+    candidates  = uit_archief + [c for c in candidates if c["source"] != "Vuurland-archief"]
+    archief_erbij = 0
+    print(f"[Lijsten] {markeer_op_lijst(spotify_candidates, playlist_log, today)} nummers in de playlist staan nu op een lijst")
     for n, candidate in enumerate(candidates):
-        if len(added) >= MAX_NEW_PER_RUN:
+        if len(added) - archief_erbij >= MAX_NEW_PER_RUN:
             print(f"\n[Limiet] {MAX_NEW_PER_RUN} nieuwe nummers bereikt, de rest komt een volgende dag")
             rest = candidates[n:] + rest
             break
@@ -1228,8 +1299,12 @@ def main():
         source = candidate["source"]
         key    = normalize_key(artist, title)
 
+        terug = candidate.get("terug")
+        if terug and kern_key(artist, title) in kernen_nu:
+            continue   # staat er al
+
         seen_entry = seen.get(key)
-        if seen_entry:
+        if seen_entry and not terug:
             if isinstance(seen_entry, str):
                 # Heel oude entries: bewaar oorspronkelijke datum, vul bron aan
                 seen[key] = {"date": seen_entry, "source": source}
@@ -1240,7 +1315,7 @@ def main():
                 date_seen = seen_entry.get("date", "")
             print(f"  – [{source}] {artist} — {title} (al toegevoegd op {date_seen})")
             continue
-        if kern_key(artist, title) in kernen:
+        if not terug and kern_key(artist, title) in kernen:
             print(f"  – [{source}] {artist} — {title} (andere versie staat er al of stond er al)")
             continue
 
@@ -1265,19 +1340,28 @@ def main():
         added.append(tidal_track)
         existing_tidal_ids.add(tidal_id)
         kernen.add(kern_key(artist, title))
+        kernen_nu.add(kern_key(artist, title))
+        archief_erbij += source == "Vuurland-archief"
         genres = candidate.get("genres", [])[:4]
         seen[key]              = {"date": today, "source": source}
         playlist_log[tidal_id] = {"date": today, "artist": artist, "title": title,
                                   "source": source, "genres": genres}
+        if source in LIJST_BRONNEN:
+            playlist_log[tidal_id]["op_lijst"] = today
         print(f"  ✓ [{source}] {artist} — {title}")
 
     added += zachte_extras(session, rest, seen, playlist_log, existing_tidal_ids, today)
 
     if added:
-        session.playlist(TIDAL_PLAYLIST_ID).add([t.id for t in added])
-        print(f"\n[Tidal] {len(added)} tracks toegevoegd ✓")
+        # In stukken van 100: een run met het Vuurland-archief kan honderden nummers tellen
+        for i in range(0, len(added), 100):
+            session.playlist(TIDAL_PLAYLIST_ID).add([t.id for t in added[i:i + 100]])
+        print(f"\n[Tidal] {len(added)} tracks toegevoegd ✓ (waarvan {archief_erbij} uit het Vuurland-archief)")
     else:
         print("\n[Tidal] Geen nieuwe tracks gevonden.")
+
+    if archief:
+        state["vuurland_archief_positie"] = state.get("vuurland_archief_positie", 0) + len(archief)
 
     rust_bijwerken(session, state, playlist_log)
     # Nieuwe StuBru- en BBC-nummers zonder genre die stevig gemeten werden, meteen weer weg
