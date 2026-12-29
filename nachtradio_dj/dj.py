@@ -445,7 +445,8 @@ class DJ:
     def andere_app(sp):
         """Speelt de speler muziek buiten Music Assistant om (Tidal- of Sonos-app)? Tv en platenspeler niet."""
         app = str((sp.get("attributes") or {}).get("app_id") or "").lower()
-        return sp.get("state") == "playing" and app not in ("", "music_assistant", "tv", "line_in", "line-in")
+        return sp.get("state") == "playing" and app not in ("", "music_assistant", "tv") \
+            and not app.startswith(("line_in", "line-in"))   # platenspeler: "line_in@RINCON_..." (0.5.1)
 
     def eigen_muziek(self, reden):
         """Iemand speelt zelf iets: slot dicht en de DJ uit. Hij komt niet vanzelf terug."""

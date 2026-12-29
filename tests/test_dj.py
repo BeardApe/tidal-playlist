@@ -292,6 +292,11 @@ class DJGedrag(unittest.TestCase):
         self.tidal(self.d, 6)
         self.assertEqual((self.w.schakelaar, self.w.slot), ("on", "off"))
 
+    def test_platenspeler_is_geen_eigen_muziek(self):
+        for app in ("line_in@RINCON_123", "line_in", "TV"):
+            self.assertFalse(dj.DJ.andere_app({"state": "playing", "attributes": {"app_id": app}}))
+        self.assertTrue(dj.DJ.andere_app({"state": "playing", "attributes": {"app_id": "TIDAL"}}))
+
     def test_regel_zet_dj_aan_tijdens_eigen_muziek(self):
         """28-12-2026 10:00: een automation zette Indie aan over de eigen muziek. Nu weigert de DJ."""
         d = self.maak(dj.NACHTRADIO)
