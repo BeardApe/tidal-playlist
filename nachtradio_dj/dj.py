@@ -60,6 +60,10 @@ SLOT = "input_boolean.eigen_muziek"   # aan = iemand koos zelf muziek: de DJ bli
 EIGEN_SCRIPTS = ("script.party_mode", "script.ochtend_bulletin")   # die spelen zelf iets op de speakers, dat is geen eigen muziek
 PLAN = 15            # zoveel nummers plant de DJ vooruit (te zien op de kaart)
 DUUR = 4             # geschatte minuten per nummer, om te weten in welk blok een gepland nummer valt
+# Actuele muziek (0.6.0): lijsten en zenders met de nieuwste indie. Overdag komt aandeel_actueel (30%) hieruit.
+ACTUEEL = {"DeAfrekening", "Radio1-Top30", "Graadmeter", "Spotify~All New Indie", "Spotify~Indie Pop",
+           "StuBru", "BBC6Music", "NPO3FM", "Radioeins"}
+OP_LIJST_DAGEN = 4   # een nummer uit een andere bron telt mee als het nu op een van die lijsten staat
 NIEUW_DAGEN = 7      # een nummer is "nieuw" als de run het de laatste 7 dagen toevoegde
 
 
@@ -195,6 +199,7 @@ def laad_pool(url=STATE_URL, jazz=False):
     except Exception as e:
         log(f"blokkades.txt niet opgehaald ({e}), ga verder zonder")
         artiesten, nummers, ids = set(), set(), set()
+    grens_lijst = (datetime.now() - timedelta(days=OP_LIJST_DAGEN)).strftime("%Y-%m-%d")
     pool = []
     for tid, v in st.get("playlist_log", {}).items():
         artist, title = v.get("artist") or "", v.get("title") or ""
@@ -205,7 +210,8 @@ def laad_pool(url=STATE_URL, jazz=False):
         pool.append({"id": str(tid), "artist": artist, "title": title,
                      "rust": 1 if jazz else int(v.get("rust") or 3), "key": sleutel(artist, title),
                      "datum": v.get("date") or "", "soort": v.get("kind") or "",
-                     "bron": v.get("source") or ""})
+                     "bron": v.get("source") or "",
+                     "actueel": v.get("source") in ACTUEEL or (v.get("op_lijst") or "") >= grens_lijst})
     return pool
 
 
@@ -274,7 +280,7 @@ def jazz_opties(opt):
               "max_rust_dag": 5, "max_rust_avond": 5, "max_rust_nacht": 5,
               "zelfde_artiest_uren": int(opt.get("jazz_zelfde_artiest_uren", 1) or 0),
               "rust_dagen": int(opt.get("jazz_rust_dagen", 5) or 0),
-              "aandeel_nieuw": None})
+              "aandeel_nieuw": None, "aandeel_actueel": 0})
     return j
 
 
@@ -380,19 +386,30 @@ class DJ:
             ander = [t for t in kandidaten if t["soort"] and t["soort"] != niet_soort]
             kandidaten = ander or kandidaten
 
-        # Zoals een radiozender: een deel nieuw (de laatste week toegevoegd), de rest gekend.
-        grens_nieuw = (self.nu() - timedelta(days=NIEUW_DAGEN)).strftime("%Y-%m-%d")
-        nieuw = [t for t in kandidaten if t["datum"] >= grens_nieuw]
-        gekend = [t for t in kandidaten if t["datum"] < grens_nieuw]
-        if nieuw and gekend and self.opt.get("aandeel_nieuw") is not None:
-            kandidaten = nieuw if random.random() * 100 < self.opt.get("aandeel_nieuw", 35) else gekend
-
         def gewicht(t):
             laatst = gespeeld.get(t["key"])
             if not laatst:
                 return 10.0      # nog nooit door de DJ gespeeld
             dagen = (self.nu() - datetime.fromisoformat(laatst)).total_seconds() / 86400
             return max(0.3, min(dagen, 10.0))
+
+        # Overdag 3 op de 10 nummers uit de actuele lijsten (PJ, 29-12-2026): die zijn maar enkele procenten
+        # van de pool en waren dus amper te horen. De rest van de keuze loopt zoals voorheen.
+        aandeel = int(self.opt.get("aandeel_actueel", 30) or 0)
+        if naam == "dag" and aandeel:
+            actueel = [t for t in kandidaten if t.get("actueel")]
+            ander = [t for t in kandidaten if not t.get("actueel")]
+            if actueel and ander:
+                if random.random() * 100 < aandeel:
+                    return random.choices(actueel, weights=[gewicht(t) for t in actueel], k=1)[0]
+                kandidaten = ander
+
+        # Zoals een radiozender: een deel nieuw (de laatste week toegevoegd), de rest gekend.
+        grens_nieuw = (self.nu() - timedelta(days=NIEUW_DAGEN)).strftime("%Y-%m-%d")
+        nieuw = [t for t in kandidaten if t["datum"] >= grens_nieuw]
+        gekend = [t for t in kandidaten if t["datum"] < grens_nieuw]
+        if nieuw and gekend and self.opt.get("aandeel_nieuw") is not None:
+            kandidaten = nieuw if random.random() * 100 < self.opt.get("aandeel_nieuw", 35) else gekend
 
         return random.choices(kandidaten, weights=[gewicht(t) for t in kandidaten], k=1)[0]
 
