@@ -2406,7 +2406,7 @@
       ]
     },
     "stacey kent|la saison des pluies": {
-      "date": "2026-09-27",
+      "date": "2026-12-29",
       "source": "Album~Breakfast on the Morning Tram",
       "artist": "Stacey Kent",
       "title": "La saison des pluies",
@@ -2509,7 +2509,7 @@
       ]
     },
     "shirley horn|once i loved": {
-      "date": "2026-09-27",
+      "date": "2026-12-29",
       "source": "Album~Close Enough for Love",
       "artist": "Shirley Horn",
       "title": "Once I Loved",
@@ -2585,7 +2585,7 @@
       ]
     },
     "helen merrill|the nearness of you": {
-      "date": "2026-09-30",
+      "date": "2026-12-29",
       "source": "Album~The Nearness of You",
       "artist": "Helen Merrill",
       "title": "The Nearness Of You",
@@ -3309,13 +3309,14 @@
       ]
     },
     "jimmy scott|embraceable you": {
-      "date": "2026-09-30",
+      "date": "2026-12-29",
       "source": "Album~All the Way",
       "artist": "JIMMY SCOTT",
       "title": "Embraceable You",
       "kind": "zang",
       "genres": [
-        "vocal jazz"
+        "vocal jazz",
+        "jazz"
       ]
     },
     "paul desmond|ill wind": {
@@ -3954,7 +3955,7 @@
       ]
     },
     "shirley horn|beautiful friendship": {
-      "date": "2026-09-30",
+      "date": "2026-12-29",
       "source": "Album~Close Enough for Love",
       "artist": "Shirley Horn",
       "title": "Beautiful Friendship",
@@ -5280,7 +5281,7 @@
       ]
     },
     "zoot sims|does the sun really shine on the moon?": {
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "source": "Album~Waiting Game",
       "artist": "Zoot Sims",
       "title": "Does The Sun Really Shine On The Moon?",
@@ -5705,7 +5706,7 @@
       ]
     },
     "gerry mulligan sextet|prelude in e minor": {
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "source": "Album~Night Lights",
       "artist": "Gerry Mulligan Sextet",
       "title": "Prelude In E Minor",
@@ -5877,7 +5878,7 @@
       ]
     },
     "pat metheny|two for the road": {
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "Two For The Road",
@@ -6180,7 +6181,7 @@
       ]
     },
     "the ben webster quintet|ill wind": {
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "source": "Album~Soulville",
       "artist": "The Ben Webster Quintet",
       "title": "Ill Wind",
@@ -6231,7 +6232,7 @@
       ]
     },
     "charlie haden|come sunday": {
-      "date": "2026-11-22",
+      "date": "2026-12-29",
       "source": "Album~Come Sunday",
       "artist": "Charlie Haden",
       "title": "Come Sunday",
@@ -14239,7 +14240,12 @@
       "artist": "Hird",
       "title": "Fading Blues",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "nu jazz",
+        "acid jazz",
+        "trip hop",
+        "lounge"
+      ]
     },
     "judy garland|alone together - live at carnegie hall/1961": {
       "date": "2026-12-08",
@@ -21784,7 +21790,9 @@
       "artist": "Laurindo Almeida & Bud Shank",
       "title": "Simpatico",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "cool jazz"
+      ]
     },
     "howard mcghee|i concentrate on you": {
       "date": "2026-12-17",
@@ -27748,6 +27756,654 @@
       "source": "Spotify~Jazz Hands",
       "artist": "Chet Baker",
       "title": "She Was Too Good to Me",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "gerry mulligan|line for lyons": {
+      "date": "2026-12-29",
+      "source": "Deezer~Chet Baker",
+      "artist": "Gerry Mulligan",
+      "title": "Line For Lyons",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ]
+    },
+    "chet baker|whatever possess'd me": {
+      "date": "2026-12-29",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "Whatever Possess'd Me",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "milt jackson|slowly": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Milt Jackson",
+      "title": "Slowly",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ]
+    },
+    "billie holiday & her orchestra|getting some fun out of life": {
+      "date": "2026-12-29",
+      "source": "Deezer~Billie Holiday",
+      "artist": "Billie Holiday & Her Orchestra",
+      "title": "Getting Some Fun Out of Life",
+      "kind": "zang",
+      "genres": []
+    },
+    "astrud gilberto|far away": {
+      "date": "2026-12-29",
+      "source": "Deezer~Astrud Gilberto",
+      "artist": "Astrud Gilberto",
+      "title": "Far away",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "vocal jazz"
+      ]
+    },
+    "james francies|oasis": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "James Francies",
+      "title": "Oasis",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "luiz bonfá|yesterdays": {
+      "date": "2026-12-29",
+      "source": "Deezer~Astrud Gilberto",
+      "artist": "Luiz Bonfá",
+      "title": "Yesterdays",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz"
+      ]
+    },
+    "naima bock|o morro": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Naima Bock",
+      "title": "O Morro",
+      "kind": "zang",
+      "genres": []
+    },
+    "miles davis|générique (bande originale du film \"ascenseur pour l'échafaud\")": {
+      "date": "2026-12-29",
+      "source": "Deezer~Chet Baker",
+      "artist": "Miles Davis",
+      "title": "Générique (Bande originale du film \"Ascenseur pour l'échafaud\")",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "the dave brubeck quartet|three to get ready": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Three to Get Ready",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ]
+    },
+    "sarah vaughan|make yourself comfortable": {
+      "date": "2026-12-29",
+      "source": "Deezer~Billie Holiday",
+      "artist": "Sarah Vaughan",
+      "title": "Make Yourself Comfortable",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "bill evans trio|nardis": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Bill Evans Trio",
+      "title": "Nardis",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "ray bryant|a hundred dreams from now": {
+      "date": "2026-12-29",
+      "source": "Spotify~Coffee Table Jazz",
+      "artist": "Ray Bryant",
+      "title": "A Hundred Dreams from Now",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "afro-cuban jazz",
+        "vocal jazz"
+      ]
+    },
+    "gary mcfarland|days dipped in dreams (pisces)": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Gary McFarland",
+      "title": "Days Dipped In Dreams (Pisces)",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz",
+        "exotica",
+        "afro-cuban jazz"
+      ]
+    },
+    "erroll garner|penthouse serenade": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Erroll Garner",
+      "title": "Penthouse Serenade",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "cool jazz"
+      ]
+    },
+    "eugene mcdaniels|jagger the dagger": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Eugene McDaniels",
+      "title": "Jagger the Dagger",
+      "kind": "zang",
+      "genres": []
+    },
+    "marc johnson|ghost town": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Marc Johnson",
+      "title": "Ghost Town",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz",
+        "ambient jazz",
+        "jazz fusion"
+      ]
+    },
+    "harold alexander|aquilla": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Harold Alexander",
+      "title": "Aquilla",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop"
+      ]
+    },
+    "doug lucas|one for you": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Doug Lucas",
+      "title": "One for You",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "jazz fusion"
+      ]
+    },
+    "billy taylor trio|long tom": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Billy Taylor Trio",
+      "title": "Long Tom",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz"
+      ]
+    },
+    "gal costa|bom dia": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Gal Costa",
+      "title": "Bom Dia",
+      "kind": "zang",
+      "genres": [
+        "mpb",
+        "bossa nova",
+        "brazilian jazz"
+      ]
+    },
+    "willis jackson|amor (instrumental)": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Willis Jackson",
+      "title": "Amor (Instrumental)",
+      "kind": "zang",
+      "genres": [
+        "soul jazz",
+        "acid jazz",
+        "hard bop"
+      ]
+    },
+    "kenny burrell|if you could see me now": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Kenny Burrell",
+      "title": "If You Could See Me Now",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "bill evans trio & herbie mann|cashmere": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Bill Evans Trio & Herbie Mann",
+      "title": "Cashmere",
+      "kind": "zang",
+      "genres": []
+    },
+    "joão gilberto|você e eu": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "João Gilberto",
+      "title": "Você e Eu",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ]
+    },
+    "bobby hutcherson|stardust": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Bobby Hutcherson",
+      "title": "Stardust",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "free jazz",
+        "jazz funk"
+      ]
+    },
+    "duke ellington|prelude to a kiss": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Duke Ellington",
+      "title": "Prelude to a Kiss",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "big band",
+        "swing music",
+        "cool jazz"
+      ]
+    },
+    "lester young|this year's kisses": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Lester Young",
+      "title": "This Year's Kisses",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "gene ammons|skylark": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Gene Ammons",
+      "title": "Skylark",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "soul jazz"
+      ]
+    },
+    "horace parlan|on green dolphin street (remastered)": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Horace Parlan",
+      "title": "On Green Dolphin Street (Remastered)",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz ballads",
+        "jazz"
+      ]
+    },
+    "nancy wilson|what are you doing new year's eve": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Nancy Wilson",
+      "title": "What Are You Doing New Year's Eve",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "hank mobley quartet|my sin": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Hank Mobley Quartet",
+      "title": "My Sin",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz"
+      ]
+    },
+    "yusef lateef|closed space": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Yusef Lateef",
+      "title": "Closed Space",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ]
+    },
+    "don fagerquist octet|easy living": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Don Fagerquist Octet",
+      "title": "Easy Living",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz"
+      ]
+    },
+    "jimmy smith|angel eyes": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Jimmy Smith",
+      "title": "Angel Eyes",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "soul jazz",
+        "jazz",
+        "jazz funk"
+      ]
+    },
+    "kenny drew & niels-henning ørsted pedersen|i skovens dybe stille ro": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Kenny Drew & Niels-Henning Ørsted Pedersen",
+      "title": "I Skovens Dybe Stille Ro",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "wynton kelly|born to be blue (instrumental/remastered)": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Wynton Kelly",
+      "title": "Born To Be Blue (Instrumental/Remastered)",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "l.t.d.|we both deserve each other's love": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "L.T.D.",
+      "title": "We Both Deserve Each Other's Love",
+      "kind": "zang",
+      "genres": [
+        "quiet storm",
+        "classic soul"
+      ]
+    },
+    "oscar peterson trio & milt jackson|dream of you (remastered)": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Oscar Peterson Trio & Milt Jackson",
+      "title": "Dream of You (Remastered)",
+      "kind": "zang",
+      "genres": []
+    },
+    "stan getz|suddenly it's spring": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Stan Getz",
+      "title": "Suddenly It's Spring",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ]
+    },
+    "kenny drew trio|everything happens to me": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Kenny Drew Trio",
+      "title": "Everything Happens To Me",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "lionel hampton|it's time for peace": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Lionel Hampton",
+      "title": "It's Time for Peace",
+      "kind": "instrumentaal",
+      "genres": [
+        "swing music",
+        "big band",
+        "jazz"
+      ]
+    },
+    "chet baker|born to be blue": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Chet Baker",
+      "title": "Born To Be Blue",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "johnny smith|moonlight in vermont": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Johnny Smith",
+      "title": "Moonlight In Vermont",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "cool jazz",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "gabor szabo & the california dreamers|san franciscan nights": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Gabor Szabo & The California Dreamers",
+      "title": "San Franciscan Nights",
+      "kind": "zang",
+      "genres": []
+    },
+    "jack fascinato|tahquitz canyon": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Jack Fascinato",
+      "title": "Tahquitz Canyon",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica"
+      ]
+    },
+    "catrin finch & seckou keita|listen to the grass grow": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Catrin Finch & Seckou Keita",
+      "title": "Listen to the Grass Grow",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "jacques coursil|la chanson d'antar": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Jacques Coursil",
+      "title": "La chanson d'Antar",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "duke ellington|almost cried": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Duke Ellington",
+      "title": "Almost Cried",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "big band",
+        "swing music",
+        "cool jazz"
+      ]
+    },
+    "rahsaan roland kirk|making love after hours": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Rahsaan Roland Kirk",
+      "title": "Making Love After Hours",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "don friedman|circle waltz": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Don Friedman",
+      "title": "Circle Waltz",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "david hazeltine|dont walk away": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "David Hazeltine",
+      "title": "Dont Walk Away",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "smooth jazz"
+      ]
+    },
+    "johnny smith|tabu": {
+      "date": "2026-12-29",
+      "source": "KMHD",
+      "artist": "Johnny Smith",
+      "title": "Tabu",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "cool jazz",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "chet baker|i'm old fashioned": {
+      "date": "2026-12-29",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "I'm Old Fashioned",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "chet baker|these foolish things (remind me of you)": {
+      "date": "2026-12-29",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "These Foolish Things (Remind Me Of You)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "chet baker|grey december - remastered 2004": {
+      "date": "2026-12-29",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "Grey December - Remastered 2004",
       "kind": "instrumentaal",
       "genres": [
         "jazz",
@@ -39911,7 +40567,12 @@
       "title": "Fading Blues",
       "source": "Spotify~Jazz Intro",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "nu jazz",
+        "acid jazz",
+        "trip hop",
+        "lounge"
+      ],
       "isrc": "SEVSF0301201",
       "intensiteit": 0.329,
       "energy": 0.179,
@@ -52981,7 +53642,9 @@
       "title": "Simpatico",
       "source": "KMHD",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "cool jazz"
+      ],
       "isrc": "USBN29100468",
       "intensiteit": 0.347,
       "energy": 0.28,
@@ -64072,25 +64735,21 @@
       "speechiness": 0.0618
     },
     "101524157": {
-      "date": "2026-12-28",
-      "artist": "Gerry Mulligan",
+      "date": "2026-12-29",
+      "artist": "Gerry Mulligan Sextet",
       "title": "Prelude In E Minor",
-      "source": "Deezer~Chet Baker",
+      "source": "Album~Night Lights",
       "kind": "instrumentaal",
       "genres": [
         "cool jazz",
         "jazz",
-        "jazz ballads",
-        "hard bop"
+        "jazz ballads"
       ],
-      "isrc": "USIR20080349",
       "intensiteit": 0.155,
       "energy": 0.0463,
       "tempo": 139,
       "loudness": -21.521,
-      "acousticness": 0.945,
-      "instrumentalness": 0.794,
-      "speechiness": 0.045
+      "acousticness": 0.945
     },
     "4006188": {
       "date": "2026-12-28",
@@ -64640,12 +65299,1258 @@
       "acousticness": 0.941,
       "instrumentalness": 0.55,
       "speechiness": 0.0303
+    },
+    "155719987": {
+      "date": "2026-12-29",
+      "artist": "Stacey Kent",
+      "title": "La saison des pluies",
+      "source": "Album~Breakfast on the Morning Tram",
+      "kind": "zang",
+      "genres": [
+        "french jazz",
+        "vocal jazz",
+        "jazz",
+        "bossa nova"
+      ],
+      "intensiteit": 0.201,
+      "energy": 0.102,
+      "tempo": 122,
+      "loudness": -17.979,
+      "acousticness": 0.938
+    },
+    "11628115": {
+      "date": "2026-12-29",
+      "artist": "Charlie Haden",
+      "title": "Come Sunday",
+      "source": "Album~Come Sunday",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.139,
+      "energy": 0.0846,
+      "tempo": 119,
+      "loudness": -22.689,
+      "acousticness": 0.948
+    },
+    "13372622": {
+      "date": "2026-12-29",
+      "artist": "Shirley Horn",
+      "title": "Once I Loved",
+      "source": "Album~Close Enough for Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.124,
+      "energy": 0.0284,
+      "tempo": 144,
+      "loudness": -28.924,
+      "acousticness": 0.894
+    },
+    "3974252": {
+      "date": "2026-12-29",
+      "artist": "Pat Metheny",
+      "title": "Two For The Road",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.181,
+      "energy": 0.116,
+      "tempo": 98,
+      "loudness": -17.206,
+      "acousticness": 0.978
+    },
+    "103014047": {
+      "date": "2026-12-29",
+      "artist": "Helen Merrill",
+      "title": "The Nearness Of You",
+      "source": "Album~The Nearness of You",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz ballads",
+        "jazz"
+      ],
+      "intensiteit": 0.136,
+      "energy": 0.0605,
+      "tempo": 118,
+      "loudness": -21.141,
+      "acousticness": 0.969
+    },
+    "108022867": {
+      "date": "2026-12-29",
+      "artist": "The Ben Webster Quintet",
+      "title": "Ill Wind",
+      "source": "Album~Soulville",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.156,
+      "energy": 0.0314,
+      "tempo": 128,
+      "loudness": -18.64,
+      "acousticness": 0.98
+    },
+    "68713485": {
+      "date": "2026-12-29",
+      "artist": "JIMMY SCOTT",
+      "title": "Embraceable You",
+      "source": "Album~All the Way",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "3700180": {
+      "date": "2026-12-29",
+      "artist": "Zoot Sims",
+      "title": "Does The Sun Really Shine On The Moon?",
+      "source": "Album~Waiting Game",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.256,
+      "energy": 0.171,
+      "tempo": 98,
+      "loudness": -12.967,
+      "acousticness": 0.956
+    },
+    "13372615": {
+      "date": "2026-12-29",
+      "artist": "Shirley Horn",
+      "title": "Beautiful Friendship",
+      "source": "Album~Close Enough for Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.311,
+      "energy": 0.291,
+      "tempo": 67,
+      "loudness": -17.735,
+      "acousticness": 0.477
+    },
+    "2834807": {
+      "date": "2026-12-29",
+      "artist": "Gerry Mulligan",
+      "title": "Line For Lyons",
+      "source": "Deezer~Chet Baker",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "isrc": "USWWW0200711",
+      "intensiteit": 0.267,
+      "energy": 0.133,
+      "tempo": 173,
+      "loudness": -16.713,
+      "acousticness": 0.927,
+      "instrumentalness": 0.762,
+      "speechiness": 0.135
+    },
+    "82694122": {
+      "date": "2026-12-29",
+      "artist": "Chet Baker",
+      "title": "Whatever Possess'd Me",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "GBAYE0200235",
+      "intensiteit": 0.156,
+      "energy": 0.0326,
+      "tempo": 164,
+      "loudness": -21.545,
+      "acousticness": 0.974,
+      "instrumentalness": 0.00863,
+      "speechiness": 0.0398
+    },
+    "35700618": {
+      "date": "2026-12-29",
+      "artist": "Milt Jackson",
+      "title": "Slowly",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ],
+      "isrc": "AUXN22176027",
+      "intensiteit": 0.045,
+      "energy": 0.062,
+      "tempo": 71,
+      "loudness": -25.127,
+      "acousticness": 0.935,
+      "instrumentalness": 0.115,
+      "speechiness": 0.0392
+    },
+    "43879725": {
+      "date": "2026-12-29",
+      "artist": "Billie Holiday & Her Orchestra",
+      "title": "Getting Some Fun Out of Life",
+      "source": "Deezer~Billie Holiday",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USSM10104181",
+      "intensiteit": 0.319,
+      "energy": 0.202,
+      "tempo": 111,
+      "loudness": -10.188,
+      "acousticness": 0.945,
+      "instrumentalness": 3.69e-05,
+      "speechiness": 0.0689
+    },
+    "80182514": {
+      "date": "2026-12-29",
+      "artist": "Astrud Gilberto",
+      "title": "Far away",
+      "source": "Deezer~Astrud Gilberto",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "vocal jazz"
+      ],
+      "isrc": "MXF551051603",
+      "intensiteit": 0.314,
+      "energy": 0.297,
+      "tempo": 84,
+      "loudness": -13.591,
+      "acousticness": 0.873,
+      "instrumentalness": 0.0268,
+      "speechiness": 0.0307
+    },
+    "184104333": {
+      "date": "2026-12-29",
+      "artist": "James Francies",
+      "title": "Oasis",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USUM72103730",
+      "intensiteit": 0.147,
+      "energy": 0.125,
+      "tempo": 74,
+      "loudness": -18.725,
+      "acousticness": 0.927,
+      "instrumentalness": 0.889,
+      "speechiness": 0.0287
+    },
+    "35803120": {
+      "date": "2026-12-29",
+      "artist": "Luiz Bonfá",
+      "title": "Yesterdays",
+      "source": "Deezer~Astrud Gilberto",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz"
+      ],
+      "isrc": "USAT20503690",
+      "intensiteit": 0.21,
+      "energy": 0.24,
+      "tempo": 83,
+      "loudness": -19.137,
+      "acousticness": 0.978,
+      "instrumentalness": 0.871,
+      "speechiness": 0.0388
+    },
+    "223189824": {
+      "date": "2026-12-29",
+      "artist": "Naima Bock",
+      "title": "O Morro",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USSUB2148610",
+      "intensiteit": 0.255,
+      "energy": 0.178,
+      "tempo": 79,
+      "loudness": -10.879,
+      "acousticness": 0.968,
+      "instrumentalness": 9.48e-06,
+      "speechiness": 0.0493
+    },
+    "89759292": {
+      "date": "2026-12-29",
+      "artist": "Miles Davis",
+      "title": "Générique (Bande originale du film \"Ascenseur pour l'échafaud\")",
+      "source": "Deezer~Chet Baker",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "FRZ035801060",
+      "intensiteit": 0.23,
+      "energy": 0.102,
+      "tempo": 94,
+      "loudness": -11.738,
+      "acousticness": 0.926,
+      "instrumentalness": 0.702,
+      "speechiness": 0.0345
+    },
+    "2809489": {
+      "date": "2026-12-29",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Three to Get Ready",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop",
+        "bebop"
+      ],
+      "isrc": "USSM15900109",
+      "intensiteit": 0.301,
+      "energy": 0.193,
+      "tempo": 179,
+      "loudness": -17.582,
+      "acousticness": 0.861,
+      "instrumentalness": 0.466,
+      "speechiness": 0.0461
+    },
+    "94367668": {
+      "date": "2026-12-29",
+      "artist": "Sarah Vaughan",
+      "title": "Make Yourself Comfortable",
+      "source": "Deezer~Billie Holiday",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR35412057",
+      "intensiteit": 0.258,
+      "energy": 0.125,
+      "tempo": 124,
+      "loudness": -14.861,
+      "acousticness": 0.865,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0467
+    },
+    "1205881": {
+      "date": "2026-12-29",
+      "artist": "Bill Evans Trio",
+      "title": "Nardis",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USFI86100421",
+      "intensiteit": 0.149,
+      "energy": 0.146,
+      "tempo": 80,
+      "loudness": -21.581,
+      "acousticness": 0.854,
+      "instrumentalness": 0.897,
+      "speechiness": 0.049
+    },
+    "27265708": {
+      "date": "2026-12-29",
+      "artist": "Ray Bryant",
+      "title": "A Hundred Dreams from Now",
+      "source": "Spotify~Coffee Table Jazz",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "afro-cuban jazz",
+        "vocal jazz"
+      ],
+      "isrc": "QMDA71482811",
+      "intensiteit": 0.187,
+      "energy": 0.0544,
+      "tempo": 181,
+      "loudness": -19.791,
+      "acousticness": 0.967,
+      "instrumentalness": 0.964,
+      "speechiness": 0.0485
+    },
+    "104703529": {
+      "date": "2026-12-29",
+      "artist": "Gary McFarland",
+      "title": "Days Dipped In Dreams (Pisces)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz",
+        "exotica",
+        "afro-cuban jazz"
+      ],
+      "isrc": "USUM71901214",
+      "intensiteit": 0.075,
+      "energy": 0.0394,
+      "tempo": 82,
+      "loudness": -21.885,
+      "acousticness": 0.957,
+      "instrumentalness": 0.741,
+      "speechiness": 0.0361
+    },
+    "94371196": {
+      "date": "2026-12-29",
+      "artist": "Erroll Garner",
+      "title": "Penthouse Serenade",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "cool jazz"
+      ],
+      "isrc": "USSJ10150071",
+      "intensiteit": 0.207,
+      "energy": 0.2,
+      "tempo": 69,
+      "loudness": -17.01,
+      "acousticness": 0.888,
+      "instrumentalness": 0.929,
+      "speechiness": 0.0969
+    },
+    "215137": {
+      "date": "2026-12-29",
+      "artist": "Eugene McDaniels",
+      "title": "Jagger the Dagger",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USAT20200075",
+      "intensiteit": 0.334,
+      "energy": 0.312,
+      "tempo": 89,
+      "loudness": -16.463,
+      "acousticness": 0.64,
+      "instrumentalness": 0.0598,
+      "speechiness": 0.0282
+    },
+    "4019976": {
+      "date": "2026-12-29",
+      "artist": "Marc Johnson",
+      "title": "Ghost Town",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz",
+        "ambient jazz",
+        "jazz fusion"
+      ],
+      "isrc": "USPR39800002",
+      "intensiteit": 0.288,
+      "energy": 0.222,
+      "tempo": 113,
+      "loudness": -16.12,
+      "acousticness": 0.843,
+      "instrumentalness": 0.863,
+      "speechiness": 0.0448
+    },
+    "226629782": {
+      "date": "2026-12-29",
+      "artist": "Harold Alexander",
+      "title": "Aquilla",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop"
+      ],
+      "isrc": "USBB17101045",
+      "intensiteit": 0.183,
+      "energy": 0.125,
+      "tempo": 81,
+      "loudness": -17.811,
+      "acousticness": 0.806,
+      "instrumentalness": 0.904,
+      "speechiness": 0.0464
+    },
+    "131906588": {
+      "date": "2026-12-29",
+      "artist": "Doug Lucas",
+      "title": "One for You",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "jazz fusion"
+      ],
+      "isrc": "QM4TW2093816",
+      "intensiteit": 0.229,
+      "energy": 0.108,
+      "tempo": 104,
+      "loudness": -29.194,
+      "acousticness": 0.155,
+      "instrumentalness": 0.666,
+      "speechiness": 0.0438
+    },
+    "165392551": {
+      "date": "2026-12-29",
+      "artist": "Billy Taylor Trio",
+      "title": "Long Tom",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz"
+      ],
+      "isrc": "AUXN22105054",
+      "intensiteit": 0.258,
+      "energy": 0.296,
+      "tempo": 99,
+      "loudness": -19.46,
+      "acousticness": 0.973,
+      "instrumentalness": 0.886,
+      "speechiness": 0.056
+    },
+    "87117598": {
+      "date": "2026-12-29",
+      "artist": "Gal Costa",
+      "title": "Bom Dia",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "mpb",
+        "bossa nova",
+        "brazilian jazz"
+      ],
+      "isrc": "BRUM71001906",
+      "intensiteit": 0.306,
+      "energy": 0.139,
+      "tempo": 119,
+      "loudness": -11.633,
+      "acousticness": 0.764,
+      "instrumentalness": 0.000136,
+      "speechiness": 0.0354
+    },
+    "1705743": {
+      "date": "2026-12-29",
+      "artist": "Willis Jackson",
+      "title": "Amor (Instrumental)",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "soul jazz",
+        "acid jazz",
+        "hard bop"
+      ],
+      "isrc": "USFI86300541",
+      "intensiteit": 0.28,
+      "energy": 0.194,
+      "tempo": 134,
+      "loudness": -17.882,
+      "acousticness": 0.852,
+      "instrumentalness": 0.000275,
+      "speechiness": 0.0397
+    },
+    "1638354": {
+      "date": "2026-12-29",
+      "artist": "Kenny Burrell",
+      "title": "If You Could See Me Now",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USC4R0302503",
+      "intensiteit": 0.014,
+      "energy": 0.0146,
+      "tempo": 74,
+      "loudness": -30.67,
+      "acousticness": 0.995,
+      "instrumentalness": 0.899,
+      "speechiness": 0.0401
+    },
+    "211348": {
+      "date": "2026-12-29",
+      "artist": "Bill Evans Trio & Herbie Mann",
+      "title": "Cashmere",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USAT20400350",
+      "intensiteit": 0.328,
+      "energy": 0.255,
+      "tempo": 83,
+      "loudness": -14.31,
+      "acousticness": 0.575,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0653
+    },
+    "214284788": {
+      "date": "2026-12-29",
+      "artist": "João Gilberto",
+      "title": "Você e Eu",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "isrc": "QZFZ42238791",
+      "intensiteit": 0.194,
+      "energy": 0.2,
+      "tempo": 89,
+      "loudness": -19.786,
+      "acousticness": 0.947,
+      "instrumentalness": 0.00058,
+      "speechiness": 0.0449
+    },
+    "460948595": {
+      "date": "2026-12-29",
+      "artist": "Bobby Hutcherson",
+      "title": "Stardust",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "free jazz",
+        "jazz funk"
+      ],
+      "isrc": "DES201727101",
+      "intensiteit": 0.051,
+      "energy": 0.0351,
+      "tempo": 56,
+      "loudness": -22.254,
+      "acousticness": 0.975,
+      "instrumentalness": 0.607,
+      "speechiness": 0.0347
+    },
+    "272672048": {
+      "date": "2026-12-29",
+      "artist": "Duke Ellington",
+      "title": "Prelude to a Kiss",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "big band",
+        "swing music",
+        "cool jazz"
+      ],
+      "isrc": "USSM10027773",
+      "intensiteit": 0.264,
+      "energy": 0.176,
+      "tempo": 85,
+      "loudness": -10.694,
+      "acousticness": 0.965,
+      "instrumentalness": 0.535,
+      "speechiness": 0.0318
+    },
+    "358730541": {
+      "date": "2026-12-29",
+      "artist": "Lester Young",
+      "title": "This Year's Kisses",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USSM10012039",
+      "intensiteit": 0.233,
+      "energy": 0.131,
+      "tempo": 110,
+      "loudness": -15.459,
+      "acousticness": 0.892,
+      "instrumentalness": 2.73e-06,
+      "speechiness": 0.0446
+    },
+    "1282962": {
+      "date": "2026-12-29",
+      "artist": "Gene Ammons",
+      "title": "Skylark",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "soul jazz"
+      ],
+      "isrc": "USFI86300259",
+      "intensiteit": 0.118,
+      "energy": 0.0742,
+      "tempo": 58,
+      "loudness": -18.466,
+      "acousticness": 0.919,
+      "instrumentalness": 0.621,
+      "speechiness": 0.0436
+    },
+    "86317663": {
+      "date": "2026-12-29",
+      "artist": "Horace Parlan",
+      "title": "On Green Dolphin Street (Remastered)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz ballads",
+        "jazz"
+      ],
+      "isrc": "USBN29900086",
+      "intensiteit": 0.329,
+      "energy": 0.351,
+      "tempo": 75,
+      "loudness": -13.039,
+      "acousticness": 0.937,
+      "instrumentalness": 0.236,
+      "speechiness": 0.033
+    },
+    "1332410": {
+      "date": "2026-12-29",
+      "artist": "Nancy Wilson",
+      "title": "What Are You Doing New Year's Eve",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USCA29100926",
+      "intensiteit": 0.243,
+      "energy": 0.181,
+      "tempo": 78,
+      "loudness": -14.163,
+      "acousticness": 0.832,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0402
+    },
+    "77618933": {
+      "date": "2026-12-29",
+      "artist": "Hank Mobley Quartet",
+      "title": "My Sin",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz"
+      ],
+      "isrc": "USBN20000217",
+      "intensiteit": 0.258,
+      "energy": 0.139,
+      "tempo": 124,
+      "loudness": -14.491,
+      "acousticness": 0.943,
+      "instrumentalness": 0.0284,
+      "speechiness": 0.0447
+    },
+    "283182": {
+      "date": "2026-12-29",
+      "artist": "Yusef Lateef",
+      "title": "Closed Space",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "avant-garde"
+      ],
+      "isrc": "USAT20109014",
+      "intensiteit": 0.099,
+      "energy": 0.0138,
+      "tempo": 103,
+      "loudness": -20.205,
+      "acousticness": 0.986,
+      "instrumentalness": 0.901,
+      "speechiness": 0.044
+    },
+    "129098980": {
+      "date": "2026-12-29",
+      "artist": "Don Fagerquist Octet",
+      "title": "Easy Living",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz"
+      ],
+      "isrc": "US99P8714315",
+      "intensiteit": 0.239,
+      "energy": 0.148,
+      "tempo": 135,
+      "loudness": -17.746,
+      "acousticness": 0.973,
+      "instrumentalness": 0.208,
+      "speechiness": 0.0531
+    },
+    "1337019": {
+      "date": "2026-12-29",
+      "artist": "Jimmy Smith",
+      "title": "Angel Eyes",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "soul jazz",
+        "jazz",
+        "jazz funk"
+      ],
+      "isrc": "USBN29800761",
+      "intensiteit": 0.137,
+      "energy": 0.0623,
+      "tempo": 96,
+      "loudness": -18.868,
+      "acousticness": 0.94,
+      "instrumentalness": 6.6e-06,
+      "speechiness": 0.0377
+    },
+    "56680527": {
+      "date": "2026-12-29",
+      "artist": "Kenny Drew & Niels-Henning Ørsted Pedersen",
+      "title": "I Skovens Dybe Stille Ro",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "DKARS8801901",
+      "intensiteit": 0.073,
+      "energy": 0.0623,
+      "tempo": 97,
+      "loudness": -27.479,
+      "acousticness": 0.96,
+      "instrumentalness": 0.939,
+      "speechiness": 0.0374
+    },
+    "105508387": {
+      "date": "2026-12-29",
+      "artist": "Wynton Kelly",
+      "title": "Born To Be Blue (Instrumental/Remastered)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USBN29100094",
+      "intensiteit": 0.19,
+      "energy": 0.152,
+      "tempo": 63,
+      "loudness": -15.243,
+      "acousticness": 0.938,
+      "instrumentalness": 0.74,
+      "speechiness": 0.0381
+    },
+    "198444851": {
+      "date": "2026-12-29",
+      "artist": "L.T.D.",
+      "title": "We Both Deserve Each Other's Love",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "quiet storm",
+        "classic soul"
+      ],
+      "isrc": "USAM17823378",
+      "intensiteit": 0.338,
+      "energy": 0.249,
+      "tempo": 125,
+      "loudness": -14.539,
+      "acousticness": 0.816,
+      "instrumentalness": 0.114,
+      "speechiness": 0.0354
+    },
+    "25680822": {
+      "date": "2026-12-29",
+      "artist": "Oscar Peterson Trio & Milt Jackson",
+      "title": "Dream of You (Remastered)",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "DEA117200120",
+      "intensiteit": 0.141,
+      "energy": 0.12,
+      "tempo": 99,
+      "loudness": -21.727,
+      "acousticness": 0.953,
+      "instrumentalness": 0.0601,
+      "speechiness": 0.0416
+    },
+    "4858903": {
+      "date": "2026-12-29",
+      "artist": "Stan Getz",
+      "title": "Suddenly It's Spring",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "isrc": "USPR35512018",
+      "intensiteit": 0.263,
+      "energy": 0.252,
+      "tempo": 96,
+      "loudness": -16.798,
+      "acousticness": 0.931,
+      "instrumentalness": 0.551,
+      "speechiness": 0.053
+    },
+    "105508025": {
+      "date": "2026-12-29",
+      "artist": "Kenny Drew Trio",
+      "title": "Everything Happens To Me",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USBN29800603",
+      "intensiteit": 0.213,
+      "energy": 0.172,
+      "tempo": 112,
+      "loudness": -18.971,
+      "acousticness": 0.968,
+      "instrumentalness": 0.871,
+      "speechiness": 0.0366
+    },
+    "294093818": {
+      "date": "2026-12-29",
+      "artist": "Lionel Hampton",
+      "title": "It's Time for Peace",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "isrc": "US39N2303217",
+      "intensiteit": 0.166,
+      "energy": 0.158,
+      "tempo": 94,
+      "loudness": -20.412,
+      "acousticness": 0.976,
+      "instrumentalness": 0.468,
+      "speechiness": 0.0511
+    },
+    "137821014": {
+      "date": "2026-12-29",
+      "artist": "Chet Baker",
+      "title": "Born To Be Blue",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR36486912",
+      "intensiteit": 0.258,
+      "energy": 0.228,
+      "tempo": 68,
+      "loudness": -15.014,
+      "acousticness": 0.782,
+      "instrumentalness": 0.0189,
+      "speechiness": 0.0447
+    },
+    "1369126": {
+      "date": "2026-12-29",
+      "artist": "Johnny Smith",
+      "title": "Moonlight In Vermont",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "cool jazz",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "GBAYE5200123",
+      "intensiteit": 0.165,
+      "energy": 0.0823,
+      "tempo": 138,
+      "loudness": -21.933,
+      "acousticness": 0.974,
+      "instrumentalness": 0.945,
+      "speechiness": 0.0416
+    },
+    "83582439": {
+      "date": "2026-12-29",
+      "artist": "Gabor Szabo & The California Dreamers",
+      "title": "San Franciscan Nights",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USUM71028825",
+      "intensiteit": 0.24,
+      "energy": 0.229,
+      "tempo": 94,
+      "loudness": -18.816,
+      "acousticness": 0.851,
+      "instrumentalness": 0.025,
+      "speechiness": 0.0448
+    },
+    "89774418": {
+      "date": "2026-12-29",
+      "artist": "Jack Fascinato",
+      "title": "Tahquitz Canyon",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica"
+      ],
+      "isrc": "USCW61804504",
+      "intensiteit": 0.26,
+      "energy": 0.247,
+      "tempo": 72,
+      "loudness": -12.92,
+      "acousticness": 0.989,
+      "instrumentalness": 0.866,
+      "speechiness": 0.0311
+    },
+    "222585187": {
+      "date": "2026-12-29",
+      "artist": "Catrin Finch & Seckou Keita",
+      "title": "Listen to the Grass Grow",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "GBCKG1800085",
+      "intensiteit": 0.346,
+      "energy": 0.339,
+      "tempo": 94,
+      "loudness": -13.64,
+      "acousticness": 0.89,
+      "instrumentalness": 0.75,
+      "speechiness": 0.0319
+    },
+    "3993425": {
+      "date": "2026-12-29",
+      "artist": "Jacques Coursil",
+      "title": "La chanson d'Antar",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "FRUM70600336",
+      "intensiteit": 0.286,
+      "energy": 0.175,
+      "tempo": 114,
+      "loudness": -13.021,
+      "acousticness": 0.907,
+      "instrumentalness": 0.371,
+      "speechiness": 0.0528
+    },
+    "45994897": {
+      "date": "2026-12-29",
+      "artist": "Duke Ellington",
+      "title": "Almost Cried",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "big band",
+        "swing music",
+        "cool jazz"
+      ],
+      "isrc": "USSM15901007",
+      "intensiteit": 0.067,
+      "energy": 0.04,
+      "tempo": 62,
+      "loudness": -22.257,
+      "acousticness": 0.884,
+      "instrumentalness": 0.77,
+      "speechiness": 0.0304
+    },
+    "278572": {
+      "date": "2026-12-29",
+      "artist": "Rahsaan Roland Kirk",
+      "title": "Making Love After Hours",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "hard bop",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "USAT20106763",
+      "intensiteit": 0.219,
+      "energy": 0.23,
+      "tempo": 79,
+      "loudness": -21.648,
+      "acousticness": 0.683,
+      "instrumentalness": 0.0703,
+      "speechiness": 0.0526
+    },
+    "19938676": {
+      "date": "2026-12-29",
+      "artist": "Don Friedman",
+      "title": "Circle Waltz",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "US6R21344269",
+      "intensiteit": 0.123,
+      "energy": 0.124,
+      "tempo": 63,
+      "loudness": -22.398,
+      "acousticness": 0.808,
+      "instrumentalness": 0.831,
+      "speechiness": 0.0409
+    },
+    "413520861": {
+      "date": "2026-12-29",
+      "artist": "David Hazeltine",
+      "title": "Dont Walk Away",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "smooth jazz"
+      ],
+      "isrc": "US99C0631008",
+      "intensiteit": 0.216,
+      "energy": 0.209,
+      "tempo": 104,
+      "loudness": -20.973,
+      "acousticness": 0.874,
+      "instrumentalness": 0.825,
+      "speechiness": 0.0302
+    },
+    "1369125": {
+      "date": "2026-12-29",
+      "artist": "Johnny Smith",
+      "title": "Tabu",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "cool jazz",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "GBAYE5200122",
+      "intensiteit": 0.32,
+      "energy": 0.286,
+      "tempo": 140,
+      "loudness": -17.748,
+      "acousticness": 0.979,
+      "instrumentalness": 0.899,
+      "speechiness": 0.0365
+    },
+    "1286515": {
+      "date": "2026-12-29",
+      "artist": "Chet Baker",
+      "title": "I'm Old Fashioned",
+      "source": "Spotify~Jazz Hands",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USFI85800030",
+      "intensiteit": 0.145,
+      "energy": 0.107,
+      "tempo": 54,
+      "loudness": -16.765,
+      "acousticness": 0.976,
+      "instrumentalness": 0.00148,
+      "speechiness": 0.0401
+    },
+    "188976840": {
+      "date": "2026-12-29",
+      "artist": "Chet Baker",
+      "title": "These Foolish Things (Remind Me Of You)",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "FRZ015500550",
+      "intensiteit": 0.195,
+      "energy": 0.0811,
+      "tempo": 116,
+      "loudness": -16.185,
+      "acousticness": 0.974,
+      "instrumentalness": 0.822,
+      "speechiness": 0.0409
+    },
+    "1392047": {
+      "date": "2026-12-29",
+      "artist": "Chet Baker",
+      "title": "Grey December - Remastered 2004",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USBN20400149",
+      "intensiteit": 0.21,
+      "energy": 0.0696,
+      "tempo": 140,
+      "loudness": -17.154,
+      "acousticness": 0.96,
+      "instrumentalness": 0.167,
+      "speechiness": 0.0352
     }
   },
   "last_run": {
-    "date": "2026-12-28",
-    "added": 48,
-    "size": 1048,
+    "date": "2026-12-29",
+    "added": 66,
+    "size": 1066,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -67909,6 +69814,123 @@
     "willie colon & ruben blades|plastico": "2026-12-28",
     "james p. johnson|the mule walk": "2026-12-28",
     "chet baker|funk in deep freeze": "2026-12-28",
-    "chet baker|salsamba": "2026-12-28"
+    "chet baker|salsamba": "2026-12-28",
+    "i marc 4|sweet-beat": "2026-12-29",
+    "loose ends|a little spice": "2026-12-29",
+    "carleen & the groovers|the thing": "2026-12-29",
+    "nubya garcia|inner game": "2026-12-29",
+    "bill holman|bye ya": "2026-12-29",
+    "maynard ferguson|primal scream": "2026-12-29",
+    "ray charles|don't let the sun catch you crying": "2026-12-29",
+    "bill frisell|who was that girl?": "2026-12-29",
+    "candeias|zimbao": "2026-12-29",
+    "the peppers|bringing it down": "2026-12-29",
+    "sonny rollins|strode rode (remastered 2006 / shared isrc)": "2026-12-29",
+    "bola sete|bolido": "2026-12-29",
+    "ramsey lewis|summer breeze": "2026-12-29",
+    "joão donato|órbita": "2026-12-29",
+    "roland kirk|salvation & reminiscing": "2026-12-29",
+    "steve kuhn|trance": "2026-12-29",
+    "mongo santamaria|tumba le le": "2026-12-29",
+    "tempo all stars|take off": "2026-12-29",
+    "baden powell|tempo de amor (samba do veloso)": "2026-12-29",
+    "marvin gaye|where are we going?": "2026-12-29",
+    "freddie hubbard|father and son": "2026-12-29",
+    "sélène saint-aimé|mawu": "2026-12-29",
+    "tito puente|hit the bongo": "2026-12-29",
+    "gladstone anderson & mudies' all stars|portrait of inga": "2026-12-29",
+    "nana caymmi|ahie": "2026-12-29",
+    "stanley turrentine|emily": "2026-12-29",
+    "milton nascimento|tudo o que você podia ser": "2026-12-29",
+    "gil scott heron|give her a call": "2026-12-29",
+    "nana caymmi|acorda que eu quero ver": "2026-12-29",
+    "korona & jânion|super diana": "2026-12-29",
+    "jimmy smith|lolita": "2026-12-29",
+    "bobbi humphrey|blacks and blues": "2026-12-29",
+    "ohio players|fire": "2026-12-29",
+    "chico hamilton|stacy's space": "2026-12-29",
+    "norman connors|the creator has a masterplan": "2026-12-29",
+    "willie mitchell|mercy mercy mercy": "2026-12-29",
+    "rené costy|from time to time": "2026-12-29",
+    "mocky|the come up": "2026-12-29",
+    "gato barbieri|maria domingas": "2026-12-29",
+    "wayne shorter|ponta de areia": "2026-12-29",
+    "lô borges|nuvem cigana": "2026-12-29",
+    "norman connors|butterfly dreams": "2026-12-29",
+    "ramsey lewis trio|what are you doing new year's eve?": "2026-12-29",
+    "elmo hope|stars over marakesh": "2026-12-29",
+    "world brain|source": "2026-12-29",
+    "cannonball adderley / milt jackson|things are getting better": "2026-12-29",
+    "hank mobley|boss bossa": "2026-12-29",
+    "bernard wright|spinnin'": "2026-12-29",
+    "jack dejohnette|epilog": "2026-12-29",
+    "dorothy ashby|the moving finger": "2026-12-29",
+    "roy ayers ubiquity|the third eye": "2026-12-29",
+    "gato barbieri|odara": "2026-12-29",
+    "vega trails|els": "2026-12-29",
+    "the fatback band|soul march": "2026-12-29",
+    "ahmed abdul-malik|african bossa nova": "2026-12-29",
+    "michael white|fatima's garden": "2026-12-29",
+    "james moody|heritage hum": "2026-12-29",
+    "keith mansfield|exclusive blend": "2026-12-29",
+    "hal singer & jef gilson|garvey's strut": "2026-12-29",
+    "johnny hammond|back to the projects": "2026-12-29",
+    "the monty alexander trio|zing!": "2026-12-29",
+    "freddie hubbard|open sesame": "2026-12-29",
+    "lee konitz & warne marsh|there will never be another you": "2026-12-29",
+    "paul horn|too high": "2026-12-29",
+    "aretha franklin|sparkle": "2026-12-29",
+    "athletic progression|emmelev": "2026-12-29",
+    "sons of kemet|throughout the madness, stay strong": "2026-12-29",
+    "sons and daughters of lite|darkuman junktion": "2026-12-29",
+    "clifford jordan|bearcat": "2026-12-29",
+    "j dilla|geek down": "2026-12-29",
+    "vince guaraldi|star song": "2026-12-29",
+    "art blakey & the jazz messengers|miguel's party": "2026-12-29",
+    "dizzy gillespie|incantation": "2026-12-29",
+    "gato barbieri|bahia": "2026-12-29",
+    "sun ra|cha cha in outer space": "2026-12-29",
+    "larry young|if": "2026-12-29",
+    "quartetto di lucca|estate '61": "2026-12-29",
+    "special occasion|flyin' to santa barbara": "2026-12-29",
+    "joão donato & nana caymmi|mentiras": "2026-12-29",
+    "freddie hubbard|byrdlike": "2026-12-29",
+    "louis matute|kawira": "2026-12-29",
+    "pharoah sanders, william henderson, stafford james, eddie moore & cheikh tidiane fale|moon child": "2026-12-29",
+    "d'angelo|really love": "2026-12-29",
+    "quincy jones|main squeeze": "2026-12-29",
+    "jungle brothers|straight out the jungle": "2026-12-29",
+    "george benson|footin' it": "2026-12-29",
+    "ramsey lewis|sun goddess": "2026-12-29",
+    "sharon jones & the dap-kings|matter of time": "2026-12-29",
+    "os borges|no tom de sempre": "2026-12-29",
+    "hyldon & adrian younge|jenipapo robô": "2026-12-29",
+    "patrice rushen|music of the earth": "2026-12-29",
+    "shabaka and the ancestors|go my heart, go to heaven": "2026-12-29",
+    "sabu & sahib shihab|nus": "2026-12-29",
+    "onuma singsiri|mae kha som tam": "2026-12-29",
+    "dan lacksman|skylab": "2026-12-29",
+    "adriana|contigo": "2026-12-29",
+    "oscar peterson trio|days of wine and roses": "2026-12-29",
+    "dope lemon|home soon": "2026-12-29",
+    "pat metheny group|slip away": "2026-12-29",
+    "alice coltrane|oh allah": "2026-12-29",
+    "nana caymmi & dorival caymmi|milagre": "2026-12-29",
+    "sidestepper|deja": "2026-12-29",
+    "lonnie liston smith, adrian younge & ali shaheed muhammad|kaleidoscope": "2026-12-29",
+    "roy ayers|vibrations": "2026-12-29",
+    "kalia vandever|an unwelcome visit": "2026-12-29",
+    "regina carter|trampin'": "2026-12-29",
+    "brad mehldau|anything goes": "2026-12-29",
+    "lô borges|o trem azul": "2026-12-29",
+    "chip wickham|the hit": "2026-12-29",
+    "donald byrd|the dude": "2026-12-29",
+    "ambrose akinmusire|j.e. nilmah (ecclesiastes 6:10)": "2026-12-29",
+    "larry coryell|i am singing": "2026-12-29",
+    "lonnie liston smith & the cosmic echoes|colors of the rainbow": "2026-12-29",
+    "lô borges|vento de maio": "2026-12-29",
+    "leroy hutson|it's different": "2026-12-29",
+    "placebo|only nineteen": "2026-12-29",
+    "chet baker|tangerine": "2026-12-29"
   }
 }
