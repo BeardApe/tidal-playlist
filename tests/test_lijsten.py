@@ -53,21 +53,6 @@ class Lijsten(unittest.TestCase):
         self.assertEqual(s.p.ids, [2])
         self.assertEqual(set(log), {"2"})
 
-    def test_vuurland_blijft(self):
-        a, t = main.get_vuurland_archief({})[0]["artist"], main.get_vuurland_archief({})[0]["title"]
-        oud = {"date": "2026-10-01", "rust": 4, "title": "Iets"}
-        log = {"1": {**oud, "artist": "A", "source": "Vuurland-archief"}, "2": {**oud, "artist": "B", "source": "Vuurland"},
-               "3": {**oud, "artist": "C", "source": "Duyster"}, "4": {**oud, "artist": a, "title": t, "source": "StuBru"},
-               "5": {**oud, "artist": "Scooter", "source": "Vuurland", "date": "2025-12-28"}}
-        s = NepSessie([1, 2, 3, 4, 5])
-        main.remove_old_tracks(s, "x", log)
-        self.assertEqual(s.p.ids, [1, 2, 4])
-
-    def test_archief_telt_niet_als_nieuw(self):
-        log = {"1": {"date": dag(0), "source": "Vuurland-archief"}, "2": {"date": dag(0), "source": "StuBru"}}
-        main.archief_niet_nieuw(log)
-        self.assertEqual((log["1"]["date"], log["2"]["date"]), (dag(8), dag(0)))
-
     def test_ft_met_spatie(self):
         from bs4 import BeautifulSoup
         el = BeautifulSoup("<a>Justice<i>Ft.</i>Tame Impala</a>", "html.parser").a

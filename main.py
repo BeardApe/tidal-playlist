@@ -605,36 +605,6 @@ def get_vuurland_archief(state: dict) -> list[dict]:
             for a, t in deel]
 
 
-_vuurland_kernen = None
-
-
-def blijft(entry) -> bool:
-    """Vuurland rouleert niet uit (PJ, 29 december 2026): anders is er één grote toeloop uit het archief,
-    en 30 dagen later zijn al die nummers tegelijk weer weg. Geldt voor het archief, ook als een nummer via een
-    andere bron binnenkwam, en voor nieuwe uitzendingen. Niet voor wat StuBru rond Kerstmis op dat uur speelde."""
-    global _vuurland_kernen
-    if not isinstance(entry, dict):
-        return False
-    if _vuurland_kernen is None:
-        paren = json.loads(VUURLAND_ARCHIEF.read_text(encoding="utf-8")) if VUURLAND_ARCHIEF.exists() else []
-        _vuurland_kernen = {kern_key(a, t) for a, t in paren}
-    if entry.get("source") == "Vuurland-archief" or kern_key(entry.get("artist", ""), entry.get("title", "")) in _vuurland_kernen:
-        return True
-    try:
-        return entry.get("source") == "Vuurland" and not geen_uitzending("Vuurland", date.fromisoformat(entry["date"][:10]))
-    except (KeyError, ValueError):
-        return False
-
-
-def archief_niet_nieuw(playlist_log: dict):
-    """De DJ haalt 35% uit wat de laatste 7 dagen binnenkwam. Honderden oude Vuurland-nummers zouden de echt
-    nieuwe muziek daar wegdrukken, dus het archief krijgt een datum van 8 dagen terug."""
-    grens = (datetime.now() - timedelta(days=8)).strftime("%Y-%m-%d")
-    for e in playlist_log.values():
-        if isinstance(e, dict) and e.get("source") == "Vuurland-archief" and (e.get("date") or "9") > grens:
-            e["date"] = grens
-
-
 def op_lijst_recent(entry, vandaag: date | None = None) -> bool:
     """Staat dit nummer nu nog op een van de lijsten? Dan rouleert het niet uit."""
     gezien = entry.get("op_lijst") if isinstance(entry, dict) else None
@@ -1059,21 +1029,17 @@ def remove_old_tracks(session: tidalapi.Session, playlist_id: str, playlist_log:
                 return False, (e or "9999-12-31")
             return isinstance(e.get("rust"), int) and e["rust"] <= 2, e.get("date", "9999-12-31")
 
-        def vast(i):
-            e = playlist_log.get(tidal_ids[i])
-            return op_lijst_recent(e) or blijft(e)
-
         weg = set()
         for i in range(len(tidal_ids)):
             zacht, datum = info(i)
-            if vast(i):
+            if op_lijst_recent(playlist_log.get(tidal_ids[i])):
                 continue
             if datum < (cutoff_zacht if zacht else cutoff):
                 weg.add(i)
         teveel = len(tidal_ids) - len(weg) - MAX_PLAYLIST
         if teveel > 0:
             rest = sorted((i for i in range(len(tidal_ids)) if i not in weg),
-                          key=lambda i: (vast(i),) + info(i))
+                          key=lambda i: (op_lijst_recent(playlist_log.get(tidal_ids[i])),) + info(i))
             weg.update(rest[:teveel])
             print(f"[Tidal] boven de grens van {MAX_PLAYLIST}: {teveel} extra oudste nummers eruit")
 
@@ -1474,7 +1440,6 @@ def main():
         if SYNC_RUST_PLAYLISTS:
             sync_rust_playlists(session, state, playlist_log)
 
-    archief_niet_nieuw(playlist_log)
     state["seen"]         = seen
     state["playlist_log"] = playlist_log
     save_state(state)
