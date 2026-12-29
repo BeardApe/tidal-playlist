@@ -65,8 +65,7 @@ class Lijsten(unittest.TestCase):
         self.assertFalse(main.geen_uitzending("Duyster", date(2026, 12, 28)))
 
     def test_archief_per_deel(self):
-        deel = main.get_vuurland_archief({})
-        self.assertEqual(len(deel), main.ARCHIEF_PER_RUN)
+        self.assertEqual(len(main.get_vuurland_archief({})), main.ARCHIEF_PER_RUN)
         self.assertEqual(main.get_vuurland_archief({"vuurland_archief_positie": 99999}), [])
 
     def test_mag_terug(self):

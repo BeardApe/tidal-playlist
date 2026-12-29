@@ -181,11 +181,13 @@ AFREKENING_URL = "https://www.hitnoteringen.be/hitlijsten/studio-brussel-de-afre
 # vroeger al in stond en na 30 dagen wegging. Nummers van deze lijsten mogen dus terugkomen en blijven
 # staan zolang ze op de lijst staan (veld "op_lijst" in playlist_log = laatste dag dat we ze daar zagen).
 GENRE_OPNIEUW_DAGEN = 14
-LIJST_BRONNEN = {naam for _, naam in SPOTIFY_PLAYLISTS + SPOTIFY_REDACTIE} | {"DeAfrekening"}
+# Alleen de vijf actuele lijsten die PJ goedkeurde. De andere Spotify-lijsten staan deels stil sinds het
+# voorjaar van 2026: zouden die nummers blijven, dan hoort hij altijd dezelfde.
+LIJST_BRONNEN = _ACTUEEL | {"Radio1-Top30"}
 OP_LIJST_DAGEN = 4   # een lijst mag enkele dagen onbereikbaar zijn zonder dat de nummers wegvallen
 # Oude uitzendingen van Vuurland, eenmalig opgehaald via relisten.be. Per run een deel, tot alles binnen is.
 VUURLAND_ARCHIEF = Path("vuurland_archief.json")
-ARCHIEF_PER_RUN  = 400
+ARCHIEF_PER_RUN  = 0     # op pauze: PJ wil eerst een voorstel zien (29 december 2026)
 
 SEED_FILE = Path("startartiesten.txt")
 
@@ -452,7 +454,7 @@ def get_spotify_playlist_tracks(
                 "artist_id": track["artists"][0].get("id", ""),
                 "title":     track["name"],
                 "source":    source_name,
-                "terug":     True,
+                "terug":     source_name in LIJST_BRONNEN,
             })
         url = data.get("next")
         params = {}
