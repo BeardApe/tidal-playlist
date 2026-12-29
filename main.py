@@ -185,9 +185,9 @@ GENRE_OPNIEUW_DAGEN = 14
 # voorjaar van 2026: zouden die nummers blijven, dan hoort hij altijd dezelfde.
 LIJST_BRONNEN = _ACTUEEL | {"Radio1-Top30"}
 OP_LIJST_DAGEN = 4   # een lijst mag enkele dagen onbereikbaar zijn zonder dat de nummers wegvallen
-# Oude uitzendingen van Vuurland, eenmalig opgehaald via relisten.be. Per run een deel, tot alles binnen is.
+# Oude uitzendingen van Vuurland, eenmalig opgehaald via relisten.be. Een voorraad: per run een kleine wisselende greep.
 VUURLAND_ARCHIEF = Path("vuurland_archief.json")
-ARCHIEF_PER_RUN  = 0     # op pauze: PJ wil eerst een voorstel zien (29 december 2026)
+ARCHIEF_PER_RUN  = 15    # goedgekeurd door PJ (29 december 2026): elke dag 15, die na 30 (zacht: 60) dagen weer uitrouleren
 
 SEED_FILE = Path("startartiesten.txt")
 
@@ -594,17 +594,21 @@ def get_program_tracks(state: dict) -> list[dict]:
     return result
 
 
-def get_vuurland_archief(state: dict) -> list[dict]:
-    """Volgende deel van het Vuurland-archief. De positie wordt pas na het toevoegen opgeslagen."""
-    if not VUURLAND_ARCHIEF.exists():
+def get_vuurland_archief(state: dict, playlist_log: dict, seen: dict) -> list[dict]:
+    """Kandidaten uit de voorraad oude Vuurland-nummers, in willekeurige volgorde. Wat nog nooit aan de beurt kwam
+    gaat voor, daarna wat het langst geleden aan de beurt kwam: zo keert een nummer pas na maanden terug.
+    Ruimer dan ARCHIEF_PER_RUN, want een deel valt weg op genre of staat niet op Tidal."""
+    if not VUURLAND_ARCHIEF.exists() or ARCHIEF_PER_RUN <= 0:
         return []
-    alles = json.loads(VUURLAND_ARCHIEF.read_text(encoding="utf-8"))
-    begin = state.get("vuurland_archief_positie", 0)
-    deel = alles[begin:begin + ARCHIEF_PER_RUN]
-    if deel:
-        print(f"[Vuurland-archief] nummers {begin + 1} tot {begin + len(deel)} van {len(alles)}")
+    beurt = state.setdefault("vuurland_archief_beurt", {})
+    nu = {kern_key(e.get("artist", ""), e.get("title", "")) for e in playlist_log.values() if isinstance(e, dict)}
+    vrij = [(a, t) for a, t in json.loads(VUURLAND_ARCHIEF.read_text(encoding="utf-8"))
+            if kern_key(a, t) not in nu and mag_terug(seen.get(normalize_key(a, t)))]
+    random.shuffle(vrij)
+    vrij.sort(key=lambda p: beurt.get(kern_key(*p), ""))
+    print(f"[Vuurland-archief] {len(vrij)} nummers in voorraad, {len(beurt)} al aan de beurt geweest")
     return [{"artist": a, "artist_id": "", "title": t, "source": "Vuurland-archief", "terug": True}
-            for a, t in deel]
+            for a, t in vrij[:ARCHIEF_PER_RUN * 3]]
 
 
 def op_lijst_recent(entry, vandaag: date | None = None) -> bool:
@@ -1280,7 +1284,7 @@ def main():
     print(f"[Radio] {len(radio)} nog niet bekende nummers van Duyster en Vuurland")
     lastfm_candidates += radio
     actueel = get_actuele_lijsten()
-    archief = get_vuurland_archief(state)
+    archief = get_vuurland_archief(state, playlist_log, seen)
     lastfm_candidates += archief + actueel
     lastfm_candidates += get_zachte_ontdekkingen(playlist_log, seen)
 
@@ -1356,6 +1360,7 @@ def main():
     # Nummers van de lijsten en van het Vuurland-archief mogen terugkomen: alleen kijken naar wat er nu in staat
     kernen_nu = {kern_key(e.get("artist", ""), e.get("title", "")) for e in playlist_log.values() if isinstance(e, dict)}
     # Het archief telt niet mee voor de grens van 300 en heeft zijn eigen deel per run
+    # (los van de rest: de zachte extra's hieronder mogen er niets uit bijnemen)
     uit_archief = [c for c in candidates if c["source"] == "Vuurland-archief"]
     candidates  = uit_archief + [c for c in candidates if c["source"] != "Vuurland-archief"]
     archief_erbij = 0
@@ -1370,6 +1375,10 @@ def main():
         source = candidate["source"]
         key    = normalize_key(artist, title)
 
+        if source == "Vuurland-archief":
+            if archief_erbij >= ARCHIEF_PER_RUN:
+                continue
+            state["vuurland_archief_beurt"][kern_key(artist, title)] = today
         terug = candidate.get("terug")
         if terug and kern_key(artist, title) in kernen_nu:
             continue   # staat er al
@@ -1431,8 +1440,12 @@ def main():
     else:
         print("\n[Tidal] Geen nieuwe tracks gevonden.")
 
-    if archief:
-        state["vuurland_archief_positie"] = state.get("vuurland_archief_positie", 0) + len(archief)
+    # Wat al op genre of artiest wegviel, is ook aan de beurt geweest: anders komt het elke dag opnieuw bovenaan
+    over = {kern_key(c["artist"], c["title"]) for c in uit_archief}
+    for c in archief:
+        k = kern_key(c["artist"], c["title"])
+        if k not in over:
+            state["vuurland_archief_beurt"][k] = today
 
     rust_bijwerken(session, state, playlist_log)
     # Nieuwe StuBru- en BBC-nummers zonder genre die stevig gemeten werden, meteen weer weg

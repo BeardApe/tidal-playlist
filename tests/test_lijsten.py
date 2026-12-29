@@ -64,9 +64,15 @@ class Lijsten(unittest.TestCase):
         self.assertFalse(main.geen_uitzending("Vuurland", date(2027, 1, 10)))
         self.assertFalse(main.geen_uitzending("Duyster", date(2026, 12, 28)))
 
-    def test_archief_per_deel(self):
-        self.assertEqual(len(main.get_vuurland_archief({})), main.ARCHIEF_PER_RUN)
-        self.assertEqual(main.get_vuurland_archief({"vuurland_archief_positie": 99999}), [])
+    def test_archief_voorraad(self):
+        state = {}
+        eerste = main.get_vuurland_archief(state, {}, {})
+        self.assertEqual(len(eerste), 3 * main.ARCHIEF_PER_RUN)
+        k = lambda c: main.kern_key(c["artist"], c["title"])
+        for c in eerste:
+            state["vuurland_archief_beurt"][k(c)] = dag(0)
+        tweede = main.get_vuurland_archief(state, {"1": {"artist": eerste[0]["artist"], "title": eerste[0]["title"]}}, {})
+        self.assertFalse({k(c) for c in eerste} & {k(c) for c in tweede})
 
     def test_mag_terug(self):
         self.assertTrue(main.mag_terug(None))
@@ -108,7 +114,8 @@ class Lijsten(unittest.TestCase):
                    get_bbc_show_tracks=lambda s: [], get_zachte_ontdekkingen=lambda *a: [],
                    get_station_tracks=lambda s: [k("Oud", "Radionummer", "StuBru"), k("Nieuw", "Radio", "StuBru")],
                    get_actuele_lijsten=lambda: [k("Weg", "Verwijderd", "DeAfrekening", terug=True)],
-                   get_vuurland_archief=lambda s: [k("Vuur", "Land", "Vuurland-archief", terug=True)],
+                   get_vuurland_archief=lambda s, p, z: s.setdefault("vuurland_archief_beurt", {}) or [
+                       k(f"Vuur{i}", "Land", "Vuurland-archief", terug=True) for i in range(40)],
                    fetch_artist_genres=lambda *a: {}, resolve_genres=lambda *a: ["indie"],
                    lookup_genres_by_name=lambda *a: [], search_tidal_track=zoek)
         echt = {n: getattr(main, n) for n in nep}
@@ -120,10 +127,12 @@ class Lijsten(unittest.TestCase):
             for n, f in echt.items():
                 setattr(main, n, f)
         namen = {(e["artist"], e["title"]) for e in state["playlist_log"].values()}
-        self.assertEqual(namen, {("Staat", "Erin"), ("Oud", "Lijstnummer"), ("Vuur", "Land"), ("Nieuw", "Radio")})
-        self.assertEqual(len(sessie.p.ids), 4)
+        vuur = {n for n in namen if n[0].startswith("Vuur")}
+        self.assertEqual(len(vuur), main.ARCHIEF_PER_RUN)
+        self.assertEqual(namen - vuur, {("Staat", "Erin"), ("Oud", "Lijstnummer"), ("Nieuw", "Radio")})
+        self.assertEqual(len(sessie.p.ids), 3 + main.ARCHIEF_PER_RUN)
         self.assertEqual(state["playlist_log"]["1"]["op_lijst"], dag(0))
-        self.assertEqual(state["vuurland_archief_positie"], 1)
+        self.assertEqual(len(state["vuurland_archief_beurt"]), main.ARCHIEF_PER_RUN)
 
 
 if __name__ == "__main__":
