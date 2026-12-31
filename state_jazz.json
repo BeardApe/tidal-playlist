@@ -2610,14 +2610,14 @@
       ]
     },
     "blossom dearie|love is here to stay": {
-      "date": "2026-09-30",
+      "date": "2026-12-31",
       "source": "Album~Once Upon a Summertime",
       "artist": "Blossom Dearie",
       "title": "Love Is Here To Stay",
       "kind": "zang",
       "genres": [
-        "french jazz",
         "vocal jazz",
+        "french jazz",
         "jazz"
       ]
     },
@@ -2685,7 +2685,7 @@
       ]
     },
     "billie holiday|embraceable you": {
-      "date": "2026-09-30",
+      "date": "2026-12-31",
       "source": "Album~Body and Soul",
       "artist": "Billie Holiday",
       "title": "Embraceable You",
@@ -2960,7 +2960,7 @@
       ]
     },
     "nat king cole|it's all in the game": {
-      "date": "2026-09-30",
+      "date": "2026-12-31",
       "source": "Album~Love Is the Thing",
       "artist": "Nat King Cole",
       "title": "It's All In The Game",
@@ -2968,8 +2968,7 @@
       "genres": [
         "christmas",
         "adult standards",
-        "vocal jazz",
-        "big band"
+        "vocal jazz"
       ]
     },
     "oscar peterson with strings|i only have eyes for you": {
@@ -3259,7 +3258,7 @@
       ]
     },
     "melody gardot|some lessons": {
-      "date": "2026-09-30",
+      "date": "2026-12-31",
       "source": "Album~Worrisome Heart",
       "artist": "Melody Gardot",
       "title": "Some Lessons",
@@ -3577,7 +3576,7 @@
       ]
     },
     "frank sinatra|in the wee small hours of the morning": {
-      "date": "2026-09-30",
+      "date": "2026-12-31",
       "source": "Album~In the Wee Small Hours",
       "artist": "Frank Sinatra",
       "title": "In The Wee Small Hours Of The Morning",
@@ -5204,7 +5203,7 @@
       ]
     },
     "paul desmond|poor butterfly": {
-      "date": "2026-11-22",
+      "date": "2026-12-31",
       "source": "Album~Glad to Be Unhappy",
       "artist": "Paul Desmond",
       "title": "Poor Butterfly",
@@ -5356,7 +5355,7 @@
       ]
     },
     "zoot sims|it's a blue world": {
-      "date": "2026-11-22",
+      "date": "2026-12-31",
       "source": "Album~Waiting Game",
       "artist": "Zoot Sims",
       "title": "It's A Blue World",
@@ -5578,7 +5577,7 @@
       ]
     },
     "chet baker|you and the night and the music": {
-      "date": "2026-11-22",
+      "date": "2026-12-31",
       "source": "Album~Chet",
       "artist": "Chet Baker",
       "title": "You And The Night And The Music",
@@ -5679,7 +5678,7 @@
       ]
     },
     "chet baker|there's a lull in my life": {
-      "date": "2026-11-22",
+      "date": "2026-12-31",
       "source": "Album~Embraceable You",
       "artist": "Chet Baker",
       "title": "There's A Lull In My Life",
@@ -6305,17 +6304,12 @@
       ]
     },
     "oscar peterson with strings|laura": {
-      "date": "2026-11-22",
+      "date": "2026-12-31",
       "source": "Album~In a Romantic Mood",
       "artist": "Oscar Peterson With Strings",
       "title": "Laura",
       "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "piano",
-        "jazz piano",
-        "swing"
-      ]
+      "genres": []
     },
     "frank sinatra|don't worry 'bout me": {
       "date": "2026-11-22",
@@ -27636,7 +27630,9 @@
       "artist": "Jacky Giordano",
       "title": "Hold It",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "french jazz"
+      ]
     },
     "steve gadd band|country": {
       "date": "2026-12-28",
@@ -28818,6 +28814,328 @@
       "source": "Spotify~Jazz Hands",
       "artist": "Chet Baker",
       "title": "Tenderly",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "joão gilberto|se é por falta de adeus": {
+      "date": "2026-12-31",
+      "source": "Deezer~João Gilberto",
+      "artist": "João Gilberto",
+      "title": "Se É Por Falta De Adeus",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ]
+    },
+    "miki yamanaka & mark turner|clam": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Miki Yamanaka & Mark Turner",
+      "title": "Clam",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "dorothy ashby|jollity": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Dorothy Ashby",
+      "title": "Jollity",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica",
+        "soul jazz"
+      ]
+    },
+    "chet baker|broken wing": {
+      "date": "2026-12-31",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "Broken Wing",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "charlie haden|silence": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Charlie Haden",
+      "title": "Silence",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ]
+    },
+    "linda may han oh|kirigami": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Linda May Han Oh",
+      "title": "Kirigami",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "experimental jazz",
+        "ambient jazz",
+        "free jazz"
+      ]
+    },
+    "wilbur harden|shall we dance?": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Wilbur Harden",
+      "title": "Shall We Dance?",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop"
+      ]
+    },
+    "the cyrkle|the visit (she was here)": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "The Cyrkle",
+      "title": "The Visit (She Was Here)",
+      "kind": "zang",
+      "genres": [
+        "baroque pop"
+      ]
+    },
+    "walter wanderley|rain": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Walter Wanderley",
+      "title": "Rain",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "exotica",
+        "brazilian jazz",
+        "latin jazz"
+      ]
+    },
+    "emahoy tsege mariam gebru|homesickness": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Emahoy Tsege Mariam Gebru",
+      "title": "Homesickness",
+      "kind": "instrumentaal",
+      "genres": [
+        "ethiopian jazz"
+      ]
+    },
+    "piero umiliani|goodmorning sun": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Piero Umiliani",
+      "title": "Goodmorning Sun",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica"
+      ]
+    },
+    "swing slow|western bolero": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "swing slow",
+      "title": "Western Bolero",
+      "kind": "instrumentaal",
+      "genres": [
+        "shibuya-kei",
+        "exotica"
+      ]
+    },
+    "howard roberts|triste": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Howard Roberts",
+      "title": "Triste",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "cool jazz",
+        "exotica",
+        "jazz"
+      ]
+    },
+    "charles mingus|moves": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Charles Mingus",
+      "title": "Moves",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop",
+        "free jazz"
+      ]
+    },
+    "max roach|january v": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Max Roach",
+      "title": "January V",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "free jazz"
+      ]
+    },
+    "barney kessel|breakfast at tiffany's": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Barney Kessel",
+      "title": "Breakfast At Tiffany's",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "bebop",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "freddie hubbard|little sunflower": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Freddie Hubbard",
+      "title": "Little Sunflower",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "joao gilberto|eu vim da bahia": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Joao Gilberto ",
+      "title": "Eu Vim Da Bahia",
+      "kind": "zang",
+      "genres": []
+    },
+    "chet baker|you can't go home again": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Chet Baker",
+      "title": "You Can't Go Home Again",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "claude thornhill|anthropology": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Claude Thornhill",
+      "title": "Anthropology",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "cool jazz"
+      ]
+    },
+    "shirley scott|girl talk": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Shirley Scott",
+      "title": "Girl Talk",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "hard bop",
+        "jazz",
+        "acid jazz"
+      ]
+    },
+    "charlie byrd|that ole devil called love": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Charlie Byrd",
+      "title": "That Ole Devil Called Love",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "jazz"
+      ]
+    },
+    "grant green|lazy afternoon": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Grant Green",
+      "title": "Lazy Afternoon",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz funk"
+      ]
+    },
+    "george shearing|how high the moon": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "George Shearing",
+      "title": "How High The Moon",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "vocal jazz"
+      ]
+    },
+    "oscar peterson trio + singers unlimited|sesame street": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Oscar Peterson Trio + Singers Unlimited",
+      "title": "Sesame Street",
+      "kind": "zang",
+      "genres": []
+    },
+    "eddie chacon|pleasure, joy and happiness": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Eddie Chacon",
+      "title": "Pleasure, Joy and Happiness",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "rozi plain|when there is no sun": {
+      "date": "2026-12-31",
+      "source": "KMHD",
+      "artist": "Rozi Plain",
+      "title": "When There Is No Sun",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "chet baker|autumn in new york": {
+      "date": "2026-12-31",
+      "source": "Spotify~Jazz Hands",
+      "artist": "Chet Baker",
+      "title": "Autumn In New York",
       "kind": "instrumentaal",
       "genres": [
         "jazz",
@@ -65401,7 +65719,9 @@
       "title": "Hold It",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "french jazz"
+      ],
       "isrc": "FR26F2000399",
       "intensiteit": 0.228,
       "energy": 0.289,
@@ -67726,12 +68046,730 @@
       "acousticness": 0.971,
       "instrumentalness": 0.648,
       "speechiness": 0.0379
+    },
+    "4016204": {
+      "date": "2026-12-31",
+      "artist": "Blossom Dearie",
+      "title": "Love Is Here To Stay",
+      "source": "Album~Once Upon a Summertime",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.319,
+      "energy": 0.221,
+      "tempo": 130,
+      "loudness": -13.496,
+      "acousticness": 0.955
+    },
+    "72761": {
+      "date": "2026-12-31",
+      "artist": "Paul Desmond",
+      "title": "Poor Butterfly",
+      "source": "Album~Glad to Be Unhappy",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.142,
+      "energy": 0.0918,
+      "tempo": 107,
+      "loudness": -21.448,
+      "acousticness": 0.941
+    },
+    "77669107": {
+      "date": "2026-12-31",
+      "artist": "Frank Sinatra",
+      "title": "In The Wee Small Hours Of The Morning",
+      "source": "Album~In the Wee Small Hours",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.184,
+      "energy": 0.105,
+      "tempo": 69,
+      "loudness": -14.264,
+      "acousticness": 0.875
+    },
+    "175014925": {
+      "date": "2026-12-31",
+      "artist": "Chet Baker",
+      "title": "You And The Night And The Music",
+      "source": "Album~Chet",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.151,
+      "energy": 0.0936,
+      "tempo": 70,
+      "loudness": -15.771,
+      "acousticness": 0.949
+    },
+    "2894491": {
+      "date": "2026-12-31",
+      "artist": "Nat King Cole",
+      "title": "It's All In The Game",
+      "source": "Album~Love Is the Thing",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "adult standards",
+        "vocal jazz"
+      ],
+      "intensiteit": 0.298,
+      "energy": 0.255,
+      "tempo": 80,
+      "loudness": -13.914,
+      "acousticness": 0.769
+    },
+    "3700174": {
+      "date": "2026-12-31",
+      "artist": "Zoot Sims",
+      "title": "It's A Blue World",
+      "source": "Album~Waiting Game",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ],
+      "intensiteit": 0.334,
+      "energy": 0.208,
+      "tempo": 130,
+      "loudness": -12.946,
+      "acousticness": 0.838
+    },
+    "93120396": {
+      "date": "2026-12-31",
+      "artist": "Billie Holiday",
+      "title": "Embraceable You",
+      "source": "Album~Body and Soul",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "big band",
+        "swing music"
+      ],
+      "intensiteit": 0.231,
+      "energy": 0.0932,
+      "tempo": 114,
+      "loudness": -16.468,
+      "acousticness": 0.741
+    },
+    "158971": {
+      "date": "2026-12-31",
+      "artist": "Chet Baker",
+      "title": "There's A Lull In My Life",
+      "source": "Album~Embraceable You",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.159,
+      "energy": 0.0357,
+      "tempo": 116,
+      "loudness": -17.607,
+      "acousticness": 0.947
+    },
+    "1657194": {
+      "date": "2026-12-31",
+      "artist": "Melody Gardot",
+      "title": "Some Lessons",
+      "source": "Album~Worrisome Heart",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "french jazz",
+        "jazz"
+      ],
+      "intensiteit": 0.263,
+      "energy": 0.141,
+      "tempo": 124,
+      "loudness": -14.38,
+      "acousticness": 0.917
+    },
+    "49796399": {
+      "date": "2026-12-31",
+      "artist": "Oscar Peterson With Strings",
+      "title": "Laura",
+      "source": "Album~In a Romantic Mood",
+      "kind": "instrumentaal",
+      "genres": [],
+      "intensiteit": 0.257,
+      "energy": 0.226,
+      "tempo": 84,
+      "loudness": -14.717,
+      "acousticness": 0.919
+    },
+    "34225250": {
+      "date": "2026-12-31",
+      "artist": "João Gilberto",
+      "title": "Se É Por Falta De Adeus",
+      "source": "Deezer~João Gilberto",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "isrc": "BRSME9400595",
+      "intensiteit": 0.269,
+      "energy": 0.256,
+      "tempo": 101,
+      "loudness": -17.157,
+      "acousticness": 0.929,
+      "instrumentalness": 2.94e-06,
+      "speechiness": 0.0553
+    },
+    "295432082": {
+      "date": "2026-12-31",
+      "artist": "Miki Yamanaka & Mark Turner",
+      "title": "Clam",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "QM6P42351543",
+      "intensiteit": 0.166,
+      "energy": 0.126,
+      "tempo": 92,
+      "loudness": -19.447,
+      "acousticness": 0.907,
+      "instrumentalness": 0.355,
+      "speechiness": 0.0357
+    },
+    "220338118": {
+      "date": "2026-12-31",
+      "artist": "Dorothy Ashby",
+      "title": "Jollity",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica",
+        "soul jazz"
+      ],
+      "isrc": "USFI85800335",
+      "intensiteit": 0.274,
+      "energy": 0.237,
+      "tempo": 109,
+      "loudness": -15.977,
+      "acousticness": 0.965,
+      "instrumentalness": 0.602,
+      "speechiness": 0.0344
+    },
+    "3970936": {
+      "date": "2026-12-31",
+      "artist": "Chet Baker",
+      "title": "Broken Wing",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "TCACE1507954",
+      "intensiteit": 0.163,
+      "energy": 0.12,
+      "tempo": 111,
+      "loudness": -22.96,
+      "acousticness": 0.827,
+      "instrumentalness": 0.522,
+      "speechiness": 0.0412
+    },
+    "105829227": {
+      "date": "2026-12-31",
+      "artist": "Charlie Haden",
+      "title": "Silence",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "isrc": "ITC000853584",
+      "intensiteit": 0.015,
+      "energy": 0.0188,
+      "tempo": 61,
+      "loudness": -29.453,
+      "acousticness": 0.971,
+      "instrumentalness": 0.913,
+      "speechiness": 0.0386
+    },
+    "105974573": {
+      "date": "2026-12-31",
+      "artist": "Linda May Han Oh",
+      "title": "Kirigami",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "experimental jazz",
+        "ambient jazz",
+        "free jazz"
+      ],
+      "isrc": "USCGJ1918116",
+      "intensiteit": 0.263,
+      "energy": 0.2,
+      "tempo": 111,
+      "loudness": -16.732,
+      "acousticness": 0.873,
+      "instrumentalness": 0.91,
+      "speechiness": 0.0319
+    },
+    "95604884": {
+      "date": "2026-12-31",
+      "artist": "Wilbur Harden",
+      "title": "Shall We Dance?",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop"
+      ],
+      "isrc": "AUXN22103885",
+      "intensiteit": 0.238,
+      "energy": 0.266,
+      "tempo": 79,
+      "loudness": -19.847,
+      "acousticness": 0.806,
+      "instrumentalness": 8.95e-06,
+      "speechiness": 0.0337
+    },
+    "338002693": {
+      "date": "2026-12-31",
+      "artist": "The Cyrkle",
+      "title": "The Visit (She Was Here)",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "baroque pop"
+      ],
+      "isrc": "USSM10606755",
+      "intensiteit": 0.335,
+      "energy": 0.265,
+      "tempo": 117,
+      "loudness": -15.436,
+      "acousticness": 0.766,
+      "instrumentalness": 2.21e-05,
+      "speechiness": 0.0304
+    },
+    "94442044": {
+      "date": "2026-12-31",
+      "artist": "Walter Wanderley",
+      "title": "Rain",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "exotica",
+        "brazilian jazz",
+        "latin jazz"
+      ],
+      "isrc": "USPR36686874",
+      "intensiteit": 0.187,
+      "energy": 0.196,
+      "tempo": 66,
+      "loudness": -17.663,
+      "acousticness": 0.963,
+      "instrumentalness": 0.905,
+      "speechiness": 0.0339
+    },
+    "24278743": {
+      "date": "2026-12-31",
+      "artist": "Emahoy Tsege Mariam Gebru",
+      "title": "Homesickness",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ethiopian jazz"
+      ],
+      "isrc": "FR6V86300019",
+      "intensiteit": 0.017,
+      "energy": 0.0298,
+      "tempo": 66,
+      "loudness": -27.54,
+      "acousticness": 0.996,
+      "instrumentalness": 0.935,
+      "speechiness": 0.039
+    },
+    "16371632": {
+      "date": "2026-12-31",
+      "artist": "Piero Umiliani",
+      "title": "Goodmorning Sun",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "exotica"
+      ],
+      "isrc": "ITH750800017",
+      "intensiteit": 0.297,
+      "energy": 0.252,
+      "tempo": 126,
+      "loudness": -19.235,
+      "acousticness": 0.793,
+      "instrumentalness": 0.881,
+      "speechiness": 0.0562
+    },
+    "360193956": {
+      "date": "2026-12-31",
+      "artist": "swing slow",
+      "title": "Western Bolero",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "shibuya-kei",
+        "exotica"
+      ],
+      "isrc": "JPVI01887270",
+      "intensiteit": 0.203,
+      "energy": 0.157,
+      "tempo": 96,
+      "loudness": -18.8,
+      "acousticness": 0.855,
+      "instrumentalness": 0.546,
+      "speechiness": 0.0345
+    },
+    "3948091": {
+      "date": "2026-12-31",
+      "artist": "Howard Roberts",
+      "title": "Triste",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bebop",
+        "cool jazz",
+        "exotica",
+        "jazz"
+      ],
+      "isrc": "USCA20101797",
+      "intensiteit": 0.182,
+      "energy": 0.196,
+      "tempo": 79,
+      "loudness": -19.219,
+      "acousticness": 0.96,
+      "instrumentalness": 0.927,
+      "speechiness": 0.071
+    },
+    "278678": {
+      "date": "2026-12-31",
+      "artist": "Charles Mingus",
+      "title": "Moves",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "bebop",
+        "free jazz"
+      ],
+      "isrc": "USAT20103269",
+      "intensiteit": 0.337,
+      "energy": 0.236,
+      "tempo": 72,
+      "loudness": -14.211,
+      "acousticness": 0.351,
+      "instrumentalness": 0.0,
+      "speechiness": 0.029
+    },
+    "5011974": {
+      "date": "2026-12-31",
+      "artist": "Max Roach",
+      "title": "January V",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "free jazz"
+      ],
+      "isrc": "USSM10017700",
+      "intensiteit": 0.289,
+      "energy": 0.163,
+      "tempo": 169,
+      "loudness": -17.181,
+      "acousticness": 0.856,
+      "instrumentalness": 0.00381,
+      "speechiness": 0.0437
+    },
+    "292320": {
+      "date": "2026-12-31",
+      "artist": "Barney Kessel",
+      "title": "Breakfast At Tiffany's",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "bebop",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USRE10200236",
+      "intensiteit": 0.185,
+      "energy": 0.127,
+      "tempo": 121,
+      "loudness": -20.177,
+      "acousticness": 0.976,
+      "instrumentalness": 0.955,
+      "speechiness": 0.067
+    },
+    "210553": {
+      "date": "2026-12-31",
+      "artist": "Freddie Hubbard",
+      "title": "Little Sunflower",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USAT20201622",
+      "intensiteit": 0.249,
+      "energy": 0.186,
+      "tempo": 137,
+      "loudness": -21.91,
+      "acousticness": 0.787,
+      "instrumentalness": 0.914,
+      "speechiness": 0.0324
+    },
+    "113627706": {
+      "date": "2026-12-31",
+      "artist": "Joao Gilberto ",
+      "title": "Eu Vim Da Bahia",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "BRPGD9900845",
+      "intensiteit": 0.168,
+      "energy": 0.0467,
+      "tempo": 169,
+      "loudness": -21.568,
+      "acousticness": 0.946,
+      "instrumentalness": 0.131,
+      "speechiness": 0.0991
+    },
+    "3970925": {
+      "date": "2026-12-31",
+      "artist": "Chet Baker",
+      "title": "You Can't Go Home Again",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USPR37700077",
+      "intensiteit": 0.276,
+      "energy": 0.242,
+      "tempo": 80,
+      "loudness": -13.287,
+      "acousticness": 0.914,
+      "instrumentalness": 0.0173,
+      "speechiness": 0.0312
+    },
+    "10174714": {
+      "date": "2026-12-31",
+      "artist": "Claude Thornhill",
+      "title": "Anthropology",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "cool jazz"
+      ],
+      "isrc": "USL5W0710816",
+      "intensiteit": 0.334,
+      "energy": 0.256,
+      "tempo": 129,
+      "loudness": -14.522,
+      "acousticness": 0.901,
+      "instrumentalness": 0.0527,
+      "speechiness": 0.0675
+    },
+    "108787512": {
+      "date": "2026-12-31",
+      "artist": "Shirley Scott",
+      "title": "Girl Talk",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "hard bop",
+        "jazz",
+        "acid jazz"
+      ],
+      "isrc": "USUM71115183",
+      "intensiteit": 0.218,
+      "energy": 0.0764,
+      "tempo": 180,
+      "loudness": -18.035,
+      "acousticness": 0.957,
+      "instrumentalness": 0.743,
+      "speechiness": 0.048
+    },
+    "3968233": {
+      "date": "2026-12-31",
+      "artist": "Charlie Byrd",
+      "title": "That Ole Devil Called Love",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "jazz"
+      ],
+      "isrc": "USFI86200534",
+      "intensiteit": 0.109,
+      "energy": 0.0909,
+      "tempo": 112,
+      "loudness": -24.901,
+      "acousticness": 0.965,
+      "instrumentalness": 0.739,
+      "speechiness": 0.0393
+    },
+    "20212827": {
+      "date": "2026-12-31",
+      "artist": "Grant Green",
+      "title": "Lazy Afternoon",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz funk"
+      ],
+      "isrc": "USBN20800857",
+      "intensiteit": 0.318,
+      "energy": 0.311,
+      "tempo": 110,
+      "loudness": -16.022,
+      "acousticness": 0.956,
+      "instrumentalness": 0.681,
+      "speechiness": 0.04
+    },
+    "3691001": {
+      "date": "2026-12-31",
+      "artist": "George Shearing",
+      "title": "How High The Moon",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "vocal jazz"
+      ],
+      "isrc": "USPR35105283",
+      "intensiteit": 0.234,
+      "energy": 0.153,
+      "tempo": 166,
+      "loudness": -20.119,
+      "acousticness": 0.99,
+      "instrumentalness": 0.836,
+      "speechiness": 0.0412
+    },
+    "25680881": {
+      "date": "2026-12-31",
+      "artist": "Oscar Peterson Trio + Singers Unlimited",
+      "title": "Sesame Street",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "DEA117100290",
+      "intensiteit": 0.346,
+      "energy": 0.194,
+      "tempo": 153,
+      "loudness": -16.162,
+      "acousticness": 0.663,
+      "instrumentalness": 4.12e-05,
+      "speechiness": 0.0346
+    },
+    "455316377": {
+      "date": "2026-12-31",
+      "artist": "Eddie Chacon",
+      "title": "Pleasure, Joy and Happiness",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "QZHNC2041151",
+      "intensiteit": 0.261,
+      "energy": 0.173,
+      "tempo": 204,
+      "loudness": -18.599,
+      "acousticness": 0.988,
+      "instrumentalness": 0.836,
+      "speechiness": 0.129
+    },
+    "106085114": {
+      "date": "2026-12-31",
+      "artist": "Rozi Plain",
+      "title": "When There Is No Sun",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "GBCSG1800150",
+      "intensiteit": 0.308,
+      "energy": 0.287,
+      "tempo": 76,
+      "loudness": -15.412,
+      "acousticness": 0.689,
+      "instrumentalness": 0.164,
+      "speechiness": 0.0523
+    },
+    "188976839": {
+      "date": "2026-12-31",
+      "artist": "Chet Baker",
+      "title": "Autumn In New York",
+      "source": "Spotify~Jazz Hands",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "FRZ015500540",
+      "intensiteit": 0.215,
+      "energy": 0.108,
+      "tempo": 113,
+      "loudness": -15.053,
+      "acousticness": 0.981,
+      "instrumentalness": 0.844,
+      "speechiness": 0.0389
     }
   },
   "last_run": {
-    "date": "2026-12-30",
-    "added": 45,
-    "size": 1045,
+    "date": "2026-12-31",
+    "added": 38,
+    "size": 1038,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -71210,6 +72248,115 @@
     "luis gasca|nancy": "2026-12-30",
     "milt jackson|let me hear the blues": "2026-12-30",
     "vi redd|summertime": "2026-12-30",
-    "gary bartz|i've known rivers": "2026-12-30"
+    "gary bartz|i've known rivers": "2026-12-30",
+    "pérez prado and his orchestra|frenesí": "2026-12-31",
+    "super djata band|nama djidja": "2026-12-31",
+    "kruder & dorfmeister|morning": "2026-12-31",
+    "shirley scott|soul shoutin'": "2026-12-31",
+    "nai palm|have you ever been (to electric ladyland)": "2026-12-31",
+    "charlie parker|begin the beguine": "2026-12-31",
+    "george duke|feels so good": "2026-12-31",
+    "les demerle|a day in the life": "2026-12-31",
+    "joe thomas|polarizer": "2026-12-31",
+    "edu lobo|casa forte": "2026-12-31",
+    "stanton davis' ghetto/mysticism|play sleep": "2026-12-31",
+    "nara leão|desafinado": "2026-12-31",
+    "the three sounds|love for sale": "2026-12-31",
+    "pleasure|ghettos of the mind": "2026-12-31",
+    "the meters|here comes the meter man": "2026-12-31",
+    "bud powell|collard greens and black-eyed peas": "2026-12-31",
+    "overton berry trio|hey jude": "2026-12-31",
+    "\"terrace martin, robert glasper, kamasi washinton\"|freeze tag (feat. phoelix)": "2026-12-31",
+    "gerardo frisina|inviolatin": "2026-12-31",
+    "red garland|rain": "2026-12-31",
+    "kuna maze|bristol changes": "2026-12-31",
+    "karate boogaloo|bumpy's lament": "2026-12-31",
+    "gene ammons|canadian sunset": "2026-12-31",
+    "nara leão|samba de uma nota só": "2026-12-31",
+    "dinah washington|what a difference a day makes": "2026-12-31",
+    "junior parker|taxman": "2026-12-31",
+    "kool & the gang|summer madness": "2026-12-31",
+    "shigeo sekito|the word 2": "2026-12-31",
+    "mark isham|many chinas": "2026-12-31",
+    "eddie kendricks|intimate friends": "2026-12-31",
+    "young-holt unlimited|soulful strut": "2026-12-31",
+    "red norvo trio|i can't believe that you're in love with me": "2026-12-31",
+    "john williams|emperor nero v. dance of the emperor's clouds": "2026-12-31",
+    "mulatu astatke|the radcliffe (live)": "2026-12-31",
+    "willie colón|jazzy (remastered 2024)": "2026-12-31",
+    "now vs now|cloud fishing": "2026-12-31",
+    "jorge ben jor|magnólia": "2026-12-31",
+    "gato barbieri|nostalgia": "2026-12-31",
+    "bodikhuu|berimbau": "2026-12-31",
+    "sons of kemet|mo' wiser": "2026-12-31",
+    "thelonious monk|skippy": "2026-12-31",
+    "cimarons|kiss and tell": "2026-12-31",
+    "mário rui silva|dembita": "2026-12-31",
+    "milton wright|keep it up": "2026-12-31",
+    "cal tjader|orán": "2026-12-31",
+    "joni mitchell|coyote": "2026-12-31",
+    "susumu yokota|song of the sleeping forest": "2026-12-31",
+    "the juju orchestra|this is not a tango": "2026-12-31",
+    "earth wind and fire|that's the way of the world": "2026-12-31",
+    "laurindo almeida|the breeze and i": "2026-12-31",
+    "bill withers & grover washington jr.|just the two of us": "2026-12-31",
+    "zenizen|es is (protocol)": "2026-12-31",
+    "thad jones & mel lewis|for the love of money": "2026-12-31",
+    "aurita castillo y su conjunto|chambacú": "2026-12-31",
+    "mulatu astatke|chifara (stereo master)": "2026-12-31",
+    "labi siffre|watch me": "2026-12-31",
+    "cheryl lynn|if this world were mine (feat. luther vandross)": "2026-12-31",
+    "toquinho|carolina, carol bela": "2026-12-31",
+    "lamont dozier|all cried out": "2026-12-31",
+    "hank mobley|the best things in life are free": "2026-12-31",
+    "christian scott|who they wish i was": "2026-12-31",
+    "parlor greens|sugar maple": "2026-12-31",
+    "cannonball adderley|one for daddy-o": "2026-12-31",
+    "bo diddley|james' instrumental": "2026-12-31",
+    "weldon irvine|music is the key": "2026-12-31",
+    "emiliano salvador & pablo milanés|son de la loma (remasterizado)": "2026-12-31",
+    "wendell harrison|peace of mind": "2026-12-31",
+    "joe henderson|jinrikisha": "2026-12-31",
+    "roberta flack & donny hathaway|the closer i get to you": "2026-12-31",
+    "the pharaohs|freedom road": "2026-12-31",
+    "mulatu astatke|asiyo bellema (feat. frank holder & niaaza alsherif)": "2026-12-31",
+    "george duke|hot fire": "2026-12-31",
+    "neno|deixa a tristeza": "2026-12-31",
+    "horace silver|perseverance and endurance": "2026-12-31",
+    "tina brooks|the ruby and the pearl": "2026-12-31",
+    "eunice collins|at the hotel": "2026-12-31",
+    "carter jefferson|the rise of atlantis": "2026-12-31",
+    "henri salvador|et des mandolines": "2026-12-31",
+    "curtis mayfield|no thing on me (cocaine song)": "2026-12-31",
+    "stanley clarke|butterfly dreams": "2026-12-31",
+    "lelio luttazzi|souvenir d'italie": "2026-12-31",
+    "luis vecchio|arima": "2026-12-31",
+    "big john patton|the way i feel": "2026-12-31",
+    "boško petrović|dream song": "2026-12-31",
+    "dur-dur band|dooyo": "2026-12-31",
+    "finis africae|el secreto de las 12": "2026-12-31",
+    "cannonball adderley|that funky train": "2026-12-31",
+    "david t. walker|on love": "2026-12-31",
+    "bobbi humphrey|you make me feel so good": "2026-12-31",
+    "aretha franklin|april fools": "2026-12-31",
+    "jimmy mcgriff|the bird wave": "2026-12-31",
+    "clora bryant|sweet georgia brown": "2026-12-31",
+    "salin|egungun": "2026-12-31",
+    "roy porter|wavering": "2026-12-31",
+    "the love unlimited orchestra|theme from together brothers": "2026-12-31",
+    "sadaka|you make the sunshine": "2026-12-31",
+    "vince guaraldi & bola sete|people (live)": "2026-12-31",
+    "patrice rushen|the hump": "2026-12-31",
+    "juan pablo torres|extracto de son (remasterizado)": "2026-12-31",
+    "orlandivo|ondo anda a meu amor": "2026-12-31",
+    "alan hawkshaw|studio 69": "2026-12-31",
+    "les hommes|night drives": "2026-12-31",
+    "dee felice trio|nightingale": "2026-12-31",
+    "oliver nelson|cool": "2026-12-31",
+    "d'angelo|i found my smile again": "2026-12-31",
+    "reuben wilson|hot rod": "2026-12-31",
+    "sarah mclawler|robbins nest": "2026-12-31",
+    "ramon morris|lord sideways": "2026-12-31",
+    "chet baker|cheryl blues": "2026-12-31"
   }
 }
