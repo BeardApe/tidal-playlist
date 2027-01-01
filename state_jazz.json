@@ -2711,7 +2711,7 @@
       ]
     },
     "peggy lee|the man i love": {
-      "date": "2026-09-30",
+      "date": "2027-01-01",
       "source": "Album~The Man I Love",
       "artist": "Peggy Lee",
       "title": "The Man I Love",
@@ -3079,7 +3079,7 @@
       ]
     },
     "june christy|i didn't know about you": {
-      "date": "2026-09-30",
+      "date": "2027-01-01",
       "source": "Album~The Misty Miss Christy",
       "artist": "June Christy",
       "title": "I Didn't Know About You",
@@ -3403,7 +3403,7 @@
       ]
     },
     "shirley horn|come fly with me": {
-      "date": "2026-09-30",
+      "date": "2027-01-01",
       "source": "Album~Close Enough for Love",
       "artist": "Shirley Horn",
       "title": "Come Fly With Me",
@@ -3648,7 +3648,7 @@
       ]
     },
     "johnny hartman|funny world": {
-      "date": "2026-09-30",
+      "date": "2027-01-01",
       "source": "Album~The Voice That Is",
       "artist": "Johnny Hartman",
       "title": "Funny World",
@@ -3749,7 +3749,7 @@
       ]
     },
     "frank sinatra|there's no you": {
-      "date": "2026-09-30",
+      "date": "2027-01-01",
       "source": "Album~Where Are You",
       "artist": "Frank Sinatra",
       "title": "There's No You",
@@ -5304,7 +5304,7 @@
       ]
     },
     "tommy flanagan trio|in a sentimental mood": {
-      "date": "2026-11-22",
+      "date": "2027-01-01",
       "source": "Album~Tommy Flanagan Trio",
       "artist": "Tommy Flanagan Trio",
       "title": "In A Sentimental Mood",
@@ -6077,7 +6077,7 @@
       ]
     },
     "ben webster|the touch of your lips": {
-      "date": "2026-11-22",
+      "date": "2027-01-01",
       "source": "Album~Ben Webster Meets Oscar Peterson",
       "artist": "Ben Webster",
       "title": "The Touch Of Your Lips",
@@ -6085,8 +6085,7 @@
       "genres": [
         "jazz",
         "jazz ballads",
-        "cool jazz",
-        "bebop"
+        "cool jazz"
       ]
     },
     "helen merrill|just imagine": {
@@ -6254,17 +6253,12 @@
       ]
     },
     "oscar peterson with strings|stella by starlight": {
-      "date": "2026-11-22",
+      "date": "2027-01-01",
       "source": "Album~In a Romantic Mood",
       "artist": "Oscar Peterson With Strings",
       "title": "Stella By Starlight",
       "kind": "instrumentaal",
-      "genres": [
-        "jazz",
-        "piano",
-        "jazz piano",
-        "swing"
-      ]
+      "genres": []
     },
     "billie holiday|for heaven's sake": {
       "date": "2026-11-22",
@@ -6350,7 +6344,7 @@
       ]
     },
     "paul desmond|body and soul": {
-      "date": "2026-11-22",
+      "date": "2027-01-01",
       "source": "Album~Desmond Blue",
       "artist": "Paul Desmond",
       "title": "Body And Soul",
@@ -6373,7 +6367,7 @@
       ]
     },
     "gerry mulligan|fajista": {
-      "date": "2026-11-22",
+      "date": "2027-01-01",
       "source": "Album~Gerry Mulligan Meets Ben Webster",
       "artist": "Gerry Mulligan",
       "title": "Fajista",
@@ -6381,8 +6375,8 @@
       "genres": [
         "cool jazz",
         "jazz",
-        "bebop",
-        "jazz ballads"
+        "jazz ballads",
+        "hard bop"
       ]
     },
     "frank sinatra|autumn leaves": {
@@ -23361,7 +23355,9 @@
       "artist": "Darrell Grant's MJ New",
       "title": "A Viennese Affair",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "nu jazz"
+      ]
     },
     "stanley cowell|travellin' man": {
       "date": "2026-12-21",
@@ -27343,7 +27339,9 @@
       "artist": "Darrell Grant's MJ New",
       "title": "Wading Through",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "nu jazz"
+      ]
     },
     "sara martin|'tain't nobody's bus'ness if i do": {
       "date": "2026-12-28",
@@ -27847,7 +27845,12 @@
       "artist": "Naima Bock",
       "title": "O Morro",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "singer songwriter",
+        "contemporary folk",
+        "psychedelic folk",
+        "chamber folk"
+      ]
     },
     "miles davis|générique (bande originale du film \"ascenseur pour l'échafaud\")": {
       "date": "2026-12-29",
@@ -28544,7 +28547,9 @@
       "artist": "Darrell Grant's MJ New",
       "title": "Drop Me Off In Harlem",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "nu jazz"
+      ]
     },
     "james clay|pavanne": {
       "date": "2026-12-30",
@@ -29142,6 +29147,326 @@
         "cool jazz",
         "vocal jazz",
         "jazz ballads"
+      ]
+    },
+    "hubert laws|strange girl": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Hubert Laws",
+      "title": "Strange Girl",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "soul jazz",
+        "jazz fusion"
+      ]
+    },
+    "phi-psonics|lunar reflections": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Phi-psonics",
+      "title": "Lunar Reflections",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient jazz",
+        "jazz"
+      ]
+    },
+    "oscar peterson|my old flame": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Oscar Peterson",
+      "title": "My Old Flame",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "john coltrane quartet|dear lord": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "John Coltrane Quartet",
+      "title": "Dear Lord",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "ella fitzgerald|love you madly": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Ella Fitzgerald",
+      "title": "Love You Madly",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "christian mcbride|hallelujah time": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Christian McBride",
+      "title": "Hallelujah Time",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "sun ra|dreams come true (previously unissued)": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Sun Ra",
+      "title": "Dreams Come True (Previously Unissued)",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "experimental jazz",
+        "jazz",
+        "avant-garde"
+      ]
+    },
+    "gene ammons|when i dream of you": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Gene Ammons",
+      "title": "When I Dream of You",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "soul jazz"
+      ]
+    },
+    "donald byrd|everything happens to me": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Donald Byrd",
+      "title": "Everything Happens to Me",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz funk",
+        "jazz",
+        "soul jazz"
+      ]
+    },
+    "keith jarrett|from nagoya": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Keith Jarrett",
+      "title": "From Nagoya",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "the john handy quintet|dance for carlo b": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "The John Handy Quintet",
+      "title": "Dance for Carlo B",
+      "kind": "zang",
+      "genres": []
+    },
+    "dorothy ashby & frank wess|bohemia after dark": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Dorothy Ashby & Frank Wess",
+      "title": "Bohemia After Dark",
+      "kind": "zang",
+      "genres": []
+    },
+    "milt hinton|cantus firmus": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Milt Hinton",
+      "title": "Cantus Firmus",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz"
+      ]
+    },
+    "kenny burrell|montono blues": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Kenny Burrell",
+      "title": "Montono Blues",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "freddie hubbard|up jumped spring": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Freddie Hubbard",
+      "title": "Up Jumped Spring",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "george duke|after the love": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "George Duke",
+      "title": "After the Love",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "smooth jazz",
+        "funk"
+      ]
+    },
+    "kifu mitsuhashi & kiyoshi yamaya|nanbu ushioi-uta": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Kifu Mitsuhashi & Kiyoshi Yamaya",
+      "title": "Nanbu Ushioi-Uta",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "paul desmond|old friends": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Paul Desmond",
+      "title": "Old Friends",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "mister rogers|you've got to do it": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Mister Rogers",
+      "title": "You've Got To Do It",
+      "kind": "zang",
+      "genres": [
+        "children's music"
+      ]
+    },
+    "ahmad jamal trio|that's all (live at the spotlite club, washington, d.c./1958)": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Ahmad Jamal Trio",
+      "title": "That's All (Live At The Spotlite Club, Washington, D.C./1958)",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "fats theus|black out": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Fats Theus",
+      "title": "Black Out",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop"
+      ]
+    },
+    "mongo santamaria|now is forever": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Mongo Santamaria",
+      "title": "Now Is Forever",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz",
+        "afro-cuban jazz",
+        "cha cha cha",
+        "son cubano"
+      ]
+    },
+    "billy butler|the twang thang": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Billy Butler",
+      "title": "The Twang Thang",
+      "kind": "instrumentaal",
+      "genres": [
+        "northern soul",
+        "soul jazz",
+        "acid jazz",
+        "soul"
+      ]
+    },
+    "john klemmer|glass dolphins": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "John Klemmer",
+      "title": "Glass Dolphins",
+      "kind": "instrumentaal",
+      "genres": [
+        "smooth jazz",
+        "jazz fusion",
+        "jazz",
+        "jazz funk"
+      ]
+    },
+    "duke pearson|i don't know": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Duke Pearson",
+      "title": "I Don't Know",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz"
+      ]
+    },
+    "bill evans trio|sweet & lovely": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "Bill Evans Trio",
+      "title": "Sweet & Lovely",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "joão donato|lugar comum": {
+      "date": "2027-01-01",
+      "source": "KMHD",
+      "artist": "João Donato",
+      "title": "Lugar Comum",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "samba"
       ]
     }
   },
@@ -57496,7 +57821,9 @@
       "title": "A Viennese Affair",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "nu jazz"
+      ],
       "isrc": "QZYGU2300007",
       "intensiteit": 0.259,
       "energy": 0.243,
@@ -65228,7 +65555,9 @@
       "title": "Wading Through",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "nu jazz"
+      ],
       "isrc": "QZYGU2300011",
       "intensiteit": 0.344,
       "energy": 0.252,
@@ -66238,7 +66567,12 @@
       "title": "O Morro",
       "source": "KMHD",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "singer songwriter",
+        "contemporary folk",
+        "psychedelic folk",
+        "chamber folk"
+      ],
       "isrc": "USSUB2148610",
       "intensiteit": 0.255,
       "energy": 0.178,
@@ -67569,7 +67903,9 @@
       "title": "Drop Me Off In Harlem",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "nu jazz"
+      ],
       "isrc": "QZYGU2300004",
       "intensiteit": 0.311,
       "energy": 0.207,
@@ -68764,12 +69100,710 @@
       "acousticness": 0.981,
       "instrumentalness": 0.844,
       "speechiness": 0.0389
+    },
+    "13372621": {
+      "date": "2027-01-01",
+      "artist": "Shirley Horn",
+      "title": "Come Fly With Me",
+      "source": "Album~Close Enough for Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.305,
+      "energy": 0.223,
+      "tempo": 141,
+      "loudness": -19.596,
+      "acousticness": 0.735
+    },
+    "4020926": {
+      "date": "2027-01-01",
+      "artist": "Tommy Flanagan Trio",
+      "title": "In A Sentimental Mood",
+      "source": "Album~Tommy Flanagan Trio",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "cool jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.116,
+      "energy": 0.102,
+      "tempo": 79,
+      "loudness": -20.509,
+      "acousticness": 0.975
+    },
+    "74178998": {
+      "date": "2027-01-01",
+      "artist": "June Christy",
+      "title": "I Didn't Know About You",
+      "source": "Album~The Misty Miss Christy",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "big band",
+        "cool jazz",
+        "swing music"
+      ],
+      "intensiteit": 0.251,
+      "energy": 0.139,
+      "tempo": 111,
+      "loudness": -13.427,
+      "acousticness": 0.951
+    },
+    "58993639": {
+      "date": "2027-01-01",
+      "artist": "Gerry Mulligan",
+      "title": "Fajista",
+      "source": "Album~Gerry Mulligan Meets Ben Webster",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "jazz ballads",
+        "hard bop"
+      ]
+    },
+    "3491637": {
+      "date": "2027-01-01",
+      "artist": "Peggy Lee",
+      "title": "The Man I Love",
+      "source": "Album~The Man I Love",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "swing music",
+        "big band",
+        "jazz"
+      ],
+      "intensiteit": 0.293,
+      "energy": 0.219,
+      "tempo": 112,
+      "loudness": -13.534,
+      "acousticness": 0.968
+    },
+    "49796405": {
+      "date": "2027-01-01",
+      "artist": "Oscar Peterson With Strings",
+      "title": "Stella By Starlight",
+      "source": "Album~In a Romantic Mood",
+      "kind": "instrumentaal",
+      "genres": [],
+      "intensiteit": 0.192,
+      "energy": 0.11,
+      "tempo": 104,
+      "loudness": -16.504,
+      "acousticness": 0.97
+    },
+    "1398922": {
+      "date": "2027-01-01",
+      "artist": "Frank Sinatra",
+      "title": "There's No You",
+      "source": "Album~Where Are You",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ],
+      "intensiteit": 0.204,
+      "energy": 0.143,
+      "tempo": 85,
+      "loudness": -15.963,
+      "acousticness": 0.89
+    },
+    "150160727": {
+      "date": "2027-01-01",
+      "artist": "Paul Desmond",
+      "title": "Body And Soul",
+      "source": "Album~Desmond Blue",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "3853983": {
+      "date": "2027-01-01",
+      "artist": "Johnny Hartman",
+      "title": "Funny World",
+      "source": "Album~The Voice That Is",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.189,
+      "energy": 0.215,
+      "tempo": 86,
+      "loudness": -22.132,
+      "acousticness": 0.855
+    },
+    "77611554": {
+      "date": "2027-01-01",
+      "artist": "Ben Webster",
+      "title": "The Touch Of Your Lips",
+      "source": "Album~Ben Webster Meets Oscar Peterson",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz"
+      ],
+      "intensiteit": 0.245,
+      "energy": 0.134,
+      "tempo": 134,
+      "loudness": -18.077,
+      "acousticness": 0.85
+    },
+    "284960": {
+      "date": "2027-01-01",
+      "artist": "Hubert Laws",
+      "title": "Strange Girl",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "soul jazz",
+        "jazz fusion"
+      ],
+      "isrc": "USAT20106049",
+      "intensiteit": 0.33,
+      "energy": 0.262,
+      "tempo": 118,
+      "loudness": -17.915,
+      "acousticness": 0.634,
+      "instrumentalness": 0.941,
+      "speechiness": 0.0444
+    },
+    "281991755": {
+      "date": "2027-01-01",
+      "artist": "Phi-psonics",
+      "title": "Lunar Reflections",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "ambient jazz",
+        "jazz"
+      ],
+      "isrc": "GBVTB2360006",
+      "intensiteit": 0.26,
+      "energy": 0.182,
+      "tempo": 103,
+      "loudness": -14.074,
+      "acousticness": 0.938,
+      "instrumentalness": 0.838,
+      "speechiness": 0.0284
+    },
+    "105537187": {
+      "date": "2027-01-01",
+      "artist": "Oscar Peterson",
+      "title": "My Old Flame",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USUM70504928",
+      "intensiteit": 0.031,
+      "energy": 0.0529,
+      "tempo": 66,
+      "loudness": -25.591,
+      "acousticness": 0.99,
+      "instrumentalness": 0.914,
+      "speechiness": 0.0388
+    },
+    "4020291": {
+      "date": "2027-01-01",
+      "artist": "John Coltrane Quartet",
+      "title": "Dear Lord",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USMC16554410",
+      "intensiteit": 0.276,
+      "energy": 0.208,
+      "tempo": 104,
+      "loudness": -14.933,
+      "acousticness": 0.877,
+      "instrumentalness": 0.109,
+      "speechiness": 0.0484
+    },
+    "7247459": {
+      "date": "2027-01-01",
+      "artist": "Ella Fitzgerald",
+      "title": "Love You Madly",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ],
+      "isrc": "USPR35708029",
+      "intensiteit": 0.317,
+      "energy": 0.19,
+      "tempo": 121,
+      "loudness": -14.793,
+      "acousticness": 0.688,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0506
+    },
+    "508581225": {
+      "date": "2027-01-01",
+      "artist": "Christian McBride",
+      "title": "Hallelujah Time",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USMAR1306902",
+      "intensiteit": 0.299,
+      "energy": 0.327,
+      "tempo": 81,
+      "loudness": -17.315,
+      "acousticness": 0.813,
+      "instrumentalness": 0.932,
+      "speechiness": 0.0362
+    },
+    "129863638": {
+      "date": "2027-01-01",
+      "artist": "Sun Ra",
+      "title": "Dreams Come True (Previously Unissued)",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "free jazz",
+        "experimental jazz",
+        "jazz",
+        "avant-garde"
+      ],
+      "isrc": "US4B99441411",
+      "intensiteit": 0.344,
+      "energy": 0.246,
+      "tempo": 146,
+      "loudness": -14.793,
+      "acousticness": 0.923,
+      "instrumentalness": 0.0481,
+      "speechiness": 0.0653
+    },
+    "1214021": {
+      "date": "2027-01-01",
+      "artist": "Gene Ammons",
+      "title": "When I Dream of You",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "soul jazz"
+      ],
+      "isrc": "USFI85000105",
+      "intensiteit": 0.187,
+      "energy": 0.0561,
+      "tempo": 104,
+      "loudness": -14.197,
+      "acousticness": 0.961,
+      "instrumentalness": 0.311,
+      "speechiness": 0.0403
+    },
+    "105506729": {
+      "date": "2027-01-01",
+      "artist": "Donald Byrd",
+      "title": "Everything Happens to Me",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz funk",
+        "jazz",
+        "soul jazz"
+      ],
+      "isrc": "USBN20200336",
+      "intensiteit": 0.258,
+      "energy": 0.227,
+      "tempo": 74,
+      "loudness": -12.488,
+      "acousticness": 0.984,
+      "instrumentalness": 0.888,
+      "speechiness": 0.0334
+    },
+    "13100486": {
+      "date": "2027-01-01",
+      "artist": "Keith Jarrett",
+      "title": "From Nagoya",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "DEB337610013",
+      "intensiteit": 0.187,
+      "energy": 0.118,
+      "tempo": 132,
+      "loudness": -21.642,
+      "acousticness": 0.932,
+      "instrumentalness": 0.785,
+      "speechiness": 0.0481
+    },
+    "2006532": {
+      "date": "2027-01-01",
+      "artist": "The John Handy Quintet",
+      "title": "Dance for Carlo B",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USSM10803642",
+      "intensiteit": 0.224,
+      "energy": 0.0755,
+      "tempo": 154,
+      "loudness": -19.561,
+      "acousticness": 0.812,
+      "instrumentalness": 0.148,
+      "speechiness": 0.0528
+    },
+    "227729181": {
+      "date": "2027-01-01",
+      "artist": "Dorothy Ashby & Frank Wess",
+      "title": "Bohemia After Dark",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "USFI85800341",
+      "intensiteit": 0.28,
+      "energy": 0.232,
+      "tempo": 94,
+      "loudness": -15.891,
+      "acousticness": 0.793,
+      "instrumentalness": 0.0115,
+      "speechiness": 0.0522
+    },
+    "270128037": {
+      "date": "2027-01-01",
+      "artist": "Milt Hinton",
+      "title": "Cantus Firmus",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz"
+      ],
+      "isrc": "AUXN22283987",
+      "intensiteit": 0.254,
+      "energy": 0.22,
+      "tempo": 80,
+      "loudness": -14.835,
+      "acousticness": 0.875,
+      "instrumentalness": 0.0384,
+      "speechiness": 0.0443
+    },
+    "3894376": {
+      "date": "2027-01-01",
+      "artist": "Kenny Burrell",
+      "title": "Montono Blues",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USFI86200511",
+      "intensiteit": 0.257,
+      "energy": 0.254,
+      "tempo": 78,
+      "loudness": -15.425,
+      "acousticness": 0.922,
+      "instrumentalness": 0.91,
+      "speechiness": 0.0489
+    },
+    "210555": {
+      "date": "2027-01-01",
+      "artist": "Freddie Hubbard",
+      "title": "Up Jumped Spring",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USAT20107686",
+      "intensiteit": 0.149,
+      "energy": 0.147,
+      "tempo": 78,
+      "loudness": -21.959,
+      "acousticness": 0.814,
+      "instrumentalness": 0.342,
+      "speechiness": 0.0437
+    },
+    "25706297": {
+      "date": "2027-01-01",
+      "artist": "George Duke",
+      "title": "After the Love",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz funk",
+        "jazz fusion",
+        "smooth jazz",
+        "funk"
+      ],
+      "isrc": "DEUM70703868",
+      "intensiteit": 0.277,
+      "energy": 0.29,
+      "tempo": 97,
+      "loudness": -20.359,
+      "acousticness": 0.747,
+      "instrumentalness": 0.17,
+      "speechiness": 0.0465
+    },
+    "206092096": {
+      "date": "2027-01-01",
+      "artist": "Kifu Mitsuhashi & Kiyoshi Yamaya",
+      "title": "Nanbu Ushioi-Uta",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "JPCO07601720",
+      "intensiteit": 0.294,
+      "energy": 0.227,
+      "tempo": 81,
+      "loudness": -14.889,
+      "acousticness": 0.636,
+      "instrumentalness": 0.773,
+      "speechiness": 0.033
+    },
+    "35692082": {
+      "date": "2027-01-01",
+      "artist": "Paul Desmond",
+      "title": "Old Friends",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "isrc": "USGR10500249",
+      "intensiteit": 0.182,
+      "energy": 0.117,
+      "tempo": 124,
+      "loudness": -20.267,
+      "acousticness": 0.987,
+      "instrumentalness": 0.426,
+      "speechiness": 0.0416
+    },
+    "118772145": {
+      "date": "2027-01-01",
+      "artist": "Mister Rogers",
+      "title": "You've Got To Do It",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "children's music"
+      ],
+      "isrc": "QMWHB1914502",
+      "intensiteit": 0.151,
+      "energy": 0.105,
+      "tempo": 97,
+      "loudness": -20.602,
+      "acousticness": 0.901,
+      "instrumentalness": 3.85e-06,
+      "speechiness": 0.401
+    },
+    "3699176": {
+      "date": "2027-01-01",
+      "artist": "Ahmad Jamal Trio",
+      "title": "That's All (Live At The Spotlite Club, Washington, D.C./1958)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USGR10200612",
+      "intensiteit": 0.098,
+      "energy": 0.0672,
+      "tempo": 80,
+      "loudness": -33.154,
+      "acousticness": 0.679,
+      "instrumentalness": 0.898,
+      "speechiness": 0.044
+    },
+    "67870155": {
+      "date": "2027-01-01",
+      "artist": "Fats Theus",
+      "title": "Black Out",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "soul jazz",
+        "jazz funk",
+        "hard bop"
+      ],
+      "isrc": "USSM11609952",
+      "intensiteit": 0.339,
+      "energy": 0.354,
+      "tempo": 89,
+      "loudness": -15.247,
+      "acousticness": 0.847,
+      "instrumentalness": 0.58,
+      "speechiness": 0.0485
+    },
+    "170490676": {
+      "date": "2027-01-01",
+      "artist": "Mongo Santamaria",
+      "title": "Now Is Forever",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz",
+        "afro-cuban jazz",
+        "cha cha cha",
+        "son cubano"
+      ],
+      "isrc": "USC4R0305206",
+      "intensiteit": 0.177,
+      "energy": 0.172,
+      "tempo": 112,
+      "loudness": -23.724,
+      "acousticness": 0.889,
+      "instrumentalness": 0.849,
+      "speechiness": 0.0312
+    },
+    "78239982": {
+      "date": "2027-01-01",
+      "artist": "Billy Butler",
+      "title": "The Twang Thang",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "northern soul",
+        "soul jazz",
+        "acid jazz",
+        "soul"
+      ],
+      "isrc": "USFI86900311",
+      "intensiteit": 0.321,
+      "energy": 0.252,
+      "tempo": 98,
+      "loudness": -17.753,
+      "acousticness": 0.496,
+      "instrumentalness": 0.738,
+      "speechiness": 0.0416
+    },
+    "35688959": {
+      "date": "2027-01-01",
+      "artist": "John Klemmer",
+      "title": "Glass Dolphins",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "smooth jazz",
+        "jazz fusion",
+        "jazz",
+        "jazz funk"
+      ],
+      "isrc": "USMC17553579",
+      "intensiteit": 0.232,
+      "energy": 0.126,
+      "tempo": 125,
+      "loudness": -16.681,
+      "acousticness": 0.924,
+      "instrumentalness": 0.194,
+      "speechiness": 0.0364
+    },
+    "60703580": {
+      "date": "2027-01-01",
+      "artist": "Duke Pearson",
+      "title": "I Don't Know",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz"
+      ],
+      "isrc": "USBN29500523",
+      "intensiteit": 0.294,
+      "energy": 0.237,
+      "tempo": 79,
+      "loudness": -13.751,
+      "acousticness": 0.733,
+      "instrumentalness": 0.000251,
+      "speechiness": 0.0361
+    },
+    "1205884": {
+      "date": "2027-01-01",
+      "artist": "Bill Evans Trio",
+      "title": "Sweet & Lovely",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USFI86100424",
+      "intensiteit": 0.209,
+      "energy": 0.21,
+      "tempo": 91,
+      "loudness": -19.793,
+      "acousticness": 0.899,
+      "instrumentalness": 0.869,
+      "speechiness": 0.0332
+    },
+    "10900063": {
+      "date": "2027-01-01",
+      "artist": "João Donato",
+      "title": "Lugar Comum",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "latin jazz",
+        "samba"
+      ],
+      "isrc": "BRMCA7500004",
+      "intensiteit": 0.331,
+      "energy": 0.277,
+      "tempo": 115,
+      "loudness": -14.57,
+      "acousticness": 0.88,
+      "instrumentalness": 0.264,
+      "speechiness": 0.0307
     }
   },
   "last_run": {
-    "date": "2026-12-31",
-    "added": 38,
-    "size": 1038,
+    "date": "2027-01-01",
+    "added": 37,
+    "size": 1037,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -72357,6 +73391,117 @@
     "reuben wilson|hot rod": "2026-12-31",
     "sarah mclawler|robbins nest": "2026-12-31",
     "ramon morris|lord sideways": "2026-12-31",
-    "chet baker|cheryl blues": "2026-12-31"
+    "chet baker|cheryl blues": "2026-12-31",
+    "humble souls|beads, things & flowers": "2027-01-01",
+    "second direction|storm flute": "2027-01-01",
+    "ryan porter|deja vu": "2027-01-01",
+    "candido|i'm on my way": "2027-01-01",
+    "shirley scott|can i change my mind": "2027-01-01",
+    "jeremy steig|howlin' for judy": "2027-01-01",
+    "roland kirk|domino": "2027-01-01",
+    "the three sounds|book of slim": "2027-01-01",
+    "luiz bonfá|non stop to brazil": "2027-01-01",
+    "the nite-liters|damn": "2027-01-01",
+    "etta jones|on the street where you live": "2027-01-01",
+    "freddie hubbard|sky dive": "2027-01-01",
+    "tamba trio|quadros": "2027-01-01",
+    "miles davis|doxy": "2027-01-01",
+    "spyro gyra|morning dance": "2027-01-01",
+    "curtis mayfield|love to the people": "2027-01-01",
+    "mikio masuda|funky wave": "2027-01-01",
+    "sunrise ltd|our love will grow": "2027-01-01",
+    "junior wells|i could cry": "2027-01-01",
+    "sérgio mendes & brasil '77|after sunrise": "2027-01-01",
+    "carlos garnett|mystery of ages": "2027-01-01",
+    "lou rawls|what are you doing new year's eve": "2027-01-01",
+    "astrud gilberto|the sea is my soil": "2027-01-01",
+    "lou donaldson|mary ann": "2027-01-01",
+    "jazzbois|toohi": "2027-01-01",
+    "the third wave|love train": "2027-01-01",
+    "muddy waters|walking through the park": "2027-01-01",
+    "the jazz crusaders|oogo-boo-ga-loo": "2027-01-01",
+    "art blakey & the jazz messengers|to see her face": "2027-01-01",
+    "osibisa|so so mi la so": "2027-01-01",
+    "stanley turrentine|the hustler": "2027-01-01",
+    "ural thomas & the pain|heaven": "2027-01-01",
+    "shintaro quintet|a blind man": "2027-01-01",
+    "clifford brown & max roach|flossie lou": "2027-01-01",
+    "horace silver|the cape verdean blues": "2027-01-01",
+    "dexter gordon|shiny stockings": "2027-01-01",
+    "dr. lonnie smith|sweet honey wine": "2027-01-01",
+    "art pepper|mambo de la pinta": "2027-01-01",
+    "freddie hubbard|fantasy in d (polar ac)": "2027-01-01",
+    "the jazz crusaders|freedom sound": "2027-01-01",
+    "maceo parker|better get hit in yo' soul": "2027-01-01",
+    "grant green|we've only just begun": "2027-01-01",
+    "bennie green|b.g. mambo": "2027-01-01",
+    "roy ayers|green and gold": "2027-01-01",
+    "ebo taylor|love & death": "2027-01-01",
+    "pucho & his latin soul brothers|got myself a good man": "2027-01-01",
+    "art blakey|the new message": "2027-01-01",
+    "quincy jones|a sleepin' bee": "2027-01-01",
+    "portico quartet|a luminous beam": "2027-01-01",
+    "buddy collette|st. andrews place blues": "2027-01-01",
+    "dave pike|just say goodbye": "2027-01-01",
+    "aretha franklin|love the one you're with": "2027-01-01",
+    "hank mobley|hello, young lovers": "2027-01-01",
+    "vi redd|perhaps/cool blues": "2027-01-01",
+    "donald byrd|places and spaces": "2027-01-01",
+    "masao yagi|blossom in the water": "2027-01-01",
+    "kahil el'zabar|how can we mend a broken heart": "2027-01-01",
+    "sonny stitt|calling card": "2027-01-01",
+    "manu dibango|oh! happy day": "2027-01-01",
+    "luna li|2516": "2027-01-01",
+    "the sugarman 3|got to get back to my baby": "2027-01-01",
+    "charles kynard|el toro poo poo": "2027-01-01",
+    "eddie harris|cryin' blues": "2027-01-01",
+    "mel torme|comin' home baby": "2027-01-01",
+    "yusef lateef|jungle plum": "2027-01-01",
+    "the deidre wilson tabac|i can't keep from cryin' sometimes": "2027-01-01",
+    "gabor szabo|it was a very good year": "2027-01-01",
+    "bobby patterson|i get my groove from you": "2027-01-01",
+    "bobby timmons|auld lang syne": "2027-01-01",
+    "antonio carlos jobim|the red blouse": "2027-01-01",
+    "dave pike|jet set": "2027-01-01",
+    "the meters|ease back": "2027-01-01",
+    "ian carr|summer rain": "2027-01-01",
+    "charles mingus|gg train": "2027-01-01",
+    "the elgins|heaven must have sent you": "2027-01-01",
+    "señor soul|by the time i get to phoenix": "2027-01-01",
+    "morphine|have a lucky day": "2027-01-01",
+    "curtis fuller|the spirit": "2027-01-01",
+    "beverly glenn-copeland|ever new": "2027-01-01",
+    "bobbi humphrey|uno esta": "2027-01-01",
+    "james brown|the boss": "2027-01-01",
+    "chick corea|samba yantra": "2027-01-01",
+    "michael naura quintet|futurity": "2027-01-01",
+    "jymie merritt & the forerunners|sweetest sound bossa nova": "2027-01-01",
+    "stanley turrentine|blanket on the beach": "2027-01-01",
+    "the afro soul-tet|afrodesia": "2027-01-01",
+    "s.o.u.l.|\"love, peace & power\"": "2027-01-01",
+    "ryo kawasaki|hawaiian caravan": "2027-01-01",
+    "the counts|tecalli": "2027-01-01",
+    "clifford brown & max roach|joy spring": "2027-01-01",
+    "robert glasper|good morning": "2027-01-01",
+    "ramsey lewis|up tight": "2027-01-01",
+    "khruangbin|a calf born in winter": "2027-01-01",
+    "quincy jones|take five": "2027-01-01",
+    "jonny teupen|love me": "2027-01-01",
+    "hiromasa suzuki|skip step": "2027-01-01",
+    "gene russell|get down": "2027-01-01",
+    "david young|down yonder": "2027-01-01",
+    "the stylistics|you make me feel brand new": "2027-01-01",
+    "michael franks|i really hope it's you": "2027-01-01",
+    "hank mobley|split feelin's": "2027-01-01",
+    "duke pearson|los ojos alegres (the happy eyes)": "2027-01-01",
+    "chet baker|the girl from greenland": "2027-01-01",
+    "sunlightsquare|super people": "2027-01-01",
+    "reuben wilson|never can say goodbye": "2027-01-01",
+    "sunset and dawn|move in the room": "2027-01-01",
+    "george benson|clockwise": "2027-01-01",
+    "reuben wilson|sho-nuff mellow": "2027-01-01",
+    "coleman hawkins & oscar peterson|the world is waiting for the sunrise": "2027-01-01",
+    "flack and company|disco-tnt": "2027-01-01",
+    "beverly glenn-copeland|sunset village": "2027-01-01"
   }
 }
