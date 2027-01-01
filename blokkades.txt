@@ -39,8 +39,6 @@ microhouse
 techno
 ambient
 christian
-alternative r&b
-uk r&b
 trance
 reggae
 roots reggae
@@ -48,21 +46,16 @@ ska
 nu jazz
 spoken word
 freak folk
-psychedelic rock
 children
 kinder
 riot grrrl
 queercore
-experimental
 avant garde
-new wave
 bebop
 hard bop
 afro cuban jazz
-alternative dance
 new rave
 anti folk
-acid jazz
 doom
 outlaw country
 classic country

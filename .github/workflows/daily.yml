@@ -68,7 +68,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add state.json run.log
+          git add state.json run.log genres.json
           git diff --staged --quiet || git commit -m "chore: update state [skip ci]"
           # Ander werk (dashboard, Claude, een andere run) kan intussen gepusht hebben
           for i in 1 2 3; do

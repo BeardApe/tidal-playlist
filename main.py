@@ -20,7 +20,7 @@ from datetime import datetime, timedelta, timezone, date
 from zoneinfo import ZoneInfo
 from pathlib import Path
 from rust import bepaal_rust, sync_rust_playlists, verwijder_rust_playlists, verdeling, _recco, intensiteit, niveau
-from muziekinfo import artiest_tags, vergelijkbare_artiesten, topnummers
+from muziekinfo import GenreGeheugen, vergelijkbare_artiesten, topnummers
 
 TIDAL_PLAYLIST_ID     = os.environ["TIDAL_PLAYLIST_ID"]
 SPOTIFY_CLIENT_ID     = os.environ["SPOTIFY_CLIENT_ID"]
@@ -90,24 +90,20 @@ def track_blocked(artist: str, title: str, tidal_id: str = "") -> bool:
 BLOCKED_SOURCES = {"FIP-Live", "Vuurland-zender", "KEXP-NewThisWeek", "DreamTime"}
 
 # Genres die alleen voor een specifieke bron geblokkeerd zijn.
-# Rock via Studio Brussel of Radio 1 blijft welkom; alleen KEXP levert te rauw.
-# Amerikaanse en Australische zenders en nummers van onbekende herkomst draaien veel rock:
-# daar is alles met rock geblokkeerd, en nummers zonder genre-info komen er niet in.
-_ROCK = {"rock", "punk", "garage", "grunge", "metal", "hardcore", "emo"}
-STRICT_SOURCES = {"TheCurrent", "DoubleJ", "WFUV-NYSlice2026", "WXPN-BestNewMusic",
-                  "NPR-AllSongsConsidered", "KCRW-MorningBecomesEclectic", "KCRW-Eclectic24",
-                  "onbekend"}
-SOURCE_BLOCKED_GENRES = {s: _ROCK for s in STRICT_SOURCES | {"KEXP-NewThisWeek"}}
+# Tot 1 januari 2027 was bij de Amerikaanse en Australische zenders alles met rock geblokkeerd, en ook elk nummer
+# zonder genre-info. PJ: rock mag, punk niet (staat in blokkades.txt), en een onbekend genre is geen reden om te weigeren.
 # Trendzenders (Studio Brussel, BBC 6 Music, 3FM, radioeins): pop en rock mogen, ook hitparadepop
 # (Charli XCX, Merol, Eefje de Visser). Bovenop blokkades.txt alleen rap en wat PJ sowieso niet wil
 # (emo, screamo, grunge, schlager). Tot 4 december 2026 blokkeerde deze lijst ook dance, house en r&b,
 # waardoor "dance pop" (Charli XCX, Zara Larsson) wegviel; dat wilde PJ niet.
 _STUBRU = {"rap", "hip hop", "trap", "drill", "grime", "phonk", "emo", "screamo", "grunge", "schlager"}
+SOURCE_BLOCKED_GENRES = {s: _STUBRU for s in {
+    "TheCurrent", "DoubleJ", "WFUV-NYSlice2026", "WXPN-BestNewMusic", "NPR-AllSongsConsidered",
+    "KCRW-MorningBecomesEclectic", "KCRW-Eclectic24", "onbekend"}}
 SOURCE_BLOCKED_GENRES["StuBru"] = _STUBRU
 SOURCE_BLOCKED_GENRES["BBC6Music"] = _STUBRU   # zelfde strenge regels als StuBru
 SOURCE_BLOCKED_GENRES["NPO3FM"] = _STUBRU
 SOURCE_BLOCKED_GENRES["Radioeins"] = _STUBRU
-GENRE_REQUIRED_SOURCES = STRICT_SOURCES
 # Nieuwe muziek heeft vaak nog geen genre. Bij StuBru en BBC 6 Music mag zo'n nummer
 # binnen, maar meet ReccoBeats het als stevig (rust 5), dan gaat het er meteen weer uit.
 _ACTUEEL = {"DeAfrekening", "Graadmeter", "Spotify~All New Indie", "Spotify~Indie Pop"}   # zelfde regels als StuBru
@@ -222,6 +218,7 @@ def load_state() -> dict:
 
 def save_state(state: dict):
     STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False))
+    GENRES.bewaar()
     print(f"[State] Opgeslagen: {len(state['seen'])} geziene tracks, "
           f"{len(state['playlist_log'])} in playlist_log")
 
@@ -389,39 +386,48 @@ def lookup_genres_by_name(token: str, artist_name: str) -> list[str]:
     return []
 
 
-def lastfm_tags(artist_name: str) -> list[str]:
-    """Fallback als Spotify geen genres kent: MusicBrainz-tags van de artiest.
-    (Heette vroeger Last.fm-tags; Last.fm vraagt sinds 1-12-2026 een Pro-abonnement.)"""
-    try:
-        return artiest_tags(artist_name)
-    except Exception:
-        return []
-
-
 def eerste_artiest(name: str) -> str:
     """'Lost Frequencies, The Temper Trap' -> 'Lost Frequencies'; 'RAYE Ft. X' -> 'RAYE'."""
     return re.split(r"\s*(?:,|;|\s(?:ft|feat|featuring)\.?\s|\s&\s|\sx\s|\swith\s)\s*",
                     name, maxsplit=1, flags=re.I)[0].strip()
 
 
+# Onthoudt per artiest wat we vonden (genres.json), zodat een haperende MusicBrainz niets meer uitmaakt.
+GENRES = GenreGeheugen()
+
+
 def resolve_genres(spotify_genres: list[str], artist_name: str, cache: dict) -> list[str]:
-    """Spotify-genres, of anders MusicBrainz-tags (gecached per artiest)."""
+    """Spotify-genres, anders het geheugen: MusicBrainz, dan iTunes, dan Deezer."""
     if spotify_genres:
         return spotify_genres
     if artist_name not in cache:
-        cache[artist_name] = lastfm_tags(artist_name)
+        try:
+            cache[artist_name] = GENRES.zoek(artist_name)
+        except Exception as e:
+            print(f"  [Genre] opzoeken mislukt voor {artist_name}: {e}")
+            cache[artist_name] = []
     return cache[artist_name]
 
 
 # Moderne varianten van klassiek (Duyster, Vuurland: Grandbrothers, Balmorhea...)
 # vallen niet onder de blokkade "classical". Echte klassiek en opera wel.
+# PJ, 1 januari 2027: ambient folk/pop en alt-country mogen, gewone ambient en gewone country niet.
 GENRE_UITZONDERINGEN = {"neoclassical", "modern classical", "contemporary classical",
-                        "electronic classical", "indian classical"}
+                        "electronic classical", "indian classical",
+                        "ambient folk", "ambient pop",
+                        "alt country", "alternative country", "country folk"}
+# Artiesten met dit genre krijgen vaak ook een geblokkeerd label mee. Dat telt dan niet: The Cure en New Order
+# zijn new wave en ook post-punk, Lambchop is alt-country en ook country. Gewone punk en outlaw country tellen wel.
+_GEWONE_COUNTRY = {"country", "country rock"}
+GENRE_VERZACHT = {"new wave": {"post punk"}, "alt country": _GEWONE_COUNTRY,
+                  "alternative country": _GEWONE_COUNTRY, "country folk": _GEWONE_COUNTRY}
 
 
 def genres_blocked(genres: list[str]) -> bool:
-    return any(blocked in g for g in genres for blocked in BLOCKED_GENRES
-               if g not in GENRE_UITZONDERINGEN)
+    def kaal(g):
+        return g.lower().replace("-", " ")
+    mag = GENRE_UITZONDERINGEN.union(*(GENRE_VERZACHT.get(kaal(g), ()) for g in genres))
+    return any(blocked in g for g in genres if kaal(g) not in mag for blocked in BLOCKED_GENRES)
 
 
 # Seed-artiesten zijn immuun voor genre-blokkades (niet voor BLOCKED_ARTISTS)
@@ -432,8 +438,6 @@ def is_seed(artist_name: str) -> bool:
 
 
 def genres_blocked_for_source(genres: list[str], source: str) -> bool:
-    if source in GENRE_REQUIRED_SOURCES and not genres:
-        return True   # geen genre-info van een rockzender: liever niet
     blocked = SOURCE_BLOCKED_GENRES.get(source, set())
     return any(b in g for g in genres for b in blocked)
 
@@ -1318,6 +1322,7 @@ def main():
                 genre_map.get(c.get("artist_id", ""), []), c["artist"], tag_cache)
             if (genres_blocked(c["genres"]) or genres_blocked_for_source(c["genres"], c["source"])) \
                     and not is_seed(c["artist"]):
+                print(f"  [Genre] geblokkeerd ({c['source']}): {c['artist']} ({', '.join(c['genres'][:6])})")
                 continue
             kept.append(c)
         spotify_candidates = kept
@@ -1345,7 +1350,7 @@ def main():
             # eerst binnen en gaat het pas bij de volgende opkuis weer weg.
             if (genres_blocked(c["genres"]) or genres_blocked_for_source(c["genres"], c["source"])) \
                     and not is_seed(name):
-                print(f"  [Genre] geblokkeerd ({c['source']}): {name} ({', '.join(c['genres'][:3]) or 'geen genre-info'})")
+                print(f"  [Genre] geblokkeerd ({c['source']}): {name} ({', '.join(c['genres'][:6])})")
             else:
                 kept.append(c)
         lastfm_candidates = kept
