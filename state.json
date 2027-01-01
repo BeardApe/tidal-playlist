@@ -120540,19 +120540,6 @@
       "rust": 1,
       "rust_bron": "reccobeats"
     },
-    "2212016": {
-      "date": "2026-12-20",
-      "artist": "Antony & The Johnsons",
-      "title": "Free At Last",
-      "source": "Deezer~Rufus Wainwright",
-      "genres": [
-        "baroque pop"
-      ],
-      "isrc": "US38W0510535",
-      "intensiteit": 0.086,
-      "rust": 1,
-      "rust_bron": "reccobeats"
-    },
     "2212012": {
       "date": "2026-12-20",
       "artist": "Antony & The Johnsons",
@@ -159484,7 +159471,9 @@
       "artist": "Disclosure Fatoumata Diawara",
       "title": "Ultimatum (feat. Fatoumata Diawara)",
       "source": "KCRW-Eclectic24",
-      "genres": [],
+      "genres": [
+        "house"
+      ],
       "isrc": "GBUM71801954",
       "intensiteit": 0.729,
       "rust": 4,
@@ -159821,7 +159810,9 @@
       "artist": "Josh Abrahams + Amiel Daemion",
       "title": "Addicted To Bass",
       "source": "DoubleJ",
-      "genres": [],
+      "genres": [
+        "bluegrass"
+      ],
       "isrc": "AUPG11500011",
       "intensiteit": 0.772,
       "rust": 5,
@@ -159941,7 +159932,9 @@
       "artist": "BrakesBrakesBrakes",
       "title": "Worry About It Later",
       "source": "SomaFM-IndiePop",
-      "genres": [],
+      "genres": [
+        "alternative"
+      ],
       "isrc": "GBDCA0801283",
       "intensiteit": 0.813,
       "rust": 5,
@@ -160055,19 +160048,6 @@
       "isrc": "QMHBS1700005",
       "intensiteit": 0.262,
       "rust": 1,
-      "rust_bron": "reccobeats"
-    },
-    "55598552": {
-      "date": "2027-01-01",
-      "artist": "Thomas Lemmer feat. Naemi Joy",
-      "title": "Forever (Sine Remix)",
-      "source": "SomaFM-Lush",
-      "genres": [
-        "lounge"
-      ],
-      "isrc": "DEUE21506335",
-      "intensiteit": 0.764,
-      "rust": 5,
       "rust_bron": "reccobeats"
     },
     "145932416": {
@@ -160903,20 +160883,6 @@
       "rust": 2,
       "rust_bron": "reccobeats"
     },
-    "2206816": {
-      "date": "2027-01-01",
-      "artist": "Emiliana Torrini",
-      "title": "Heartstopper",
-      "source": "DoubleJ",
-      "genres": [
-        "indie pop",
-        "trip hop"
-      ],
-      "isrc": "GBCVZ0300911",
-      "intensiteit": 0.374,
-      "rust": 2,
-      "rust_bron": "reccobeats"
-    },
     "79685334": {
       "date": "2027-01-01",
       "artist": "Spoon",
@@ -161341,17 +161307,6 @@
       "isrc": "USCGJ1471695",
       "rust": 4,
       "rust_bron": "schatting"
-    },
-    "485923354": {
-      "date": "2027-01-01",
-      "artist": "Doechii and SZA",
-      "title": "girl, get up.",
-      "source": "TheCurrent",
-      "genres": [],
-      "isrc": "USUG12504106",
-      "intensiteit": 0.752,
-      "rust": 5,
-      "rust_bron": "reccobeats"
     },
     "85528531": {
       "date": "2027-01-01",
