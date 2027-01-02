@@ -2863,7 +2863,7 @@
       ]
     },
     "frank sinatra|good-bye": {
-      "date": "2026-09-30",
+      "date": "2027-01-02",
       "source": "Album~Only the Lonely",
       "artist": "Frank Sinatra",
       "title": "Good-Bye",
@@ -3105,7 +3105,7 @@
       ]
     },
     "shirley horn|beautiful love": {
-      "date": "2026-09-30",
+      "date": "2027-01-02",
       "source": "Album~You Won't Forget Me",
       "artist": "Shirley Horn",
       "title": "Beautiful Love",
@@ -3602,7 +3602,7 @@
       ]
     },
     "joão gilberto|estate": {
-      "date": "2026-09-30",
+      "date": "2027-01-02",
       "source": "Album~Amoroso",
       "artist": "João Gilberto",
       "title": "Estate",
@@ -3699,7 +3699,7 @@
       ]
     },
     "stan getz|corcovado (quiet nights of quiet stars)": {
-      "date": "2026-09-30",
+      "date": "2027-01-02",
       "source": "Album~Getz/Gilberto",
       "artist": "Stan Getz",
       "title": "Corcovado (Quiet Nights Of Quiet Stars)",
@@ -3927,7 +3927,7 @@
       ]
     },
     "tony bennett|we'll be together again": {
-      "date": "2026-09-30",
+      "date": "2027-01-02",
       "source": "Album~The Tony Bennett / Bill Evans Album",
       "artist": "Tony Bennett",
       "title": "We'll Be Together Again",
@@ -5405,7 +5405,7 @@
       ]
     },
     "harry carney|fantasy": {
-      "date": "2026-11-22",
+      "date": "2027-01-02",
       "source": "Album~Music for Loving",
       "artist": "Harry Carney",
       "title": "Fantasy",
@@ -5601,7 +5601,7 @@
       ]
     },
     "stanley turrentine|then i'll be tired of you": {
-      "date": "2026-11-22",
+      "date": "2027-01-02",
       "source": "Album~Ballads",
       "artist": "Stanley Turrentine",
       "title": "Then I'll Be Tired Of You",
@@ -6153,7 +6153,7 @@
       ]
     },
     "pat metheny|the moon is a harsh mistress": {
-      "date": "2026-11-22",
+      "date": "2027-01-02",
       "source": "Album~Beyond the Missouri Sky",
       "artist": "Pat Metheny",
       "title": "The Moon Is A Harsh Mistress",
@@ -6274,7 +6274,7 @@
       ]
     },
     "chet baker|little girl blue": {
-      "date": "2026-11-22",
+      "date": "2027-01-02",
       "source": "Album~Embraceable You",
       "artist": "Chet Baker",
       "title": "Little Girl Blue",
@@ -6393,7 +6393,7 @@
       ]
     },
     "charlie haden|transparence": {
-      "date": "2026-11-22",
+      "date": "2027-01-02",
       "source": "Album~Nocturne",
       "artist": "Charlie Haden",
       "title": "Transparence",
@@ -25030,7 +25030,9 @@
       "artist": "Joe Webb",
       "title": "100 years of Bill & Lil",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "jazz"
+      ]
     },
     "yusef lateef|love theme from the robe (remastered)": {
       "date": "2026-12-24",
@@ -27802,7 +27804,9 @@
       "artist": "Billie Holiday & Her Orchestra",
       "title": "Getting Some Fun Out of Life",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "jazz"
+      ]
     },
     "astrud gilberto|far away": {
       "date": "2026-12-29",
@@ -28799,7 +28803,12 @@
       "artist": "Luiz Bonfa",
       "title": "Tanto Amor",
       "kind": "zang",
-      "genres": []
+      "genres": [
+        "jazz",
+        "bossa nova",
+        "latin jazz",
+        "brazil"
+      ]
     },
     "ike quebec|lloro tu despedida": {
       "date": "2026-12-30",
@@ -29134,7 +29143,9 @@
       "artist": "Rozi Plain",
       "title": "When There Is No Sun",
       "kind": "instrumentaal",
-      "genres": []
+      "genres": [
+        "indie folk"
+      ]
     },
     "chet baker|autumn in new york": {
       "date": "2026-12-31",
@@ -29467,6 +29478,482 @@
         "brazilian jazz",
         "latin jazz",
         "samba"
+      ]
+    },
+    "bob brookmeyer|i've grown accustomed to her face": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Bob Brookmeyer",
+      "title": "I've Grown Accustomed To Her Face",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "big band"
+      ]
+    },
+    "stan getz|peace": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Stan Getz",
+      "title": "Peace",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ]
+    },
+    "chet baker|i waited for you": {
+      "date": "2027-01-02",
+      "source": "Deezer~Stan Getz",
+      "artist": "Chet Baker",
+      "title": "I Waited for You",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ]
+    },
+    "billy taylor trio|the rain in spain": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Billy Taylor Trio",
+      "title": "The Rain in Spain",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz"
+      ]
+    },
+    "milt jackson|olinga": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Milt Jackson",
+      "title": "Olinga",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ]
+    },
+    "lee konitz|sweet and lovely": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Lee Konitz",
+      "title": "Sweet and Lovely",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "hard bop"
+      ]
+    },
+    "mary lou williams|you're the cream in my coffee": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Mary Lou Williams",
+      "title": "You're the Cream In My Coffee",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "swing music"
+      ]
+    },
+    "grant green|if i should lose you": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Grant Green",
+      "title": "If I Should Lose You",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz funk"
+      ]
+    },
+    "coleman hawkins|blues for ron": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Coleman Hawkins",
+      "title": "Blues For Ron",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "paul desmond|the 59th street bridge song (feelin' groovy)": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Paul Desmond",
+      "title": "The 59th Street Bridge Song (Feelin' Groovy)",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ]
+    },
+    "ahmad jamal|ahmad's blues": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Ahmad Jamal",
+      "title": "Ahmad's Blues",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "pharoah sanders|naima": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Pharoah Sanders",
+      "title": "Naima",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "ambient jazz",
+        "jazz",
+        "experimental jazz"
+      ]
+    },
+    "wes montgomery|mi cosa": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Wes Montgomery",
+      "title": "Mi Cosa",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "ahmad jamal|volga boatman": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Ahmad Jamal",
+      "title": "Volga Boatman",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "jerome richardson|tonight": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Jerome Richardson",
+      "title": "Tonight",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz"
+      ]
+    },
+    "oscar peterson trio|it ain't necessarily so": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Oscar Peterson Trio",
+      "title": "It Ain't Necessarily So",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "bebop"
+      ]
+    },
+    "george wallington|frankie and johnnie": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "George Wallington",
+      "title": "Frankie And Johnnie",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "cool jazz"
+      ]
+    },
+    "ahmad jamal trio|wave": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Ahmad Jamal Trio",
+      "title": "Wave",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "anat fort|morning: good": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Anat Fort",
+      "title": "Morning: Good",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "count basie|the more i see you": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Count Basie",
+      "title": "The More I See You",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz",
+        "vocal jazz"
+      ]
+    },
+    "move 78, aver|sanctuary": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Move 78, Aver",
+      "title": "Sanctuary",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "sonny rollins|cutie": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Sonny Rollins",
+      "title": "Cutie",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ]
+    },
+    "art blakey & the jazz messengers|along came betty": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "title": "Along Came Betty",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ]
+    },
+    "sheila jordan|dat dere": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Sheila Jordan",
+      "title": "Dat Dere",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ]
+    },
+    "the don friedman trio|circle waltz": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "The Don Friedman Trio",
+      "title": "Circle Waltz",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "shirley horn|and i love him": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Shirley Horn",
+      "title": "And I Love Him",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ]
+    },
+    "soft machine|the floating world": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Soft Machine",
+      "title": "The Floating World",
+      "kind": "instrumentaal",
+      "genres": [
+        "progressive rock",
+        "jazz fusion",
+        "krautrock",
+        "psychedelic rock"
+      ]
+    },
+    "ben webster|blue skies": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Ben Webster",
+      "title": "Blue Skies",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ]
+    },
+    "erroll garner|exactly like you": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Erroll Garner",
+      "title": "Exactly Like You",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "cool jazz"
+      ]
+    },
+    "hazel scott|peace of mind": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Hazel Scott",
+      "title": "Peace of Mind",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ]
+    },
+    "oscar peterson|limehouse blues": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Oscar Peterson",
+      "title": "Limehouse Blues",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "masaru imada trio + 1|planets": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Masaru Imada Trio + 1",
+      "title": "Planets",
+      "kind": "zang",
+      "genres": []
+    },
+    "thelonious monk|caravan": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Thelonious Monk",
+      "title": "Caravan",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "hard bop",
+        "cool jazz"
+      ]
+    },
+    "ella fitzgerald|night and day": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Ella Fitzgerald",
+      "title": "Night and Day",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ]
+    },
+    "mary lou williams|play it momma": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Mary Lou Williams",
+      "title": "Play It Momma",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "swing music"
+      ]
+    },
+    "coleman hawkins and ben webster|rosita": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Coleman Hawkins and Ben Webster",
+      "title": "Rosita",
+      "kind": "instrumentaal",
+      "genres": []
+    },
+    "gil melle|venus": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Gil Melle",
+      "title": "Venus",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "hard bop",
+        "jazz"
+      ]
+    },
+    "bill evans trio|gloria's step": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Bill Evans Trio",
+      "title": "Gloria's Step",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ]
+    },
+    "billy strayhorn|lush life": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "Billy Strayhorn",
+      "title": "Lush Life",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz"
+      ]
+    },
+    "john coltrane|welcome": {
+      "date": "2027-01-02",
+      "source": "KMHD",
+      "artist": "John Coltrane",
+      "title": "Welcome",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
       ]
     }
   },
@@ -61081,7 +61568,9 @@
       "title": "100 years of Bill & Lil",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "GBVEV2400604",
       "intensiteit": 0.048,
       "energy": 0.0724,
@@ -66492,7 +66981,9 @@
       "title": "Getting Some Fun Out of Life",
       "source": "Deezer~Billie Holiday",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "jazz"
+      ],
       "isrc": "USSM10104181",
       "intensiteit": 0.319,
       "energy": 0.202,
@@ -68331,7 +68822,12 @@
       "title": "Tanto Amor",
       "source": "KMHD",
       "kind": "zang",
-      "genres": [],
+      "genres": [
+        "jazz",
+        "bossa nova",
+        "latin jazz",
+        "brazil"
+      ],
       "isrc": "USUM70814080",
       "intensiteit": 0.28,
       "energy": 0.146,
@@ -69070,7 +69566,9 @@
       "title": "When There Is No Sun",
       "source": "KMHD",
       "kind": "instrumentaal",
-      "genres": [],
+      "genres": [
+        "indie folk"
+      ],
       "isrc": "GBCSG1800150",
       "intensiteit": 0.308,
       "energy": 0.287,
@@ -69798,12 +70296,980 @@
       "acousticness": 0.88,
       "instrumentalness": 0.264,
       "speechiness": 0.0307
+    },
+    "315114294": {
+      "date": "2027-01-02",
+      "artist": "Frank Sinatra",
+      "title": "Good-Bye",
+      "source": "Album~Only the Lonely",
+      "kind": "zang",
+      "genres": [
+        "christmas",
+        "big band",
+        "adult standards",
+        "swing music"
+      ]
+    },
+    "3974254": {
+      "date": "2027-01-02",
+      "artist": "Pat Metheny",
+      "title": "The Moon Is A Harsh Mistress",
+      "source": "Album~Beyond the Missouri Sky",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz fusion",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.235,
+      "energy": 0.117,
+      "tempo": 138,
+      "loudness": -18.228,
+      "acousticness": 0.879
+    },
+    "73602670": {
+      "date": "2027-01-02",
+      "artist": "Shirley Horn",
+      "title": "Beautiful Love",
+      "source": "Album~You Won't Forget Me",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.103,
+      "energy": 0.0335,
+      "tempo": 92,
+      "loudness": -20.479,
+      "acousticness": 0.924
+    },
+    "3970991": {
+      "date": "2027-01-02",
+      "artist": "Charlie Haden",
+      "title": "Transparence",
+      "source": "Album~Nocturne",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "free jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.153,
+      "energy": 0.121,
+      "tempo": 68,
+      "loudness": -16.585,
+      "acousticness": 0.985
+    },
+    "334026679": {
+      "date": "2027-01-02",
+      "artist": "Tony Bennett",
+      "title": "We'll Be Together Again",
+      "source": "Album~The Tony Bennett / Bill Evans Album",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "christmas",
+        "big band",
+        "adult standards"
+      ],
+      "intensiteit": 0.115,
+      "energy": 0.0651,
+      "tempo": 75,
+      "loudness": -18.055,
+      "acousticness": 0.98
+    },
+    "2451016": {
+      "date": "2027-01-02",
+      "artist": "Stanley Turrentine",
+      "title": "Then I'll Be Tired Of You",
+      "source": "Album~Ballads",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.331,
+      "energy": 0.283,
+      "tempo": 56,
+      "loudness": -9.311,
+      "acousticness": 0.878
+    },
+    "4977305": {
+      "date": "2027-01-02",
+      "artist": "João Gilberto",
+      "title": "Estate",
+      "source": "Album~Amoroso",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "brazilian jazz",
+        "samba",
+        "latin jazz"
+      ],
+      "intensiteit": 0.213,
+      "energy": 0.181,
+      "tempo": 111,
+      "loudness": -20.734,
+      "acousticness": 0.872
+    },
+    "3686808": {
+      "date": "2027-01-02",
+      "artist": "Harry Carney",
+      "title": "Fantasy",
+      "source": "Album~Music for Loving",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz",
+        "big band"
+      ],
+      "intensiteit": 0.31,
+      "energy": 0.276,
+      "tempo": 72,
+      "loudness": -11.159,
+      "acousticness": 0.884
+    },
+    "161193685": {
+      "date": "2027-01-02",
+      "artist": "Stan Getz",
+      "title": "Corcovado (Quiet Nights Of Quiet Stars)",
+      "source": "Album~Getz/Gilberto",
+      "kind": "zang",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "intensiteit": 0.228,
+      "energy": 0.132,
+      "tempo": 127,
+      "loudness": -17.856,
+      "acousticness": 0.916
+    },
+    "158978": {
+      "date": "2027-01-02",
+      "artist": "Chet Baker",
+      "title": "Little Girl Blue",
+      "source": "Album~Embraceable You",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "intensiteit": 0.096,
+      "energy": 0.0205,
+      "tempo": 113,
+      "loudness": -22.642,
+      "acousticness": 0.948
+    },
+    "1312444": {
+      "date": "2027-01-02",
+      "artist": "Bob Brookmeyer",
+      "title": "I've Grown Accustomed To Her Face",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "big band"
+      ],
+      "isrc": "USSM10112036",
+      "intensiteit": 0.079,
+      "energy": 0.0654,
+      "tempo": 77,
+      "loudness": -22.013,
+      "acousticness": 0.973,
+      "instrumentalness": 0.493,
+      "speechiness": 0.0424
+    },
+    "567340128": {
+      "date": "2027-01-02",
+      "artist": "Stan Getz",
+      "title": "Peace",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "bossa nova",
+        "jazz",
+        "brazilian jazz",
+        "cool jazz"
+      ],
+      "isrc": "USA2P1571211",
+      "intensiteit": 0.297,
+      "energy": 0.226,
+      "tempo": 99,
+      "loudness": -12.368,
+      "acousticness": 0.934,
+      "instrumentalness": 0.736,
+      "speechiness": 0.0938
+    },
+    "1284836": {
+      "date": "2027-01-02",
+      "artist": "Chet Baker",
+      "title": "I Waited for You",
+      "source": "Deezer~Stan Getz",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "vocal jazz",
+        "jazz ballads"
+      ],
+      "isrc": "DKARS8600301",
+      "intensiteit": 0.106,
+      "energy": 0.0238,
+      "tempo": 116,
+      "loudness": -21.611,
+      "acousticness": 0.99,
+      "instrumentalness": 0.926,
+      "speechiness": 0.0493
+    },
+    "204862022": {
+      "date": "2027-01-02",
+      "artist": "Billy Taylor Trio",
+      "title": "The Rain in Spain",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "latin jazz"
+      ],
+      "isrc": "USUM72120181",
+      "intensiteit": 0.338,
+      "energy": 0.278,
+      "tempo": 136,
+      "loudness": -17.717,
+      "acousticness": 0.805,
+      "instrumentalness": 0.882,
+      "speechiness": 0.0458
+    },
+    "65260988": {
+      "date": "2027-01-02",
+      "artist": "Milt Jackson",
+      "title": "Olinga",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ],
+      "isrc": "USSM10017065",
+      "intensiteit": 0.201,
+      "energy": 0.2,
+      "tempo": 80,
+      "loudness": -19.004,
+      "acousticness": 0.874,
+      "instrumentalness": 0.713,
+      "speechiness": 0.0377
+    },
+    "206327": {
+      "date": "2027-01-02",
+      "artist": "Lee Konitz",
+      "title": "Sweet and Lovely",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bebop",
+        "hard bop"
+      ],
+      "isrc": "USAT20201601",
+      "intensiteit": 0.26,
+      "energy": 0.21,
+      "tempo": 83,
+      "loudness": -16.374,
+      "acousticness": 0.715,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0447
+    },
+    "207704": {
+      "date": "2027-01-02",
+      "artist": "Mary Lou Williams",
+      "title": "You're the Cream In My Coffee",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "swing music"
+      ],
+      "isrc": "USAT20501444",
+      "intensiteit": 0.163,
+      "energy": 0.0897,
+      "tempo": 128,
+      "loudness": -20.962,
+      "acousticness": 0.993,
+      "instrumentalness": 0.936,
+      "speechiness": 0.0427
+    },
+    "120567742": {
+      "date": "2027-01-02",
+      "artist": "Grant Green",
+      "title": "If I Should Lose You",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "soul jazz",
+        "jazz funk"
+      ],
+      "isrc": "USBN28900338",
+      "intensiteit": 0.242,
+      "energy": 0.124,
+      "tempo": 139,
+      "loudness": -17.626,
+      "acousticness": 0.91,
+      "instrumentalness": 0.0111,
+      "speechiness": 0.0437
+    },
+    "1283839": {
+      "date": "2027-01-02",
+      "artist": "Coleman Hawkins",
+      "title": "Blues For Ron",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USFI85900268",
+      "intensiteit": 0.305,
+      "energy": 0.322,
+      "tempo": 78,
+      "loudness": -15.619,
+      "acousticness": 0.84,
+      "instrumentalness": 0.0156,
+      "speechiness": 0.0365
+    },
+    "35692079": {
+      "date": "2027-01-02",
+      "artist": "Paul Desmond",
+      "title": "The 59th Street Bridge Song (Feelin' Groovy)",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "jazz",
+        "bossa nova",
+        "jazz ballads"
+      ],
+      "isrc": "USGR10500247",
+      "intensiteit": 0.254,
+      "energy": 0.204,
+      "tempo": 132,
+      "loudness": -19.623,
+      "acousticness": 0.932,
+      "instrumentalness": 0.891,
+      "speechiness": 0.0364
+    },
+    "560864": {
+      "date": "2027-01-02",
+      "artist": "Ahmad Jamal",
+      "title": "Ahmad's Blues",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USSM15200549",
+      "intensiteit": 0.226,
+      "energy": 0.15,
+      "tempo": 173,
+      "loudness": -20.844,
+      "acousticness": 0.99,
+      "instrumentalness": 0.899,
+      "speechiness": 0.0418
+    },
+    "37058232": {
+      "date": "2027-01-02",
+      "artist": "Pharoah Sanders",
+      "title": "Naima",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "free jazz",
+        "ambient jazz",
+        "jazz",
+        "experimental jazz"
+      ],
+      "isrc": "NLA410814745",
+      "intensiteit": 0.314,
+      "energy": 0.222,
+      "tempo": 131,
+      "loudness": -15.829,
+      "acousticness": 0.836,
+      "instrumentalness": 0.765,
+      "speechiness": 0.0335
+    },
+    "158567667": {
+      "date": "2027-01-02",
+      "artist": "Wes Montgomery",
+      "title": "Mi Cosa",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USFI89000292",
+      "intensiteit": 0.041,
+      "energy": 0.00918,
+      "tempo": 98,
+      "loudness": -33.803,
+      "acousticness": 0.995,
+      "instrumentalness": 0.969,
+      "speechiness": 0.0423
+    },
+    "75168696": {
+      "date": "2027-01-02",
+      "artist": "Ahmad Jamal",
+      "title": "Volga Boatman",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USUM71015007",
+      "intensiteit": 0.25,
+      "energy": 0.198,
+      "tempo": 84,
+      "loudness": -16.458,
+      "acousticness": 0.745,
+      "instrumentalness": 0.725,
+      "speechiness": 0.0543
+    },
+    "18055353": {
+      "date": "2027-01-02",
+      "artist": "Jerome Richardson",
+      "title": "Tonight",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "jazz"
+      ],
+      "isrc": "USBN21100047",
+      "intensiteit": 0.26,
+      "energy": 0.231,
+      "tempo": 98,
+      "loudness": -16.376,
+      "acousticness": 0.923,
+      "instrumentalness": 0.928,
+      "speechiness": 0.0824
+    },
+    "354186787": {
+      "date": "2027-01-02",
+      "artist": "Oscar Peterson Trio",
+      "title": "It Ain't Necessarily So",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "jazz ballads",
+        "bebop"
+      ],
+      "isrc": "USX761192718",
+      "intensiteit": 0.124,
+      "energy": 0.072,
+      "tempo": 85,
+      "loudness": -18.769,
+      "acousticness": 0.977,
+      "instrumentalness": 0.905,
+      "speechiness": 0.0487
+    },
+    "141600414": {
+      "date": "2027-01-02",
+      "artist": "George Wallington",
+      "title": "Frankie And Johnnie",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "hard bop",
+        "bebop",
+        "jazz",
+        "cool jazz"
+      ],
+      "isrc": "USBN29800650",
+      "intensiteit": 0.342,
+      "energy": 0.218,
+      "tempo": 130,
+      "loudness": -12.67,
+      "acousticness": 0.838,
+      "instrumentalness": 0.264,
+      "speechiness": 0.0343
+    },
+    "35655412": {
+      "date": "2027-01-02",
+      "artist": "Ahmad Jamal Trio",
+      "title": "Wave",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USMC17052102",
+      "intensiteit": 0.303,
+      "energy": 0.301,
+      "tempo": 91,
+      "loudness": -14.938,
+      "acousticness": 0.93,
+      "instrumentalness": 0.937,
+      "speechiness": 0.0285
+    },
+    "13416293": {
+      "date": "2027-01-02",
+      "artist": "Anat Fort",
+      "title": "Morning: Good",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "DEB330499402",
+      "intensiteit": 0.212,
+      "energy": 0.157,
+      "tempo": 140,
+      "loudness": -22.545,
+      "acousticness": 0.91,
+      "instrumentalness": 0.612,
+      "speechiness": 0.0395
+    },
+    "160593640": {
+      "date": "2027-01-02",
+      "artist": "Count Basie",
+      "title": "The More I See You",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "big band",
+        "swing music",
+        "jazz",
+        "vocal jazz"
+      ],
+      "isrc": "USFI87700129",
+      "intensiteit": 0.29,
+      "energy": 0.252,
+      "tempo": 73,
+      "loudness": -11.141,
+      "acousticness": 0.94,
+      "instrumentalness": 0.957,
+      "speechiness": 0.0319
+    },
+    "199799747": {
+      "date": "2027-01-02",
+      "artist": "Move 78, Aver",
+      "title": "Sanctuary",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "DEQ022110045",
+      "intensiteit": 0.329,
+      "energy": 0.324,
+      "tempo": 99,
+      "loudness": -17.261,
+      "acousticness": 0.753,
+      "instrumentalness": 0.875,
+      "speechiness": 0.0377
+    },
+    "1294803": {
+      "date": "2027-01-02",
+      "artist": "Sonny Rollins",
+      "title": "Cutie",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "jazz ballads"
+      ],
+      "isrc": "USFI85700082",
+      "intensiteit": 0.337,
+      "energy": 0.243,
+      "tempo": 138,
+      "loudness": -16.215,
+      "acousticness": 0.796,
+      "instrumentalness": 0.0327,
+      "speechiness": 0.0739
+    },
+    "1380978": {
+      "date": "2027-01-02",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "title": "Along Came Betty",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "hard bop",
+        "jazz",
+        "bebop",
+        "cool jazz"
+      ],
+      "isrc": "USBN29800796",
+      "intensiteit": 0.221,
+      "energy": 0.14,
+      "tempo": 112,
+      "loudness": -19.16,
+      "acousticness": 0.777,
+      "instrumentalness": 0.0527,
+      "speechiness": 0.0393
+    },
+    "79627870": {
+      "date": "2027-01-02",
+      "artist": "Sheila Jordan",
+      "title": "Dat Dere",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz"
+      ],
+      "isrc": "USBN28900273",
+      "intensiteit": 0.157,
+      "energy": 0.127,
+      "tempo": 58,
+      "loudness": -17.171,
+      "acousticness": 0.94,
+      "instrumentalness": 0.0,
+      "speechiness": 0.411
+    },
+    "43534356": {
+      "date": "2027-01-02",
+      "artist": "The Don Friedman Trio",
+      "title": "Circle Waltz",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USB4U0800018",
+      "intensiteit": 0.312,
+      "energy": 0.302,
+      "tempo": 94,
+      "loudness": -13.516,
+      "acousticness": 0.994,
+      "instrumentalness": 0.891,
+      "speechiness": 0.0422
+    },
+    "25739506": {
+      "date": "2027-01-02",
+      "artist": "Shirley Horn",
+      "title": "And I Love Him",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "jazz ballads"
+      ],
+      "isrc": "USGR10110678",
+      "intensiteit": 0.295,
+      "energy": 0.163,
+      "tempo": 173,
+      "loudness": -17.518,
+      "acousticness": 0.794,
+      "instrumentalness": 0.00529,
+      "speechiness": 0.0505
+    },
+    "241529738": {
+      "date": "2027-01-02",
+      "artist": "Soft Machine",
+      "title": "The Floating World",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "progressive rock",
+        "jazz fusion",
+        "krautrock",
+        "psychedelic rock"
+      ],
+      "isrc": "GBBLY2204617",
+      "intensiteit": 0.125,
+      "energy": 0.0521,
+      "tempo": 144,
+      "loudness": -25.891,
+      "acousticness": 0.975,
+      "instrumentalness": 0.872,
+      "speechiness": 0.037
+    },
+    "104182733": {
+      "date": "2027-01-02",
+      "artist": "Ben Webster",
+      "title": "Blue Skies",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "bebop"
+      ],
+      "isrc": "USSJ10300476",
+      "intensiteit": 0.243,
+      "energy": 0.221,
+      "tempo": 82,
+      "loudness": -16.002,
+      "acousticness": 0.888,
+      "instrumentalness": 0.942,
+      "speechiness": 0.0827
+    },
+    "3967447": {
+      "date": "2027-01-02",
+      "artist": "Erroll Garner",
+      "title": "Exactly Like You",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "jazz ballads",
+        "cool jazz"
+      ],
+      "isrc": "USPR38700082",
+      "intensiteit": 0.224,
+      "energy": 0.182,
+      "tempo": 78,
+      "loudness": -15.063,
+      "acousticness": 0.904,
+      "instrumentalness": 0.0431,
+      "speechiness": 0.0692
+    },
+    "151981880": {
+      "date": "2027-01-02",
+      "artist": "Hazel Scott",
+      "title": "Peace of Mind",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz"
+      ],
+      "isrc": "USFI85500101",
+      "intensiteit": 0.011,
+      "energy": 0.0163,
+      "tempo": 57,
+      "loudness": -32.394,
+      "acousticness": 0.984,
+      "instrumentalness": 0.877,
+      "speechiness": 0.0443
+    },
+    "4037622": {
+      "date": "2027-01-02",
+      "artist": "Oscar Peterson",
+      "title": "Limehouse Blues",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USTE10440606",
+      "intensiteit": 0.181,
+      "energy": 0.235,
+      "tempo": 85,
+      "loudness": -22.721,
+      "acousticness": 0.927,
+      "instrumentalness": 0.924,
+      "speechiness": 0.0526
+    },
+    "162781145": {
+      "date": "2027-01-02",
+      "artist": "Masaru Imada Trio + 1",
+      "title": "Planets",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [],
+      "isrc": "GBEQT2000220",
+      "intensiteit": 0.24,
+      "energy": 0.185,
+      "tempo": 114,
+      "loudness": -22.0,
+      "acousticness": 0.649,
+      "instrumentalness": 0.0132,
+      "speechiness": 0.0362
+    },
+    "92090881": {
+      "date": "2027-01-02",
+      "artist": "Thelonious Monk",
+      "title": "Caravan",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "hard bop",
+        "cool jazz"
+      ],
+      "isrc": "USFI85500208",
+      "intensiteit": 0.215,
+      "energy": 0.19,
+      "tempo": 94,
+      "loudness": -18.516,
+      "acousticness": 0.901,
+      "instrumentalness": 0.901,
+      "speechiness": 0.044
+    },
+    "94445700": {
+      "date": "2027-01-02",
+      "artist": "Ella Fitzgerald",
+      "title": "Night and Day",
+      "source": "KMHD",
+      "kind": "zang",
+      "genres": [
+        "vocal jazz",
+        "jazz",
+        "swing music",
+        "big band"
+      ],
+      "isrc": "USF095600270",
+      "intensiteit": 0.312,
+      "energy": 0.202,
+      "tempo": 117,
+      "loudness": -14.624,
+      "acousticness": 0.742,
+      "instrumentalness": 0.0,
+      "speechiness": 0.0501
+    },
+    "45374187": {
+      "date": "2027-01-02",
+      "artist": "Mary Lou Williams",
+      "title": "Play It Momma",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "bebop",
+        "swing music"
+      ],
+      "isrc": "USSF19581113",
+      "intensiteit": 0.207,
+      "energy": 0.136,
+      "tempo": 133,
+      "loudness": -21.57,
+      "acousticness": 0.869,
+      "instrumentalness": 0.904,
+      "speechiness": 0.0433
+    },
+    "94414811": {
+      "date": "2027-01-02",
+      "artist": "Coleman Hawkins and Ben Webster",
+      "title": "Rosita",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [],
+      "isrc": "USPR35700162",
+      "intensiteit": 0.299,
+      "energy": 0.259,
+      "tempo": 110,
+      "loudness": -15.805,
+      "acousticness": 0.902,
+      "instrumentalness": 0.533,
+      "speechiness": 0.0604
+    },
+    "105537318": {
+      "date": "2027-01-02",
+      "artist": "Gil Melle",
+      "title": "Venus",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "cool jazz",
+        "hard bop",
+        "jazz"
+      ],
+      "isrc": "USBN29800671",
+      "intensiteit": 0.288,
+      "energy": 0.174,
+      "tempo": 136,
+      "loudness": -14.618,
+      "acousticness": 0.961,
+      "instrumentalness": 0.812,
+      "speechiness": 0.0859
+    },
+    "3973240": {
+      "date": "2027-01-02",
+      "artist": "Bill Evans Trio",
+      "title": "Gloria's Step",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "jazz ballads",
+        "cool jazz",
+        "hard bop"
+      ],
+      "isrc": "USFI86100430",
+      "intensiteit": 0.198,
+      "energy": 0.235,
+      "tempo": 80,
+      "loudness": -21.303,
+      "acousticness": 0.874,
+      "instrumentalness": 0.9,
+      "speechiness": 0.041
+    },
+    "108380886": {
+      "date": "2027-01-02",
+      "artist": "Billy Strayhorn",
+      "title": "Lush Life",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz ballads",
+        "jazz"
+      ],
+      "isrc": "USBN26100052",
+      "intensiteit": 0.178,
+      "energy": 0.125,
+      "tempo": 102,
+      "loudness": -18.143,
+      "acousticness": 0.995,
+      "instrumentalness": 0.931,
+      "speechiness": 0.0342
+    },
+    "92272353": {
+      "date": "2027-01-02",
+      "artist": "John Coltrane",
+      "title": "Welcome",
+      "source": "KMHD",
+      "kind": "instrumentaal",
+      "genres": [
+        "jazz",
+        "hard bop",
+        "free jazz",
+        "bebop"
+      ],
+      "isrc": "USMC16690312",
+      "intensiteit": 0.186,
+      "energy": 0.168,
+      "tempo": 84,
+      "loudness": -18.217,
+      "acousticness": 0.949,
+      "instrumentalness": 0.0532,
+      "speechiness": 0.032
     }
   },
   "last_run": {
-    "date": "2027-01-01",
-    "added": 37,
-    "size": 1037,
+    "date": "2027-01-02",
+    "added": 50,
+    "size": 1050,
     "missing": [
       "Shirley Horn / Here's to Life"
     ]
@@ -73502,6 +74968,72 @@
     "reuben wilson|sho-nuff mellow": "2027-01-01",
     "coleman hawkins & oscar peterson|the world is waiting for the sunrise": "2027-01-01",
     "flack and company|disco-tnt": "2027-01-01",
-    "beverly glenn-copeland|sunset village": "2027-01-01"
+    "beverly glenn-copeland|sunset village": "2027-01-01",
+    "paul chambers|the hand of love": "2027-01-02",
+    "grover washington, jr.|love makes it better": "2027-01-02",
+    "donald byrd|gate city": "2027-01-02",
+    "marian mcpartland|coming home baby": "2027-01-02",
+    "woody shaw|obsequious": "2027-01-02",
+    "sahib shihab|end of a love affair": "2027-01-02",
+    "the three sounds|the night has a thousand eyes": "2027-01-02",
+    "kenny burrell|hot bossa": "2027-01-02",
+    "max roach|equipoise": "2027-01-02",
+    "herbie mann|soul guajira": "2027-01-02",
+    "the soul messengers|sixth sense": "2027-01-02",
+    "kenny burrell|downstairs": "2027-01-02",
+    "basil kirchin|assignment k3": "2027-01-02",
+    "gerry mulligan|venus de milo": "2027-01-02",
+    "charles earland|blowing the blues away": "2027-01-02",
+    "wayne shorter|fee-fi-fo-fum": "2027-01-02",
+    "stan getz|what is this thing called love": "2027-01-02",
+    "leon lowman|bumpin' on sunset": "2027-01-02",
+    "\"hailu mergia, the walias\"|endegena": "2027-01-02",
+    "tina brooks|stranger in paradise": "2027-01-02",
+    "miles davis|eighty-one": "2027-01-02",
+    "john patitucci|think fast": "2027-01-02",
+    "herbie hancock|the thief": "2027-01-02",
+    "o'jays|give the people what they want": "2027-01-02",
+    "gabor szabo|spellbinder": "2027-01-02",
+    "john coltrane|miles' mode": "2027-01-02",
+    "quincy jones|moanin'": "2027-01-02",
+    "charles mingus|celia": "2027-01-02",
+    "dorothy ashby|cause i need it": "2027-01-02",
+    "roosevelt sykes|pocketful of money": "2027-01-02",
+    "kenny burrell|boo-lu": "2027-01-02",
+    "ramsey lewis trio|\"the \"\"in\"\" crowd\"": "2027-01-02",
+    "chick corea|love castle": "2027-01-02",
+    "johnny griffin|nice and easy": "2027-01-02",
+    "julie london|you'd be so nice to come home to": "2027-01-02",
+    "wynton kelly|willow weep for me": "2027-01-02",
+    "gene harris|the sidewinder": "2027-01-02",
+    "wayne shorter|juju": "2027-01-02",
+    "horace parlan|the book's beat": "2027-01-02",
+    "count basie|one o'clock jump": "2027-01-02",
+    "quincy jones|blues in the night": "2027-01-02",
+    "bob brookmeyer|mutiny on the bounty": "2027-01-02",
+    "lee morgan|search for the new land": "2027-01-02",
+    "monk higgins|i believe to my soul": "2027-01-02",
+    "ahmad jamal|no greater love": "2027-01-02",
+    "bill plummer and the cosmic brotherhood|the look of love": "2027-01-02",
+    "allen toussaint|bright mississippi": "2027-01-02",
+    "lou donaldson|cherry pink and apple blossom white": "2027-01-02",
+    "roy haynes quartet|snap crackle": "2027-01-02",
+    "stanley turrentine|sunny": "2027-01-02",
+    "wes montgomery|goin on to detroit": "2027-01-02",
+    "mccoy tyner|you stepped out of a dream": "2027-01-02",
+    "joe henderson|recorda me": "2027-01-02",
+    "miles davis|nefertiti": "2027-01-02",
+    "o'donel levy|it's too late": "2027-01-02",
+    "stanley turrentine|six and four": "2027-01-02",
+    "bobby hutcherson|the kicker": "2027-01-02",
+    "the main ingredient|magic shoes": "2027-01-02",
+    "cassandra wilson|run the voodoo down": "2027-01-02",
+    "friday saturday, and sunday|there must be a better way": "2027-01-02",
+    "horace silver|strange vibes": "2027-01-02",
+    "sonny rollins|decision": "2027-01-02",
+    "sun ra|bassism": "2027-01-02",
+    "donald byrd|flight time": "2027-01-02",
+    "willie bobo|\"mercy, mercy, mercy\"": "2027-01-02",
+    "freddie hubbard|crisis": "2027-01-02"
   }
 }
