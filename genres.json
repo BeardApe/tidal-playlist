@@ -54,6 +54,13 @@
 "indie pop"
 ]
 },
+"1dads": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "1ldk": {
 "b": "logboek",
 "d": "2026-12-03",
@@ -429,6 +436,13 @@
 "folk",
 "british",
 "indie"
+]
+},
+"admiralfreebee": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"pop"
 ]
 },
 "adore": {
@@ -1696,6 +1710,11 @@
 "art pop"
 ]
 },
+"anebrunfeatroyksopp": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "angelamccluskey": {
 "b": "logboek",
 "d": "2026-12-04",
@@ -2206,6 +2225,13 @@
 "d": "2026-12-23",
 "g": [
 "jazz rap"
+]
+},
+"arno": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"rock"
 ]
 },
 "arnymargret": {
@@ -2788,6 +2814,13 @@
 "d": "2026-12-03",
 "g": [
 "classic rock"
+]
+},
+"backhouse": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "backseatlovers": {
@@ -3482,6 +3515,13 @@
 "bossa nova",
 "brazilian jazz",
 "mpb"
+]
+},
+"beccamancari": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"singer songwriter"
 ]
 },
 "beck": {
@@ -4599,6 +4639,11 @@
 "alternative rock",
 "indie rock"
 ]
+},
+"bleachersftbrucespringsteen": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
 },
 "bleaksquad": {
 "b": "logboek",
@@ -6919,6 +6964,13 @@
 "indie"
 ]
 },
+"chartreuse": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "chasingghosts": {
 "b": "voorlopig",
 "d": "2027-01-01",
@@ -7899,6 +7951,13 @@
 "d": "2026-12-03",
 "g": [
 "indie rock"
+]
+},
+"cooee": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "cooking": {
@@ -8896,6 +8955,13 @@
 "electro rock"
 ]
 },
+"dataromance": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"electronic"
+]
+},
 "daudimatsiko": {
 "b": "logboek",
 "d": "2026-12-20",
@@ -9806,6 +9872,11 @@
 "d": "2027-01-01",
 "g": []
 },
+"disclosuresamsmith": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "discoveryzoneandjohnmoods": {
 "b": "logboek",
 "d": "2026-12-23",
@@ -10084,6 +10155,13 @@
 "d": "2026-12-31",
 "g": [
 "disco"
+]
+},
+"donnistrio": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"indie rock"
 ]
 },
 "donnybenet": {
@@ -10573,6 +10651,13 @@
 "g": [
 "alternative rock",
 "american"
+]
+},
+"ear": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"electronic"
 ]
 },
 "earlies": {
@@ -11557,6 +11642,13 @@
 "norwegian"
 ]
 },
+"erlendye": {
+"b": "musicbrainz",
+"d": "2027-01-02",
+"g": [
+"norwegian"
+]
+},
 "ernestranglin": {
 "b": "logboek",
 "d": "2026-12-30",
@@ -11764,6 +11856,15 @@
 "g": [
 "alternative rock",
 "power pop"
+]
+},
+"everlast": {
+"b": "musicbrainz",
+"d": "2027-01-02",
+"g": [
+"rock",
+"blues",
+"hip hop"
 ]
 },
 "everlybrothers": {
@@ -11987,6 +12088,13 @@
 "blues"
 ]
 },
+"fareastmovement": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"dance"
+]
+},
 "farmerdaveandthewizardsofthewest": {
 "b": "logboek",
 "d": "2026-12-24",
@@ -12112,6 +12220,14 @@
 "electro house"
 ]
 },
+"fdel": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"hip hop",
+"rap"
+]
+},
 "feinte": {
 "b": "voorlopig",
 "d": "2027-01-01",
@@ -12163,6 +12279,13 @@
 "d": "2026-12-17",
 "g": [
 "afrobeat"
+]
+},
+"fennelily": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "fennesz": {
@@ -12491,6 +12614,13 @@
 "dream pop"
 ]
 },
+"floodlights": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "florafromkansas": {
 "b": "ruw",
 "d": "2027-01-01",
@@ -12745,6 +12875,13 @@
 "g": [
 "pop",
 "indie pop"
+]
+},
+"founds": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "fountainsofwayne": {
@@ -13224,6 +13361,13 @@
 "indietronica"
 ]
 },
+"fullflowermoonband": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"rock"
+]
+},
 "fumanchu": {
 "b": "logboek",
 "d": "2026-12-13",
@@ -13595,6 +13739,11 @@
 "g": [
 "hip hop"
 ]
+},
+"genesisowusuandkye": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": []
 },
 "genevincent": {
 "b": "logboek",
@@ -14335,6 +14484,13 @@
 "funk"
 ]
 },
+"gracemitchell": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "gracepotter": {
 "b": "logboek",
 "d": "2026-12-22",
@@ -14459,6 +14615,13 @@
 "jam band",
 "psychedelic rock",
 "acid rock"
+]
+},
+"grates": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "gravenhurst": {
@@ -14630,6 +14793,13 @@
 "d": "2026-12-25",
 "g": [
 "garage rock"
+]
+},
+"grinspoon": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"rock"
 ]
 },
 "grizzlybear": {
@@ -16729,6 +16899,18 @@
 "rock"
 ]
 },
+"itcheandscratche": {
+"b": "musicbrainz",
+"d": "2027-01-02",
+"g": [
+"trance",
+"house",
+"australian",
+"indie",
+"techno",
+"electronica"
+]
+},
 "ivanandalyosha": {
 "b": "logboek",
 "d": "2026-12-21",
@@ -16742,6 +16924,13 @@
 "g": [
 "spoken word",
 "comedy"
+]
+},
+"ivy": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "izco": {
@@ -17003,6 +17192,11 @@
 "minimal"
 ]
 },
+"jamesblakeandboniver": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "jamesbrown": {
 "b": "logboek",
 "d": "2026-12-30",
@@ -17097,6 +17291,11 @@
 "future garage",
 "uk bass"
 ]
+},
+"jamiexxftyoungthugandpopcaan": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": []
 },
 "jamilawoods": {
 "b": "logboek",
@@ -17194,6 +17393,13 @@
 "g": [
 "indie rock",
 "indie pop"
+]
+},
+"japanesehouse": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "jasonflashner": {
@@ -17507,6 +17713,13 @@
 "singer songwriter",
 "folk rock",
 "indie folk"
+]
+},
+"jessicamauboy": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"pop"
 ]
 },
 "jessicapratt": {
@@ -18051,6 +18264,11 @@
 "country"
 ]
 },
+"johnprineirisdement": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "johnrmiller": {
 "b": "logboek",
 "d": "2026-12-29",
@@ -18351,6 +18569,13 @@
 "g": [
 "traditional folk",
 "folk"
+]
+},
+"joubertsingers": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"dance"
 ]
 },
 "journey": {
@@ -20153,6 +20378,13 @@
 "d": "2026-12-10",
 "g": [
 "shoegaze"
+]
+},
+"landlines": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"rock"
 ]
 },
 "landoftalk": {
@@ -22323,6 +22555,18 @@
 "alternative rock"
 ]
 },
+"manchesterorchestraandphoebebridgers": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
+"mandrillussphynx": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"electronic"
+]
+},
 "manicstreetpreachers": {
 "b": "logboek",
 "d": "2026-12-16",
@@ -22659,6 +22903,11 @@
 "electropop",
 "pop soul"
 ]
+},
+"markronsonandraye": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
 },
 "markronsonandthebusinessintl": {
 "b": "voorlopig",
@@ -23236,6 +23485,13 @@
 "vocal jazz"
 ]
 },
+"melblue": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"dance"
+]
+},
 "melissalaveaux": {
 "b": "logboek",
 "d": "2026-12-12",
@@ -23384,6 +23640,13 @@
 "electropop"
 ]
 },
+"merpire": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "meshellndegeocello": {
 "b": "logboek",
 "d": "2026-12-08",
@@ -23440,6 +23703,13 @@
 "east coast hip hop",
 "old school hip hop",
 "hip hop"
+]
+},
+"methylethel": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "metric": {
@@ -25375,6 +25645,11 @@
 "hip hop rnb and dance hall"
 ]
 },
+"ngaiirenaipalm": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "nichtseattle": {
 "b": "logboek",
 "d": "2026-12-30",
@@ -26095,6 +26370,11 @@
 "modern classical"
 ]
 },
+"olafurarnaldsandtalos": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "old97s": {
 "b": "logboek",
 "d": "2026-12-09",
@@ -26383,6 +26663,11 @@
 "soul",
 "southern soul"
 ]
+},
+"otisreddingandcarlathomas": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": []
 },
 "ouestleswimmingpool": {
 "b": "logboek",
@@ -27584,6 +27869,13 @@
 "post punk"
 ]
 },
+"polishclub": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"rock"
+]
+},
 "polishedchrome": {
 "b": "logboek",
 "d": "2026-12-07",
@@ -27991,6 +28283,11 @@
 "alternative rock",
 "post punk"
 ]
+},
+"psyrokandlilsisterjen": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
 },
 "publicenemy": {
 "b": "logboek",
@@ -29347,6 +29644,11 @@
 "hip hop"
 ]
 },
+"romeoelvisandoscarandthewolf": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "romeovoid": {
 "b": "logboek",
 "d": "2026-12-15",
@@ -29815,6 +30117,14 @@
 "downtempo"
 ]
 },
+"sacco": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"hip hop",
+"rap"
+]
+},
 "sace": {
 "b": "voorlopig",
 "d": "2027-01-01",
@@ -30206,6 +30516,11 @@
 "post dubstep"
 ]
 },
+"sbtrktezrakoenig": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": []
+},
 "sbtrktfeattoroymoi": {
 "b": "logboek",
 "d": "2026-12-12",
@@ -30405,6 +30720,13 @@
 "g": [
 "dancehall",
 "pop"
+]
+},
+"seapipes": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"rock"
 ]
 },
 "searows": {
@@ -31705,6 +32027,13 @@
 "latin house"
 ]
 },
+"sofieroyer": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
+]
+},
 "sofiezamchick": {
 "b": "ruw",
 "d": "2027-01-01",
@@ -31758,6 +32087,13 @@
 "electronic",
 "singer songwriter",
 "indie pop"
+]
+},
+"sohnarr": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "solange": {
@@ -31828,6 +32164,14 @@
 "d": "2026-12-17",
 "g": [
 "alternative rock"
+]
+},
+"somethinghappens": {
+"b": "musicbrainz",
+"d": "2027-01-02",
+"g": [
+"rock",
+"pop rock"
 ]
 },
 "sondrelerche": {
@@ -33488,6 +33832,18 @@
 "folk"
 ]
 },
+"sylviekreusch": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"pop"
+]
+},
+"sylviekreuschandromeoelvis": {
+"b": "niets",
+"d": "2027-01-02",
+"g": []
+},
 "syml": {
 "b": "logboek",
 "d": "2026-12-19",
@@ -33808,6 +34164,13 @@
 "indie rock"
 ]
 },
+"teed": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"dance"
+]
+},
 "teedramoses": {
 "b": "logboek",
 "d": "2026-12-28",
@@ -33902,6 +34265,13 @@
 "d": "2026-12-30",
 "g": [
 "vaporwave"
+]
+},
+"telenova": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "telenovella": {
@@ -35917,6 +36287,14 @@
 "vaporwave"
 ]
 },
+"viragezero": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"idm",
+"experimental"
+]
+},
 "virg": {
 "b": "voorlopig",
 "d": "2027-01-01",
@@ -36488,6 +36866,13 @@
 "rock",
 "indie rock",
 "piano rock"
+]
+},
+"whitney": {
+"b": "ruw",
+"d": "2027-01-02",
+"g": [
+"alternative"
 ]
 },
 "whitneyk": {
@@ -37238,6 +37623,13 @@
 "indie pop",
 "alternative pop",
 "bedroom pop"
+]
+},
+"yumyumtree": {
+"b": "voorlopig",
+"d": "2027-01-02",
+"g": [
+"pop"
 ]
 },
 "yuna": {
